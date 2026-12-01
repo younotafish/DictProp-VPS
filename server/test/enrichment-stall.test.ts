@@ -75,6 +75,34 @@ test('the stall check alerts when an analysis stays missing past the overdue win
   ]);
 });
 
+test('an analysis overdue while the cycle keeps publishing waits for the next cycle, until it has waited days', () => {
+  const waiting = (hours: number) => [{
+    type: 'vocab',
+    savedAt: now - hours * HOUR,
+    data: { ...completeVocab, id: 'waiting', imageUrl: 'server:has_image' },
+  }];
+  const check = (hours: number) => {
+    const items = waiting(hours);
+    return findStalledEnrichment(items, storedFor(items, enrichedExamples), {
+      overdueAfterHours: 18, imageGapTolerance: 20, examplesPublishedAt: now - 2 * HOUR, now,
+    });
+  };
+
+  // A vocabulary batch timed out last cycle; the cycle published two hours ago, so it isn't stopped.
+  const late = check(20);
+  assert.equal(late.textGaps, 1);
+  assert.equal(late.stuckTextGaps, 0);
+  assert.deepEqual(late.alerts, []);
+
+  // Three days on, the cycle still hasn't finished it.
+  const stuck = check(80);
+  assert.equal(stuck.stuckTextGaps, 1);
+  assert.deepEqual(stuck.alerts, [
+    "1 analysis has been due for over 72 h although the local enrichment cycle keeps publishing (it last published " +
+      "2 h ago), so it can't finish them",
+  ]);
+});
+
 test('an example waits on its card\'s clock, and a saved sentence still rules it out', () => {
   const items = [
     {
@@ -116,7 +144,8 @@ test('the stall check alerts once overdue images outnumber the deferral allowanc
 
   assert.deepEqual(check(3), []);
   assert.deepEqual(check(2), [
-    '3 images have been due for over 18 h, more than the 2 that deferred subjects explain (it has never published)',
+    '3 images have been due for over 18 h, more than the 2 that deferred subjects explain, so the local enrichment ' +
+      'cycle may have stopped (it has never published)',
   ]);
 });
 

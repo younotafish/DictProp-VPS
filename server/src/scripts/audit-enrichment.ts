@@ -29,10 +29,12 @@ const exampleSentenceCoverage = summarizeExampleEnrichmentCoverage(items, stored
 const exampleGaps = exampleSentenceCoverage.expected - exampleSentenceCoverage.fullyEnriched;
 const complete = topLevel.items === 0 && exampleGaps === 0;
 
-// Outstanding work is normal between cycles, and an image no local model can draw stays outstanding, so
-// only work the cycle should already have done raises the alert.
+// Outstanding work is normal between cycles, and an image no local model can draw stays outstanding, so only
+// a cycle that has stopped publishing, or an item it hasn't finished in days, raises the alert.
 const stall = findStalledEnrichment(items, storedExamples.coverage, {
   overdueAfterHours: numberFromEnv('INCREMENTAL_ENRICHMENT_STALL_HOURS', 18, 6, 168),
+  stoppedAfterHours: numberFromEnv('INCREMENTAL_ENRICHMENT_STOPPED_HOURS', 24, 6, 168),
+  stuckAfterHours: numberFromEnv('INCREMENTAL_ENRICHMENT_STUCK_HOURS', 72, 18, 720),
   imageGapTolerance: numberFromEnv('INCREMENTAL_ENRICHMENT_IMAGE_GAP_TOLERANCE', 20, 0, 100_000),
   examplesPublishedAt: storedExamples.latestUpdatedAt,
 });

@@ -69,9 +69,9 @@ test('the enrichment audit reports a finished library as complete and exits 0', 
   assert.equal(report.exampleSentenceCoverage.fullyEnriched, 2);
 });
 
-test('the enrichment audit counts each kind of stored example, and exits 1 once an analysis is overdue', () => {
+test('the enrichment audit counts each kind of stored example, and exits 1 once an analysis is stuck', () => {
   const now = Date.now();
-  // Saved twenty hours ago and still bare: past the eighteen hours the cycle gets.
+  // Saved twenty hours ago and still bare: overdue, but the cycle published just now, so the next cycle's.
   saveItem(owner.id, 'ae-waiting', 'vocab', { word: 'waiting' }, { savedAt: now - 20 * HOUR });
   const examples = [
     'Nobody stored anything for this example.',
@@ -79,6 +79,7 @@ test('the enrichment audit counts each kind of stored example, and exits 1 once 
     'This example was stored as broken JSON.',
     'This example lost its image blob.',
   ];
+  // A month old: its examples' missing analyses are stuck, though the cycle keeps publishing.
   saveItem(owner.id, 'ae-examples', 'vocab', { word: 'examples', examples }, { savedAt: now - 30 * 24 * HOUR });
   storeExample(examples[1], incompleteAnalysis);
   storeRawExample(examples[2], '{"translation":', null);
@@ -113,8 +114,10 @@ test('the enrichment audit counts each kind of stored example, and exits 1 once 
   });
   assert.equal(report.stall.textGaps, 5);
   assert.equal(report.stall.imageGaps, 4);
+  assert.equal(report.stall.stuckTextGaps, 3);
   assert.equal(report.stall.lastLocalEnrichmentAt, newest);
   assert.deepEqual(report.stall.alerts, [
-    '5 analyses have been due for over 18 h, so the local enrichment cycle may have stopped (it last published 0 h ago)',
+    "3 analyses have been due for over 72 h although the local enrichment cycle keeps publishing (it last published " +
+      "0 h ago), so it can't finish them",
   ]);
 });
