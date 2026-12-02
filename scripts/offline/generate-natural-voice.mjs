@@ -89,6 +89,15 @@ for (const dir of [outputRoot, workRoot, stateRoot, join(outputRoot, 'audio')]) 
 // One generator per output root: a long backfill run by hand holds it for hours, and the cycle's run, finding it
 // held, renders nothing and leaves the cycle to publish what the backfill has rendered so far.
 const lockPath = join(outputRoot, '.generator.lock');
+function holderAlive(pid) {
+  if (!(pid > 0)) return false;
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch (probe) {
+    return probe.code === 'EPERM';
+  }
+}
 function takeLock() {
   for (let attempt = 0; attempt < 2; attempt++) {
     try {
@@ -97,9 +106,7 @@ function takeLock() {
     } catch (error) {
       if (error.code !== 'EEXIST') throw error;
       const holder = Number(readFileSync(lockPath, 'utf8').trim());
-      let alive = false;
-      try { process.kill(holder, 0); alive = holder > 0; } catch (probe) { alive = probe.code === 'EPERM'; }
-      if (alive) return false;
+      if (holderAlive(holder)) return false;
       rmSync(lockPath, { force: true });
     }
   }
