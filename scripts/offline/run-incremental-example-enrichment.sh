@@ -53,6 +53,10 @@ INCREMENTAL_VOCAB_PROVIDER_FILTER="${INCREMENTAL_VOCAB_PROVIDER_FILTER:-}"
 # it finished for the next cycle. The publishers' own limits suit a supervised manual run; a cycle is
 # retried six hours later.
 TEXT_STAGE_TIMEOUT_SECONDS="${TEXT_STAGE_TIMEOUT_SECONDS:-10800}"
+NATURAL_VOICE_TIMEOUT_SECONDS="${NATURAL_VOICE_TIMEOUT_SECONDS:-5400}"
+NATURAL_VOICE_CONCURRENCY="${NATURAL_VOICE_CONCURRENCY:-6}"
+NATURAL_VOICE_ROOT="${NATURAL_VOICE_ROOT:-$(dirname "$ROOT")/natural-voice}"
+FFMPEG_BIN="${FFMPEG_BIN:-$(command -v ffmpeg || echo "$HOME/.local/bin/ffmpeg")}"
 IMAGE_STAGE_TIMEOUT_SECONDS="${IMAGE_STAGE_TIMEOUT_SECONDS:-14400}"
 CORPUS_EXPORT_WAIT_SECONDS="${CORPUS_EXPORT_WAIT_SECONDS:-7200}"
 export PUBLISH_DEADLINE_SECONDS="${PUBLISH_DEADLINE_SECONDS:-7200}"
@@ -106,7 +110,7 @@ esac
 export ENRICHMENT_MODEL_PROVIDER CLAUDE_MODEL CLAUDE_REASONING_EFFORT CODEX_MODEL CODEX_REASONING_EFFORT
 for setting in TEXT_STAGE_TIMEOUT_SECONDS IMAGE_STAGE_TIMEOUT_SECONDS CORPUS_EXPORT_WAIT_SECONDS \
   PUBLISH_DEADLINE_SECONDS DISPATCH_WAIT_DEADLINE_SECONDS LAUNCHD_LOG_MAX_BYTES \
-  INCREMENTAL_VOCAB_BATCH_SIZE INCREMENTAL_VOCAB_LOOKBACK_HOURS; do
+  INCREMENTAL_VOCAB_BATCH_SIZE INCREMENTAL_VOCAB_LOOKBACK_HOURS NATURAL_VOICE_TIMEOUT_SECONDS NATURAL_VOICE_CONCURRENCY; do
   if ! [[ "${!setting}" =~ ^[1-9][0-9]*$ ]]; then
     echo "$setting must be a positive integer" >&2
     exit 1
@@ -449,6 +453,30 @@ stage_item_images() {
   fi
 }
 
+# Renders the Natural speech style (scripts/offline/generate-natural-voice.mjs) for the saved sentences that have
+# none yet and publishes the clips with audio-import. Only sentences whose analysis production already holds are
+# rendered, so each take is checked against the sentence's IPA; one saved this cycle gets its voice the next.
+# Rendered clips stay in NATURAL_VOICE_ROOT across cycles, and its publish state too, so nothing is sent twice.
+stage_natural_voice() {
+  local root="$NATURAL_VOICE_ROOT" count
+  mkdir -p "$root"
+  if ! run_stage "$NATURAL_VOICE_TIMEOUT_SECONDS" env FFMPEG_BIN="$FFMPEG_BIN" \
+    "$NODE_BIN" scripts/offline/generate-natural-voice.mjs --corpus "$CURRENT_CORPUS" --output "$root" --require-ipa \
+      --concurrency "$NATURAL_VOICE_CONCURRENCY"; then
+    stage_failed "Natural voice"
+  fi
+  count="$("$NODE_BIN" -e 'const m=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")); console.log(m.entries.length)' \
+    "$root/manifest.json" 2>/dev/null || echo 0)"
+  if [ "$count" -gt 0 ]; then
+    log "publishing the Natural voice's clips ($count rendered in all; published ones are skipped)"
+    if ! OFFLINE_AUDIO_WAVE_STATE_ROOT="$root/publish-state" OFFLINE_AUDIO_EXPECTED_COUNT="$count" \
+      OFFLINE_AUDIO_WAVE_COOLDOWN_SECONDS=30 GH_BIN="$GH_BIN" \
+      scripts/offline/dispatch-staged-offline-audio.sh "$root" 500 "$REQUIRED_DEPLOY_SHA"; then
+      stage_failed "Natural voice publication"
+    fi
+  fi
+}
+
 # Builds the cycle's example-sentence source, gives the sentences production lacks one for a detailed
 # analysis, and publishes the analyses ahead of their images, which follow. When nothing is left to
 # publish, the stage returns early, and CYCLE_MESSAGE says why.
@@ -625,6 +653,7 @@ export_corpus
 stage_vocabulary
 stage_saved_sentences
 stage_item_images
+stage_natural_voice
 # The example sentences go last, since the stage returns early when it has nothing left to publish.
 stage_example_sentences
 finish_cycle "$CYCLE_MESSAGE"

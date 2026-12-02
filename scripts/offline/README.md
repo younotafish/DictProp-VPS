@@ -216,6 +216,11 @@ Real Life (`content/real-life-catalog.json`):
   `GH_BIN=.tools/gh scripts/offline/dispatch-staged-offline-audio.sh [source-root] [batch-size=50] [required-deploy-sha]`
 - `prepare-offline-audio-wave.mjs` — The audio wave preparer.
   `node scripts/offline/prepare-offline-audio-wave.mjs <source-root> <output-root> <limit> [published-manifest ...]`
+- `generate-natural-voice.mjs` — Renders the Natural speech style (cache voice `mimo-natural-v1`) for the learner's own saved sentences from a decrypted corpus export, into a source root that `dispatch-staged-offline-audio.sh` publishes. For each sentence it writes out its numbers as spoken words, makes three to five takes with the MiMo voice-design model, and keeps the take that sounds like the reference voice, says every word (Whisper large-v3-turbo) and comes closest to the sentence's General American IPA from its analysis. Whisper's word timestamps become the clip's timings. A sentence with no good take gets no Natural clip and keeps playing Clear. Each outcome is recorded under `state/`, so a rerun resumes. `content/research/natural-voice.md` explains the choices.
+  `FFMPEG_BIN=<ffmpeg> node scripts/offline/generate-natural-voice.mjs --corpus <export.json> [--output data/offline-backfill/natural-voice] [--limit N] [--concurrency 6]`
+- `natural-voice.mjs` — The Natural voice's recipe (its voice description and spoken-form prompt) and its take selection, free of I/O so tests pin them.
+- `natural-voice-check.py` — The worker `generate-natural-voice.mjs` runs on the local-vlm runtime (torch and transformers). It returns each take's phonemes (wav2vec2 espeak) and its speaker similarity (WavLM) to `natural-voice-reference.mp3`, the reference voice.
+- `natural-voice-reference.mp3` — The reference voice: one take of the Natural voice description reading a neutral passage, which every take is compared against so the voice stays the same across sentences.
 
 ## Research benchmarks
 

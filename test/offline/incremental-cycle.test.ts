@@ -157,7 +157,7 @@ const NODE_STUBS = [
   'failure-ledger.mjs', 'check-structured-model.mjs', 'prepare-incremental-vocab-source.mjs', 'complete-corpus-fields.mjs',
   'reconcile-sentence-analyses.mjs', 'enrich-sentences.mjs', 'prepare-incremental-item-images.mjs',
   'build-example-sentence-pool.mjs', 'prepare-incremental-example-source.mjs', 'merge-sentence-analysis-manifests.mjs',
-  'verify-example-sentence-pool.mjs', 'prepare-sentence-images.mjs',
+  'verify-example-sentence-pool.mjs', 'prepare-sentence-images.mjs', 'generate-natural-voice.mjs',
 ];
 const SHELL_STUBS = [
   'sweep-bridge-leftovers.sh', 'fetch-workflow-export.sh', 'run-streaming-image-quality-loop.sh',
@@ -383,6 +383,7 @@ const cycle = (name: string): Promise<CycleResult> => {
 };
 
 const C = '<root>/<scenario>/cycle';
+const NATURAL = '<root>/<scenario>/natural-voice';
 // Each stage's wave-state root for this cycle, named for its corpus export run, 101.
 const STATE = `${C}/publish-state`;
 
@@ -420,6 +421,8 @@ const itemImagePrep = (savedAnalysis: string, overlay: string) =>
   `prepare-incremental-item-images.mjs ${C}/current-corpus.json ${savedAnalysis} ${overlay} ${C}/item-images krea/Krea-2-Turbo`;
 const itemImageFilter = `failure-ledger.mjs filter-image-targets ${LEDGER} item-image ${C}/item-images/targets.json ${C}/item-images/cycle-targets.json`;
 const itemImagePrune = `prepare-incremental-item-images.mjs prune-missing ${C}/item-images`;
+// The Natural voice renders from the corpus into its own root beside the cycle's; with no manifest it publishes nothing.
+const natural = `generate-natural-voice.mjs --corpus ${C}/current-corpus.json --output ${NATURAL} --require-ipa --concurrency 6`;
 const pool = (overlay: string) => `build-example-sentence-pool.mjs ${C}/current-corpus.json ${C}/current-source.json.tmp ${overlay}`;
 const exampleSource = (previous = '-') =>
   `prepare-incremental-example-source.mjs ${C}/current-source.json <root>/base/source.json ${C}/source.json.tmp ${previous}`;
@@ -445,6 +448,7 @@ test('a cycle with nothing new exports the corpus, checks every stage and publis
     savedFilter,
     itemImagePrep('-', '-'),
     itemImageFilter,
+    natural,
     pool('-'),
     exampleSource(),
     exampleFilter,
@@ -482,6 +486,7 @@ test('a full cycle completes, reconciles and publishes every stage in order', as
     `failure-ledger.mjs record-image-outcomes ${LEDGER} item-image ${C}/item-images/cycle-targets.json ${C}/item-images/images 0`,
     itemImagePrune,
     `dispatch-staged-offline-images.sh ${C}/item-images 100 <head>  [OFFLINE_IMAGE_WAVE_STATE_ROOT=${STATE}/item-images/101 OFFLINE_IMAGE_WAVE_COOLDOWN_SECONDS=30]`,
+    natural,
     pool(`${C}/vocabulary/completed.json`),
     exampleSource(),
     exampleFilter,
@@ -543,6 +548,7 @@ test('stages that fail let the rest of the cycle run, and the cycle exits 1 nami
     'check-structured-model.mjs',
     itemImagePrune,
     `dispatch-staged-offline-images.sh ${C}/item-images 100 <head>  [OFFLINE_IMAGE_WAVE_STATE_ROOT=${STATE}/item-images/101 OFFLINE_IMAGE_WAVE_COOLDOWN_SECONDS=30]`,
+    natural,
     pool('-'),
     exampleSource(),
     exampleFilter,
@@ -586,7 +592,7 @@ test('the example stage ends the cycle when every sentence is backing off or rec
     `merge-sentence-analysis-manifests.mjs ${C}/combined-analysis-cache.json <root>/base/final-reconciliation/final-analysis.json ${C}/analysis-cache.json`,
     `reconcile-sentence-analyses.mjs ${C}/source.json ${C}/combined-analysis-cache.json ${C}/final-reconciliation  [ALLOW_PRODUCTION_COVERED_BASIC_ANALYSIS=1]`,
   ];
-  const prefix = [...START, vocabSource, savedSource('-'), savedFilter, itemImagePrep('-', '-'), itemImageFilter, pool('-'), exampleSource()];
+  const prefix = [...START, vocabSource, savedSource('-'), savedFilter, itemImagePrep('-', '-'), itemImageFilter, natural, pool('-'), exampleSource()];
   const enrich = (count: number) =>
     `enrich-sentences.mjs ${C}/final-reconciliation/missing-source.json ${C}/new-analysis.json ${C}/analysis-work ${C}/analysis-cache.json  [CODEX_CONCURRENCY=16 SENTENCE_ANALYSIS_BATCH_SIZE=${count} ENRICHMENT_FAILURE_LEDGER=${LEDGER} ENRICHMENT_FAILURE_STAGE=example-sentence]`;
 
@@ -627,6 +633,7 @@ test('a cycle builds its sources on what the previous cycle left, and sets an ou
     savedFilter,
     itemImagePrep(`${C}/saved-sentences/analysis-cache.json`, '-'),
     itemImageFilter,
+    natural,
     pool('-'),
     exampleSource(`${C}/unfiltered-source.json`),
     exampleFilter,
@@ -662,6 +669,7 @@ test('a corpus export that ends without success is requested once more, and the 
     savedFilter,
     itemImagePrep('-', '-'),
     itemImageFilter,
+    natural,
     pool('-'),
     exampleSource(),
     exampleFilter,
@@ -787,6 +795,7 @@ test('another local job defers the cycle, and a busy image pipeline leaves new i
     // Neither image stage renders, or records outcomes for images it never tried; the accepted ones still go out.
     itemImagePrune,
     `dispatch-staged-offline-images.sh ${C}/item-images 100 <head>  [OFFLINE_IMAGE_WAVE_STATE_ROOT=${STATE}/item-images/101 OFFLINE_IMAGE_WAVE_COOLDOWN_SECONDS=30]`,
+    natural,
     pool('-'),
     exampleSource(),
     exampleFilter,
