@@ -16,6 +16,11 @@ import {
 /** The longest id the API accepts for an item, a review event or a review session. */
 export const MAX_ID_LENGTH = 200;
 
+/** A sentence's remembered speech style (types.ts SentenceData.preferredSpeechStyle). */
+export const PREFERRED_SPEECH_STYLES = ['natural', 'clear', 'casual'] as const;
+export const isPreferredSpeechStyle = (value: unknown): value is typeof PREFERRED_SPEECH_STYLES[number] =>
+  typeof value === 'string' && (PREFERRED_SPEECH_STYLES as readonly string[]).includes(value);
+
 export const isItemId = (value: unknown): value is string =>
   typeof value === 'string' && value.length > 0 && value.length <= MAX_ID_LENGTH;
 
@@ -164,7 +169,7 @@ export function validateStoredItem(value: unknown): string | null {
     return 'sentence analysisGeneratedAt is invalid';
   }
   if (value.type === 'sentence' && value.data.preferredSpeechStyle !== undefined &&
-      value.data.preferredSpeechStyle !== 'clear' && value.data.preferredSpeechStyle !== 'casual') {
+      !isPreferredSpeechStyle(value.data.preferredSpeechStyle)) {
     return 'sentence preferredSpeechStyle is invalid';
   }
   if (value.data.usageAudit !== undefined && !isUsageAudit(value.data.usageAudit)) {

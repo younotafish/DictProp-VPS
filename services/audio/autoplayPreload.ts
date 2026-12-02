@@ -78,7 +78,7 @@ const cardMs = (card: PreloadCard, { repeats, gapMs, cardGapMs, rate }: PreloadI
 
 /**
  * The cards from `fromIndex` the session can reach, and their clips and pictures. Voices follow the reading as the card
- * view sets them: the card on screen plays in the style now on, even when a click on Clear or Casual set it apart from
+ * view sets them: the card on screen plays in the style now on, even when a click on Natural, Clear or Casual set it apart from
  * the card's own voice; after it, a card with its own voice switches to it, and one without keeps the voice the card
  * before left.
  */

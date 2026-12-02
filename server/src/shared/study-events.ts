@@ -71,7 +71,7 @@ export interface StudyEvent {
   /** From version 2: reads heard to their end while the lesson wasn't attended (auto-play behind another app or a
    *  locked screen). */
   listensAway?: number;
-  /** Clear/Casual chosen. */
+  /** Natural, Clear or Casual chosen. */
   styleSwitches: number;
   /** Terms looked up from the sentence or its analysis. */
   lookups: number;

@@ -33,8 +33,9 @@ test('a clip, its timings and its respelling sit side by side under the key\'s t
   assert.equal(isCacheKey('../etc/passwd'), false);
 });
 
-test('only the versioned Qwen voices count as offline voices', () => {
+test('only the versioned offline voices (Qwen, Natural) count as offline voices', () => {
   assert.equal(isOfflineVoice('qwen3-aiden-clear-v1'), true);
+  assert.equal(isOfflineVoice('mimo-natural-v1'), true);
   assert.equal(isOfflineVoice('qwen3-aiden-casual-v1'), true);
   assert.equal(isOfflineVoice('Mia'), false);
   assert.equal(isOfflineVoice('casual'), false);

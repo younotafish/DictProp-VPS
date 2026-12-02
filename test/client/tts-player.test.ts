@@ -11,6 +11,8 @@ server.install();
 const engine = await import('../../services/neuralTts.ts');
 const { ttsKey } = await import('../../services/api/tts.ts');
 const { setTtsStyle } = await import('../../services/ttsSettings.ts');
+// Most cases below play the Clear voice's clips (Mia); the Natural style has cases of its own.
+setTtsStyle('clear');
 
 const clip = () => new Blob([new Uint8Array(16)], { type: 'audio/mpeg' });
 let sentences = 0;
@@ -236,6 +238,49 @@ test('in the casual style with no clip at all, both styles are requested and the
     engine.speakNatural(text, { allowDownload: true });
     await until(() => media.synth.last?.text === text, 'the system voice reads');
     assert.deepEqual(server.generated.filter(item => item.text === text), [{ text, voice: 'casual' }, { text, voice: 'Mia' }]);
+  } finally {
+    setTtsStyle('clear');
+  }
+});
+
+test('in the natural style the Natural clip plays, with its timings, and nothing is generated', async () => {
+  setTtsStyle('natural');
+  try {
+    const text = `Sentence number ${++sentences} reads aloud.`;
+    const naturalKey = await ttsKey(text, 'mimo-natural-v1');
+    const clearKey = await ttsKey(text, 'Mia');
+    server.clips.set(naturalKey, clip());
+    server.timings.set(naturalKey, [{ text: 'Sentence', start: 0.05, end: 0.3 }]);
+    engine.speakNatural(text, { allowDownload: true });
+    const el = media.element();
+    await until(() => el.src.startsWith('blob:'), 'the Natural clip is set on the element');
+    assert.ok(server.requests.some(url => url.endsWith(`/api/tts/${naturalKey}.mp3`)));
+    assert.ok(server.requests.some(url => url.endsWith(`/api/tts/${naturalKey}/timings`)), 'its timings are looked up');
+    assert.ok(!server.requests.some(url => url.endsWith(`/api/tts/${clearKey}.mp3`)), 'the clear clip is not fetched');
+    await microtasks();
+    assert.ok(!server.generated.some(item => item.text === text), 'nothing is generated');
+  } finally {
+    setTtsStyle('clear');
+  }
+});
+
+test('in the natural style a sentence with no Natural clip yet plays its Clear clip, and only Mia is ever requested', async () => {
+  setTtsStyle('natural');
+  try {
+    const text = await sentence(true);
+    engine.speakNatural(text, { allowDownload: true });
+    const el = media.element();
+    await until(() => el.src.startsWith('blob:') && !el.paused, 'the clear clip plays');
+    const naturalKey = await ttsKey(text, 'mimo-natural-v1');
+    assert.ok(server.requests.some(url => url.endsWith(`/api/tts/${naturalKey}.mp3`)), 'the Natural clip is looked up first');
+    // The Clear clip has no timings here, so they are asked for, in Mia; the Natural voice is never.
+    await until(() => server.generated.some(item => item.text === text), 'the clear clip\'s timings are requested');
+    assert.deepEqual(server.generated.filter(item => item.text === text), [{ text, voice: 'Mia' }]);
+
+    const missing = await sentence(false);
+    engine.speakNatural(missing, { allowDownload: true });
+    await until(() => media.synth.last?.text === missing, 'the system voice reads a sentence with no clip at all');
+    assert.deepEqual(server.generated.filter(item => item.text === missing), [{ text: missing, voice: 'Mia' }]);
   } finally {
     setTtsStyle('clear');
   }

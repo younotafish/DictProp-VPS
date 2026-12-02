@@ -2,8 +2,15 @@ import React, { useEffect, useState } from 'react';
 import { chooseTtsStyle, getTtsStyle, subscribeTtsStyle, type TtsStyle } from '../services/ttsSettings';
 import { getPlaybackState, type PlaybackState } from '../services/neuralTts';
 
+/** The three speech styles, Natural first, with their labels and what each sounds like. */
+const STYLE_OPTIONS: ReadonlyArray<readonly [TtsStyle, string, string]> = [
+  ['natural', 'Natural', 'Natural: relaxed, natural everyday speech'],
+  ['clear', 'Clear', 'Clear: crisp, fully-articulated pronunciation'],
+  ['casual', 'Casual', 'Casual: fast, reduced, mumbled everyday speech'],
+];
+
 /**
- * Shared Clear ⇄ Casual speech-style switch. The global fallback lives in the TTS engine (persisted),
+ * Shared Natural · Clear · Casual speech-style switch. The global fallback lives in the TTS engine (persisted),
  * and every play site routes through it. Sentence review can also use `onChange` to retain a choice
  * on the sentence itself. Render it anywhere; all instances stay in sync via subscribeTtsStyle.
  * `onStyleClicked` hears a click that changes the style, with what was playing before it, still inside the click so a
@@ -31,7 +38,8 @@ export const SpeechStyleToggle: React.FC<{
       }}
       aria-pressed={style === value}
       title={title}
-      className={`px-2.5 py-1 rounded-full text-xs font-semibold transition-colors ${
+      key={value}
+      className={`px-1.5 sm:px-2.5 py-1 rounded-full text-xs font-semibold transition-colors ${
         style === value ? 'bg-indigo-500 text-white shadow-sm' : 'text-slate-500 hover:text-slate-700'
       }`}
     >
@@ -46,8 +54,7 @@ export const SpeechStyleToggle: React.FC<{
       role="group"
       aria-label="Speech style"
     >
-      {opt('clear', 'Clear', 'Clear: crisp, fully-articulated pronunciation')}
-      {opt('casual', 'Casual', 'Casual: fast, natural, reduced everyday speech')}
+      {STYLE_OPTIONS.map(([value, label, title]) => opt(value, label, title))}
     </div>
   );
 };

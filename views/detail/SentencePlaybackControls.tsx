@@ -8,7 +8,7 @@ import type { TtsStyle } from '../../services/ttsSettings';
 import type { PlaybackState } from '../../services/neuralTts';
 
 interface SentencePlaybackControlsProps {
-  /** Clear or Casual, remembered on the sentence under review. */
+  /** Natural, Clear or Casual, remembered on the sentence under review. */
   onSpeechStyleChange: (style: TtsStyle) => void;
   /** A click that changed the style, with what was playing before it, inside the click (see SpeechStyleToggle). */
   onStyleClicked?: (style: TtsStyle, before: PlaybackState) => void;

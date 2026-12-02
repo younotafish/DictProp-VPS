@@ -37,7 +37,7 @@ export const toggleActionFor = (state: PlaybackState, text: string, progress: nu
 };
 
 /**
- * What tapping Clear or Casual does to the sentence it found playing or loading: read it again from its start in the
+ * What tapping Natural, Clear or Casual does to the sentence it found playing or loading: read it again from its start in the
  * new voice ('replay'); a paused or idle one stays as it is ('none'), so nothing starts by itself.
  */
 export const styleChangeReplay = (status: PlaybackStatus): 'replay' | 'none' =>

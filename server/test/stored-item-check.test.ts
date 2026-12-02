@@ -38,6 +38,19 @@ test('a batch is accepted whole or refused with the reason for its first bad ite
   );
 });
 
+test('a sentence remembers Natural, Clear or Casual as its speech style, and nothing else', () => {
+  const sentence = (preferredSpeechStyle: unknown) => ({
+    type: 'sentence',
+    data: { id: 's-style', text: 'A sentence.', sourceWord: 'word', preferredSpeechStyle },
+    srs: srs('s-style', 'sentence'),
+    savedAt: 1,
+  });
+  for (const style of ['natural', 'clear', 'casual', undefined]) assert.equal(validateStoredItem(sentence(style)), null);
+  for (const style of ['dramatic', 'Natural', '', 1]) {
+    assert.equal(validateStoredItem(sentence(style)), 'sentence preferredSpeechStyle is invalid');
+  }
+});
+
 test("a schedule's practice membership is absent, or each field a finite time at or after 0, one state at a time, with its change time", () => {
   const item = vocab('lucid-practice');
   const withSrs = (fields: Record<string, unknown>) => ({ ...item, srs: { ...item.srs, ...fields } });

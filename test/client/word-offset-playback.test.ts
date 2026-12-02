@@ -92,6 +92,33 @@ test('in the casual style, a sentence with only its clear clip plays that clip f
   }
 });
 
+test('in the natural style, the Natural clip plays from the word by its own timings, else the clear clip by its', async () => {
+  setTtsStyle('natural');
+  try {
+    // The Natural clip's words fall later than the clear clip's, so where it starts says whose timings it used.
+    const text = await sentence({ Mia: true });
+    const naturalKey = await ttsKey(text, 'mimo-natural-v1');
+    server.clips.set(naturalKey, clip());
+    server.timings.set(naturalKey, TIMINGS.map(word => ({ ...word, start: word.start + 1, end: word.end + 1 })));
+    engine.speakNaturalAt(text, OFFSET_OF_BROWN);
+    let el = media.element();
+    await until(() => el.src.startsWith('blob:'), 'the Natural clip is set');
+    el.loadMetadata(3);
+    assert.equal(el.currentTime, 1.75, 'from "brown" in the Natural clip');
+    engine.stopCurrent();
+
+    const clearOnly = await sentence({ Mia: true });
+    engine.speakNaturalAt(clearOnly, OFFSET_OF_BROWN);
+    el = media.element();
+    await until(() => el.src.startsWith('blob:'), 'the clear clip is set');
+    el.loadMetadata(2);
+    assert.equal(el.currentTime, 0.75, 'from "brown" in the clear clip');
+    assert.ok(!server.generated.some(item => item.voice === 'mimo-natural-v1'), 'the Natural voice is never asked for');
+  } finally {
+    setTtsStyle('clear');
+  }
+});
+
 test('a clip whose timings take longer than 400 ms gives way to the rest of the sentence, still shown as the sentence', async () => {
   const text = await sentence({ Mia: true });
   const gates: Array<() => void> = [];

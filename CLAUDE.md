@@ -161,7 +161,8 @@ git push vps main        # Triggers GitHub Actions → auto-deploy to VPS
 │   │   ├── middleware/        # auth.ts (requireAuth — session-cookie gate for /api/*), json-body.ts, rate-limit.ts
 │   │   ├── shared/            # Import-free code the client, the server and the offline scripts all run
 │   │   ├── ai/                # The AI routes' prompts, card generation and repair, and output sanitizers
-│   │   ├── tts/               # The speech cache: synthesis, clips, the casual respelling and the backfill
+│   │   ├── tts/               # The speech cache: synthesis, clips, the casual respelling and the backfill (offline voices
+│   │   │                      #   like Natural's mimo-natural-v1 are imported, never synthesized)
 │   │   ├── themes/            # Today's themes for own sentences: the classifier's input, prompt and boundary notes, the sweep
 │   │   └── routes/
 │   │       ├── auth.ts        # /api/auth/* — Google OAuth login + session
@@ -213,9 +214,15 @@ git push vps main        # Triggers GitHub Actions → auto-deploy to VPS
 Three item types stored as `StoredItem` wrappers in `types.ts`:
 - **VocabCard** (`type: 'vocab'`) — single word with definition, IPA, examples, etymology, mnemonics
 - **SearchResult** (`type: 'phrase'`) — phrase/sentence with multiple VocabCards in `vocabs[]`
-- **SentenceData** (`type: 'sentence'`) — saved example sentence linked to a word
+- **SentenceData** (`type: 'sentence'`) — saved example sentence linked to a word. `preferredSpeechStyle` (`'natural' | 'clear' | 'casual'`, validated by `isPreferredSpeechStyle` in `server/src/validation.ts`) is the voice it was last heard or chosen in; showing the sentence switches to it, and unset follows the device's style
 
 Type guards: `isVocabItem()`, `isPhraseItem()`, `isSentenceItem()`
+
+### Speech styles
+- Three styles (`TtsStyle`, `services/ttsSettings.ts`), Natural first and the default. `services/audio/voices.ts` maps each to the cache voice tokens it plays, best first, and the one the server generates: Natural `['mimo-natural-v1', 'Mia']` / `Mia`, Clear `['Mia']` / `Mia`, Casual `['casual']` / `casual` (a missing casual clip plays the Clear one while the server makes it).
+- `mimo-natural-v1` is an offline voice (`OFFLINE_TTS_VOICES`, `server/src/tts/cache.ts`): the Mac generates, verifies and word-aligns its clips and imports them with `audio-import` (`OFFLINE_AUDIO_KIND=natural scripts/offline/dispatch-staged-offline-audio.sh`, releases `natural-audio-wave-*`). The server never synthesizes it, and `/api/tts/generate` skips it.
+- The device's choice is stored in `tts_style_v2`. A device without it moves its old `tts_style` once: Casual stays, Clear or nothing becomes Natural.
+- On the server, `migrateClearSpeechStyleToNatural` (`server/src/db/speech-style-migration.ts`) ran once at startup (`index.ts`): every live sentence with `preferredSpeechStyle: 'clear'` became `'natural'` through `writeItem`, so each took a new revision and devices pulled it by delta sync. The `speech_style_clear_to_natural_v1` row in `sync_meta` marks it done, in the same transaction, so it never runs again and Clear chosen later sticks. A rollback build older than Natural refuses items with `'natural'` (its validation allows only Clear and Casual).
 
 ## SQLite & Images
 

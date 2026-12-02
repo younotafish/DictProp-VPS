@@ -14,11 +14,15 @@ export const MIMO_VOICE = 'Mia';
 // The casual track's style token (see casual.ts): the cache's "voice" field doubles as the track.
 export const CASUAL_STYLE = 'casual';
 // Versioned voices that are generated, aligned and verified on the Mac and imported through the offline bridge;
-// the server never synthesizes them.
+// the server never synthesizes them. mimo-natural-v1 is the Natural speech style's voice (a tuned MiMo voice-design
+// voice); the client falls back to the Mia clip while a sentence has none.
 export const OFFLINE_TTS_VOICES = [
   'qwen3-aiden-clear-v1',
   'qwen3-aiden-casual-v1',
+  'mimo-natural-v1',
 ] as const;
+// The Natural speech style's cache voice token (the client's STYLE_VOICES.natural plays it first).
+export const NATURAL_VOICE = 'mimo-natural-v1';
 const OFFLINE_VOICES = new Set<string>(OFFLINE_TTS_VOICES);
 export const isOfflineVoice = (voice: string): boolean => OFFLINE_VOICES.has(voice);
 export const TTS_DIR = resolve(env.DATA_DIR, 'tts');

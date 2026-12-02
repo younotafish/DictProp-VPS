@@ -153,7 +153,7 @@ The Notebook lists your saved words and phrases; sentences live on the Sentences
 
 | Row | What it does | Offline |
 |---|---|---|
-| Speech playback | Clear/Casual and voice speed (section 9) | works |
+| Speech playback | Natural/Clear/Casual and voice speed (section 9) | works |
 | Analyze text | The Text Analyzer (3.8) | needs a connection |
 | Batch import | 4.8 | needs a connection |
 | Import JSON | 4.8 | needs a connection |
@@ -233,10 +233,10 @@ From top to bottom:
 ### 5.5 Reading by touch, the slideshow and example auto-play
 
 - **Reading by touch.** On a touch screen, a tap in the top quarter of the screen reads example 1, in the second quarter example 2; marks on both edges show the bands. A second tap pauses or resumes, and past 85% starts again. A double tap leaves playback as it was before the first tap, and a tap that stops a scroll only stops it.
-- **The playback cluster** at the bottom right holds Clear | Casual, voice speed, Duration (5 to 25 minutes, default 20), the slideshow and example auto-play. It steps aside while an example is open over the card.
+- **The playback cluster** at the bottom right holds Natural | Clear | Casual, voice speed, Duration (5 to 25 minutes, default 20), the slideshow and example auto-play. It steps aside while an example is open over the card.
 - **The slideshow** shows each card for 1, 1.5, 2 (default), 3 or 5 seconds (+ or = changes it), meaning by meaning, then word by word, saying each word. Any manual move stops it.
 - **Example auto-play** reads each card's first two examples (on a phrase card, the phrase) ×1 to ×5 (default ×3), with a gap of 2, 3, 5 or 10 seconds (default 2) between reads and 600 ms between cards. It ends after the last card, when Duration runs out (letting the read under way finish), or once it has stayed paused for 15 minutes. Anything else that speaks stops it; E pauses or resumes it, and Space stops it.
-- While either runs, the screen stays awake (a pause keeps it awake for 2 minutes only) and the lock screen shows the word. Duration, repeats, gap and slide time are kept on the device, as Clear/Casual and speed are: each card view opens with the ones last chosen, and a word card shares them with a sentence opened from it.
+- While either runs, the screen stays awake (a pause keeps it awake for 2 minutes only) and the lock screen shows the word. Duration, repeats, gap and slide time are kept on the device, as the speech style and speed are: each card view opens with the ones last chosen, and a word card shares them with a sentence opened from it.
 
 ### 5.6 Gestures and keys
 
@@ -282,7 +282,7 @@ A sentence lesson is the card view for sentences: saved sentences, Real Life lin
 - **The connected-speech line.** Under the sentence, the analysis's natural American IPA in connected speech, shown even when it matches the dictionary form; screen readers call it "Natural American IPA (connected speech)". It isn't a word target, and a sentence without one shows no line.
 - **Under it:** a speaker; Copy ("Copy sentence (to paste into Meta AI)"); and on a Mac a ⌘ chip that lights while ⌘ is held, when hovered words show a ring.
 - **The picture**, when there is one, sits left of the sentence on wide screens and above it on phones. The front page has no translation; the analysis page does.
-- **Bottom row:** once the sentence has a review, its memory (badge, review count, streak, "N memorized in this list", next review; on a phone the review count and the streak are left out, so the row fits a 390 px screen) and Reset; Delete, for saved sentences only; and at the right end Got it, always the same size so nothing moves (a preview shows "Save sentence"). Clear | Casual and the auto-play button float at the bottom right, and the attach-picture button sits above the search button.
+- **Bottom row:** once the sentence has a review, its memory (badge, review count, streak, "N memorized in this list", next review; on a phone the review count and the streak are left out, so the row fits a 390 px screen) and Reset; Delete, for saved sentences only; and at the right end Got it, always the same size so nothing moves (a preview shows "Save sentence"). Natural | Clear | Casual and the auto-play button float at the bottom right, and the attach-picture button sits above the search button.
 
 ### 6.3 Words in the sentence
 
@@ -323,7 +323,7 @@ The owner's design:
 
 ### 6.6 Listening and auto-play
 
-- Each saved sentence remembers its last Clear or Casual voice, and showing it switches to that voice; choosing a voice, or hearing the sentence to its end, records it. The speaker and E play, pause, resume, and restart past 85%.
+- Each saved sentence remembers its last voice (Natural, Clear or Casual), and showing it switches to that voice; choosing a voice, or hearing the sentence to its end, records it. The speaker and E play, pause, resume, and restart past 85%.
 - **Auto-play.** The round button starts it and opens its panel, "Auto-play": speed; Duration, 5 to 25 minutes (default 20); Repeats, ×1 to ×5 (default ×3); Interval, 2, 3, 5 or 10 seconds (default 2); and Stop auto-play. Each sentence is read Repeats times with the interval between reads, then the next. It ends after the last sentence, when Duration runs out (the read under way finishes, and paused time doesn't count), or once it has stayed paused for 15 minutes.
 - **The lock.** While auto-play runs, Back reads "Auto-play" with a lock, and Esc, Back or a swipe right open the panel; Stop is the way out. A tap on the button toggles the panel, and a long press (half a second) opens it.
 - **Pausing.** Anything else that speaks (a lookup, a popup, a word, a voice change) pauses auto-play: the button shows Play and the countdown stops, and one tap resumes by reading the interrupted sentence again. A blank-space tap, the speaker, E and Space pause or resume it at any moment, and a pause from the phone (a call, AirPods taken out) shows as paused too.
@@ -514,7 +514,7 @@ Saved words and phrases that aren't archived, each meaning on its own schedule; 
 ### 8.12 The review popup
 
 - **It opens** from a saved word in a sentence: a dotted word on a Sentences or Real Life row, or the look-up gesture on a saved word or a selected saved phrase in a lesson.
-- **It shows** every saved meaning of the spelling, archived ones included, opening on the one you tapped; after them, the word's other meanings from a fresh lookup (once per word per session), each marked "Not in your library yet" with "Save this meaning". The header holds the word, its sense, "‹ i/N ›", Clear/Casual, speed and close. A sideways swipe changes the meaning, and each change says the word.
+- **It shows** every saved meaning of the spelling, archived ones included, opening on the one you tapped; after them, the word's other meanings from a fresh lookup (once per word per session), each marked "Not in your library yet" with "Save this meaning". The header holds the word, its sense, "‹ i/N ›", Natural/Clear/Casual, speed and close. A sideways swipe changes the meaning, and each change says the word.
 - **A saved meaning's row** shows its memory (badge, review count, streak, next review), Reset, Delete (a first press turns it into "Sure?" for 2.5 seconds) and Got it. Confirmations show in a pill under the header for 1.6 seconds: "Next review in 32d", "Memory reset" ("Nothing to reset yet" on a meaning never reviewed), "Saved to your library".
 - **Reading by touch:** on a phone, the card's outer edges read (the top quarter example 1, the second quarter example 2); on wider touch screens the gutters beside the card do. Selecting text and letting go over the dimmed area doesn't close the popup, and it closes by itself once every meaning it showed is deleted, here or on another device.
 - **Keys:** ← → change the meaning; Space plays or pauses (the first example when nothing plays; a read still loading is left alone); P says the word; E reads the first two examples (again: pause or resume, or past 85% start again; one still loading is left alone); ⌘1-4 read example 1-4; R is Got it, or saves an unsaved meaning; Shift+R resets; D deletes (press again to confirm); Enter saves an unsaved meaning; Esc closes. Other ⌘ and Ctrl shortcuts stay the browser's (⌘R reloads, ⌘P prints), and held keys act once.
@@ -523,9 +523,10 @@ Saved words and phrases that aren't archived, each meaning on its own schedule; 
 
 ### 9.1 Voices
 
-- **Sentences** (examples, saved sentences, Real Life lines and essay sentences) play the server's neural clips from MiMo-V2.5 TTS on DeepInfra, in one of two styles. **Clear** is a stock voice, "Mia": crisp and fully articulated. **Casual** is fast, reduced everyday speech: DeepSeek first respells the sentence with contractions and reductions ("gonna", "'em", "'cause"), keeping every content word, and a designed casual American voice reads the respelling. Until a sentence's casual clip exists, its Clear clip plays.
+- **Sentences** (examples, saved sentences, Real Life lines and essay sentences) play neural clips from MiMo-V2.5 TTS in one of three styles, Natural by default. **Natural** is a carefully tuned MiMo voice-design voice whose clips are generated, checked and word-timed on the Mac and imported into the server's cache (voice `mimo-natural-v1`); the server never makes them, and until a sentence has one, its Clear clip plays. **Clear** is a stock voice, "Mia", made by the server on DeepInfra: crisp and fully articulated. **Casual** is fast, reduced everyday speech: DeepSeek first respells the sentence with contractions and reductions ("gonna", "'em", "'cause"), keeping every content word, and a designed casual American voice reads the respelling. Until a sentence's casual clip exists, its Clear clip plays.
+- **Natural became the default** with its arrival: a device that had Clear (or nothing) chosen switched to Natural once, and one on Casual kept it; on the server, every saved sentence that remembered Clear was switched to Natural once, while Casual and unset sentences were left alone. Clear chosen after that sticks.
 - **On a miss**, when the server has no clip yet, the app asks the server to make one for next time and meanwhile reads the sentence with **Kokoro**, an in-browser neural voice of about 330 MB, downloaded once and then usable offline. A laptop downloads it without asking; an Android phone asks first: "Download the natural voice? About 330 MB, one-time. After that it works offline with no further data." On iPhone and iPad, and wherever Kokoro is declined or can't run, the **system voice** reads instead.
-- **Words** (the IPA chip, P, the word said when a card shows) always use the system voice, at once; Clear/Casual doesn't apply to them.
+- **Words** (the IPA chip, P, the word said when a card shows) always use the system voice, at once; the speech style doesn't apply to them.
 - **Settings:** speed for sentences is 1×, 1.1×, 1.3×, 1.5×, 1.75× or 2×. Style and speed are kept on the device and apply everywhere; set them in the Notebook's tools menu, on a card, in a lesson (speed sits in the auto-play panel) or in the review popup. Changing the style while a sentence plays or loads replays it from the start in the new voice; from the tools menu it only stops it.
 - One player serves the whole app, so starting any sentence or word stops what was playing. The search sheet, the popup and a study session stop only audio they started.
 

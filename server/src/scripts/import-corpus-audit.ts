@@ -2,7 +2,7 @@ import { corpusAuditImportState, validateCorpusAuditBundle, type CorpusAuditBund
 import { getAllItems, upsertMany, type ItemWrite } from '../db.js';
 import { backupBeforeWrite, recordStale } from '../import-support.js';
 import { isSentenceAnalysis } from '../sentence-analysis.js';
-import { validateStoredItem } from '../validation.js';
+import { isPreferredSpeechStyle, validateStoredItem } from '../validation.js';
 import { errorMessage, readBundleManifest } from './support/bundle.js';
 import { finishImport, requireOwner } from './support/run.js';
 import { finiteNonNegative, nextUpdatedAt, normalizedSrs } from './support/stored-item.js';
@@ -68,7 +68,7 @@ for (const entry of bundle.entries) {
         }
       : {};
     const preservedSentenceSpeechStyle = entry.type === 'sentence' &&
-      (current.data.preferredSpeechStyle === 'clear' || current.data.preferredSpeechStyle === 'casual')
+      isPreferredSpeechStyle(current.data.preferredSpeechStyle)
       ? { preferredSpeechStyle: current.data.preferredSpeechStyle }
       : {};
     // current is the entry's own item (looked up by its id, its type checked above), so its identity is the entry's.

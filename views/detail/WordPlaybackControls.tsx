@@ -26,7 +26,7 @@ interface WordPlaybackControlsProps {
   gap: number;
   onCycleGap: () => void;
   onToggleExamples: () => void;
-  /** A click on Clear or Casual that changed the style, with what was playing before it, inside the click. */
+  /** A click on Natural, Clear or Casual that changed the style, with what was playing before it, inside the click. */
   onStyleClicked?: (style: TtsStyle, before: PlaybackState) => void;
 }
 
@@ -36,8 +36,8 @@ export function WordPlaybackControls({
   onToggleSlideshow, examplesPlaying, repeats, onCycleRepeats, gap, onCycleGap, onToggleExamples, onStyleClicked,
 }: WordPlaybackControlsProps) {
   return (
-    <div className="fixed bottom-[max(1.5rem,env(safe-area-inset-bottom))] right-6 z-[60] flex items-center gap-2">
-      {/* Clear ⇄ Casual speech style (global) — sits with the playback controls. */}
+    <div className="fixed bottom-[max(1.5rem,env(safe-area-inset-bottom))] right-6 z-[60] flex max-w-[calc(100vw-3rem)] flex-wrap items-center justify-end gap-2">
+      {/* Natural · Clear · Casual speech style (global) — sits with the playback controls. */}
       <SpeechStyleToggle className="bg-white shadow-lg border border-slate-200" onStyleClicked={onStyleClicked} />
       {/* Voice speed (global): default 1×, up to 2×. Distinct from the "Speed per slide" pill below. */}
       <PlaybackSpeedToggle className="bg-white shadow-lg border border-slate-200" />

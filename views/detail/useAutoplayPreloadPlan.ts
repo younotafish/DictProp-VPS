@@ -21,7 +21,7 @@ interface AutoplayPreloadPlanOptions {
 
 /**
  * The part of the list sentence auto-play preloads (planAutoplayPreload), from the card on screen when it starts. It's
- * planned again when the Duration, the repeats, the interval or the speech style (a click on Clear or Casual, wherever
+ * planned again when the Duration, the repeats, the interval or the speech style (a click on Natural, Clear or Casual, wherever
  * the switch is, the review popup's included) change, and when the card on screen leaves the planned cards (a swipe
  * back, or a skip past them). The style a card switches to as it comes up is part of the plan, so moving between cards
  * never replans, and neither does the voice speed, which the plan's margin absorbs until the next plan.
@@ -30,7 +30,7 @@ export function useAutoplayPreloadPlan({
   active, getCards, position, timerMinutes, repeats, gapMs, cardGapMs, remainingMs,
 }: AutoplayPreloadPlanOptions): PreloadPlan | null {
   const [plan, setPlan] = useState<PreloadPlan | null>(null);
-  // Clicks on Clear or Casual, wherever the switch is, while auto-play runs.
+  // Clicks on Natural, Clear or Casual, wherever the switch is, while auto-play runs.
   const [styleChoices, setStyleChoices] = useState(0);
   const getCardsRef = useLatest(getCards);
   const remainingMsRef = useLatest(remainingMs);

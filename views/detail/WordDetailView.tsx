@@ -254,7 +254,7 @@ export function WordDetailView(props: DetailViewBodyProps) {
   });
 
   // What example auto-play preloads (see SessionPreload): the cards it can reach in the time left, in reading order from
-  // the one on screen (every meaning of each word in turn), and their pictures. A click on Clear or Casual plans the
+  // the one on screen (every meaning of each word in turn), and their pictures. A click on Natural, Clear or Casual plans the
   // voices again.
   const flatPosition = useMemo(() => {
     const groupIndex = Math.min(currentGroupIndex, groups.length - 1);
@@ -347,7 +347,7 @@ export function WordDetailView(props: DetailViewBodyProps) {
     }
   }, [isSentenceAutoPlayingRef, toggleSentenceAutoPlay, toggleAutoPlay]);
 
-  // Clear or Casual, clicked: example auto-play reads its sentence again in the new voice, keeping its count of
+  // Natural, Clear or Casual, clicked: example auto-play reads its sentence again in the new voice, keeping its count of
   // repeats; otherwise the sentence that was playing or loading (only that one, in a two-example E run) starts again
   // from the top in the new voice.
   const handleStyleClicked = useCallback((_style: TtsStyle, before: PlaybackState) => {

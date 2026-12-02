@@ -62,9 +62,11 @@ test('requests are capped at 40 items, 1000 characters and the voices the client
     { text: 'x'.repeat(1001) },
     { text: 'Hello there, friend.', voice: 'Chloe' },
     { text: 'Hello there, friend.', voice: 'qwen3-aiden-clear-v1' },
+    // Natural's clips come from the Mac only: the server never synthesizes them.
+    { text: 'Hello there, friend.', voice: 'mimo-natural-v1' },
     { text: '   ' },
   ]);
-  assert.deepEqual(await response.json(), { generated: 0, skipped: 1, failed: 3 });
+  assert.deepEqual(await response.json(), { generated: 0, skipped: 2, failed: 3 });
   assert.equal(calls.clear.length, 0);
 });
 

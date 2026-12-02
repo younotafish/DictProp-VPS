@@ -36,7 +36,7 @@ const BRIDGE_TEMP_MAX_AGE_MS = 24 * HOUR_MS;
 
 // Exactly the tags the dispatchers and the essay publisher create, so no other release is ever touched.
 export const PUBLISHER_TAG_PATTERN = new RegExp(
-  '^(?:(?:corpus-audit|example-analyses|sentence-grammar|example-enrichments|vocab-images|real-life-audio)' +
+  '^(?:(?:corpus-audit|example-analyses|sentence-grammar|example-enrichments|vocab-images|real-life-audio|natural-audio)' +
   '-wave-\\d{4,}|private-essays)-\\d{8}T\\d{6}Z$',
 );
 const WAVE_PATTERN = /^wave-\d{4,}$/;

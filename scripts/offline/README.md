@@ -214,6 +214,9 @@ Real Life (`content/real-life-catalog.json`):
   `python3 -m venv <venv> && <venv>/bin/pip install -r scripts/offline/requirements-qwen-tts.txt`
 - `dispatch-staged-offline-audio.sh` — Publishes the rendered clips with `audio-import`.
   `GH_BIN=.tools/gh scripts/offline/dispatch-staged-offline-audio.sh [source-root] [batch-size=50] [required-deploy-sha]`
+  With `OFFLINE_AUDIO_KIND=natural` it publishes the Natural speech style's `mimo-natural-v1` clips instead (default source
+  `data/offline-backfill/natural-voice-audio`, releases `natural-audio-wave-*`); then `OFFLINE_AUDIO_EXPECTED_COUNT` must
+  give their total, since no catalog counts them.
 - `prepare-offline-audio-wave.mjs` — The audio wave preparer.
   `node scripts/offline/prepare-offline-audio-wave.mjs <source-root> <output-root> <limit> [published-manifest ...]`
 - `generate-natural-voice.mjs` — Renders the Natural speech style (cache voice `mimo-natural-v1`) for the learner's own saved sentences from a decrypted corpus export, into a source root that `dispatch-staged-offline-audio.sh` publishes. For each sentence it writes out its numbers as spoken words, makes three to five takes with the MiMo voice-design model, and keeps the take that sounds like the reference voice, says every word (Whisper large-v3-turbo) and comes closest to the sentence's General American IPA from its analysis. Whisper's word timestamps become the clip's timings. A sentence with no good take gets no Natural clip and keeps playing Clear. Each outcome is recorded under `state/`, so a rerun resumes. `content/research/natural-voice.md` explains the choices.
