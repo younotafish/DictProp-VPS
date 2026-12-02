@@ -10,6 +10,15 @@ if (!rootElement) {
   throw new Error("Could not find root element to mount to");
 }
 
+// Pictures are part of the page, so right-clicking or holding one offers no Save Image menu (src/index.css stops
+// the iOS callout and dragging).
+document.addEventListener('contextmenu', event => {
+  if (event.target instanceof HTMLImageElement) event.preventDefault();
+});
+document.addEventListener('dragstart', event => {
+  if (event.target instanceof HTMLImageElement) event.preventDefault();
+});
+
 const root = ReactDOM.createRoot(rootElement);
 root.render(
   <React.StrictMode>

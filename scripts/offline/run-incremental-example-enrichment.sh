@@ -453,16 +453,23 @@ stage_item_images() {
   fi
 }
 
-# Renders the Natural speech style (scripts/offline/generate-natural-voice.mjs) for the saved sentences that have
-# none yet and publishes the clips with audio-import. Only sentences whose analysis production already holds are
-# rendered, so each take is checked against the sentence's IPA; one saved this cycle gets its voice the next.
-# Rendered clips stay in NATURAL_VOICE_ROOT across cycles, and its publish state too, so nothing is sent twice.
+# Renders the Natural speech style (scripts/offline/generate-natural-voice.mjs) for the saved sentences and card
+# examples that have none yet and publishes the clips with audio-import. Only sentences whose analysis already exists
+# are rendered, so each take is checked against the sentence's IPA; one saved this cycle gets its voice the next.
+# Rendered clips stay in NATURAL_VOICE_ROOT across cycles, and its publish state too, so nothing is sent twice. While
+# a backfill run by hand holds the generator's lock, the generator renders nothing and the stage publishes what the
+# backfill has rendered so far.
 stage_natural_voice() {
-  local root="$NATURAL_VOICE_ROOT" count
+  local root="$NATURAL_VOICE_ROOT" count examples=()
   mkdir -p "$root"
+  # The cards' example sentences too, from the previous cycle's example source and analyses (this cycle's are
+  # built after this stage), so a new example gets its voice once its analysis exists.
+  if [ -s "$CURRENT_POOL" ] && [ -s "$COMBINED_ANALYSIS_CACHE" ]; then
+    examples=(--examples "$CURRENT_POOL" --analyses "$COMBINED_ANALYSIS_CACHE")
+  fi
   if ! run_stage "$NATURAL_VOICE_TIMEOUT_SECONDS" env FFMPEG_BIN="$FFMPEG_BIN" \
-    "$NODE_BIN" scripts/offline/generate-natural-voice.mjs --corpus "$CURRENT_CORPUS" --output "$root" --require-ipa \
-      --concurrency "$NATURAL_VOICE_CONCURRENCY"; then
+    "$NODE_BIN" scripts/offline/generate-natural-voice.mjs --corpus "$CURRENT_CORPUS" ${examples[@]+"${examples[@]}"} \
+      --output "$root" --require-ipa --concurrency "$NATURAL_VOICE_CONCURRENCY"; then
     stage_failed "Natural voice"
   fi
   count="$("$NODE_BIN" -e 'const m=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")); console.log(m.entries.length)' \
@@ -471,7 +478,7 @@ stage_natural_voice() {
     log "publishing the Natural voice's clips ($count rendered in all; published ones are skipped)"
     if ! OFFLINE_AUDIO_KIND=natural OFFLINE_AUDIO_WAVE_STATE_ROOT="$root/publish-state" OFFLINE_AUDIO_EXPECTED_COUNT="$count" \
       OFFLINE_AUDIO_WAVE_COOLDOWN_SECONDS=30 GH_BIN="$GH_BIN" \
-      scripts/offline/dispatch-staged-offline-audio.sh "$root" 500 "$REQUIRED_DEPLOY_SHA"; then
+      scripts/offline/dispatch-staged-offline-audio.sh "$root" 1000 "$REQUIRED_DEPLOY_SHA"; then
       stage_failed "Natural voice publication"
     fi
   fi

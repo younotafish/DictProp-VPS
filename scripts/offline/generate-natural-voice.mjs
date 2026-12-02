@@ -1,14 +1,16 @@
 #!/usr/bin/env node
 
-// Renders the Natural speech style (scripts/offline/natural-voice.mjs) for the learner's own saved sentences, from a
-// decrypted corpus export, into a source root that prepare-offline-audio-wave.mjs and dispatch-staged-offline-audio.sh
-// publish with `audio-import`. For each sentence it writes its spoken form (numbers in words), makes takes with the
+// Renders the Natural speech style (scripts/offline/natural-voice.mjs) for the sentences the app speaks: the learner's
+// own saved sentences (a decrypted corpus export), the cards' example sentences (the cycle's example source and its
+// analyses) and any other list (Real Life, the essays), into a source root that prepare-offline-audio-wave.mjs and
+// dispatch-staged-offline-audio.sh publish with `audio-import`. For each sentence it writes its spoken form (numbers in words), makes takes with the
 // voice-design model, checks each (Whisper large-v3-turbo for the words and their timings, natural-voice-check.py for
 // phonemes and the voice), keeps the best, and records the outcome, so a rerun resumes and skips what's done.
 // curl is the only outbound client this Mac allows; the API key reaches it through a private header file.
 //
-// Usage: node scripts/offline/generate-natural-voice.mjs --corpus <export.json> [--output <dir>] [--limit N]
-//          [--concurrency 6] [--require-ipa] [--python <python>] [--ffmpeg <ffmpeg>]
+// Usage: node scripts/offline/generate-natural-voice.mjs [--corpus <export.json>] [--examples <source.json>
+//          --analyses <analysis-cache.json>] [--sentences <list.json>] [--output <dir>] [--limit N] [--concurrency 6]
+//          [--require-ipa] [--python <python>] [--ffmpeg <ffmpeg>]
 
 import { createHash, randomUUID } from 'node:crypto';
 import { spawn } from 'node:child_process';
@@ -33,7 +35,13 @@ const option = (name, fallback = '') => {
   return index >= 0 ? process.argv[index + 1] : fallback;
 };
 const corpusPath = option('--corpus');
-if (!corpusPath) throw new Error('--corpus <decrypted corpus export> is required');
+const examplesPath = option('--examples');
+const analysesPath = option('--analyses');
+const extraPath = option('--sentences');
+if (!corpusPath && !examplesPath && !extraPath) {
+  throw new Error('give --corpus <decrypted corpus export>, --examples <example source> --analyses <analysis cache>, or --sentences <list>');
+}
+if (Boolean(examplesPath) !== Boolean(analysesPath)) throw new Error('--examples and --analyses go together');
 const outputRoot = resolve(option('--output', join(REPO, 'data/offline-backfill/natural-voice')));
 const limit = Math.max(0, Number(option('--limit', '0')) || 0);
 const requireIpa = process.argv.includes('--require-ipa');
@@ -77,6 +85,34 @@ function run(command, args, { input, timeoutMs = 180_000 } = {}) {
 const workRoot = join(outputRoot, 'work');
 const stateRoot = join(outputRoot, 'state');
 for (const dir of [outputRoot, workRoot, stateRoot, join(outputRoot, 'audio')]) mkdirSync(dir, { recursive: true, mode: 0o700 });
+
+// One generator per output root: a long backfill run by hand holds it for hours, and the cycle's run, finding it
+// held, renders nothing and leaves the cycle to publish what the backfill has rendered so far.
+const lockPath = join(outputRoot, '.generator.lock');
+function takeLock() {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      writeFileSync(lockPath, `${process.pid}\n`, { flag: 'wx', mode: 0o600 });
+      return true;
+    } catch (error) {
+      if (error.code !== 'EEXIST') throw error;
+      const holder = Number(readFileSync(lockPath, 'utf8').trim());
+      let alive = false;
+      try { process.kill(holder, 0); alive = holder > 0; } catch (probe) { alive = probe.code === 'EPERM'; }
+      if (alive) return false;
+      rmSync(lockPath, { force: true });
+    }
+  }
+  return false;
+}
+if (!takeLock()) {
+  log(`another generator (pid ${readFileSync(lockPath, 'utf8').trim()}) is rendering into ${outputRoot}; nothing to do here`);
+  process.exit(0);
+}
+process.on('exit', () => {
+  try { if (readFileSync(lockPath, 'utf8').trim() === String(process.pid)) rmSync(lockPath, { force: true }); } catch { /* gone */ }
+});
+for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(signal, () => process.exit(130));
 const headerDir = mkdtempSync(join(tmpdir(), 'dictprop-natural-'));
 const header = join(headerDir, 'authorization');
 writeFileSync(header, `Authorization: Bearer ${apiKey}\n`, { mode: 0o600 });
@@ -221,21 +257,58 @@ async function render(sentence) {
   return record.status;
 }
 
+// The text the app speaks: markers stripped and trimmed, as the client keys its clips (services/api/tts.ts).
+const spokenText = value => stripSentenceMarkers(String(value ?? '')).trim();
+const ipaOf = value => (typeof value === 'string' && value.trim() ? value : null);
+
+/** The learner's own saved sentences, newest first: the sentences being studied now get their voice first. */
 function ownSentences(corpus) {
   const byText = new Map();
   for (const item of corpus.items ?? []) {
     if (item?.type !== 'sentence' || item.isDeleted) continue;
-    const text = stripSentenceMarkers(String(item.data?.text ?? '')).trim();
-    if (!text || text.length > 900) continue;
-    const ipa = item.data?.analysis?.naturalSpeechIpa;
+    const text = spokenText(item.data?.text);
     const entry = byText.get(text) ?? { text, itemIds: [], ipa: null, savedAt: 0 };
     entry.itemIds.push(item.id);
-    entry.ipa ||= typeof ipa === 'string' && ipa.trim() ? ipa : null;
+    entry.ipa ||= ipaOf(item.data?.analysis?.naturalSpeechIpa);
     entry.savedAt = Math.max(entry.savedAt, Number(item.savedAt) || 0);
     byText.set(text, entry);
   }
-  // Newest first: the sentences being studied now get their voice first.
   return [...byText.values()].sort((a, b) => b.savedAt - a.savedAt);
+}
+
+/** The cards' example sentences (the cycle's example source), each with the IPA of the analysis made for that text. */
+function exampleSentences(source, analyses) {
+  const analysisById = new Map((analyses.entries ?? []).map(entry => [entry.id, entry]));
+  return (source.sentences ?? []).map(sentence => {
+    const analysis = analysisById.get(sentence.id);
+    const ipa = analysis && analysis.textHash === sentence.textHash ? ipaOf(analysis.analysis?.naturalSpeechIpa) : null;
+    return { text: spokenText(sentence.text), itemIds: [sentence.id], ipa };
+  });
+}
+
+/** Any other sentences the app speaks (Real Life, the essays): `{ sentences: [{ text, ipa? }] }`, in that order. */
+function extraSentences(list) {
+  return (list.sentences ?? []).map(sentence => ({ text: spokenText(sentence.text), itemIds: [], ipa: ipaOf(sentence.ipa) }));
+}
+
+/** Every sentence to voice, once each, in the order given, the first IPA found kept. */
+function allSentences() {
+  const groups = [];
+  if (corpusPath) groups.push(ownSentences(readJson(corpusPath)));
+  if (examplesPath) groups.push(exampleSentences(readJson(examplesPath), readJson(analysesPath)));
+  if (extraPath) groups.push(extraSentences(readJson(extraPath)));
+  const byText = new Map();
+  for (const sentence of groups.flat()) {
+    if (!sentence.text || sentence.text.length > 900) continue;
+    const seen = byText.get(sentence.text);
+    if (seen) {
+      seen.ipa ||= sentence.ipa;
+      seen.itemIds.push(...sentence.itemIds);
+    } else {
+      byText.set(sentence.text, { ...sentence, itemIds: [...sentence.itemIds] });
+    }
+  }
+  return [...byText.values()];
 }
 
 function writeManifest() {
@@ -257,13 +330,13 @@ function writeManifest() {
   return entries.length;
 }
 
-const sentences = ownSentences(readJson(corpusPath));
+const sentences = allSentences();
 // A sentence with no state yet is rendered; with --require-ipa (the cycle), only once its analysis has reached the
 // export, so its takes are checked against its IPA.
 const todo = sentences.filter(sentence => !existsSync(join(stateRoot, `${ttsKey(sentence.text)}.json`)) &&
   (!requireIpa || sentence.ipa));
 const queue = limit ? todo.slice(0, limit) : todo;
-log(`${sentences.length} own sentences, ${sentences.length - todo.length} already rendered, ${queue.length} to render now`);
+log(`${sentences.length} sentences, ${sentences.length - todo.length} already rendered, ${queue.length} to render now`);
 const tally = { ok: 0, failed: 0, error: 0 };
 let next = 0;
 let lastManifest = Date.now();

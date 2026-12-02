@@ -40,6 +40,15 @@ button,
   user-select: none;
 }
 
+/* Pictures are part of the page: no Save Image callout on a long press, no dragging them out, no selecting them.
+   index.tsx also cancels the context menu over an image. */
+img {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 /* Sentence highlights remain selectable on iOS even though saved terms are keyboard-accessible buttons. */
 .sentence-selectable,
 .sentence-selectable [role="button"],
