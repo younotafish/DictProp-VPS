@@ -370,6 +370,30 @@ const RUNS: Record<string, Run> = {
       return entries;
     },
   },
+  'natural-audio': {
+    dispatcher: 'dispatch-staged-offline-audio.sh',
+    args: ['audio-root', '5', DEPLOY_SHA],
+    // No catalog: Natural's clips are of saved sentences, and the generator gives their total.
+    env: {
+      OFFLINE_AUDIO_KIND: 'natural',
+      OFFLINE_AUDIO_WAVE_STATE_ROOT: 'state',
+      OFFLINE_AUDIO_WAVE_COOLDOWN_SECONDS: '0',
+      OFFLINE_AUDIO_EXPECTED_COUNT: '1',
+    },
+    inputs: cwd => {
+      const entries = [{ key: 'n1', audioFile: 'audio/n1.mp3' }];
+      writeFile(join(cwd, 'audio-root', 'manifest.json'), { version: 1, entries });
+      mkdirSync(join(cwd, 'audio-root', 'audio'), { recursive: true });
+      writeFileSync(join(cwd, 'audio-root', 'audio', 'n1.mp3'), 'mp3');
+      return entries;
+    },
+  },
+  'natural-audio-without-count': {
+    dispatcher: 'dispatch-staged-offline-audio.sh',
+    args: ['audio-root', '5', DEPLOY_SHA],
+    env: { OFFLINE_AUDIO_KIND: 'natural', OFFLINE_AUDIO_WAVE_STATE_ROOT: 'state' },
+    inputs: () => [],
+  },
   'corpus-without-source': { dispatcher: 'dispatch-staged-corpus-audit.sh', args: [], inputs: () => [] },
   'images-without-root': { dispatcher: 'dispatch-staged-offline-images.sh', args: [], inputs: () => [] },
 };
@@ -514,6 +538,26 @@ test('the audio dispatcher publishes generated clips in waves', async () => {
     'wave-0002 published (1 clips); cooling down for 0s',
     'all 2/2 local audio clips are published',
   ]);
+});
+
+test('the audio dispatcher publishes Natural voice clips under their own release prefix, without the Real Life catalog', async () => {
+  const run = await result('natural-audio');
+  assert.equal(run.status, 0, run.stderr);
+  const notes = 'Locally generated, aligned, and verified Natural voice (mimo-natural-v1) audio; removed after verified import.';
+  assert.deepEqual(run.gh, [
+    view('natural-audio', 'wave-0001'), create('natural-audio', 'wave-0001', 'Temporary encrypted Natural voice audio', notes),
+  ]);
+  assert.deepEqual(run.published, [
+    `natural-audio-wave-0001-<stamp> state/wave-0001/offline-audio.enc offline-audio.enc audio-import ${DEPLOY_SHA} 300 state=state/wave-0001/publisher files=audio/n1.mp3,manifest.json`,
+  ]);
+  assert.equal(run.stdout.at(-1), 'all 1/1 local audio clips are published');
+});
+
+test('the audio dispatcher needs the Natural voice clips\' total, since no catalog counts them', async () => {
+  const run = await result('natural-audio-without-count');
+  assert.equal(run.status, 1);
+  assert.match(run.stderr, /Natural voice audio needs OFFLINE_AUDIO_EXPECTED_COUNT/);
+  assert.deepEqual(run.published, []);
 });
 
 test('a wave whose publication failed is set aside for inspection', async () => {

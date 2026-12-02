@@ -336,7 +336,7 @@ export function SentenceReviewView({
   }, [isSentenceAutoPlaying]);
 
   // What sentence auto-play preloads (see SessionPreload): the sentences it can reach in the time left, from the one on
-  // screen, in the voices they'll play in, and their pictures. A click on Clear or Casual plans the voices again.
+  // screen, in the voices they'll play in, and their pictures. A click on Natural, Clear or Casual plans the voices again.
   const preloadPlan = useAutoplayPreloadPlan({
     active: isSentenceAutoPlaying,
     getCards: () => preloadCards(sentenceItemsRef.current ?? [], true),
@@ -386,7 +386,7 @@ export function SentenceReviewView({
   });
   useLayoutEffect(() => { autoPlayControlsRef.current = autoPlayReader; }, [autoPlayReader]);
 
-  // Clear or Casual, clicked: auto-play reads its sentence again in the new voice, keeping its count of repeats (paused,
+  // Natural, Clear or Casual, clicked: auto-play reads its sentence again in the new voice, keeping its count of repeats (paused,
   // it stays paused); otherwise what was playing or loading starts again from the top in the new voice. The engine
   // has already stopped it; a programmatic change of style (moving to a sentence with its own voice) never replays.
   const handleStyleClicked = useCallback((_style: TtsStyle, before: PlaybackState) => {

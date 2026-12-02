@@ -214,6 +214,9 @@ Real Life (`content/real-life-catalog.json`):
   `python3 -m venv <venv> && <venv>/bin/pip install -r scripts/offline/requirements-qwen-tts.txt`
 - `dispatch-staged-offline-audio.sh` — Publishes the rendered clips with `audio-import`.
   `GH_BIN=.tools/gh scripts/offline/dispatch-staged-offline-audio.sh [source-root] [batch-size=50] [required-deploy-sha]`
+  With `OFFLINE_AUDIO_KIND=natural` it publishes the Natural speech style's `mimo-natural-v1` clips instead (default source
+  `data/offline-backfill/natural-voice-audio`, releases `natural-audio-wave-*`); then `OFFLINE_AUDIO_EXPECTED_COUNT` must
+  give their total, since no catalog counts them.
 - `prepare-offline-audio-wave.mjs` — The audio wave preparer.
   `node scripts/offline/prepare-offline-audio-wave.mjs <source-root> <output-root> <limit> [published-manifest ...]`
 

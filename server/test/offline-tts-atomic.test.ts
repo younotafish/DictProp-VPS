@@ -15,9 +15,10 @@ const TTS_DIR = join(DATA_DIR, 'tts');
 const binDir = mkdtempSync(join(tmpdir(), 'dictprop-offline-tts-bin-'));
 writeFileSync(join(binDir, 'ffprobe'), '#!/bin/sh\necho 2.0\n', { mode: 0o755 });
 
-type Clip = { key: string; text: string; audio: Buffer; timings: Buffer };
-const clip = (text: string): Clip => ({
-  key: ttsKey(text, 'qwen3-aiden-clear-v1'),
+type Clip = { key: string; voice: string; text: string; audio: Buffer; timings: Buffer };
+const clip = (text: string, voice = 'qwen3-aiden-clear-v1'): Clip => ({
+  key: ttsKey(text, voice),
+  voice,
   text,
   audio: Buffer.concat([Buffer.from('ID3'), Buffer.alloc(1_200, text)]),
   timings: Buffer.from(JSON.stringify([{ start: 0, end: 0.6, text: 'Hello' }, { start: 0.6, end: 1.4, text: text.slice(0, 8) }])),
@@ -26,13 +27,13 @@ const installed = (key: string) => join(TTS_DIR, key.slice(0, 2), key);
 
 function bundle(clips: Clip[]): string {
   const dir = mkdtempSync(join(tmpdir(), 'dictprop-offline-tts-bundle-'));
-  const entries = clips.map(({ key, text, audio, timings }) => {
+  const entries = clips.map(({ key, voice, text, audio, timings }) => {
     const prefix = key.slice(0, 2);
     mkdirSync(join(dir, 'audio', prefix), { recursive: true });
     writeFileSync(join(dir, 'audio', prefix, `${key}.mp3`), audio);
     writeFileSync(join(dir, 'audio', prefix, `${key}.json`), timings);
     return {
-      key, voice: 'qwen3-aiden-clear-v1', text,
+      key, voice, text,
       audioFile: `audio/${prefix}/${key}.mp3`, timingsFile: `audio/${prefix}/${key}.json`,
       audioSha256: sha256(audio), timingsSha256: sha256(timings), durationSeconds: 2,
     };
@@ -125,4 +126,16 @@ test('a missing ffprobe is reported as such for every entry', () => {
   assert.equal(run.status, 1);
   assert.match(run.output.errors[0].error, /^ffprobe unavailable: /);
   assert.equal(existsSync(installed(entry.key)), false);
+});
+
+test('a Natural voice (mimo-natural-v1) clip imports with its word timings, under the key the client looks it up by', () => {
+  const natural = clip('The Natural voice speaks this line.', 'mimo-natural-v1');
+  assert.equal(natural.key, ttsKey('The Natural voice speaks this line.', 'mimo-natural-v1'));
+  const run = runImport(bundle([natural]));
+  assert.equal(run.status, 0, run.stderr);
+  assert.deepEqual({ imported: run.output.imported, errors: run.output.errors }, { imported: 1, errors: [] });
+  assert.deepEqual(readFileSync(installed(natural.key)), natural.audio);
+  assert.deepEqual(readFileSync(`${installed(natural.key)}.json`), natural.timings);
+  // The Mia clip of the same text is a different key, which the import leaves alone.
+  assert.equal(existsSync(installed(ttsKey('The Natural voice speaks this line.', 'Mia'))), false);
 });

@@ -330,7 +330,7 @@ export const CardReviewPopup: React.FC<CardReviewPopupProps> = ({
                   <button onClick={goNext} aria-label="Next meaning" className="p-1 rounded-lg hover:bg-slate-100 transition-colors"><ChevronRight size={16} /></button>
                 </div>
               )}
-              {/* Clicked while one of the card's examples plays, Clear or Casual reads it again in the new voice. */}
+              {/* Clicked while one of the card's examples plays, Natural, Clear or Casual reads it again in the new voice. */}
               <SpeechStyleToggle onStyleClicked={(_style, before) => replayInNewStyle(before, shortcutExamples)} />
               <PlaybackSpeedToggle className="bg-slate-100 hover:bg-slate-200" />
               <button

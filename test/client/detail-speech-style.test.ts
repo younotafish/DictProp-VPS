@@ -40,3 +40,11 @@ test('a sentence with no voice yet, like a catalog line before its first listen,
   const updated = withSpeechStyle(sentence(), 'clear', NOW);
   assert.equal((updated?.data as SentenceData | undefined)?.preferredSpeechStyle, 'clear');
 });
+
+test('Natural is remembered like the other voices: heard or chosen in Natural, a sentence keeps Natural', () => {
+  const styleOf = (item: StoredItem | null) => (item?.data as SentenceData | undefined)?.preferredSpeechStyle;
+  assert.equal(withSpeechStyle(sentence('natural'), 'natural', NOW), null);
+  assert.equal(styleOf(withSpeechStyle(sentence(), 'natural', NOW)), 'natural');
+  assert.equal(styleOf(withSpeechStyle(sentence('natural'), 'clear', NOW)), 'clear', 'an explicit Clear replaces it');
+  assert.equal(styleOf(withSpeechStyle(sentence('clear'), 'natural', NOW)), 'natural');
+});

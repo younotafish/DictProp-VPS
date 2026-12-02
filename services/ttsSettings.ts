@@ -1,12 +1,26 @@
-// ── Speech style: clear (crisp MiMo) ⇄ casual (reduced, mumbled) ──────────────
+// ── Speech style: natural (tuned MiMo voice) · clear (crisp MiMo) · casual (reduced, mumbled) ───────
 // A persisted GLOBAL choice of which cached track to play. Every play site routes through this engine,
 // so the one toggle governs word review, sentence review, and the global-search popup at once. Each
-// style's cache voice tokens are in services/audio/voices.ts; both styles' clips have word timings.
-export type TtsStyle = 'clear' | 'casual';
-const TTS_STYLE_KEY = 'tts_style';
+// style's cache voice tokens are in services/audio/voices.ts; every style's clips have word timings.
+export type TtsStyle = 'natural' | 'clear' | 'casual';
+export const TTS_STYLES: readonly TtsStyle[] = ['natural', 'clear', 'casual'];
+const isTtsStyle = (value: unknown): value is TtsStyle => TTS_STYLES.includes(value as TtsStyle);
+// The choice since Natural came. A device without it takes its choice from before (`tts_style`, Clear or Casual) once:
+// Casual stays Casual, and Clear, the old default, becomes Natural, as does no choice. From then on the choice is read
+// from here alone, so a Clear picked afterwards sticks.
+const TTS_STYLE_KEY = 'tts_style_v2';
+const LEGACY_TTS_STYLE_KEY = 'tts_style';
+/** The style a device starts with: its stored choice, else the one from before Natural, moved (and stored). */
+export const initialTtsStyle = (storage: Pick<Storage, 'getItem' | 'setItem'>): TtsStyle => {
+  const stored = storage.getItem(TTS_STYLE_KEY);
+  if (isTtsStyle(stored)) return stored;
+  const moved: TtsStyle = storage.getItem(LEGACY_TTS_STYLE_KEY) === 'casual' ? 'casual' : 'natural';
+  try { storage.setItem(TTS_STYLE_KEY, moved); } catch { /* best effort: moved again next launch */ }
+  return moved;
+};
 // Read like the rate below: with storage blocked, touching localStorage throws, and this runs on import.
 let style: TtsStyle = (() => {
-  try { return localStorage.getItem(TTS_STYLE_KEY) === 'casual' ? 'casual' : 'clear'; } catch { return 'clear'; }
+  try { return initialTtsStyle(localStorage); } catch { return 'natural'; }
 })();
 const styleListeners = new Set<(value: TtsStyle) => void>();
 
@@ -23,7 +37,7 @@ export const setTtsStyle = (value: TtsStyle) => {
   styleListeners.forEach(callback => callback(value));
 };
 
-// A style the user picks by clicking Clear or Casual (SpeechStyleToggle, wherever it is), as against the voice a
+// A style the user picks by clicking Natural, Clear or Casual (SpeechStyleToggle, wherever it is), as against the voice a
 // sentence switches to as it comes up. Sentence auto-play plans its preload again from each one.
 const choiceListeners = new Set<(value: TtsStyle) => void>();
 export const subscribeTtsStyleChosen = (callback: (value: TtsStyle) => void) => {

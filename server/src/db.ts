@@ -74,3 +74,8 @@ export {
 } from './db/item-themes.js';
 export { getStudyEventCount, recordStudyEvents } from './db/study-events.js';
 export { getLearnLater, getLearnLaterCount, getLearnLaterFor, recordLearnLaterChanges } from './db/learn-later.js';
+export {
+  migrateClearSpeechStyleToNatural,
+  NATURAL_SPEECH_STYLE_MIGRATION,
+  type SpeechStyleMigrationResult,
+} from './db/speech-style-migration.js';

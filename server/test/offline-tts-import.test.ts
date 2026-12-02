@@ -31,3 +31,17 @@ test('offline TTS manifests bind immutable cache keys to voice, text, audio, and
   assert.match(validateOfflineTtsBundle({ ...bundle, entries: [entry, entry] }) || '', /duplicates key/);
   assert.match(validateOfflineTtsBundle({ ...bundle, entries: [{ ...entry, audioFile: '../escape.mp3' }] }) || '', /audioFile is invalid/);
 });
+
+test('a Natural voice (mimo-natural-v1) entry passes the manifest check', () => {
+  const naturalText = 'Natural speech for one of my own sentences.';
+  const naturalKey = ttsKey(naturalText, 'mimo-natural-v1');
+  const natural = {
+    ...entry, key: naturalKey, voice: 'mimo-natural-v1', text: naturalText,
+    audioFile: `audio/${naturalKey.slice(0, 2)}/${naturalKey}.mp3`,
+    timingsFile: `audio/${naturalKey.slice(0, 2)}/${naturalKey}.json`,
+  };
+  assert.equal(validateOfflineTtsBundle({ ...bundle, model: 'XiaomiMiMo/MiMo-Audio voice design', entries: [natural] }), null);
+  // Keyed under another voice, it is refused.
+  assert.match(validateOfflineTtsBundle({ ...bundle, entries: [{ ...natural, voice: 'qwen3-aiden-clear-v1' }] }) || '',
+    /key does not match/);
+});

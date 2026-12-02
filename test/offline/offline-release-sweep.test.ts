@@ -65,6 +65,7 @@ test('only the exact tags the publishers create are candidates', () => {
     'example-enrichments-wave-12345-20261001T120000Z',
     'vocab-images-wave-0001-20261001T120000Z',
     'real-life-audio-wave-0001-20261001T120000Z',
+    'natural-audio-wave-0001-20261001T120000Z',
     'private-essays-20261001T120000Z',
   ]) {
     assert.match(tag, PUBLISHER_TAG_PATTERN);

@@ -22,6 +22,9 @@ const { preloadAudio, prefetchTTS, ensureTTS, WARM_CONCURRENCY } = await import(
 const { loadClipUrl, loadTimingsCached } = await import('../../services/audio/clipStore.ts');
 const cache = await import('../../services/audioCache.ts');
 const { ttsKey } = await import('../../services/api/tts.ts');
+const { setTtsStyle } = await import('../../services/ttsSettings.ts');
+// The cases below are about the Clear voice's clips (Mia); the Natural style's order of voices has cases of its own.
+setTtsStyle('clear');
 
 const clip = () => new Blob([new Uint8Array(24)], { type: 'audio/mpeg' });
 const timings = [{ text: 'Word', start: 0.1, end: 0.3 }];
@@ -259,4 +262,22 @@ test('stopping a session warm leaves a download playback shares with it to finis
     server.latency = null;
     for (const release of gates.splice(0)) release();
   }
+});
+
+test('in the Natural style a warm takes the Natural clip, else the Clear one, and has only the Clear one generated', async () => {
+  const [natural, clearOnly, nowhere] = [sentence(), sentence(), sentence()];
+  const naturalKey = await ttsKey(natural, 'mimo-natural-v1');
+  const clearOnlyKey = await keyOf(clearOnly);
+  server.clips.set(naturalKey, clip());
+  server.timings.set(naturalKey, timings);
+  server.clips.set(clearOnlyKey, clip());
+  server.timings.set(clearOnlyKey, timings);
+  const generated = server.generated.length;
+  await preloadAudio([natural, clearOnly, nowhere].map(text => ({ text, style: 'natural' as const })), undefined, { intoMemory: false });
+  const stored = await cache.getStoredAudioKeys([naturalKey, clearOnlyKey, await keyOf(natural), await keyOf(nowhere)]);
+  assert.ok(stored.has(naturalKey), 'the Natural clip is stored');
+  assert.ok(!stored.has(await keyOf(natural)), 'its Clear clip is not fetched');
+  assert.ok(stored.has(clearOnlyKey), 'a sentence with no Natural clip yet stores its Clear clip');
+  assert.ok(stored.has(await keyOf(nowhere)), 'the Clear clip made for the missing one is fetched');
+  assert.deepEqual(server.generated.slice(generated), [{ text: nowhere, voice: 'Mia' }], 'the server is asked for Mia alone');
 });

@@ -2,12 +2,16 @@ import type { Server } from 'node:http';
 import { serve } from '@hono/node-server';
 import { env, listenOptions } from './env.js';
 import { createApp } from './app.js';
-import { db, listAllUsers } from './db.js';
+import { db, listAllUsers, migrateClearSpeechStyleToNatural } from './db.js';
 import { isOwnerUser } from './owner-access.js';
 import { createShutdown, drainHttpServer } from './shutdown.js';
 import { themeSweep } from './themes/sweep.js';
 
 const app = createApp();
+
+// One-time data moves, before the first request: each records a marker in sync_meta and never runs again.
+const speechStyles = migrateClearSpeechStyleToNatural();
+if (speechStyles.ran) console.log(`Speech styles: ${speechStyles.migrated} Clear sentences moved to Natural`);
 
 console.log(`DictProp server starting on port ${env.PORT}...`);
 

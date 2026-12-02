@@ -25,10 +25,28 @@ const storageWith = (values: Record<string, string>) => {
 
 test.after(() => { Reflect.deleteProperty(globalThis, 'localStorage'); });
 
-test('the speech style defaults to clear and keeps a stored casual choice', async () => {
-  assert.equal((await loadWith(storageWith({}))).getTtsStyle(), 'clear');
-  assert.equal((await loadWith(storageWith({ tts_style: 'casual' }))).getTtsStyle(), 'casual');
-  assert.equal((await loadWith(storageWith({ tts_style: 'mumbled' }))).getTtsStyle(), 'clear');
+test('the speech style defaults to natural; the choice from before Natural moves once: casual stays, clear becomes natural', async () => {
+  const cases: Array<[Record<string, string>, string]> = [
+    [{}, 'natural'],
+    [{ tts_style: 'clear' }, 'natural'],
+    [{ tts_style: 'casual' }, 'casual'],
+    [{ tts_style: 'mumbled' }, 'natural'],
+  ];
+  for (const [values, expected] of cases) {
+    const storage = storageWith(values);
+    assert.equal((await loadWith(storage)).getTtsStyle(), expected, JSON.stringify(values));
+    assert.equal(storage.getItem('tts_style_v2'), expected, 'the moved choice is stored, so it moves only once');
+  }
+});
+
+test('after the move, a stored choice is read from its own key: an explicit clear sticks', async () => {
+  const storage = storageWith({ tts_style: 'clear' });
+  const settings = await loadWith(storage);
+  assert.equal(settings.getTtsStyle(), 'natural');
+  settings.chooseTtsStyle('clear');
+  assert.equal((await loadWith(storage)).getTtsStyle(), 'clear', 'the next launch keeps clear');
+  assert.equal((await loadWith(storageWith({ tts_style: 'casual', tts_style_v2: 'natural' }))).getTtsStyle(), 'natural');
+  assert.equal((await loadWith(storageWith({ tts_style_v2: 'bogus', tts_style: 'casual' }))).getTtsStyle(), 'casual');
 });
 
 test('a new speech style is stored and announced once', async () => {
@@ -36,14 +54,14 @@ test('a new speech style is stored and announced once', async () => {
   const settings = await loadWith(storage);
   const heard: string[] = [];
   const unsubscribe = settings.subscribeTtsStyle(style => heard.push(style));
-  assert.deepEqual(heard, ['clear'], 'a subscriber hears the current style at once');
+  assert.deepEqual(heard, ['natural'], 'a subscriber hears the current style at once');
   settings.setTtsStyle('casual');
   settings.setTtsStyle('casual');
-  assert.deepEqual(heard, ['clear', 'casual']);
-  assert.equal(storage.getItem('tts_style'), 'casual');
+  assert.deepEqual(heard, ['natural', 'casual']);
+  assert.equal(storage.getItem('tts_style_v2'), 'casual');
   unsubscribe();
   settings.setTtsStyle('clear');
-  assert.deepEqual(heard, ['clear', 'casual'], 'an unsubscribed listener hears nothing more');
+  assert.deepEqual(heard, ['natural', 'casual'], 'an unsubscribed listener hears nothing more');
 });
 
 test('a style the user picks is set and announced as a choice; one set otherwise, or picked again, is not', async () => {
@@ -57,8 +75,8 @@ test('a style the user picks is set and announced as a choice; one set otherwise
   settings.chooseTtsStyle('casual');
   settings.setTtsStyle('clear');
   assert.deepEqual(chosen, ['casual'], 'only the pick that changed the style');
-  assert.deepEqual(styles, ['clear', 'casual', 'clear']);
-  assert.equal(storage.getItem('tts_style'), 'clear');
+  assert.deepEqual(styles, ['natural', 'casual', 'clear']);
+  assert.equal(storage.getItem('tts_style_v2'), 'clear');
   unsubscribe();
   settings.chooseTtsStyle('casual');
   assert.deepEqual(chosen, ['casual'], 'an unsubscribed listener hears nothing more');
@@ -90,7 +108,7 @@ test('a new rate is clamped, stored and announced once', async () => {
 
 test('blocked storage leaves the defaults working', async () => {
   const settings = await loadWith('blocked');
-  assert.equal(settings.getTtsStyle(), 'clear');
+  assert.equal(settings.getTtsStyle(), 'natural');
   assert.equal(settings.getPlaybackRate(), 1);
   settings.setTtsStyle('casual');
   settings.setPlaybackRate(1.5);

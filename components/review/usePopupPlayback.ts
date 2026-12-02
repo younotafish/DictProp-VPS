@@ -8,7 +8,7 @@ import { styleChangeReplay, toggleActionFor } from '../../services/audio/playbac
 
 /**
  * The review popup's audio: the word and sentence playback it starts, the audio session it holds open while
- * it plays, the example toggles, Space, and the replay when Clear or Casual is clicked. `examplesList` is what E reads
+ * it plays, the example toggles, Space, and the replay when Natural, Clear or Casual is clicked. `examplesList` is what E reads
  * in turn (the first two examples); Space reads its first when nothing is playing.
  */
 export function usePopupPlayback(examplesList: readonly string[]) {
@@ -88,7 +88,7 @@ export function usePopupPlayback(examplesList: readonly string[]) {
     playNext();
   }, [examplesList, holdKeepAlive, speakPopupNatural]);
 
-  // Clear or Casual, clicked (SpeechStyleToggle's onStyleClicked): one of the popup's `examples` that was playing or
+  // Natural, Clear or Casual, clicked (SpeechStyleToggle's onStyleClicked): one of the popup's `examples` that was playing or
   // loading starts again from its top in the new voice, inside the click, where iOS lets it, and is still the popup's
   // to stop. The engine has already stopped it. A paused one stays stopped, and any other sentence (one auto-play
   // reads under the popup, say) is left to whoever started it.
