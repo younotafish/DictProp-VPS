@@ -469,7 +469,7 @@ stage_natural_voice() {
     "$root/manifest.json" 2>/dev/null || echo 0)"
   if [ "$count" -gt 0 ]; then
     log "publishing the Natural voice's clips ($count rendered in all; published ones are skipped)"
-    if ! OFFLINE_AUDIO_WAVE_STATE_ROOT="$root/publish-state" OFFLINE_AUDIO_EXPECTED_COUNT="$count" \
+    if ! OFFLINE_AUDIO_KIND=natural OFFLINE_AUDIO_WAVE_STATE_ROOT="$root/publish-state" OFFLINE_AUDIO_EXPECTED_COUNT="$count" \
       OFFLINE_AUDIO_WAVE_COOLDOWN_SECONDS=30 GH_BIN="$GH_BIN" \
       scripts/offline/dispatch-staged-offline-audio.sh "$root" 500 "$REQUIRED_DEPLOY_SHA"; then
       stage_failed "Natural voice publication"

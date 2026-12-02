@@ -68,7 +68,7 @@ test('the chosen take sounds like the reference voice, says every word, keeps a 
     take({ index: 4, phonemeErrorRate: 0.06 }),
   ], { words: 10 });
   assert.equal(chosen?.index, 4);
-  assert.deepEqual(scored.map(entry => entry.problems), [['voice'], ['words'], ['pace'], [], []]);
+  assert.deepEqual(scored.map((entry: { problems: string[] }) => entry.problems), [['voice'], ['words'], ['pace'], [], []]);
 });
 
 test('no take is chosen when none is good enough, and a sentence without IPA is judged on its words', () => {

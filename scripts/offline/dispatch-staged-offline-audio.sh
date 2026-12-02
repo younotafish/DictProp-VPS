@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Publishes locally generated audio clips to production in waves of BATCH_SIZE. A manual tool that runs beside the
-# generator, so it waits for clips without a deadline; the cycle doesn't run it.
+# generator, so it waits for clips without a deadline. The cycle runs it for the Natural voice (stage_natural_voice).
 #
 # OFFLINE_AUDIO_KIND says whose clips they are: real-life (the default: the Real Life catalog's Qwen3 clips, counted
 # from the catalog) or natural (the Natural speech style's mimo-natural-v1 clips of saved sentences, whose total the
@@ -18,7 +18,7 @@ case "$AUDIO_KIND" in
     RELEASE_TITLE='Temporary encrypted Real Life audio'
     RELEASE_NOTES='Locally generated, aligned, and quality-gated Qwen3-TTS audio; removed after verified import.' ;;
   natural)
-    DEFAULT_SOURCE_ROOT=data/offline-backfill/natural-voice-audio
+    DEFAULT_SOURCE_ROOT=data/offline-backfill/natural-voice
     DEFAULT_STATE_ROOT=/tmp/dictprop-staged-natural-audio-v1
     RELEASE_PREFIX=natural-audio
     RELEASE_TITLE='Temporary encrypted Natural voice audio'
