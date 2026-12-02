@@ -239,8 +239,8 @@ export function EssayReader({
   const style = essayStyle[essay.accent];
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3]">
-      <header className="z-10 shrink-0 border-b border-stone-200 bg-[#fdfcf8] px-3 py-3 sm:px-5">
+    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3] dark:bg-stone-50">
+      <header className="z-10 shrink-0 border-b border-stone-200 bg-[#fdfcf8] dark:bg-stone-50 px-3 py-3 sm:px-5">
         <div className="mx-auto flex max-w-4xl items-center gap-3">
           <button
             type="button"
@@ -260,7 +260,7 @@ export function EssayReader({
             type="button"
             onClick={startStudy}
             disabled={studyQueue.sentences.length === 0}
-            className="flex min-h-10 min-w-[6.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-slate-950 px-3 text-xs font-bold text-white transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-300 sm:px-4"
+            className="flex min-h-10 min-w-[6.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-slate-950 px-3 text-xs font-bold text-white dark:bg-slate-900 transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-300 sm:px-4"
             title={`${studyLabel === 'Practice' ? 'Practice' : 'Study'} ${essay.title}`}
           >
             <Play size={14} fill="currentColor" /> <span className="tabular-nums">{studyLabel}</span>

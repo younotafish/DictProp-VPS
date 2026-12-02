@@ -1,4 +1,6 @@
 @import "tailwindcss" source(none);
+/* Night mode, while the system is dark: the palette repainted for dark surfaces (see scripts/generate-dark-theme.mjs). */
+@import "./dark-theme.css";
 
 /* Tailwind generates the utilities these client files use, not ones it finds in the server, scripts, content or docs.
    A new top-level folder of client code needs a line here. */
@@ -17,6 +19,11 @@
    test/client/nav-geometry.test.ts holds them to each other.
    --card-float-bottom is where whatever floats over an open card starts (the notice stack, the search button): 96px on a
    laptop, and on a Face ID iPhone high enough to clear the sentence lesson's bottom row and the controls above it. */
+/* Light or dark with the system, live: form controls, scrollbars and the page behind the app follow it too. */
+:root {
+  color-scheme: light dark;
+}
+
 :root {
   --nav-h: calc(71px + max(1.5rem, env(safe-area-inset-bottom)));
   --card-float-bottom: max(6rem, calc(env(safe-area-inset-bottom) + 5.5rem));
@@ -50,13 +57,13 @@ button,
 }
 
 .sentence-command-lookup-active [data-word-offset]:hover {
-  color: #4338ca;
-  background-color: #eef2ff;
-  box-shadow: 0 0 0 2px #c7d2fe;
+  color: var(--text-color-indigo-700);
+  background-color: var(--color-indigo-50);
+  box-shadow: 0 0 0 2px var(--color-indigo-200);
 }
 
 :where(button, a, input, textarea, select, [tabindex]):focus-visible {
-  outline: 2px solid #4f46e5;
+  outline: 2px solid var(--text-color-indigo-600);
   outline-offset: 2px;
 }
 
