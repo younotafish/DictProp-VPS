@@ -45,7 +45,8 @@ export interface NoticePillProps {
 export const NoticePill: React.FC<NoticePillProps> = ({
   tone, role = 'status', spinner, icon, progress, wrap, title, label, children, actions = [],
 }) => {
-  // On the dark pill the text actions are indigo and the × slate; on a coloured one both stay light.
+  // On the dark pill the text actions are indigo and the × slate; on a coloured one both stay light. In night mode the
+  // dark pill is a raised grey, so both lighten to keep reading on it.
   const dark = tone === 'dark';
   return (
     <div
@@ -73,8 +74,8 @@ export const NoticePill: React.FC<NoticePillProps> = ({
           aria-label={action.dismiss ? action.label : undefined}
           aria-keyshortcuts={action.keyShortcuts}
           className={action.dismiss
-            ? `shrink-0 w-8 h-8 rounded-full flex items-center justify-center hover:text-white ${dark ? 'text-slate-400 hover:bg-white/10' : 'text-white/75 hover:bg-white/15'}`
-            : `shrink-0 rounded-full px-3 py-1 font-semibold disabled:opacity-70 ${dark ? 'text-indigo-300 hover:bg-white/10' : 'hover:bg-white/15'}`}
+            ? `shrink-0 w-8 h-8 rounded-full flex items-center justify-center hover:text-white ${dark ? 'text-slate-400 dark:text-white/70 hover:bg-white/10' : 'text-white/75 hover:bg-white/15'}`
+            : `shrink-0 rounded-full px-3 py-1 font-semibold disabled:opacity-70 ${dark ? 'text-indigo-300 dark:text-indigo-200 hover:bg-white/10' : 'hover:bg-white/15'}`}
         >
           {action.dismiss ? <X size={15} /> : action.label}
         </button>

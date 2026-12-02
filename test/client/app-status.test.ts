@@ -396,7 +396,7 @@ test('a notice pill draws its spinner, progress, actions and second line only wh
   assert.match(busy, /<button type="button" title="Stop" aria-label="Stop it" class="shrink-0 w-8 h-8 rounded-full/);
 
   const action = renderPill({ actions: [{ label: 'Undo', onClick: () => {}, keyShortcuts: 'Meta+Z Control+Z' }] });
-  assert.match(action, /<button type="button" aria-keyshortcuts="Meta\+Z Control\+Z" class="shrink-0 rounded-full px-3 py-1 font-semibold disabled:opacity-70 text-indigo-300 hover:bg-white\/10">Undo<\/button>/);
+  assert.match(action, /<button type="button" aria-keyshortcuts="Meta\+Z Control\+Z" class="shrink-0 rounded-full px-3 py-1 font-semibold disabled:opacity-70 text-indigo-300 dark:text-indigo-200 hover:bg-white\/10">Undo<\/button>/);
 
   const wrapped = renderPill({ wrap: true, title: 'All of it', label: 'All of it, said in full' });
   assert.match(wrapped, /^<div role="status" title="All of it" aria-label="All of it, said in full" class="[^"]*rounded-2xl/);

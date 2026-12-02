@@ -167,7 +167,7 @@ test('the essay\'s Study button replaces Review, counting its due and new senten
   assert.equal(button[1], undefined, 'enabled');
   assert.equal(
     button[2],
-    'flex min-h-10 min-w-[6.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-slate-950 px-3 text-xs font-bold text-white transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-300 sm:px-4',
+    'flex min-h-10 min-w-[6.5rem] shrink-0 items-center justify-center gap-1.5 rounded-xl bg-slate-950 px-3 text-xs font-bold text-white dark:bg-slate-900 transition-colors hover:bg-slate-700 disabled:cursor-not-allowed disabled:bg-slate-300 sm:px-4',
   );
   assert.match(button[0], new RegExp(`title="Study ${essay.title}"`));
   assert.match(button[0], new RegExp(`<span class="tabular-nums">Study ${essay.sentences.length}</span>`));
