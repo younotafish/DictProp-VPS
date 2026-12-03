@@ -10,10 +10,10 @@ export interface SentenceRowState {
   /** Delete, for the learner's own saved sentences: never a catalog lesson's line or an unsaved example. */
   showDelete: boolean;
   /**
-   * The button at the right end: the compact Got it wherever the sentence can be reviewed, the same size before and
-   * after its first review, or Save sentence on an unsaved example opened from a word card.
+   * The button at the right end: Save sentence on an unsaved example opened from a word card, else none (Got it is a
+   * double tap or double click on the sentence, or R).
    */
-  primary: 'got-it' | 'save-sentence';
+  primary: 'save-sentence' | null;
 }
 
 /**
@@ -31,7 +31,7 @@ export function sentenceRowState({ catalog, preview, totalReviews }: {
     showStats: reviewed,
     showReset: reviewed && !unsavedExample,
     showDelete: !catalog && !preview,
-    primary: unsavedExample ? 'save-sentence' : 'got-it',
+    primary: unsavedExample ? 'save-sentence' : null,
   };
 }
 

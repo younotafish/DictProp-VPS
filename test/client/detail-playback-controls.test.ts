@@ -3,7 +3,7 @@ import test from 'node:test';
 import { createElement, type ComponentProps } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { AutoPlayCountdown } from '../../components/AutoPlayCountdown.tsx';
-import { SentencePlaybackControls, autoPlayFabAction } from '../../views/detail/SentencePlaybackControls.tsx';
+import { SentencePlaybackControls } from '../../views/detail/SentencePlaybackControls.tsx';
 import { WordPlaybackControls } from '../../views/detail/WordPlaybackControls.tsx';
 import { useSentencePlayback } from '../../views/detail/useSentencePlayback.ts';
 import type { StoredItem } from '../../types.ts';
@@ -15,52 +15,65 @@ import type { StoredItem } from '../../types.ts';
 const noop = () => {};
 const sentenceControls = (props: Partial<ComponentProps<typeof SentencePlaybackControls>> = {}) =>
   renderToStaticMarkup(createElement(SentencePlaybackControls, {
-    onSpeechStyleChange: noop, autoPlaying: true, onAutoPlayButton: noop, showPanel: false, onClosePanel: noop,
+    onSpeechStyleChange: noop, autoPlaying: true, onSettingsButton: noop, showPanel: false, onClosePanel: noop, onStart: noop,
     countdownStartedAt: null, timerMinutes: 20, onCycleTimer: noop, repeats: 3, onCycleRepeats: noop, gap: 2000,
     onCycleGap: noop, onStop: noop, ...props,
   }));
-/** The auto-play button's opening tag and what it draws. */
-const autoPlayButton = (markup: string) => {
-  const match = markup.match(/<button[^>]*aria-label="[^"]*auto-play[^"]*"[^>]*>(.*?)<\/button>/);
-  assert.ok(match, 'the auto-play button');
+/** The settings button's opening tag and what it draws. */
+const settingsButton = (markup: string) => {
+  const match = markup.match(/<button[^>]*aria-label="Settings[^"]*"[^>]*>(.*?)<\/button>/);
+  assert.ok(match, 'the settings button');
   return { tag: match[0].slice(0, match[0].indexOf('>') + 1), icon: match[1] };
 };
 
-test('running auto-play\'s button opens its settings; paused, it stays green, shows Play and resumes', () => {
-  const running = autoPlayButton(sentenceControls());
-  assert.match(running.tag, /aria-label="Open sentence auto-play settings"/);
-  assert.match(running.tag, /bg-emerald-500/);
-  assert.match(running.icon, /lucide-audio-lines/);
+test('the one floating button is Settings: green while auto-play runs, with a pause badge while it is paused', () => {
+  const stopped = settingsButton(sentenceControls({ autoPlaying: false }));
+  assert.match(stopped.tag, /aria-label="Settings"/);
+  assert.match(stopped.tag, /bg-white/);
+  assert.match(stopped.icon, /lucide-settings-2/);
 
-  const paused = autoPlayButton(sentenceControls({ paused: true }));
-  assert.match(paused.tag, /aria-label="Resume sentence auto-play"/);
-  assert.match(paused.tag, /title="Resume sentence auto-play"/);
-  assert.match(paused.tag, /bg-emerald-500/, 'still green: auto-play is on');
-  assert.match(paused.icon, /lucide-play/);
+  const running = settingsButton(sentenceControls());
+  assert.match(running.tag, /aria-label="Settings \(auto-play on\)"/);
+  assert.match(running.tag, /bg-emerald-500/);
+
+  const paused = settingsButton(sentenceControls({ paused: true }));
+  assert.match(paused.tag, /aria-label="Settings \(auto-play paused\)"/);
+  assert.match(paused.icon, /lucide-pause/);
   // Same size and place either way (test/client/card-float-geometry.test.ts measures the running one).
   assert.equal(paused.tag.match(/class="([^"]*)"/)?.[1], running.tag.match(/class="([^"]*)"/)?.[1]);
-
-  const stopped = autoPlayButton(sentenceControls({ autoPlaying: false, paused: true }));
-  assert.match(stopped.tag, /aria-label="Start sentence auto-play"/, 'stopped auto-play is never paused');
+  // Nothing floats beside it: the voice switch lives in the panel.
+  assert.doesNotMatch(sentenceControls({ showPanel: false }), /role="group"/);
 });
 
-test('a tap on the auto-play button starts it, opens or closes its panel while it runs, and resumes it while paused', () => {
-  assert.equal(autoPlayFabAction({ autoPlaying: false, paused: false }), 'start');
-  assert.equal(autoPlayFabAction({ autoPlaying: false, paused: true }), 'start');
-  assert.equal(autoPlayFabAction({ autoPlaying: true, paused: false }), 'toggle-panel');
-  assert.equal(autoPlayFabAction({ autoPlaying: true, paused: true }), 'resume');
+test('auto-play starts from the panel\'s Start, and while it runs the panel offers Stop, and Resume while paused', () => {
+  const markup = (props: Partial<ComponentProps<typeof SentencePlaybackControls>>) =>
+    ({ html: sentenceControls({ autoPlaying: false, showPanel: true, ...props }) });
+  const stopped = markup({}).html;
+  assert.match(stopped, /role="dialog" aria-label="Sentence settings"/);
+  assert.match(stopped, /<\/svg> Start auto-play<\/button>/);
+  assert.doesNotMatch(stopped, /Stop auto-play|Resume/);
+  const running = markup({ autoPlaying: true }).html;
+  assert.match(running, /<\/svg> Stop auto-play<\/button>/);
+  assert.doesNotMatch(running, /Start auto-play|Resume/);
+  const paused = markup({ autoPlaying: true, paused: true }).html;
+  assert.match(paused, /<\/svg> Resume<\/button>.*<\/svg> Stop auto-play<\/button>/s);
 });
 
-test('a long press on the auto-play button opens its panel, paused or not, and starts auto-play while it\'s off', () => {
-  assert.equal(autoPlayFabAction({ autoPlaying: true, paused: false, longPress: true }), 'open-panel');
-  assert.equal(autoPlayFabAction({ autoPlaying: true, paused: true, longPress: true }), 'open-panel');
-  assert.equal(autoPlayFabAction({ autoPlaying: false, paused: false, longPress: true }), 'start');
+test('the panel holds the voice, its speed, auto-play\'s settings, and the picture when the sentence takes one', () => {
+  const panel = sentenceControls({ showPanel: true, onAttachImage: noop, onPasteImage: noop });
+  for (const section of ['Voice', 'Auto-play', 'Picture']) assert.match(panel, new RegExp(`>${section}</div>`));
+  assert.match(panel, /role="group"/, 'Natural, Clear and Casual');
+  assert.match(panel, /title="Voice speed for sentence playback"/);
+  assert.match(panel, /<\/svg>Attach image<\/button>/);
+  assert.match(sentenceControls({ showPanel: true, onAttachImage: noop, hasImage: true }), /<\/svg>Replace image<\/button>/);
+  assert.match(panel, /<\/svg> Paste<\/button>/);
+  assert.doesNotMatch(sentenceControls({ showPanel: true }), />Picture</, 'an unsaved example takes no picture');
 });
 
 test('the Clear/Casual switch renders the same with a replay handler', () => {
   const toggle = (markup: string) => markup.match(/<div[^>]*role="group"[^>]*>.*?<\/div>/)?.[0];
-  assert.ok(toggle(sentenceControls()));
-  assert.equal(toggle(sentenceControls({ onStyleClicked: noop })), toggle(sentenceControls()));
+  assert.ok(toggle(sentenceControls({ showPanel: true })));
+  assert.equal(toggle(sentenceControls({ showPanel: true, onStyleClicked: noop })), toggle(sentenceControls({ showPanel: true })));
 });
 
 test('the panel\'s Duration stands still while auto-play is paused', () => {

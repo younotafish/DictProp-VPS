@@ -74,13 +74,14 @@ function lessonGotIts(options: Pick<DetailViewProps, 'reviewSessionId' | 'senten
   const row = findElement(tree, node => node.type === SentenceActionsRow);
   const analysis = findElement(tree, node => node.type === SentenceAnalysisView);
   assert.ok(row && analysis, 'the sentence page\'s row and the analysis page');
-  return { row: row.props.onRemember as () => void, analysis: analysis.props.onRemember as () => void, calls };
+  assert.equal(row.props.onRemember, undefined, 'the sentence page has no Got it button: a double tap or R is Got it');
+  return { analysis: analysis.props.onRemember as () => void, calls };
 }
 
-test('Got it in a unit\'s lesson, on the sentence page and on the analysis page, records its review in the unit\'s session', () => {
+test('Got it in a unit\'s lesson records its review in the unit\'s session', () => {
   const unit = lessonGotIts({ reviewSessionId: 'set:unit-1', sentenceExitLabel: 'Today' });
-  assert.equal(unit.analysis, unit.row, 'both pages press the one Got it, which R and a double tap press too');
-  unit.row();
+  // The analysis page's Got it is the one handler a double tap, a double click and R press too.
+  unit.analysis();
   assert.deepEqual(unit.calls, [['s1', 'good', { sessionId: 'set:unit-1' }]]);
 
   // The Sentences tab's lesson records a plain Got it.

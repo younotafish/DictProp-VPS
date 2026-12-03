@@ -15,14 +15,13 @@ interface SentenceImageAttachOptions {
 
 /**
  * Attaching a picture to the sentence under review: pasted anywhere with ⌘V/Ctrl+V, pasted or dropped on the
- * panel, picked from the files, or read from the clipboard with a double tap on the image button.
+ * panel, picked from the files, or read from the clipboard with the settings panel's Paste.
  */
 export function useSentenceImageAttach({ currentSentenceRef, onAttachImage, interactionLocked }: SentenceImageAttachOptions) {
   const [showImagePanel, setShowImagePanel] = useState(false);
   const [imageUploading, setImageUploading] = useState(false);
   const [imageDragOver, setImageDragOver] = useState(false);
   const [imageError, setImageError] = useState<string | null>(null);
-  const imageFabTapTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Per-sentence image-reload counter. Bumped ONLY when an image is (re)attached, so the OfflineImage
   // key changes on a real image change but NOT on an SRS review (which merely bumps the item's
   // updatedAt). Keying on updatedAt made every "Remember" remount + re-fade the picture — the flash.
@@ -76,24 +75,6 @@ export function useSentenceImageAttach({ currentSentenceRef, onAttachImage, inte
     }
   }, [attachImageFromFile]);
 
-  const handleImageFabTap = useCallback(() => {
-    if (imageFabTapTimerRef.current) {
-      clearTimeout(imageFabTapTimerRef.current);
-      imageFabTapTimerRef.current = null;
-      void pasteImageFromSystemClipboard();
-      return;
-    }
-    imageFabTapTimerRef.current = setTimeout(() => {
-      imageFabTapTimerRef.current = null;
-      setImageError(null);
-      setShowImagePanel(true);
-    }, 400);
-  }, [pasteImageFromSystemClipboard]);
-
-  useEffect(() => () => {
-    if (imageFabTapTimerRef.current) clearTimeout(imageFabTapTimerRef.current);
-  }, []);
-
   // ⌘V / Ctrl+V anywhere in sentence review attaches a pasted image to the current sentence. Uses the
   // `paste` event (which carries clipboardData). Stands down when a text field is focused, when another
   // overlay owns input, or when the paste has no image (so normal text paste still works everywhere).
@@ -120,6 +101,6 @@ export function useSentenceImageAttach({ currentSentenceRef, onAttachImage, inte
 
   return {
     showImagePanel, setShowImagePanel, imageUploading, imageDragOver, setImageDragOver, imageError, setImageError,
-    imageReloadTick, attachImageFromFile, handleImageFabTap,
+    imageReloadTick, attachImageFromFile, pasteImageFromSystemClipboard,
   };
 }

@@ -14,19 +14,19 @@ import { SentenceHeaderRow } from '../../views/detail/SentenceHeaderRow.tsx';
 import { readRepoFile } from '../support/paths.ts';
 
 // Sentence review's bottom row (views/detail/sentenceRowState.ts and SentenceActionsRow.tsx): it goes by the
-// sentence's reviews, so a first listen that creates a catalog line's record changes nothing, and Got it keeps one
-// size and its place at the right end in every state. And the run's counters: the header's 'to review' pill and the
+// sentence's reviews, so a first listen that creates a catalog line's record changes nothing, and it has no Got it
+// button (a double tap, a double click or R is Got it). And the run's counters: the header's 'to review' pill and the
 // row's memorized count.
 
 test('the row shows the memory and Reset only after a first review, Delete only on the learner\'s own saved sentences', () => {
   const row = (catalog: boolean, preview: boolean, totalReviews: number) => sentenceRowState({ catalog, preview, totalReviews });
   // A catalog line before any record, with a record a listen created, and once reviewed.
-  assert.deepEqual(row(true, true, 0), { showStats: false, showReset: false, showDelete: false, primary: 'got-it' });
-  assert.deepEqual(row(true, false, 0), { showStats: false, showReset: false, showDelete: false, primary: 'got-it' });
-  assert.deepEqual(row(true, false, 1), { showStats: true, showReset: true, showDelete: false, primary: 'got-it' });
+  assert.deepEqual(row(true, true, 0), { showStats: false, showReset: false, showDelete: false, primary: null });
+  assert.deepEqual(row(true, false, 0), { showStats: false, showReset: false, showDelete: false, primary: null });
+  assert.deepEqual(row(true, false, 1), { showStats: true, showReset: true, showDelete: false, primary: null });
   // A saved sentence never reviewed, and reviewed.
-  assert.deepEqual(row(false, false, 0), { showStats: false, showReset: false, showDelete: true, primary: 'got-it' });
-  assert.deepEqual(row(false, false, 3), { showStats: true, showReset: true, showDelete: true, primary: 'got-it' });
+  assert.deepEqual(row(false, false, 0), { showStats: false, showReset: false, showDelete: true, primary: null });
+  assert.deepEqual(row(false, false, 3), { showStats: true, showReset: true, showDelete: true, primary: null });
   // An unsaved example opened from a word card.
   assert.deepEqual(row(false, true, 0), { showStats: false, showReset: false, showDelete: false, primary: 'save-sentence' });
 });
@@ -56,7 +56,7 @@ const rowFor = (kind: 'catalog' | 'saved' | 'example', preview: boolean, reviews
   const mastery = state.showStats ? SRSAlgorithm.getMasteryLevel(srs) : null;
   return renderToStaticMarkup(createElement(SentenceActionsRow, {
     srs, mastery, masteryColors: mastery ? getMasteryColors(mastery.color) : null, memorizedCount: 2, preview,
-    catalog: kind === 'catalog', catalogKind: kind === 'catalog' ? 'essay' : undefined, onRemember: () => {},
+    catalog: kind === 'catalog',
     onSaveSentence: () => {}, onReset: state.showReset ? () => {} : undefined, onDelete: () => {}, ...extra,
   }));
 };
@@ -73,33 +73,30 @@ const buttonClasses = (html: string, label: string) => {
   assert.ok(button, `a ${label} button`);
   return button[1];
 };
-const GOT_IT = '-my-1 flex min-h-9 items-center gap-1 rounded-lg px-4 text-sm font-bold text-white transition-colors bg-emerald-500 hover:bg-emerald-600';
-
-test('a never-reviewed catalog line shows only the compact Got it, before and after a listen creates its record', () => {
+test('a never-reviewed catalog line shows no buttons, before and after a listen creates its record, and keeps its height', () => {
   for (const preview of [true, false]) {
     const html = rowFor('catalog', preview, 0);
     assert.doesNotMatch(html, /New|×|lucide-flame/, 'no memory on the left');
-    assert.deepEqual(rightButtons(html), [preview ? 'Remember in this essay (R)' : 'Remember (R)']);
-    assert.equal(buttonClasses(html, 'Got it'), GOT_IT);
+    assert.deepEqual(rightButtons(html), []);
+    assert.match(html, /^<div class="mt-2 flex min-h-7 /);
   }
 });
 
-test('once reviewed, the memory and Reset appear to the left and Got it keeps its size at the right end', () => {
+test('once reviewed, the memory and Reset appear, and no row offers a Got it button', () => {
   const catalog = rowFor('catalog', false, 1);
   assert.match(catalog, /1×/);
-  assert.deepEqual(rightButtons(catalog), ['Reset memory (Shift+R)', 'Remember (R)']);
-  assert.equal(buttonClasses(catalog, 'Got it'), GOT_IT);
+  assert.deepEqual(rightButtons(catalog), ['Reset memory (Shift+R)']);
 
   const saved = rowFor('saved', false, 3);
-  assert.deepEqual(rightButtons(saved), ['Reset memory (Shift+R)', 'Delete sentence (D)', 'Remember (R)']);
-  assert.equal(buttonClasses(saved, 'Got it'), GOT_IT);
+  assert.deepEqual(rightButtons(saved), ['Reset memory (Shift+R)', 'Delete sentence (D)']);
 
   const savedNeverReviewed = rowFor('saved', false, 0);
-  assert.deepEqual(rightButtons(savedNeverReviewed), ['Delete sentence (D)', 'Remember (R)'], 'nothing to reset yet');
+  assert.deepEqual(rightButtons(savedNeverReviewed), ['Delete sentence (D)'], 'nothing to reset yet');
   assert.doesNotMatch(savedNeverReviewed, /0×/);
+  for (const html of [catalog, saved, savedNeverReviewed]) assert.doesNotMatch(html, /Got it|Remember \(R\)/);
 });
 
-test('an unsaved example offers Save sentence at the right end, at Got it\'s size, and no Got it', () => {
+test('an unsaved example offers Save sentence at the right end', () => {
   const html = rowFor('example', true, 0);
   assert.deepEqual(rightButtons(html), ['Save sentence for review']);
   assert.equal(
@@ -187,7 +184,7 @@ test('a sentence a v3 set marked Can say it comes back after its date: its lesso
   const mastery = SRSAlgorithm.getMasteryLevel(marked);
   const row = renderToStaticMarkup(createElement(SentenceActionsRow, {
     srs: marked, mastery, masteryColors: getMasteryColors(mastery.color), memorizedCount: memorizedCount(run, later),
-    preview: false, catalog: false, catalogKind: undefined, onRemember: () => {}, onReset: () => {}, onDelete: () => {},
+    preview: false, catalog: false, onReset: () => {}, onDelete: () => {},
   }));
   assert.match(row, /aria-label="0 memorized in this list"/);
   assert.match(row, /0<\/span><span class="text-slate-500 whitespace-nowrap">due<\/span><div class="ml-auto/);
@@ -205,9 +202,8 @@ test('the lesson\'s row has no practice pill and names the next review, whatever
     assert.match(overdue, /2<\/span><span class="text-slate-500 whitespace-nowrap">due<\/span><div class="ml-auto/);
     assert.match(resting, /2<\/span><span class="text-slate-500 whitespace-nowrap">3d<\/span><div class="ml-auto/);
     for (const html of [overdue, resting]) {
-      // Reset, Delete and Got it, at its size, at the right end: nothing comes between Delete and Got it.
-      assert.deepEqual(rightButtons(html), ['Reset memory (Shift+R)', 'Delete sentence (D)', 'Remember (R)']);
-      assert.equal(buttonClasses(html, 'Got it'), GOT_IT);
+      // Reset and Delete at the right end, nothing else.
+      assert.deepEqual(rightButtons(html), ['Reset memory (Shift+R)', 'Delete sentence (D)']);
       assert.doesNotMatch(html, /practic|can say it/i);
     }
   }

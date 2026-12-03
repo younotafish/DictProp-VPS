@@ -181,16 +181,16 @@ test('Save only ever saves: on a saved card it does nothing, on an unsaved one i
   assert.equal(saves[0].srs.totalReviews, 0);
 });
 
-test('a catalog lesson\'s line has no Delete: the row shows Reset and Got it, and the delete handler refuses it', () => {
+test('a catalog lesson\'s line has no Delete: the row shows Reset, and the delete handler refuses it', () => {
   const srs = SRSAlgorithm.createNew('real-life-sentence:1', 'sentence', 0);
   const mastery = SRSAlgorithm.getMasteryLevel(srs);
   const row = (catalog: boolean) => renderToStaticMarkup(createElement(SentenceActionsRow, {
     srs, mastery, masteryColors: getMasteryColors(mastery.color), memorizedCount: 0, preview: false, catalog,
-    catalogKind: catalog ? 'real-life' : undefined, onRemember: () => {}, onReset: () => {}, onDelete: () => {},
+    onReset: () => {}, onDelete: () => {},
   }));
   assert.doesNotMatch(row(true), /Delete sentence/);
   assert.match(row(true), /title="Reset memory \(Shift\+R\)"/);
-  assert.match(row(true), /title="Remember \(R\)"/);
+  assert.doesNotMatch(row(true), /Got it/, 'Got it is a double tap, not a button');
   assert.match(row(false), /title="Delete sentence \(D\)" aria-label="Delete sentence"/);
 
   const deleted: string[] = [];

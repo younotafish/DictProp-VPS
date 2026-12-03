@@ -35,7 +35,7 @@ import { useGrammarNotesPreload } from './PhraseBody';
 import { SentenceHeaderRow } from './SentenceHeaderRow';
 import { SentenceActionsRow } from './SentenceActionsRow';
 import { SentencePlaybackControls } from './SentencePlaybackControls';
-import { SentenceImageFab, SentenceImagePanel } from './SentenceImageAttach';
+import { SentenceImagePanel } from './SentenceImageAttach';
 import { useCardNavigation } from './useCardNavigation';
 import { useCommandKeyHeld } from './useCommandKeyHeld';
 import { useAutoPlay } from './useAutoPlay';
@@ -164,7 +164,7 @@ export function SentenceReviewView({
     sentenceItems, sentenceIndex, savedSentenceItemsRef, onPatchItemRef,
   });
   const {
-    currentSentence, catalogSentencePreview, catalogPreviewKind, isSentencePreview, examplePreview, sentenceExitLabel,
+    currentSentence, catalogSentencePreview, isSentencePreview, examplePreview, sentenceExitLabel,
   } = resolveSentenceUnderReview(
     currentSentenceSnapshot,
     currentSentenceSnapshot ? preparedSentenceById[currentSentenceSnapshot.data.id] : undefined,
@@ -279,7 +279,7 @@ export function SentenceReviewView({
   const takesPicture = !!currentSentence && (!isSentencePreview || catalogSentencePreview);
   const {
     showImagePanel, setShowImagePanel, imageUploading, imageDragOver, setImageDragOver, imageError, setImageError,
-    imageReloadTick, attachImageFromFile, handleImageFabTap,
+    imageReloadTick, attachImageFromFile, pasteImageFromSystemClipboard,
   } = useSentenceImageAttach({
     currentSentenceRef,
     onAttachImage: takesPicture ? onAttachImage : undefined,
@@ -322,18 +322,14 @@ export function SentenceReviewView({
   const upcomingItems = useMemo(() => sentencePreloadWindow.slice(1), [sentencePreloadWindow]);
   useWarmImages(upcomingItems, onLazyLoadImage);
 
-  const handleSentenceAutoPlayFab = useCallback(() => {
-    if (!isSentenceAutoPlaying) {
-      toggleSentenceAutoPlay();
-      setShowSentenceAutoPlayPanel(true);
-      return;
-    }
+  // The settings button only opens or closes its panel; auto-play starts from the panel's Start.
+  const handleSentenceSettingsButton = useCallback(() => {
     setShowSentenceAutoPlayPanel(open => !open);
+  }, []);
+  const startSentenceAutoPlayFromPanel = useCallback(() => {
+    if (!isSentenceAutoPlaying) toggleSentenceAutoPlay();
+    setShowSentenceAutoPlayPanel(false);
   }, [isSentenceAutoPlaying, toggleSentenceAutoPlay]);
-
-  useEffect(() => {
-    if (!isSentenceAutoPlaying) setShowSentenceAutoPlayPanel(false);
-  }, [isSentenceAutoPlaying]);
 
   // What sentence auto-play preloads (see SessionPreload): the sentences it can reach in the time left, from the one on
   // screen, in the voices they'll play in, and their pictures. A click on Natural, Clear or Casual plans the voices again.
@@ -646,8 +642,6 @@ export function SentenceReviewView({
               memorizedCount={examplePreview ? null : sentenceMemorizedCount}
               preview={isSentencePreview}
               catalog={catalogSentencePreview}
-              catalogKind={catalogPreviewKind}
-              onRemember={handleRemember}
               onSaveSentence={onSaveSentence ? () => {
                 const sentence = currentSentence.data as SentenceData;
                 onSaveSentence(sentence.text, sentence.sourceWord, sentence.sourceSense, sentence);
@@ -680,18 +674,17 @@ export function SentenceReviewView({
       {/* Auto-play's preload; its progress shows in the notice stack. */}
       <SessionPreload active={isSentenceAutoPlaying} plan={preloadPlan} onLazyLoadImage={onLazyLoadImage} />
 
-      {/* Sentence playback controls. Keep speech style on the primary surface; only Auto-play-specific
-          settings belong in the secondary panel. */}
+      {/* The one settings button: voice, auto-play and the sentence's picture, in its panel. */}
       <SentencePlaybackControls
         onSpeechStyleChange={rememberCurrentSentenceSpeechStyle}
         onStyleClicked={handleStyleClicked}
         autoPlaying={isSentenceAutoPlaying}
         paused={sentenceAutoPlayPaused}
-        onAutoPlayButton={handleSentenceAutoPlayFab}
-        onResume={autoPlayReader.resume}
-        onOpenPanel={() => setShowSentenceAutoPlayPanel(true)}
+        onSettingsButton={handleSentenceSettingsButton}
         showPanel={showSentenceAutoPlayPanel}
         onClosePanel={() => setShowSentenceAutoPlayPanel(false)}
+        onStart={startSentenceAutoPlayFromPanel}
+        onResume={autoPlayReader.resume}
         countdownStartedAt={countdownStartedAt}
         countdownFrozenMs={countdownFrozenMs}
         timerMinutes={autoPlayTimerMinutes}
@@ -701,15 +694,12 @@ export function SentenceReviewView({
         gap={sentenceGap}
         onCycleGap={cycleGap}
         onStop={() => { stopSentenceAutoPlay(); setShowSentenceAutoPlayPanel(false); }}
+        onAttachImage={takesPicture ? () => { setShowSentenceAutoPlayPanel(false); setShowImagePanel(true); } : undefined}
+        onPasteImage={takesPicture ? () => { setShowSentenceAutoPlayPanel(false); void pasteImageFromSystemClipboard(); } : undefined}
+        hasImage={hasSentenceImage}
       />
       {/* The Remembered! confirmation, shown only while the sentence it confirms is on screen */}
       {toast && toast.id === currentSentence?.data.id && <RememberToast intervalDays={toast.intervalDays} />}
-
-      {/* Attach-image FAB (sentence mode only), in the right rail 4rem above the search button (see SentenceImageFab).
-          Hidden while its own paste panel is open. */}
-      {takesPicture && !showImagePanel && (
-        <SentenceImageFab hasImage={hasSentenceImage} onTap={handleImageFabTap} />
-      )}
 
       {/* Paste / drop / pick panel — mirrors the bottom-right AI-search input overlay. The card is
           focusable + data-image-panel so an in-panel ⌘V lands on onPaste (the window listener is the
