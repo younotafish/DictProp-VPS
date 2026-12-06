@@ -436,94 +436,10 @@
   },
   {
    "id": "08",
-   "text": "The Tube was delayed.",
-   "speaker": "Leo",
-   "ipa": "/ðə tub wəz dɪˈleɪd/",
-   "image": "rednote/live-lep116/08.webp",
-   "sourcePanels": [
-    13
-   ],
-   "focus": "The Tube",
-   "analysis": {
-    "translation": "地铁延误了。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Yes in form — a plain passive excuse; the content is London: 'the Tube' is the London Underground's proper nickname, which an American would replace with 'the subway'.",
-     "evidence": [
-      "The sentence's grammar is universal; only the proper noun is British.",
-      "'Was delayed' keeps the blame on the system, not the speaker."
-     ]
-    },
-    "terms": [
-     {
-      "term": "the Tube",
-      "chinese": "伦敦地铁",
-      "ipa": "/ðə tub/",
-      "originalMeaning": "The London Underground railway; a proper nickname, capitalized, always with 'the'.",
-      "synonyms": [
-       "the Underground",
-       "the subway (American)"
-      ],
-      "antonyms": [
-       "the bus",
-       "the train"
-      ],
-      "examples": [
-       "The Tube was delayed.",
-       "Take the Tube to Soho."
-      ],
-      "historicalEvolution": "Named for the cylindrical tunnels bored under London; the nickname dates to the early 1900s."
-     },
-     {
-      "term": "delayed",
-      "chinese": "延误的；被耽搁的",
-      "ipa": "/dɪˈleɪd/",
-      "originalMeaning": "Made late; held up later than scheduled, used for trains, flights, and openings.",
-      "synonyms": [
-       "held up",
-       "running late"
-      ],
-      "antonyms": [
-       "on time",
-       "early"
-      ],
-      "examples": [
-       "The Tube was delayed.",
-       "Our flight was delayed two hours."
-      ],
-      "historicalEvolution": "From Old French 'delaier', to postpone — 'delay' has meant enforced lateness since Middle English."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðə tub wəz dɪˈleɪd/",
-     "fastIpa": "/ðə tub wəz dɪˈleɪd/",
-     "carefulSpeakerGuide": "The TUBE was deLAYED",
-     "fastSpeechFeatures": [
-      "'Tube' is /tub/ in American mouths, /tʃub/ in many British ones."
-     ],
-     "intonationAndChunking": "The Tube was delayed ↘ — an excuse offered flat.",
-     "keyDifference": "No reduction; the excuse is kept short and clean."
-    },
-    "naturalSpeechIpa": "/ðə tub wəz dɪˈleɪd/",
-    "grammar": {
-     "structure": "A passive statement: 'The Tube' + 'was delayed', with the delaying cause left unstated.",
-     "points": [
-      {
-       "label": "Agentless passive excuse",
-       "excerpt": "was delayed",
-       "explanation": "The passive removes any human agent — neither the guest nor the driver is blamed; the system simply 'was delayed'."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a restaurant host stand in the evening, a guest in a dark gray coat speaking with a host in a green shirt and black vest, warm dining room softly lit behind them, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "09",
    "text": "I came as fast as I could.",
    "speaker": "Leo",
    "ipa": "/aɪ keɪm əz fæst əz aɪ kʊd/",
-   "image": "rednote/live-lep116/09.webp",
+   "image": "rednote/live-lep116/08.webp",
    "sourcePanels": [
     14
    ],
@@ -584,11 +500,11 @@
    }
   },
   {
-   "id": "10",
+   "id": "09",
    "text": "I'm sorry, but you didn't call us.",
    "speaker": "员工",
    "ipa": "/aɪm ˈsɑri bəɾ ju ˈdɪdn̩t kɔl ʌs/",
-   "image": "rednote/live-lep116/10.webp",
+   "image": "rednote/live-lep116/09.webp",
    "sourcePanels": [
     16
    ],
@@ -650,11 +566,11 @@
    }
   },
   {
-   "id": "11",
+   "id": "10",
    "text": "I didn't know I had to call.",
    "speaker": "Leo",
    "ipa": "/aɪ ˈdɪdn̩t noʊ aɪ hædə kɔl/",
-   "image": "rednote/live-lep116/11.webp",
+   "image": "rednote/live-lep116/10.webp",
    "sourcePanels": [
     18
    ],
@@ -715,11 +631,11 @@
    }
   },
   {
-   "id": "12",
+   "id": "11",
    "text": "But I can see an empty table over there.",
    "speaker": "Leo",
    "ipa": "/bəɾ aɪ kən si ən ˈɛmpti ˈteɪbəl ˈoʊvɚ ðɛr/",
-   "image": "rednote/live-lep116/12.webp",
+   "image": "rednote/live-lep116/11.webp",
    "sourcePanels": [
     19,
     20
@@ -800,97 +716,11 @@
    }
   },
   {
-   "id": "13",
-   "text": "That table is for another booking at half past seven.",
-   "speaker": "员工",
-   "ipa": "/ðæt ˈteɪbəl ɪz fɚ əˈnʌðɚ ˈbʊkɪŋ ət hæf pæst ˈsɛvən/",
-   "image": "rednote/live-lep116/13.webp",
-   "sourcePanels": [
-    22,
-    23
-   ],
-   "focus": "half past seven",
-   "analysis": {
-    "translation": "那张桌子是七点半另一位客人的预定。",
-    "americanEnglish": {
-     "status": "american",
-     "explanation": "Mostly — the structure is universal, but 'half past seven' is the British way to say 7:30; Americans usually say 'seven thirty'. The episode is set in London (the Tube), so the phrase fits its setting.",
-     "evidence": [
-      "'That table is for another booking' is natural in both varieties.",
-      "An American host would say 'That table's for a 7:30 booking.'"
-     ]
-    },
-    "terms": [
-     {
-      "term": "booking",
-      "chinese": "预订；订位",
-      "ipa": "/ˈbʊkɪŋ/",
-      "originalMeaning": "A reservation; the noun form of 'book', common for tables, rooms, and tickets.",
-      "synonyms": [
-       "reservation",
-       "appointment"
-      ],
-      "antonyms": [
-       "walk-in",
-       "cancellation"
-      ],
-      "examples": [
-       "That table is for another booking.",
-       "The booking is under her name."
-      ],
-      "historicalEvolution": "From the verb 'book' — entries written in the booking book became 'bookings'."
-     },
-     {
-      "term": "half past seven",
-      "chinese": "七点半",
-      "ipa": "/hæf pæst ˈsɛvən/",
-      "originalMeaning": "7:30 — 'half past + hour' means thirty minutes after the hour; standard British, understood but less common in the US.",
-      "synonyms": [
-       "seven thirty (American)",
-       "7:30"
-      ],
-      "antonyms": [
-       "seven o'clock",
-       "half past six"
-      ],
-      "examples": [
-       "That table is for another booking at half past seven.",
-       "Meet me at half past six."
-      ],
-      "historicalEvolution": "Clock language from the era of dial faces: half of the hour hand's path past the seven."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ðæt ˈteɪbəl ɪz fɔr əˈnʌðɚ ˈbʊkɪŋ ət hæf pæst ˈsɛvən/",
-     "fastIpa": "/ðæt ˈteɪbəl ɪz fɚ əˈnʌðɚ ˈbʊkɪŋ ət hæf pæst ˈsɛvən/",
-     "carefulSpeakerGuide": "THAT TAble is for aNOther BOOKing / at HALF PAST SEVen",
-     "fastSpeechFeatures": [
-      "'for' weakens to /fɚ/.",
-      "'half past' keeps both words clear — the time is the defense."
-     ],
-     "intonationAndChunking": "That table is for another booking ↘ / at half past seven ↘ — claimed, and claimed soon.",
-     "keyDifference": "Fluent delivery runs 'is for another' together; the time lands separately."
-    },
-    "naturalSpeechIpa": "/ðæt ˈteɪbəl ɪz fɚ əˈnʌðɚ ˈbʊkɪŋ ət hæf pæst ˈsɛvən/",
-    "grammar": {
-     "structure": "A statement assigning the table: 'That table is for another booking' + time phrase 'at half past seven'.",
-     "points": [
-      {
-       "label": "Purpose 'for'",
-       "excerpt": "is for another booking",
-       "explanation": "'For' assigns the table to a purpose and an owner — the empty table is not available, merely unoccupied, which dismantles the guest's evidence."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic photo of a restaurant host stand in the evening, a guest in a dark gray coat speaking with a host in a green shirt and black vest, warm dining room softly lit behind them, medium shot, no text or logos."
-   }
-  },
-  {
-   "id": "14",
+   "id": "12",
    "text": "So my reservation is completely gone?",
    "speaker": "Leo",
    "ipa": "/soʊ maɪ ˌrɛzɚˈveɪʃn̩ ɪz kəmˈplitli ɡɔn/",
-   "image": "rednote/live-lep116/14.webp",
+   "image": "rednote/live-lep116/12.webp",
    "sourcePanels": [
     25,
     26
@@ -972,11 +802,11 @@
    }
   },
   {
-   "id": "15",
+   "id": "13",
    "text": "Yes, but I can offer you another option.",
    "speaker": "员工",
    "ipa": "/jɛs bəɾ aɪ kən ˈɔfɚ jə əˈnʌðɚ ˈɑpʃən/",
-   "image": "rednote/live-lep116/15.webp",
+   "image": "rednote/live-lep116/13.webp",
    "sourcePanels": [
     28,
     29
@@ -1058,11 +888,11 @@
    }
   },
   {
-   "id": "16",
+   "id": "14",
    "text": "Could you add me to the waiting list?",
    "speaker": "Leo",
    "ipa": "/kʊdʒə æd mi tə ðə ˈweɪɾɪŋ lɪst/",
-   "image": "rednote/live-lep116/16.webp",
+   "image": "rednote/live-lep116/14.webp",
    "sourcePanels": [
     30,
     31
@@ -1144,11 +974,11 @@
    }
   },
   {
-   "id": "17",
+   "id": "15",
    "text": "Yes.",
    "speaker": "员工",
    "ipa": "/jɛs/",
-   "image": "rednote/live-lep116/17.webp",
+   "image": "rednote/live-lep116/15.webp",
    "sourcePanels": [
     32
    ],
@@ -1189,11 +1019,11 @@
    }
   },
   {
-   "id": "18",
+   "id": "16",
    "text": "The next table may be ready in twenty-five minutes.",
    "speaker": "员工",
    "ipa": "/ðə nɛkst ˈteɪbəl meɪ bi ˈrɛdi ɪn ˈtwɛni faɪv ˈmɪnəts/",
-   "image": "rednote/live-lep116/18.webp",
+   "image": "rednote/live-lep116/16.webp",
    "sourcePanels": [
     33,
     34
@@ -1275,11 +1105,11 @@
    }
   },
   {
-   "id": "19",
+   "id": "17",
    "text": "Do I need to stay here?",
    "speaker": "Leo",
    "ipa": "/du aɪ nid tə steɪ hɪr/",
-   "image": "rednote/live-lep116/19.webp",
+   "image": "rednote/live-lep116/17.webp",
    "sourcePanels": [
     36
    ],
@@ -1340,11 +1170,11 @@
    }
   },
   {
-   "id": "20",
+   "id": "18",
    "text": "No.",
    "speaker": "员工",
    "ipa": "/noʊ/",
-   "image": "rednote/live-lep116/20.webp",
+   "image": "rednote/live-lep116/18.webp",
    "sourcePanels": [
     37
    ],
@@ -1385,11 +1215,11 @@
    }
   },
   {
-   "id": "21",
+   "id": "19",
    "text": "I'll call you when it's ready.",
    "speaker": "员工",
    "ipa": "/aɪl kɔl jə wɛn ɪts ˈrɛdi/",
-   "image": "rednote/live-lep116/21.webp",
+   "image": "rednote/live-lep116/19.webp",
    "sourcePanels": [
     38
    ],
@@ -1430,11 +1260,11 @@
    }
   },
   {
-   "id": "22",
+   "id": "20",
    "text": "Please add my name.",
    "speaker": "Leo",
    "ipa": "/pliz æd maɪ neɪm/",
-   "image": "rednote/live-lep116/22.webp",
+   "image": "rednote/live-lep116/20.webp",
    "sourcePanels": [
     39
    ],
@@ -1496,11 +1326,11 @@
    }
   },
   {
-   "id": "23",
+   "id": "21",
    "text": "I'll wait nearby.",
    "speaker": "Leo",
    "ipa": "/aɪl weɪt ˈnɪrˌbaɪ/",
-   "image": "rednote/live-lep116/23.webp",
+   "image": "rednote/live-lep116/21.webp",
    "sourcePanels": [
     40
    ],
@@ -1562,11 +1392,11 @@
    }
   },
   {
-   "id": "24",
+   "id": "22",
    "text": "Done.",
    "speaker": "员工",
    "ipa": "/dʌn/",
-   "image": "rednote/live-lep116/24.webp",
+   "image": "rednote/live-lep116/22.webp",
    "sourcePanels": [
     41
    ],
@@ -1628,11 +1458,11 @@
    }
   },
   {
-   "id": "25",
+   "id": "23",
    "text": "Next time, call us if you're late.",
    "speaker": "员工",
    "ipa": "/nɛkst taɪm kɔl ʌs ɪf jɚ leɪt/",
-   "image": "rednote/live-lep116/25.webp",
+   "image": "rednote/live-lep116/23.webp",
    "sourcePanels": [
     42,
     43
@@ -1694,11 +1524,11 @@
    }
   },
   {
-   "id": "26",
+   "id": "24",
    "text": "I will.",
    "speaker": "Leo",
    "ipa": "/aɪ wɪl/",
-   "image": "rednote/live-lep116/26.webp",
+   "image": "rednote/live-lep116/24.webp",
    "sourcePanels": [
     45
    ],
@@ -1739,11 +1569,11 @@
    }
   },
   {
-   "id": "27",
+   "id": "25",
    "text": "I don't want to lose another table.",
    "speaker": "Leo",
    "ipa": "/aɪ doʊnt wɑnə luz ənˈʌðɚ ˈteɪbəl/",
-   "image": "rednote/live-lep116/27.webp",
+   "image": "rednote/live-lep116/25.webp",
    "sourcePanels": [
     47
    ],

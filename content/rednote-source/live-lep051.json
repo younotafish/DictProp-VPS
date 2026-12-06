@@ -722,7 +722,7 @@
      "status": "shared",
      "explanation": "Yes — 'The room was lovely' is fully natural American English, though 'lovely' as the default praise adjective leans slightly British in flavor; Americans say it too, especially for rooms, homes and weekends. In the US you will hear 'great' or 'beautiful' more often in this slot.",
      "evidence": [
-      "The episode is comfortable mixing varieties: it also teaches 'gutted', a distinctly British word — worth knowing both, and knowing which is which.",
+      "In the US, 'great' or 'beautiful' fills this praise slot more often than 'lovely'.",
       "Past 'was' reviews the finished stay."
      ]
     },
@@ -1002,100 +1002,10 @@
   },
   {
    "id": "14",
-   "text": "The only thing was the kids were a bit gutted.",
-   "speaker": "女客",
-   "ipa": "/ði ˈoʊnli θɪŋ wəz ðə kɪdz wər ə bɪt ˈɡʌɾɪd/",
-   "image": "rednote/live-lep051/14.webp",
-   "sourcePanels": [
-    20,
-    21
-   ],
-   "focus": "gutted",
-   "analysis": {
-    "translation": "唯一美中不足的是，孩子们有点失望。",
-    "americanEnglish": {
-     "status": "shared",
-     "explanation": "Yes, with a variety note the episode itself invites: 'gutted' meaning 'very disappointed' is British slang — in the US it more often means literally disemboweled or (of a building) emptied out. American parents would say 'the kids were pretty bummed' or 'disappointed'. The sentence is understandable and the recap card teaches 'gutted' openly, but a learner should file it as British, not American.",
-     "evidence": [
-      "'The only thing was...' is a universal English softener for introducing the single complaint in a positive review.",
-      "Understating with 'a bit' before a strong slang word is a very British pattern — another hint about the word's home."
-     ]
-    },
-    "terms": [
-     {
-      "term": "gutted",
-      "chinese": "非常失望的（英式俚语）",
-      "ipa": "/ˈɡʌɾɪd/",
-      "originalMeaning": "In British slang: bitterly disappointed, devastated. The image is of being emptied out inside — like a gutted fish or a burned-out building.",
-      "synonyms": [
-       "devastated (stronger)",
-       "bummed out (American)",
-       "disappointed"
-      ],
-      "antonyms": [
-       "thrilled",
-       "over the moon (also British)"
-      ],
-      "examples": [
-       "The kids were gutted when the pool was closed.",
-       "He was gutted to miss the final."
-      ],
-      "historicalEvolution": "From 'gut' (the belly, then the insides); the slang sense of emotional emptiness is recorded from the 1980s in Britain, especially in football interviews."
-     },
-     {
-      "term": "the only thing was",
-      "chinese": "唯一的问题是、美中不足的是",
-      "ipa": "/ði ˈoʊnli θɪŋ wəz/",
-      "originalMeaning": "A softening frame that introduces the single negative point inside an otherwise positive report. It promises the listener the complaint list has exactly one item.",
-      "synonyms": [
-       "the only downside was",
-       "the one thing was",
-       "if anything"
-      ],
-      "antonyms": [],
-      "examples": [
-       "The only thing was the room faced the street.",
-       "The only thing was, breakfast ended too early."
-      ],
-      "historicalEvolution": "The frame builds on 'thing' as a vague situation-noun — an old English habit ('the thing is...') that became a standard discourse softener."
-     }
-    ],
-    "pronunciation": {
-     "slowIpa": "/ði ˈoʊnli θɪŋ wəz ðə kɪdz wər ə bɪt ˈɡʌtəd/",
-     "fastIpa": "/ði ˈoʊnli θɪŋ wəz ðə kɪdz wər ə bɪt ˈɡʌɾɪd/",
-     "carefulSpeakerGuide": "The ONly thing was / the KIDS were a BIT GUTted.",
-     "fastSpeechFeatures": [
-      "'Gutted' flaps in American mouths: /ˈɡʌɾɪd/; a British speaker keeps /ˈɡʌtɪd/.",
-      "'Were a' links smoothly: /wər ə/."
-     ],
-     "intonationAndChunking": "The only thing was ↘ / the kids were a bit GUTted ↘.",
-     "keyDifference": "Fluent delivery isolates 'the only thing was' as a warning flag ('one complaint coming'), then delivers the complaint itself small and quick — proportionate to 'a bit'."
-    },
-    "naturalSpeechIpa": "/ði ˈoʊnli θɪŋ wəz ðə kɪdz wər ə bɪt ˈɡʌɾɪd/",
-    "grammar": {
-     "structure": "A main clause 'The only thing was' whose complement is a full clause 'the kids were a bit gutted', joined without 'that'.",
-     "points": [
-      {
-       "label": "Complement clause after 'was'",
-       "excerpt": "was the kids were a bit gutted",
-       "explanation": "The verb 'was' takes a whole clause as its complement: the 'thing' is defined by the situation that follows."
-      },
-      {
-       "label": "Hedge 'a bit'",
-       "excerpt": "a bit gutted",
-       "explanation": "'A bit' shrinks the disappointment — polite-review calibration, keeping the overall verdict positive."
-      }
-     ]
-    },
-    "imagePrompt": "Photorealistic 16:9 photograph of two children looking disappointed beside a closed hotel swimming pool behind a glass door, morning light, medium shot, no visible text, no logos, no watermark."
-   }
-  },
-  {
-   "id": "15",
    "text": "The pool wasn't open this morning.",
    "speaker": "女客",
    "ipa": "/ðə pul ˈwʌzn̩ ˈoʊpən ðɪs ˈmɔrnɪŋ/",
-   "image": "rednote/live-lep051/15.webp",
+   "image": "rednote/live-lep051/14.webp",
    "sourcePanels": [
     22
    ],
@@ -1159,11 +1069,11 @@
    }
   },
   {
-   "id": "16",
+   "id": "15",
    "text": "I'm so sorry about that.",
    "speaker": "前台",
    "ipa": "/aɪm soʊ ˈsɑri əˈbaʊt ðæt/",
-   "image": "rednote/live-lep051/16.webp",
+   "image": "rednote/live-lep051/15.webp",
    "sourcePanels": [
     24
    ],
@@ -1224,11 +1134,11 @@
    }
   },
   {
-   "id": "17",
+   "id": "16",
    "text": "Unfortunately, the cleaners can't get in before 10 a.m.",
    "speaker": "前台",
    "ipa": "/ʌnˈfɔrtʃənətli, ðə ˈklinərz kænt ˈɡɛɾ ɪn bɪˈfɔr tɛn eɪ ɛm/",
-   "image": "rednote/live-lep051/17.webp",
+   "image": "rednote/live-lep051/16.webp",
    "sourcePanels": [
     25,
     26
@@ -1317,11 +1227,11 @@
    }
   },
   {
-   "id": "18",
+   "id": "17",
    "text": "It's fine, we had a lovely swim last night anyway.",
    "speaker": "女客",
    "ipa": "/ɪts faɪn, wi hæd ə ˈlʌvli swɪm læs naɪt ˈɛniˌweɪ/",
-   "image": "rednote/live-lep051/18.webp",
+   "image": "rednote/live-lep051/17.webp",
    "sourcePanels": [
     27
    ],
@@ -1399,11 +1309,11 @@
    }
   },
   {
-   "id": "19",
+   "id": "18",
    "text": "So no complaints.",
    "speaker": "女客",
    "ipa": "/soʊ noʊ kəmˈpleɪnts/",
-   "image": "rednote/live-lep051/19.webp",
+   "image": "rednote/live-lep051/18.webp",
    "sourcePanels": [
     28
    ],
@@ -1465,11 +1375,11 @@
    }
   },
   {
-   "id": "20",
+   "id": "19",
    "text": "Great!",
    "speaker": "前台",
    "ipa": "/ɡreɪt/",
-   "image": "rednote/live-lep051/20.webp",
+   "image": "rednote/live-lep051/19.webp",
    "sourcePanels": [
     29
    ],
@@ -1531,11 +1441,11 @@
    }
   },
   {
-   "id": "21",
+   "id": "20",
    "text": "So will you be putting this on a card or paying cash?",
    "speaker": "前台",
    "ipa": "/soʊ wɪl jə bi ˈpʊɾɪŋ ðɪs ɑn ə kɑrd ɔr ˈpeɪɪŋ kæʃ/",
-   "image": "rednote/live-lep051/21.webp",
+   "image": "rednote/live-lep051/20.webp",
    "sourcePanels": [
     30
    ],
@@ -1622,11 +1532,11 @@
    }
   },
   {
-   "id": "22",
+   "id": "21",
    "text": "I'll go with cash actually.",
    "speaker": "女客",
    "ipa": "/aɪl ɡoʊ wɪð kæʃ ˈæktʃəli/",
-   "image": "rednote/live-lep051/22.webp",
+   "image": "rednote/live-lep051/21.webp",
    "sourcePanels": [
     31
    ],
@@ -1694,11 +1604,11 @@
    }
   },
   {
-   "id": "23",
+   "id": "22",
    "text": "Sure, your total comes to $123, all inclusive.",
    "speaker": "前台",
    "ipa": "/ʃʊr, jər ˈtoʊɾəl kʌmz tə ˈwʌn ˈtwɛni θri, ɔl ɪnˈklusɪv/",
-   "image": "rednote/live-lep051/23.webp",
+   "image": "rednote/live-lep051/22.webp",
    "sourcePanels": [
     32
    ],
@@ -1783,11 +1693,11 @@
    }
   },
   {
-   "id": "24",
+   "id": "23",
    "text": "I thought it was $115 flat.",
    "speaker": "女客",
    "ipa": "/aɪ θɔt ɪt wəz ˈwʌn ˈfɪftin flæt/",
-   "image": "rednote/live-lep051/24.webp",
+   "image": "rednote/live-lep051/23.webp",
    "sourcePanels": [
     33
    ],
@@ -1874,11 +1784,11 @@
    }
   },
   {
-   "id": "25",
+   "id": "24",
    "text": "That's what we were told at check-in yesterday.",
    "speaker": "女客",
    "ipa": "/ðæts wʌt wi wər toʊld ət ˈtʃɛkˌɪn ˈjɛstərˌdeɪ/",
-   "image": "rednote/live-lep051/25.webp",
+   "image": "rednote/live-lep051/24.webp",
    "sourcePanels": [
     34
    ],
@@ -1964,11 +1874,11 @@
    "sourceText": "That's what we were told at check in yesterday."
   },
   {
-   "id": "26",
+   "id": "25",
    "text": "Yes, that's right.",
    "speaker": "前台",
    "ipa": "/jɛs, ðæts raɪt/",
-   "image": "rednote/live-lep051/26.webp",
+   "image": "rednote/live-lep051/25.webp",
    "sourcePanels": [
     35
    ],
@@ -2030,11 +1940,11 @@
    }
   },
   {
-   "id": "27",
+   "id": "26",
    "text": "But there's an additional room service charge on your bill.",
    "speaker": "前台",
    "ipa": "/bət ðɛrz ən əˈdɪʃənəl rum ˈsərvəs tʃɑrdʒ ɑn jər bɪl/",
-   "image": "rednote/live-lep051/27.webp",
+   "image": "rednote/live-lep051/26.webp",
    "sourcePanels": [
     36,
     37
@@ -2137,11 +2047,11 @@
    }
   },
   {
-   "id": "28",
+   "id": "27",
    "text": "Oh my gosh, right.",
    "speaker": "女客",
    "ipa": "/oʊ maɪ ɡɑʃ, raɪt/",
-   "image": "rednote/live-lep051/28.webp",
+   "image": "rednote/live-lep051/27.webp",
    "sourcePanels": [
     38
    ],
@@ -2217,11 +2127,11 @@
    }
   },
   {
-   "id": "29",
+   "id": "28",
    "text": "My husband ordered nachos last night.",
    "speaker": "女客",
    "ipa": "/maɪ ˈhʌzbənd ˈɔrdərd ˈnɑtʃoʊz læs naɪt/",
-   "image": "rednote/live-lep051/29.webp",
+   "image": "rednote/live-lep051/28.webp",
    "sourcePanels": [
     39
    ],
@@ -2297,11 +2207,11 @@
    }
   },
   {
-   "id": "30",
+   "id": "29",
    "text": "Completely forgot about that.",
    "speaker": "女客",
    "ipa": "/kəmˈplitli fərˈɡɑt əˈbaʊt ðæt/",
-   "image": "rednote/live-lep051/30.webp",
+   "image": "rednote/live-lep051/29.webp",
    "sourcePanels": [
     40
    ],
@@ -2389,11 +2299,11 @@
    }
   },
   {
-   "id": "31",
+   "id": "30",
    "text": "No worries at all.",
    "speaker": "前台",
    "ipa": "/noʊ ˈwəriz əˈɾɔl/",
-   "image": "rednote/live-lep051/31.webp",
+   "image": "rednote/live-lep051/30.webp",
    "sourcePanels": [
     41
    ],
@@ -2452,11 +2362,11 @@
    }
   },
   {
-   "id": "32",
+   "id": "31",
    "text": "So, out of $140, here's your change.",
    "speaker": "前台",
    "ipa": "/soʊ, ˈaʊɾ əv ˈwʌn ˈfɔrɾi, hɪrz jər tʃeɪndʒ/",
-   "image": "rednote/live-lep051/32.webp",
+   "image": "rednote/live-lep051/31.webp",
    "sourcePanels": [
     42,
     43
