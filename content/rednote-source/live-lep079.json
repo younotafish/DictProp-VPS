@@ -1,0 +1,665 @@
+{
+  "accent": "sky",
+  "description": "收拾桌子：顾客把「收拾桌子」直译成 clean my table、把「洒了水」说成 dropped water，被服务员逐句意会成地道说法 clear the table 与 You just spilled water。中间她自言自语复述 spilled 的一格是纯跟读回声，未出卡。",
+  "eyebrow": "Live English 身临其境学英语",
+  "id": "live-lep079",
+  "level": "B1–B2",
+  "sentences": [
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "At home and in restaurants alike, post-meal removal is 'clearing the table' — bussers 'clear' tables professionally.",
+            "'Clean the table' would mean wiping or washing its surface, a different job."
+          ],
+          "explanation": "No — not her original request: 'Can you clean my table?' suggests scrubbing the tabletop down — 'clean' is about dirt. After a meal, the native verb for removing plates and glasses is 'clear': 'clear the table'. The server lands on it after her gesture-filled explanation, and this card teaches the corrected sentence.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "clear the table",
+              "explanation": "收拾桌子（撤餐具）是 clear the table，擦干净桌面才是 clean/wipe the table。中文「收拾」一个词全包，英语必须按动作选词——这是本集的核心纠正。",
+              "label": "clear 与 clean 的分工"
+            },
+            {
+              "excerpt": "you mean clear the table",
+              "explanation": "you mean + 正确说法 = 「你是不是想说……」。服务员用它把她的请求「翻译」成地道版本，既确认又纠正，一句两用。",
+              "label": "you mean… 的确认复述"
+            }
+          ],
+          "structure": "Oh + you mean + verb phrase (clear the table) — the clarification-restated form of her 'Can you clean my table?'"
+        },
+        "imagePrompt": "Photorealistic scene: a waiter suddenly understanding and repeating back the correct phrase for clearing a finished table, no text.",
+        "naturalSpeechIpa": "/oʊ jə min klɪr ðə ˈteɪbəl/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "OH / you MEAN CLEAR the TA-ble",
+          "fastIpa": "/oʊ jə min klɪr ðə ˈteɪbəl/",
+          "fastSpeechFeatures": [
+            "'you' reduces to /jə/ in the realization formula; the corrected phrase is delivered at full weight."
+          ],
+          "intonationAndChunking": "Oh... / you mean clear the table. ↘ — the penny drops, then the right words arrive.",
+          "keyDifference": "Only 'you' shrinks in the fluent realization line.",
+          "slowIpa": "/oʊ ju min klɪr ðə ˈteɪbəl/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "set the table (摆餐具)"
+            ],
+            "chinese": "收拾桌子；撤掉桌上的餐具",
+            "examples": [
+              "Oh... you mean clear the table.",
+              "Could you clear the table, please?"
+            ],
+            "historicalEvolution": "'Clear' (Latin clarus, 'bright') developed 'make empty/unobstructed' senses early; 'clear the table' for post-meal removal is long-standard domestic English.",
+            "ipa": "/klɪr ðə ˈteɪbəl/",
+            "originalMeaning": "To remove everything from the table after eating — plates, glasses, leftovers — leaving it empty. 'Clear' here means 'empty out', not 'make clean'.",
+            "synonyms": [
+              "bus the table (restaurant job term)",
+              "clear away the dishes"
+            ],
+            "term": "clear the table"
+          },
+          {
+            "antonyms": [
+              "dirty (v.)",
+              "mess up"
+            ],
+            "chinese": "打扫；擦干净（她误用的词）",
+            "examples": [
+              "Can you clean my table? (understood — but it suggests scrubbing)",
+              "I'll wipe down the table after we clear it."
+            ],
+            "historicalEvolution": "Old English clæne ('pure, clean'); the adjective and verb have always centered on dirt and purity, never on removing dishes.",
+            "ipa": "/klin/",
+            "originalMeaning": "To remove dirt — wash, wipe, scrub. Applied to a just-finished meal table it promises soap and a sponge, which is why the server was confused.",
+            "synonyms": [
+              "wipe down",
+              "wash"
+            ],
+            "term": "clean"
+          }
+        ],
+        "translation": "哦……你是说把桌子收拾一下（撤掉餐具）。"
+      },
+      "focus": "clear the table",
+      "id": "01",
+      "image": "rednote/live-lep079/01.webp",
+      "ipa": "/oʊ jə min klɪr ðə ˈteɪbəl/",
+      "sourcePanels": [
+        2,
+        9
+      ],
+      "sourceText": "Excuse me! Can you clean my table?",
+      "speaker": "服务员",
+      "text": "Oh... you mean clear the table."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "Servers answer small requests with 'Of course' far more than a bare 'Yes'.",
+            "The tone must stay warm — snapped, it can sound sarcastic."
+          ],
+          "explanation": "Yes — 'Of course' is the effortless yes of American service: it grants the request as if it were never in doubt.",
+          "status": "shared"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "Of course",
+              "explanation": "Of course 可以独立成句回答请求，相当于 Certainly / Absolutely。注意语气要暖；冷冰冰地说会像反讽「那还用问」。",
+              "label": "整句式应答语"
+            }
+          ],
+          "structure": "Fixed adverbial phrase used as a complete reply — the request's verb phrase is ellipted."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter warmly agreeing to clear a guest's table, no text.",
+        "naturalSpeechIpa": "/əv kɔrs/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "Of COURSE",
+          "fastIpa": "/əv kɔrs/",
+          "fastSpeechFeatures": [
+            "'of' reduces to /əv/; 'course' carries the whole warmth."
+          ],
+          "intonationAndChunking": "Of course. ↘ — two syllables, total reassurance.",
+          "keyDifference": "Only the 'of' vowel weakens.",
+          "slowIpa": "/ʌv kɔrs/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "I'm afraid not"
+            ],
+            "chinese": "当然；没问题",
+            "examples": [
+              "Can you clear the table? — Of course.",
+              "Of course, I'll be right back."
+            ],
+            "historicalEvolution": "From 'course' as the natural path of events (Latin cursus, 'running'); the assent sense is centuries old.",
+            "ipa": "/əv kɔrs/",
+            "originalMeaning": "Literally 'in the natural course of things' — of course it will be done. In service replies it means 'consider it done, happily'.",
+            "synonyms": [
+              "certainly",
+              "absolutely",
+              "sure thing"
+            ],
+            "term": "of course"
+          }
+        ],
+        "translation": "当然可以。"
+      },
+      "focus": "Of course",
+      "id": "02",
+      "image": "rednote/live-lep079/02.webp",
+      "ipa": "/əv kɔrs/",
+      "sourcePanels": [
+        4
+      ],
+      "speaker": "服务员",
+      "text": "Of course."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "'Take away' for removing items from a table is fully natural.",
+            "The restart 'I mean...' shows repair in action — a core speaking skill."
+          ],
+          "explanation": "Yes — when the precise phrase is missing, describing the action plainly ('take these things away') is exactly what natives fall back on too; it got her understood and taught her the real term.",
+          "status": "shared"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "take these things away",
+              "explanation": "想不起 clear the table 时，用最朴素的动作描述 take these things away 一样能达意。口语里「绕着说」是正经技能：先保证沟通，再在对方的复述里学到正解。",
+              "label": "不会说时的降级策略"
+            }
+          ],
+          "structure": "I mean + rephrased request (Can you take these things away?) — self-repair with a plain description replacing the missing term."
+        },
+        "imagePrompt": "Photorealistic scene: a customer gesturing at the used plates on her table, rephrasing her request in simpler words, no text.",
+        "naturalSpeechIpa": "/aɪ min kən jə teɪk ðiz θɪŋz əˈweɪ/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "I MEAN / Can you TAKE these THINGS a-WAY",
+          "fastIpa": "/aɪ min kən jə teɪk ðiz θɪŋz əˈweɪ/",
+          "fastSpeechFeatures": [
+            "'Can you' compresses to /kən jə/; the hesitation pause after 'I mean' is real speech, kept in the caption."
+          ],
+          "intonationAndChunking": "I mean... / can you take these things away? ↗ — rephrase marker, then the plainer version.",
+          "keyDifference": "Fluent repair speech shrinks 'can you'; careful speech separates every word and loses the natural rhythm.",
+          "slowIpa": "/aɪ min kæn ju teɪk ðiz θɪŋz əˈweɪ/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "bring over",
+              "leave (in place)"
+            ],
+            "chinese": "拿走；带走",
+            "examples": [
+              "Can you take these things away?",
+              "The waiter took away our empty plates."
+            ],
+            "historicalEvolution": "'Take' plus directional 'away' — one of the oldest phrasal-verb patterns in English, unchanged in sense.",
+            "ipa": "/teɪk əˈweɪ/",
+            "originalMeaning": "To remove something from where it is. For table service it describes exactly what 'clear' packages into one word: carry the things off.",
+            "synonyms": [
+              "remove",
+              "clear away",
+              "take off (the table)"
+            ],
+            "term": "take away"
+          },
+          {
+            "antonyms": [],
+            "chinese": "我的意思是（改口、解释时）",
+            "examples": [
+              "I mean... Can you take these things away?",
+              "I mean, the other door."
+            ],
+            "historicalEvolution": "'Mean' (Old English mænan, 'intend, signify'); the repair-marker use is a modern conversational development.",
+            "ipa": "/aɪ min/",
+            "originalMeaning": "The self-repair opener: it announces 'let me say that better'. Said mid-conversation it asks for patience while you rephrase.",
+            "synonyms": [
+              "what I mean is",
+              "in other words"
+            ],
+            "term": "I mean"
+          }
+        ],
+        "translation": "我的意思是……你能把这些东西拿走吗？"
+      },
+      "focus": "take these things away",
+      "id": "03",
+      "image": "rednote/live-lep079/03.webp",
+      "ipa": "/aɪ min kən jə teɪk ðiz θɪŋz əˈweɪ/",
+      "sourcePanels": [
+        7
+      ],
+      "speaker": "顾客",
+      "text": "I mean... Can you take these things away?"
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "The phrase reassures after small accidents, favors and apologies alike.",
+            "A twin of LEP.76's 'no big deal' — the episode set drills the idiom across contexts."
+          ],
+          "explanation": "Yes — 'not a big deal' (often shortened to 'no big deal') is the American minimizer par excellence, deployed here to wave off her apology for the mess.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "not a big deal",
+              "explanation": "It's not a big deal 和 No big deal 意思相同：前者是完整句，后者是省略式短语。安慰人时两个都常用，别把 big deal 直译成「大交易」。",
+              "label": "两种否定说法"
+            }
+          ],
+          "structure": "It's + not + a big deal — negated idiomatic predicate after the interjection 'Oh'."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter waving off a guest's worry about a messy table with an easy shrug, no text.",
+        "naturalSpeechIpa": "/oʊ ɪts nɑt ə bɪɡ dil/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "OH / it's NOT a BIG DEAL",
+          "fastIpa": "/oʊ ɪts nɑt ə bɪɡ dil/",
+          "fastSpeechFeatures": [
+            "The idiom runs as one smooth unit — its rhythm is the reassurance."
+          ],
+          "intonationAndChunking": "Oh, / it's not a big deal. ↘ — warm dismissal of the worry.",
+          "keyDifference": "None — the phrase is a fixed block.",
+          "slowIpa": "/oʊ ɪts nɑt ə bɪɡ dil/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "a big deal",
+              "a huge deal"
+            ],
+            "chinese": "没什么大不了的；小事一桩",
+            "examples": [
+              "Oh, it's not a big deal.",
+              "Don't apologize — it's not a big deal."
+            ],
+            "historicalEvolution": "'Deal' in the 'affair' sense is 19th century; 'big deal' and its negation became set phrases in mid-20th-century American speech.",
+            "ipa": "/nɑt ə bɪɡ dil/",
+            "originalMeaning": "'Deal' here is a matter or affair; 'not a big deal' shrinks it to nothing. Said to someone apologizing, it means 'no harm done, forget it'.",
+            "synonyms": [
+              "no big deal",
+              "no worries",
+              "it's nothing"
+            ],
+            "term": "not a big deal"
+          }
+        ],
+        "translation": "哦，没什么大不了的。"
+      },
+      "focus": "not a big deal",
+      "id": "04",
+      "image": "rednote/live-lep079/04.webp",
+      "ipa": "/oʊ ɪts nɑt ə bɪɡ dil/",
+      "sourcePanels": [
+        12
+      ],
+      "speaker": "服务员",
+      "text": "Oh, it's not a big deal."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "Native collocations are rigid: spill water/milk/coffee; drop a glass/keys.",
+            "The present-perfect 'I've dropped' also over-formalizes a just-happened splash; the simple statement lands better."
+          ],
+          "explanation": "No — not her original sentence: 'I've dropped water on the floor' misuses 'drop' — you drop solid objects (a cup, a phone); liquids are 'spilled'. The server's correction swaps in the right verb and minimizes the event with 'just': 'You just spilled water.' This card teaches the corrected sentence.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "spilled water",
+              "explanation": "drop 的对象必须是有形体的东西（杯子、手机）；液体、颗粒物「洒出来」用 spill：spill water/coffee/rice。她说 dropped water 是典型的中文「掉/洒」一词多义迁移错误。",
+              "label": "液体洒了用 spill，不用 drop"
+            },
+            {
+              "excerpt": "just spilled",
+              "explanation": "just 放在动词前有「只是……而已」的缩小功能：You just spilled water = 没多大事。安慰人时这个 just 比长句管用。",
+              "label": "just 的轻描淡写"
+            }
+          ],
+          "structure": "You + just + spilled (past) + water — the server's corrected replacement for her present-perfect 'I've dropped water'."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter calmly pointing out that the guest merely spilled a little water, no drama, no text.",
+        "naturalSpeechIpa": "/jə dʒəst spɪld ˈwɔtər/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "You just SPILLED WA-ter",
+          "fastIpa": "/jə dʒəst spɪld ˈwɔtər/",
+          "fastSpeechFeatures": [
+            "'You just' compresses to /jə dʒəst/; the flap in 'water' closes the shrug."
+          ],
+          "intonationAndChunking": "You just spilled water. ↘ — the 'just' does the minimizing; the tone does the forgiving.",
+          "keyDifference": "Fluent minimization shrinks 'you just'; the verb 'spilled' stays fully clear.",
+          "slowIpa": "/ju dʒʌst spɪld ˈwɔtər/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "pour (deliberately)",
+              "contain"
+            ],
+            "chinese": "洒；泼出（液体或颗粒）",
+            "examples": [
+              "You just spilled water.",
+              "Careful — you'll spill your coffee."
+            ],
+            "historicalEvolution": "Old English spillan meant 'destroy, kill'; the liquid sense grew from blood-spilling into the everyday accident verb.",
+            "ipa": "/spɪl/",
+            "originalMeaning": "To let liquid (or small loose things) escape a container accidentally: spill water, spill rice, spill the beans (figuratively: reveal the secret). Past tense: spilled (US spelling).",
+            "synonyms": [
+              "slosh out",
+              "knock over (the container)"
+            ],
+            "term": "spill"
+          },
+          {
+            "antonyms": [
+              "catch",
+              "pick up"
+            ],
+            "chinese": "掉落；使落下（她误用的词）",
+            "examples": [
+              "I dropped my cup and spilled water everywhere.",
+              "Don't drop the baby!"
+            ],
+            "historicalEvolution": "Old English dropa ('a drop of liquid') — ironically born from liquid, the verb now belongs to solid objects, while the noun keeps the liquid sense.",
+            "ipa": "/drɑp/",
+            "originalMeaning": "To let something fall from your hand — for objects with shape: drop a cup, drop your phone. Water can't be 'dropped' because it has no single body to fall.",
+            "synonyms": [
+              "let fall",
+              "fumble"
+            ],
+            "term": "drop"
+          }
+        ],
+        "translation": "你只是把水洒了而已。"
+      },
+      "focus": "spilled water",
+      "id": "05",
+      "image": "rednote/live-lep079/05.webp",
+      "ipa": "/jə dʒəst spɪld ˈwɔtər/",
+      "sourcePanels": [
+        10,
+        13
+      ],
+      "sourceText": "Also, I've dropped water on the floor.",
+      "speaker": "服务员",
+      "text": "You just spilled water."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "Spills are 'wiped up' everywhere in American homes and restaurants.",
+            "'I'll…' offers immediate, personal responsibility for the fix."
+          ],
+          "explanation": "Yes — 'wipe up' is the exact phrasal verb for cleaning a spill with a cloth; the server pairs the correction with instant action.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "wipe it up",
+              "explanation": "wipe up 可分：wipe the water up / wipe it up 都行，但代词必须居中——wipe up it 是错的。这类「动词+代词+小品词」语序是固定规则。",
+              "label": "可分短语动词的代词位置"
+            }
+          ],
+          "structure": "I'll + wipe it up — separable phrasal verb with the pronoun obligatorily in the middle."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter crouching with a cloth to wipe up a small water spill on a restaurant floor, no text.",
+        "naturalSpeechIpa": "/aɪl waɪp ɪt ʌp/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "I'll WIPE it UP",
+          "fastIpa": "/aɪl waɪp ɪt ʌp/",
+          "fastSpeechFeatures": [
+            "The three small words link into one motion: wipe-it-up."
+          ],
+          "intonationAndChunking": "I'll wipe it up. ↘ — brisk and already in motion.",
+          "keyDifference": "None — cleanup offers are crisp.",
+          "slowIpa": "/aɪl waɪp ɪt ʌp/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "spill (the cause)",
+              "leave (it)"
+            ],
+            "chinese": "擦掉；把洒出的液体擦干净",
+            "examples": [
+              "I'll wipe it up.",
+              "Wipe up the milk before it spreads."
+            ],
+            "historicalEvolution": "Old English wipian ('wipe') plus the completive particle — the spill sense is everyday modern usage.",
+            "ipa": "/waɪp ʌp/",
+            "originalMeaning": "'Wipe' (rub with a cloth) plus completive 'up' (until it's gone): the standard verb for spill cleanup. Separable: wipe it up.",
+            "synonyms": [
+              "mop up (larger spills)",
+              "clean up"
+            ],
+            "term": "wipe up"
+          }
+        ],
+        "translation": "我来把它擦掉。"
+      },
+      "focus": "wipe it up",
+      "id": "06",
+      "image": "rednote/live-lep079/06.webp",
+      "ipa": "/aɪl waɪp ɪt ʌp/",
+      "sourcePanels": [
+        14
+      ],
+      "speaker": "服务员",
+      "text": "I'll wipe it up."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "'I'm ready to order' is the standard table announcement in the US.",
+            "Nothing here is wrong — it's a style note, not a correction."
+          ],
+          "explanation": "Yes — understandable and polite, though slightly childlike in its completeness: adults usually trim it to 'Can I order now?' or state 'I'm ready to order.' The 'my food' is the kind of over-specification learners add for safety.",
+          "status": "shared"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "order my food",
+              "explanation": "意思完全对，就是略显啰嗦：母语者多说 Can I order now? 或直接宣布 I'm ready to order. ——语境已经明确是点餐时，my food 这种补充成分可以省掉。",
+              "label": "可以更简洁的母语版"
+            }
+          ],
+          "structure": "Umm (hesitation) + can I order + my food + now — a permission-style request for the next step of the meal."
+        },
+        "imagePrompt": "Photorealistic scene: a customer hesitantly asking if she can finally order her food after the cleanup, no text.",
+        "naturalSpeechIpa": "/əm kən aɪ ˈɔrdər maɪ fud naʊ/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "UMM / can I OR-der my FOOD now",
+          "fastIpa": "/əm kən aɪ ˈɔrdər maɪ fud naʊ/",
+          "fastSpeechFeatures": [
+            "'Umm' and 'can' both shrink; the question itself stays fully voiced."
+          ],
+          "intonationAndChunking": "Umm, / can I order my food now? ↗ — hesitant lead-in, then the ask.",
+          "keyDifference": "Fluent hesitation compresses the frame; the request itself is unchanged.",
+          "slowIpa": "/ʌm kæn aɪ ˈɔrdər maɪ fud naʊ/"
+        },
+        "terms": [
+          {
+            "antonyms": [],
+            "chinese": "点（餐）；下单",
+            "examples": [
+              "Can I order my food now?",
+              "Are you ready to order?"
+            ],
+            "historicalEvolution": "Latin ordo ('row, rank') → 'arrange' → the commercial 'place an order' sense in the 18th century.",
+            "ipa": "/ˈɔrdər/",
+            "originalMeaning": "As a verb, to place a request for food or goods. The same word covers the request and the result ('your order').",
+            "synonyms": [
+              "place an order",
+              "get (I'll get the soup)"
+            ],
+            "term": "order"
+          }
+        ],
+        "translation": "嗯……我现在可以点餐了吗？"
+      },
+      "focus": "order my food",
+      "id": "07",
+      "image": "rednote/live-lep079/07.webp",
+      "ipa": "/əm kən aɪ ˈɔrdər maɪ fud naʊ/",
+      "sourcePanels": [
+        16
+      ],
+      "speaker": "顾客",
+      "text": "Umm, can I order my food now?"
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "Servers say it when leaving menus; hosts say it at counters; friends say it mid-story.",
+            "The same phrase opened LEP.73's dessert moment — the set recycles kindness formulas."
+          ],
+          "explanation": "Yes — 'Take your time' is the great American un-hurrying phrase: it hands the clock to the guest and removes all pressure to order fast.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "Take your time",
+              "explanation": "直译「拿走你的时间」讲不通：take 在这里是「用、花」，整句=「你尽管慢慢花时间」。它是给对方卸压力的话，语气不对（比如不耐烦时）也会变成催促的反话，要配笑脸用。",
+              "label": "take your time 的字面与实义"
+            }
+          ],
+          "structure": "Sure! + imperative (Take your time) — grant plus un-pressuring instruction."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter smiling and waving a guest to take her time with the menu, no text.",
+        "naturalSpeechIpa": "/ʃʊr teɪk jər taɪm/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "SURE / TAKE your TIME",
+          "fastIpa": "/ʃʊr teɪk jər taɪm/",
+          "fastSpeechFeatures": [
+            "'your' reduces to /jər/; the phrase's calm rhythm enacts its meaning."
+          ],
+          "intonationAndChunking": "Sure! ↗ / Take your time. ↘ — agreement, then the pressure released.",
+          "keyDifference": "Only 'your' shrinks; the phrase is meant to sound unhurried.",
+          "slowIpa": "/ʃʊr teɪk jʊr taɪm/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "hurry up",
+              "we're closing soon"
+            ],
+            "chinese": "慢慢来；不着急",
+            "examples": [
+              "Sure! Take your time.",
+              "Take your time — I'll be right over there."
+            ],
+            "historicalEvolution": "'Take time' (use time) is early modern; the possessive imperative 'take your time' as a politeness formula is a 20th-century fixture.",
+            "ipa": "/teɪk jər taɪm/",
+            "originalMeaning": "Literally 'use as much of your time as you need' — the speaker grants their own patience. Warm in service, gentle among friends.",
+            "synonyms": [
+              "no rush",
+              "no hurry",
+              "whenever you're ready"
+            ],
+            "term": "take your time"
+          }
+        ],
+        "translation": "当然！您慢慢看，不着急。"
+      },
+      "focus": "Take your time",
+      "id": "08",
+      "image": "rednote/live-lep079/08.webp",
+      "ipa": "/ʃʊr teɪk jər taɪm/",
+      "sourcePanels": [
+        18
+      ],
+      "speaker": "服务员",
+      "text": "Sure! Take your time."
+    },
+    {
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "Servers, hosts and friends all exit with the same five words.",
+            "Its abbreviation 'BRB' comes from this phrase in chat culture."
+          ],
+          "explanation": "Yes — 'I'll be right back' is the universal American temporary-exit line; the burned-in caption drops the final period [sic], but the sentence is exactly as spoken. 'Right' here means immediately, not correctly.",
+          "status": "american"
+        },
+        "grammar": {
+          "points": [
+            {
+              "excerpt": "be right back",
+              "explanation": "right 在这里不是「对的」，是「立刻、马上」：right back、right now、right away 都是这个用法。整句是离席几分钟的标准告辞语。",
+              "label": "right 的「立刻」义"
+            }
+          ],
+          "structure": "I'll be + right back (adverbial) — future 'be' with the immediacy intensifier 'right'."
+        },
+        "imagePrompt": "Photorealistic scene: a waiter turning away from a table with a reassuring gesture, promising to return in a moment, no text.",
+        "naturalSpeechIpa": "/aɪl bi raɪt bæk/",
+        "pronunciation": {
+          "carefulSpeakerGuide": "I'll be RIGHT BACK",
+          "fastIpa": "/aɪl bi raɪt bæk/",
+          "fastSpeechFeatures": [
+            "Already maximally compact — the formula is spoken as one breath unit."
+          ],
+          "intonationAndChunking": "I'll be right back. ↘ — a promise, tossed over the shoulder while walking.",
+          "keyDifference": "None; the formula is identical in both registers.",
+          "slowIpa": "/aɪl bi raɪt bæk/"
+        },
+        "terms": [
+          {
+            "antonyms": [
+              "I'm heading out (for good)"
+            ],
+            "chinese": "马上回来",
+            "examples": [
+              "I'll be right back.",
+              "Take your time — I'll be right back."
+            ],
+            "historicalEvolution": "'Right' in the sense 'directly, immediately' is Old English (riht); the formula crystallized as service English in the 20th century.",
+            "ipa": "/bi raɪt bæk/",
+            "originalMeaning": "'Right' as an intensifier of immediacy ('right now', 'right away') + back: I'll return in a moment. A promise about the next few minutes.",
+            "synonyms": [
+              "I'll be back in a sec",
+              "back in a minute"
+            ],
+            "term": "be right back"
+          }
+        ],
+        "translation": "我马上就回来。"
+      },
+      "focus": "be right back",
+      "id": "09",
+      "image": "rednote/live-lep079/09.webp",
+      "ipa": "/aɪl bi raɪt bæk/",
+      "sourcePanels": [
+        19
+      ],
+      "sourceText": "I'll be right back",
+      "speaker": "服务员",
+      "text": "I'll be right back."
+    }
+  ],
+  "source": "live",
+  "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6a22c8280000000007020fb0?type=video&xsec_token=ABVRcgtyb8rWU7_aFNOkoPy2Kb-tVgyN4tHHiu5EqPUOI=&xsec_source=pc_share",
+  "title": "当你在餐厅吃完饭，想让服务员收拾桌子"
+}

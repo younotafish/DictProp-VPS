@@ -31,7 +31,9 @@ export const OfflineImage: React.FC<Props> = ({
   fallbackClassName = '',
   onMissing,
 }) => {
-  const directSrc = src && (src.startsWith('data:image/') || src.startsWith('/api/')) ? src : undefined;
+  // A same-origin absolute path (a bundled public asset such as a RedNote Scenes frame, or an /api/ URL) renders
+  // directly too: it names no stored picture, so the IDB/server lookup by itemId would only miss.
+  const directSrc = src && (src.startsWith('data:image/') || src.startsWith('/')) ? src : undefined;
   const serverVersion = getServerImageVersion(src);
   // Identity of the image to show. Changes when we switch items → triggers the reset below.
   const idKey = directSrc ?? (itemId ? `id:${itemId}:${serverVersion || 'local'}` : '');

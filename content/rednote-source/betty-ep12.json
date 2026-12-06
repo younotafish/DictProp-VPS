@@ -1,0 +1,668 @@
+{
+  "id": "betty-ep12",
+  "source": "betty",
+  "title": "对牛奶过敏",
+  "eyebrow": "Betty场景英语练口语",
+  "description": "点名要燕麦奶，上来的拿铁却有牛奶：过敏的她从瞪眼、起疹子、翻包找肾上腺素笔，一路杀到柜台讨说法。",
+  "level": "A2–B1",
+  "accent": "rose",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b05aadb000000002a02923a?type=video&xsec_token=ABQSXPqUQyTYfDpu-gB-gUqEV-4iO7LRple60_Oyjkqt4=&xsec_source=pc_share",
+  "sourceNote": "原视频 © Betty场景英语练口语 · 小红书",
+  "sentences": [
+    {
+      "id": "01",
+      "text": "Oh my god, there's milk in this.",
+      "speaker": "Betty",
+      "ipa": "/oʊ maɪ ɡɑd ðɛrz mɪlk ɪn ðɪs/",
+      "image": "rednote/betty-ep12/01.webp",
+      "sourcePanels": [
+        2,
+        3
+      ],
+      "focus": "there's milk in this",
+      "analysis": {
+        "translation": "天啊，这里面有牛奶。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English. \"Oh my god\" is the default American shock exclamation, and there's + uncountable noun + in this is exactly how an American identifies an unwanted ingredient in the cup in front of them.",
+          "evidence": [
+            "\"Oh my god\" is the most common American exclamation of alarm, used by speakers of all backgrounds",
+            "Existential \"there's\" introduces the discovery; \"in this\" pins it to the specific drink",
+            "\"Milk\" needs no article because it is a substance being detected, not counted"
+          ]
+        },
+        "terms": [
+          {
+            "term": "oh my god",
+            "chinese": "天啊，我的天",
+            "ipa": "/oʊ maɪ ɡɑd/",
+            "originalMeaning": "An exclamation of shock, alarm, delight, or disbelief — the all-purpose American gasp. Its religious origin has long faded for most speakers; strength ranges from mild surprise to genuine emergency, and tone of voice sets the level. Here it is real alarm.",
+            "synonyms": [
+              "oh my goodness",
+              "oh my gosh (softened)",
+              "no way"
+            ],
+            "antonyms": [
+              "as expected",
+              "no surprise there"
+            ],
+            "examples": [
+              "Oh my god, I left the stove on.",
+              "Oh my god, you got the job!"
+            ],
+            "historicalEvolution": "The phrase invokes God as a witness to astonishment, a pattern centuries old (compare \"oh my Lord\"). Twentieth-century American speech made it the default gasp, and softened variants (gosh, goodness) arose alongside for speakers avoiding the direct form."
+          },
+          {
+            "term": "there's ... in this",
+            "chinese": "这里面有……",
+            "ipa": "/ðɛrz ɪn ðɪs/",
+            "originalMeaning": "The discovery frame: there's announces the presence of something, and in this locates it inside the item at hand — a drink, a soup, a contract clause. It is the sentence shape of finding an ingredient, wanted or not.",
+            "synonyms": [
+              "this has ... in it",
+              "there's ... in here"
+            ],
+            "antonyms": [
+              "there's no ... in this",
+              "this is ...-free"
+            ],
+            "examples": [
+              "Careful — there's peanut oil in this sauce.",
+              "There's a clause in this contract about early termination."
+            ],
+            "historicalEvolution": "Existential there is an Old English structural device (þǣr) that lets English announce new information after the verb. The in this anchor is a modern conversational habit, pointing at the object in the speaker's hand."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/oʊ maɪ ɡɑd ðɛrz mɪlk ɪn ðɪs/",
+          "fastIpa": "/oʊ maɪ ɡɑd ðɛrz mɪlk ɪn ðɪs/",
+          "carefulSpeakerGuide": "OH my GOD / there's MILK in this",
+          "fastSpeechFeatures": [
+            "\"There's\" is a single syllable [ðɛrz] with a fully rhotic ending.",
+            "\"Milk in\" runs its consonants together: [mɪlk ɪn] with the /k/ held into the vowel."
+          ],
+          "intonationAndChunking": "Oh my god / there's milk in this ↘. The exclamation is its own burst; the discovery clause follows with the peak on MILK, the dangerous word.",
+          "keyDifference": "Careful and fluent delivery are close; fluency mainly tightens the exclamation into a single gasp so the discovery lands faster."
+        },
+        "naturalSpeechIpa": "/oʊ maɪ ɡɑd ðɛrz mɪlk ɪn ðɪs/",
+        "grammar": {
+          "structure": "Exclamation + existential clause: subject there + contracted 's (is) + mass-noun subject milk + locative phrase \"in this.\"",
+          "points": [
+            {
+              "label": "Existential there with a mass noun",
+              "excerpt": "there's milk in this",
+              "explanation": "There's introduces the existence of an uncountable substance, so no article or plural is possible: \"there's a milk\" would be wrong here. The real subject (milk) follows the verb, and agreement follows it — is, because milk is singular-mass."
+            },
+            {
+              "label": "in this for the container at hand",
+              "excerpt": "in this",
+              "explanation": "The demonstrative this identifies the cup she is holding, and in treats the drink as a container with ingredients inside. In it would be vaguer; in this makes the accusation point at this specific serving."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman recoiling from a latte cup, hand over her mouth, eyes wide with alarm, in a bright coffee shop, medium shot, natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "02",
+      "text": "I'm allergic to dairy.",
+      "speaker": "Betty",
+      "ipa": "/aɪm əˈlɝdʒɪk tə ˈdɛri/",
+      "image": "rednote/betty-ep12/02.webp",
+      "sourcePanels": [
+        4,
+        5
+      ],
+      "focus": "allergic to",
+      "analysis": {
+        "translation": "我对奶制品过敏。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English, and a sentence of real practical weight: \"I'm allergic to...\" is the exact formula Americans use with servers, nurses, and airlines. The preposition to is non-negotiable, and dairy names the whole category at once, which is why she chooses it over listing milk, cheese, and butter.",
+          "evidence": [
+            "\"Allergic to\" + substance is the fixed American pattern taught in first-aid and used on medical forms",
+            "Naming the category \"dairy\" rather than the single ingredient is how Americans actually warn a kitchen",
+            "The present tense states a permanent condition, the correct framing for an allergy"
+          ]
+        },
+        "terms": [
+          {
+            "term": "allergic to",
+            "chinese": "对……过敏的",
+            "ipa": "/əˈlɝdʒɪk tu/",
+            "originalMeaning": "Having an immune-system reaction to a substance: foods, pollen, medicines, animals. The adjective allergic must be followed by to plus the trigger. Figuratively, Americans joke about being \"allergic to\" mornings, meetings, or housework — the medical sense stays primary.",
+            "synonyms": [
+              "sensitive to (weaker)",
+              "react badly to"
+            ],
+            "antonyms": [
+              "fine with",
+              "not allergic to"
+            ],
+            "examples": [
+              "He's allergic to peanuts, so the kitchen has to be careful.",
+              "Are you allergic to any medications?"
+            ],
+            "historicalEvolution": "Allergy was coined in 1906 by the Austrian pediatrician Clemens von Pirquet, from Greek allos (other) + ergon (work) — the body working \"other\" than it should. The adjective allergic and its to-pattern spread with the term into everyday English."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪm əˈlɝdʒɪk tu ˈdɛri/",
+          "fastIpa": "/aɪm əˈlɝdʒɪk tə ˈdɛri/",
+          "carefulSpeakerGuide": "I'm al-LER-gic to DAIR-y",
+          "fastSpeechFeatures": [
+            "\"To\" reduces to [tə] before the stressed \"dairy.\"",
+            "The stress of \"allergic\" falls on LER, with the r fully colored in General American."
+          ],
+          "intonationAndChunking": "I'm allergic to dairy ↘. One declarative thought group, firm and level — a medical statement, not a complaint.",
+          "keyDifference": "Careful delivery gives \"to\" a full [tu]; fluent delivery shrinks it to schwa, throwing the weight onto the trigger word DAIR-y."
+        },
+        "naturalSpeechIpa": "/aɪm əˈlɝdʒɪk tə ˈdɛri/",
+        "grammar": {
+          "structure": "Copular clause: subject I + contracted 'm + adjective allergic + prepositional complement \"to dairy\" naming the trigger.",
+          "points": [
+            {
+              "label": "Adjective + obligatory to-phrase",
+              "excerpt": "allergic to dairy",
+              "explanation": "Allergic licenses its trigger only through to: allergic to dairy, never \"allergic dairy\" or \"allergic with dairy.\" The pattern matches other reaction adjectives: sensitive to light, immune to flattery."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman clutching her throat with both hands in a coffee shop, a rejected latte pushed away on the counter, alarmed expression, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "03",
+      "text": "I specifically asked for oat milk.",
+      "speaker": "Betty",
+      "ipa": "/aɪ spəˈsɪfɪkli æskt fər oʊt mɪlk/",
+      "image": "rednote/betty-ep12/03.webp",
+      "sourcePanels": [
+        7,
+        8
+      ],
+      "focus": "specifically",
+      "analysis": {
+        "translation": "我特意要了燕麦奶。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English, and specifically is doing legal work: placed before the verb, it testifies that the instruction was explicit, pinning the fault on the shop. \"Ask for\" is the correct American ordering verb, and oat milk is the standard name of the dairy alternative on American café menus.",
+          "evidence": [
+            "\"Specifically asked for\" is the phrasing Americans use when an ignored instruction becomes evidence",
+            "\"Ask for\" (not \"order\" or \"want\") is the polite, exact verb for requesting an item or a variation",
+            "\"Oat milk\" is the fixed product name in American coffee shops, alongside almond and soy milk"
+          ]
+        },
+        "terms": [
+          {
+            "term": "specifically",
+            "chinese": "特意，明确地，专门",
+            "ipa": "/spəˈsɪfɪkli/",
+            "originalMeaning": "In a specific, explicit way — not generally, not by implication. In complaints it is the star witness: it certifies that the speaker named the exact requirement in advance, so the failure cannot be blamed on vagueness.",
+            "synonyms": [
+              "explicitly",
+              "expressly",
+              "in so many words"
+            ],
+            "antonyms": [
+              "vaguely",
+              "in general",
+              "more or less"
+            ],
+            "examples": [
+              "I specifically said no nuts in the salad.",
+              "The instructions specifically warn against using bleach."
+            ],
+            "historicalEvolution": "Specific comes from Late Latin specificus, \"constituting a species\" — a thing picked out exactly. The adverb specifically inherited that precision and became, in modern service English, the word that turns a request into a record."
+          },
+          {
+            "term": "oat milk",
+            "chinese": "燕麦奶",
+            "ipa": "/oʊt mɪlk/",
+            "originalMeaning": "A plant-based drink made from oats and water, the default premium milk alternative in American coffee shops since the late 2010s. It steams and foams like dairy milk, which is why baristas and the lactose-averse both adopted it.",
+            "synonyms": [
+              "oat drink (label variant)",
+              "plant milk (category)"
+            ],
+            "antonyms": [
+              "dairy milk",
+              "cow's milk"
+            ],
+            "examples": [
+              "One latte with oat milk, please.",
+              "Oat milk costs sixty cents extra at most cafés."
+            ],
+            "historicalEvolution": "The compound is new: oat milk was commercialized in Sweden in the 1990s and only conquered American cafés around 2018. Dairy-industry lobbying over the word milk keeps the compound in the news, but café usage is settled."
+          },
+          {
+            "term": "ask for",
+            "chinese": "点，要（某物）",
+            "ipa": "/æsk fɔr/",
+            "originalMeaning": "To request something — an item, a change, a favor. In cafés and restaurants it is the neutral verb for stating what you want, softer than demand and more active than want: you ask for the check, for a refill, for oat milk.",
+            "synonyms": [
+              "request",
+              "order",
+              "call for"
+            ],
+            "antonyms": [
+              "refuse",
+              "send back",
+              "decline"
+            ],
+            "examples": [
+              "She asked for extra napkins.",
+              "Feel free to ask for help at the counter."
+            ],
+            "historicalEvolution": "Ask is Old English āscian. The ask for pattern (ask + for + the thing) is the old, stable way of directing a request at an object rather than at a person — ask him (person) versus ask for it (thing)."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ spəˈsɪfɪkli æskt fɔr oʊt mɪlk/",
+          "fastIpa": "/aɪ spəˈsɪfɪkli æskt fər oʊt mɪlk/",
+          "carefulSpeakerGuide": "I spe-CIF-i-cal-ly ASKED for OAT MILK",
+          "fastSpeechFeatures": [
+            "\"For\" reduces to [fər] in its unstressed slot.",
+            "\"Asked for\" carries a tight consonant cluster [skt f] that fluent speakers compress without dropping the past-tense -ed's /t/ entirely."
+          ],
+          "intonationAndChunking": "I specifically asked for oat milk ↘. One evidentiary thought group; specifically gets a deliberate, syllable-by-syllable weight, as if reading the record aloud.",
+          "keyDifference": "Careful delivery gives \"for\" a full vowel and specifically four even syllables; fluent delivery shrinks for but keeps specifically deliberate — the adverb is the point of the sentence."
+        },
+        "naturalSpeechIpa": "/aɪ spəˈsɪfɪkli æskt fər oʊt mɪlk/",
+        "grammar": {
+          "structure": "Simple past clause: subject I + adverb specifically + verb asked + preposition for + noun-phrase object \"oat milk.\"",
+          "points": [
+            {
+              "label": "Adverb placement for evidentiary emphasis",
+              "excerpt": "I specifically asked",
+              "explanation": "Specifically sits between subject and verb, the position for adverbs that characterize the action itself: the asking was explicit. Sentence-final placement (\"I asked for oat milk specifically\") is possible but sounds like an afterthought; mid-position makes it testimony."
+            },
+            {
+              "label": "ask for + requested item",
+              "excerpt": "asked for oat milk",
+              "explanation": "Ask takes the person directly (ask the barista) but the thing only through for (ask for oat milk). Dropping for — \"I asked oat milk\" — is a classic learner error the caption avoids."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman at a café counter pointing firmly at the cup in front of her, mid-argument with an unseen barista, insistent expression, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "04",
+      "text": "Now I'm breaking out in hives.",
+      "speaker": "Betty",
+      "ipa": "/naʊ aɪm ˈbreɪkɪn aʊt ɪn haɪvz/",
+      "image": "rednote/betty-ep12/04.webp",
+      "sourcePanels": [
+        9,
+        10
+      ],
+      "focus": "breaking out in hives",
+      "analysis": {
+        "translation": "我现在起荨麻疹了。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English; \"break out in hives\" is the standard American way to report this exact allergic symptom, with break out covering sudden eruptions of skin, sweat, or even applause. The time marker \"Now\" plus the progressive makes the symptom a live event.",
+          "evidence": [
+            "\"Break out in\" + rash/hives/sweat is the fixed American collocation for sudden surface eruptions",
+            "\"Hives\" is the everyday American word (medical: urticaria) for the itchy welts of an allergic reaction",
+            "Sentence-initial \"Now\" announcing a new stage of an emergency is idiomatic American narration"
+          ]
+        },
+        "terms": [
+          {
+            "term": "break out in hives",
+            "chinese": "起荨麻疹",
+            "ipa": "/breɪk aʊt ɪn haɪvz/",
+            "originalMeaning": "To suddenly develop hives — raised, itchy, red welts on the skin, typically from an allergy. Break out is the phrasal verb for anything erupting through a surface (a rash, a sweat, a fire, a war); the in-phrase names what erupts.",
+            "synonyms": [
+              "come out in a rash",
+              "develop hives"
+            ],
+            "antonyms": [
+              "clear up",
+              "calm down (of skin)"
+            ],
+            "examples": [
+              "Whenever she eats shrimp, she breaks out in hives.",
+              "The baby broke out in a rash after trying eggs."
+            ],
+            "historicalEvolution": "Hives is an old word of uncertain origin, long used for itchy eruptions (compare Scottish hivis). Break out extends Old English brecan with the particle out — an eruption pictured as something breaking through the skin's surface from inside."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/naʊ aɪm ˈbreɪkɪŋ aʊt ɪn haɪvz/",
+          "fastIpa": "/naʊ aɪm ˈbreɪkɪn aʊt ɪn haɪvz/",
+          "carefulSpeakerGuide": "NOW I'm BREAK-ing OUT in HIVES",
+          "fastSpeechFeatures": [
+            "\"Breaking\" fronts to [ˈbreɪkɪn] in casual delivery.",
+            "\"Out in\" links so the /t/ hands into the vowel: [aʊt ɪn] runs as one gesture."
+          ],
+          "intonationAndChunking": "Now I'm breaking out in hives ↘. One urgent thought group; NOW gets a sharp peak as the new symptom announces itself.",
+          "keyDifference": "Careful delivery gives breaking a full -ing; fluent delivery clips it to -in' and lets the sentence surge toward HIVES."
+        },
+        "naturalSpeechIpa": "/naʊ aɪm ˈbreɪkɪn aʊt ɪn haɪvz/",
+        "grammar": {
+          "structure": "Present-progressive clause: time adverb Now + subject I + 'm breaking out + prepositional phrase \"in hives\" specifying the eruption.",
+          "points": [
+            {
+              "label": "break out as an inseparable eruption verb",
+              "excerpt": "breaking out in hives",
+              "explanation": "Break out behaves as one verb meaning \"erupt suddenly\"; the in-phrase that follows names the form the eruption takes. Neither break in hives nor break out hives is possible — the two prepositions have separate jobs."
+            },
+            {
+              "label": "Progressive for a symptom in progress",
+              "excerpt": "I'm breaking out",
+              "explanation": "The progressive catches the hives mid-eruption — spreading as she speaks. The simple present (\"I break out in hives\") would state a general tendency, as in a medical history, not tonight's emergency."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman showing red, raised hives spreading across her forearm, scratching in distress at a café table, medium close-up, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "05",
+      "text": "Wait — where's my EpiPen?",
+      "sourceText": "Wait — where's my epipen?",
+      "speaker": "Betty",
+      "ipa": "/weɪt wɛrz maɪ ˈɛpipɛn/",
+      "image": "rednote/betty-ep12/05.webp",
+      "sourcePanels": [
+        11,
+        12
+      ],
+      "focus": "EpiPen",
+      "analysis": {
+        "translation": "等等——我的肾上腺素笔在哪儿？",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English, with one spelling repair: the burned-in caption writes the brand name all lowercase, \"epipen.\" EpiPen is a trademark and is written with capitals E and P; the corrected text restores them. The spoken line is unchanged — \"where's my X\" is the universal American cry when a needed object is missing.",
+          "evidence": [
+            "\"Where's my...?\" is the reflexive American question for a misplaced essential — keys, phone, wallet, or here, medication",
+            "EpiPen is so dominant in the United States that the brand name serves as the generic word for an epinephrine auto-injector",
+            "The self-interrupting \"Wait\" before the question is standard American emergency narration"
+          ]
+        },
+        "terms": [
+          {
+            "term": "EpiPen",
+            "chinese": "肾上腺素自动注射笔（EpiPen 品牌）",
+            "ipa": "/ˈɛpipɛn/",
+            "originalMeaning": "A spring-loaded auto-injector that delivers a measured dose of epinephrine (adrenaline) into the thigh, the first-line emergency treatment for anaphylaxis. People with severe allergies are told to carry two; the name blends epi(nephrine) + pen, for its shape.",
+            "synonyms": [
+              "epinephrine auto-injector",
+              "epi (informal short form)"
+            ],
+            "antonyms": [
+              "antihistamine (a milder, slower treatment)"
+            ],
+            "examples": [
+              "She carries an EpiPen everywhere because of her peanut allergy.",
+              "The school nurse keeps spare EpiPens in the office."
+            ],
+            "historicalEvolution": "The device descends from military auto-injectors developed for nerve-gas antidotes; the EpiPen brand launched in the late 1980s and became so dominant in the United States that the trademark now functions as the everyday generic noun — hence the capital E and P the caption dropped."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/weɪt wɛrz maɪ ˈɛpipɛn/",
+          "fastIpa": "/weɪt wɛrz maɪ ˈɛpipɛn/",
+          "carefulSpeakerGuide": "WAIT / WHERE'S my EP-i-Pen",
+          "fastSpeechFeatures": [
+            "\"Where's\" is one syllable [wɛrz], fully rhotic.",
+            "A genuine pause follows \"Wait\" — the dash is a held breath while she searches."
+          ],
+          "intonationAndChunking": "Wait / — where's my EpiPen ↗. The question rises with real urgency; EP-i-Pen gets the searching peak.",
+          "keyDifference": "Careful and fluent delivery nearly coincide; urgency keeps every word clipped and clear, and the pause does the acting."
+        },
+        "naturalSpeechIpa": "/weɪt wɛrz maɪ ˈɛpipɛn/",
+        "grammar": {
+          "structure": "Discourse marker Wait + a where-question: interrogative where + contracted 's (is) + possessive noun phrase \"my EpiPen\" as subject.",
+          "points": [
+            {
+              "label": "Contracted is in a where-question",
+              "excerpt": "where's my EpiPen",
+              "explanation": "Where's fuses where + is, and the subject (my EpiPen) follows it — the standard question order. The possessive my marks the pen as hers: not any EpiPen, the one she carries for exactly this moment."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman frantically digging through her handbag on a café table, contents spilling out, panicked expression, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "06",
+      "text": "I can't breathe.",
+      "speaker": "Betty",
+      "ipa": "/aɪ kænʔ brið/",
+      "image": "rednote/betty-ep12/06.webp",
+      "sourcePanels": [
+        13,
+        14
+      ],
+      "focus": "breathe",
+      "analysis": {
+        "translation": "我喘不上气。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English, the plainest and most urgent way to report the most dangerous allergy symptom. The verb is breathe (with the voiced /ð/ ending), not the noun breath — a distinction American speakers observe automatically and learners must learn, because \"I can't breath\" is a common written error.",
+          "evidence": [
+            "\"I can't breathe\" is the standard emergency phrase in American English, understood instantly by bystanders and dispatchers",
+            "Breathe is the verb and breath the noun in all standard American usage",
+            "The contracted can't keeps the sentence at speaking speed, appropriate to the emergency"
+          ]
+        },
+        "terms": [
+          {
+            "term": "breathe",
+            "chinese": "呼吸，喘气",
+            "ipa": "/brið/",
+            "originalMeaning": "To draw air into the lungs and let it out. The verb ends in a voiced /ð/ and a long /iː/ vowel; its noun partner breath /brɛθ/ is one single exhalation or inhalation (\"take a breath\"). Confusing the pair is one of the most common spelling errors in English.",
+            "synonyms": [
+              "get air",
+              "draw breath"
+            ],
+            "antonyms": [
+              "suffocate",
+              "hold your breath"
+            ],
+            "examples": [
+              "The smoke made it hard to breathe.",
+              "Breathe in slowly through your nose."
+            ],
+            "historicalEvolution": "Breathe is the verb formed from breath (Old English brǣþ, originally \"odor, vapor\" — the visible air of life). The spelling split between breath (noun, short vowel, voiceless /θ/) and breathe (verb, long vowel, voiced /ð/) preserves an old voicing pattern also seen in bath/bathe."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/aɪ kænt brið/",
+          "fastIpa": "/aɪ kænʔ brið/",
+          "carefulSpeakerGuide": "I CAN'T BREATHE",
+          "fastSpeechFeatures": [
+            "The /t/ of \"can't\" glottalizes before the consonant: [kænʔ].",
+            "\"Breathe\" ends in a voiced fricative [ð] that can carry a slight wheeze in performance — the pronunciation itself signals the symptom."
+          ],
+          "intonationAndChunking": "I can't breathe ↘. One gasped thought group, falling and strained; BREATHE takes all the weight.",
+          "keyDifference": "Careful delivery releases the /t/ of can't; fluent (and panicked) delivery glottalizes it, compressing the sentence into a cry for help."
+        },
+        "naturalSpeechIpa": "/aɪ kænʔ brið/",
+        "grammar": {
+          "structure": "Negative modal clause: subject I + contracted can't + base verb breathe, with no object — breathing is treated as an absolute capacity.",
+          "points": [
+            {
+              "label": "can't for lost physical capacity",
+              "excerpt": "I can't breathe",
+              "explanation": "Can't here reports inability in the present moment, not prohibition. The base verb follows bare, and breathe's intransitive use (no object) is correct: one breathes, or breathes something in, and the emergency version needs nothing more."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman gripping her throat with a strained, gasping expression in a coffee shop, bystanders turning toward her, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "07",
+      "text": "Double-check your orders.",
+      "sourceText": "Double check your orders",
+      "speaker": "Betty",
+      "ipa": "/ˈdʌbəlˌtʃɛk jər ˈɔrdərz/",
+      "image": "rednote/betty-ep12/07.webp",
+      "sourcePanels": [
+        16,
+        17
+      ],
+      "focus": "Double-check",
+      "analysis": {
+        "translation": "把你们的订单都给我核对清楚。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English as a command to the café staff, with one spelling normalization: the burned-in caption writes the verb as two words, \"Double check.\" As a verb, standard American spelling hyphenates it — double-check — while the noun is usually written double check. The spoken line is identical either way, and the corrected text uses the hyphenated verb form.",
+          "evidence": [
+            "\"Double-check\" is the standard American verb for verifying something a second time, stronger than plain \"check\"",
+            "The imperative addressed to staff over their own work product (\"your orders\") is idiomatic American complaint register",
+            "Hyphenated compound verbs (double-check, re-enter) are the American convention the caption flattens"
+          ]
+        },
+        "terms": [
+          {
+            "term": "double-check",
+            "chinese": "再三核对，复查",
+            "ipa": "/ˈdʌbəlˌtʃɛk/",
+            "originalMeaning": "To verify something again, carefully, because an error would matter — a second pass over work already checked once. It implies the first check failed or cannot be trusted, which is precisely the accusation being delivered.",
+            "synonyms": [
+              "verify again",
+              "re-check",
+              "go over once more"
+            ],
+            "antonyms": [
+              "take on faith",
+              "glance over",
+              "assume it's right"
+            ],
+            "examples": [
+              "Double-check the address before you hit send.",
+              "Pilots double-check the fuel calculation every single flight."
+            ],
+            "historicalEvolution": "Check in the verification sense comes from chess (the Persian shāh, \"king,\" via checkmate). Double-check compounds it in the twentieth century as aviation, medicine, and computing made the second verification a formal safety ritual."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ˈdʌbəlˌtʃɛk jɔr ˈɔrdərz/",
+          "fastIpa": "/ˈdʌbəlˌtʃɛk jər ˈɔrdərz/",
+          "carefulSpeakerGuide": "DOU-ble-CHECK your OR-ders",
+          "fastSpeechFeatures": [
+            "\"Your\" reduces to [jər] in its unstressed slot.",
+            "The compound \"double-check\" carries two beats, with the second (CHECK) stronger — the command's hammer."
+          ],
+          "intonationAndChunking": "Double-check your orders ↘. One commanding thought group with a hard fall — an instruction, not a request.",
+          "keyDifference": "Careful delivery gives \"your\" a full [jɔr]; fluent delivery shrinks it, and the order lands entirely on DOUBLE-CHECK... ORDERS."
+        },
+        "naturalSpeechIpa": "/ˈdʌbəlˌtʃɛk jər ˈɔrdərz/",
+        "grammar": {
+          "structure": "Imperative clause: compound verb double-check + object \"your orders,\" with the staff as the understood plural subject.",
+          "points": [
+            {
+              "label": "Imperative with possessive object assigning blame",
+              "excerpt": "your orders",
+              "explanation": "The possessive your is pointed: not \"the orders\" but yours — the staff's own work, returned to them for verification. The grammar assigns ownership of the error before any apology is offered."
+            },
+            {
+              "label": "Hyphenated compound verb",
+              "excerpt": "Double-check",
+              "explanation": "Double-check functions as a single verb; the hyphen marks the compound in writing. The caption's two-word \"Double check\" is the noun spelling used for a verb — a common slip that the corrected text fixes without changing the sound."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman standing at a café counter holding up the offending cup, demanding answers from the staff, order slips on the counter, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    },
+    {
+      "id": "08",
+      "text": "You owe me a new drink — and an ambulance.",
+      "speaker": "Betty",
+      "ipa": "/ju oʊ mi ə nu drɪŋk ənd ən ˈæmbjələns/",
+      "image": "rednote/betty-ep12/08.webp",
+      "sourcePanels": [
+        18,
+        19,
+        20
+      ],
+      "focus": "owe",
+      "analysis": {
+        "translation": "你欠我一杯新的——还有一辆救护车。",
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "Yes — natural American English, a compensation demand with a comic escalation. \"You owe me\" is the standard American claim frame (money, apologies, favors), and the dash-plus-addition structure — a modest remedy, then an outrageous one — is a classic American joke rhythm.",
+          "evidence": [
+            "\"You owe me\" + thing is the everyday American formula for demanding compensation",
+            "The afterthought dash (\"— and an ambulance\") mirrors spoken comic timing exactly",
+            "\"A new drink\" as the baseline remedy is precisely what an American café would offer for a wrong order"
+          ]
+        },
+        "terms": [
+          {
+            "term": "owe",
+            "chinese": "欠",
+            "ipa": "/oʊ/",
+            "originalMeaning": "To be under an obligation to give something — money, a replacement, an apology, a favor. The pattern owe + person + thing covers all of them: the debt can be financial, moral, or, as here, compensatory.",
+            "synonyms": [
+              "be in debt for",
+              "have to make good on"
+            ],
+            "antonyms": [
+              "be owed",
+              "be even",
+              "owe nothing"
+            ],
+            "examples": [
+              "You owe me twenty dollars for the tickets.",
+              "He owes her an apology for missing the recital."
+            ],
+            "historicalEvolution": "Owe comes from Old English āgan, \"to possess\" — the same root as ought and own. The meaning slid from \"possess\" to \"possess what belongs to another,\" hence \"must give back\": one of English's neatest semantic journeys, from having to owing."
+          },
+          {
+            "term": "ambulance",
+            "chinese": "救护车",
+            "ipa": "/ˈæmbjələns/",
+            "originalMeaning": "A vehicle equipped and staffed to rush sick or injured people to hospital. As a demand, it is the punchline escalation: the drink is the store's small debt; the ambulance bills the store for the medical emergency it caused.",
+            "synonyms": [
+              "emergency vehicle",
+              "medic unit"
+            ],
+            "antonyms": [
+              "a ride home",
+              "a taxi"
+            ],
+            "examples": [
+              "Someone call an ambulance — he's fainted.",
+              "The ambulance arrived within six minutes."
+            ],
+            "historicalEvolution": "Ambulance comes from French hôpital ambulant, a \"walking hospital\" — a field unit that moved with armies, from Latin ambulare, \"to walk.\" The word transferred from the mobile medical unit to its vehicle in the nineteenth century."
+          }
+        ],
+        "pronunciation": {
+          "slowIpa": "/ju oʊ mi ə nu drɪŋk ənd ən ˈæmbjələns/",
+          "fastIpa": "/ju oʊ mi ə nu drɪŋk ənd ən ˈæmbjələns/",
+          "carefulSpeakerGuide": "You OWE me a NEW DRINK / — and an AM-bu-lance",
+          "fastSpeechFeatures": [
+            "\"And an\" compresses to [ənd ən] in the dash's wake, keeping the add-on light until AMBULANCE lands.",
+            "A real beat of silence at the dash lets the escalation register — comic timing is a pronunciation feature here."
+          ],
+          "intonationAndChunking": "You owe me a new drink / — and an ambulance ↘. Two thought groups: the reasonable demand, a pause, then the outrageous one delivered deadpan with a heavy fall.",
+          "keyDifference": "Careful delivery spaces the two demands evenly; fluent delivery rushes the first and savors the pause, so the ambulance arrives as the punchline."
+        },
+        "naturalSpeechIpa": "/ju oʊ mi ə nu drɪŋk ənd ən ˈæmbjələns/",
+        "grammar": {
+          "structure": "Declarative clause with a double-object verb: subject You + owe + indirect object me + direct object \"a new drink,\" extended by a dashed coordinated afterthought \"and an ambulance\" (a second direct object).",
+          "points": [
+            {
+              "label": "Double-object construction with owe",
+              "excerpt": "You owe me a new drink",
+              "explanation": "Owe takes two objects in a row — the creditor (me) first, then the thing owed (a new drink) — with no preposition. The alternative \"You owe a new drink to me\" is grammatical but clumsy; the double-object order is the idiomatic claim."
+            },
+            {
+              "label": "Dashed afterthought as a second object",
+              "excerpt": "and an ambulance",
+              "explanation": "The dash detaches the second object for comic timing while and keeps it grammatically parallel to the first: owe me [a new drink] and [an ambulance]. The parallelism is what makes the escalation land as wit rather than rambling."
+            }
+          ]
+        },
+        "imagePrompt": "Photorealistic 16:9 photograph of a young woman at a café counter with arms crossed, one eyebrow raised in outrageous demand, the offending cup in front of her, medium shot, bright natural light. No text, captions, logos, or watermarks."
+      }
+    }
+  ]
+}

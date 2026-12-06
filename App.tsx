@@ -52,6 +52,7 @@ const TodayView = lazyScreen('study', () => import('./views/today/TodayView').th
 const AppNavigation = lazyScreen('navigation', () => import('./components/AppNavigation').then(module => ({ default: React.memo(module.default) })));
 const SentencesView = lazyScreen('sentences', () => import('./views/SentencesView').then(module => ({ default: React.memo(module.SentencesView) })));
 const RealLifeView = lazyScreen('real-life', () => import('./views/RealLifeView').then(module => ({ default: React.memo(module.RealLifeView) })));
+const RedNoteView = lazyScreen('rednote', () => import('./views/RedNoteView').then(module => ({ default: React.memo(module.RedNoteView) })));
 const EssaysView = lazyScreen('essays', () => import('./views/EssaysView').then(module => ({ default: React.memo(module.EssaysView) })));
 const DetailView = lazyScreen('detail', () => import('./views/DetailView').then(module => ({ default: React.memo(module.DetailView) })));
 const SignInScreen = lazyScreen('sign-in', () => import('./components/AppGateScreens').then(module => ({ default: module.SignInScreen })));
@@ -76,6 +77,7 @@ const TAB_SCREENS = {
   sentences: SentencesView,
   'real-life': RealLifeView,
   essays: EssaysView,
+  rednote: RedNoteView,
 } satisfies Record<ViewState, { preload: () => void }>;
 
 const isTabView = (value: string): value is ViewState => Object.prototype.hasOwnProperty.call(TAB_SCREENS, value);
@@ -183,6 +185,17 @@ function SignedInApp({ user }: { user: AuthUser }) {
   }, [dismissJobNotice, handleBatchImport, handleGenerateAllSpeech]);
 
   const { fetchSensesForWord, saveVocabSense } = useSenseLookup(handleSave);
+
+  // The catalog tabs (Real Life, RedNote Scenes) open their lines' lessons the same way; only their progress
+  // records differ, so each tab passes its own.
+  const catalogTabProps = {
+    onOpenSentence: handleViewSentence,
+    onUpdateSRS: updateSRS,
+    isSentenceSaved,
+    onScroll: handleScroll,
+    findSaved: findSavedItem,
+    onOpenCard: openCardPopup,
+  };
 
   // A look-up asked for on a card, in the card popup, on a tab or in the search's own results: the search
   // (services/searchRequests, components/GlobalSearch) runs it as an expression picked on screen. `context` is the
@@ -432,15 +445,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
         </TabScreen>
 
         <TabScreen shown={currentView === 'real-life'}>
-          <RealLifeView
-            onOpenSentence={handleViewSentence}
-            progressItems={shownRealLifeProgress}
-            onUpdateSRS={updateSRS}
-            isSentenceSaved={isSentenceSaved}
-            onScroll={handleScroll}
-            findSaved={findSavedItem}
-            onOpenCard={openCardPopup}
-          />
+          <RealLifeView {...catalogTabProps} progressItems={shownRealLifeProgress} />
         </TabScreen>
 
         <TabScreen shown={currentView === 'essays'}>
@@ -450,6 +455,11 @@ function SignedInApp({ user }: { user: AuthUser }) {
             progressItems={shownEssayProgress}
             onScroll={handleScroll}
           />
+        </TabScreen>
+
+        <TabScreen shown={currentView === 'rednote'}>
+          {/* RedNote's progress index picks its own kind out of every sentence item (indexRedNoteProgress). */}
+          <RedNoteView {...catalogTabProps} progressItems={allSentenceItems} />
         </TabScreen>
       </main>
 

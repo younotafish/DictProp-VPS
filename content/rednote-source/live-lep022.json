@@ -1,0 +1,1672 @@
+{
+ "id": "live-lep022",
+ "source": "live",
+ "title": "没订酒店 walk-in 入住",
+ "eyebrow": "Live English 身临其境学英语",
+ "description": "没预订直接 walk-in：问空房、问价（含税 180）、问杂费与 100 美元预授权、出示证件、早餐/Wi-Fi/退房时间一次问清。烧录字幕仅一处句首小写 here's，已订正并留档；平台字幕轨是另一套台词与 $184 价格，不采用。",
+ "level": "B1",
+ "accent": "sky",
+ "sourceUrl": "https://www.rednote.com/discovery/item/6afd80c6000000001f014f4c?type=video&xsec_token=ABiQfrSal661uEOVDz4zQ8v9_96xSxXjSGFTKR0zgGBsA=&xsec_source=pc_share",
+ "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+ "sentences": [
+  {
+   "id": "01",
+   "text": "Hi, I don't have a reservation.",
+   "speaker": "客人",
+   "ipa": "/haɪ aɪ doʊnt hæv ə ˌrɛzɚˈveɪʃən/",
+   "image": "rednote/live-lep022/01.webp",
+   "sourcePanels": [
+    2
+   ],
+   "focus": "don't have a reservation",
+   "analysis": {
+    "translation": "你好，我没有预订。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the standard walk-in opener at a US hotel; stating 'no reservation' up front sets the whole check-in path.",
+     "evidence": [
+      "Walk-ins are routine at American hotels.",
+      "The negative is stated plainly, without apology."
+     ]
+    },
+    "terms": [
+     {
+      "term": "reservation",
+      "chinese": "预订",
+      "ipa": "/ˌrɛzɚˈveɪʃən/",
+      "originalMeaning": "A room booked in advance; here, the thing she does not have.",
+      "synonyms": [
+       "booking",
+       "a room booked"
+      ],
+      "antonyms": [
+       "walk-in",
+       "no booking"
+      ],
+      "examples": [
+       "I don't have a reservation.",
+       "No reservation? We can check availability."
+      ],
+      "historicalEvolution": "Latin 'reservare', 'to keep back'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/haɪ aɪ doʊnt hæv ə ˌrɛzɚˈveɪʃən/",
+     "fastIpa": "/haɪ aɪ doʊnt hæv ə ˌrɛzɚˈveɪʃən/",
+     "carefulSpeakerGuide": "HI, / I don't HAVE a reserVAtion",
+     "fastSpeechFeatures": [
+      "Even, matter-of-fact stress."
+     ],
+     "intonationAndChunking": "Hi, / I don't have a reservation ↘ — walk-in declared.",
+     "keyDifference": "No reduction; clarity opens the negotiation."
+    },
+    "naturalSpeechIpa": "/haɪ aɪ doʊnt hæv ə ˌrɛzɚˈveɪʃən/",
+    "grammar": {
+     "structure": "A greeting plus negative statement: 'Hi, I don't have a reservation'.",
+     "points": [
+      {
+       "label": "Negative opener",
+       "excerpt": "don't have a reservation",
+       "explanation": "Leading with the missing reservation is efficient: the clerk's next question (availability) follows automatically."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "02",
+   "text": "Do you have any rooms available tonight?",
+   "speaker": "客人",
+   "ipa": "/du ju hæv ˈɛni rumz əˈveɪləbəl təˈnaɪt/",
+   "image": "rednote/live-lep022/02.webp",
+   "sourcePanels": [
+    3
+   ],
+   "focus": "any rooms available",
+   "analysis": {
+    "translation": "今晚还有空房吗？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the walk-in's core question; 'any rooms available' is the standard availability phrasing.",
+     "evidence": [
+      "'Any' fits questions expecting an uncertain answer.",
+      "'Tonight' scopes the stay to one night by default."
+     ]
+    },
+    "terms": [
+     {
+      "term": "available",
+      "chinese": "有空的；可订的",
+      "ipa": "/əˈveɪləbəl/",
+      "originalMeaning": "Free to be booked or used.",
+      "synonyms": [
+       "open",
+       "vacant"
+      ],
+      "antonyms": [
+       "sold out",
+       "taken"
+      ],
+      "examples": [
+       "Do you have any rooms available tonight?",
+       "Only one room is available."
+      ],
+      "historicalEvolution": "From 'avail' (Latin 'valere', to be strong); the booking sense is modern."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/du ju hæv ˈɛni rumz əˈveɪləbəl təˈnaɪt/",
+     "fastIpa": "/du ju hæv ˈɛni rumz əˈveɪləbəl təˈnaɪt/",
+     "carefulSpeakerGuide": "Do you have ANY rooms / aVAILable toNIGHT?",
+     "fastSpeechFeatures": [
+      "Stress on 'any' and 'available' — existence is the question."
+     ],
+     "intonationAndChunking": "Do you have any rooms available tonight? ↗ — the walk-in's hope.",
+     "keyDifference": "Little reduction; availability questions stay explicit."
+    },
+    "naturalSpeechIpa": "/du ju hæv ˈɛni rumz əˈveɪləbəl təˈnaɪt/",
+    "grammar": {
+     "structure": "A yes/no availability question: 'Do you have any rooms available tonight?'",
+     "points": [
+      {
+       "label": "Postposed adjective",
+       "excerpt": "rooms available",
+       "explanation": "'Available' follows the noun it modifies ('rooms available' = rooms that are available) — the standard order for this adjective in availability talk."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "03",
+   "text": "Yes, we have a king room.",
+   "speaker": "前台",
+   "ipa": "/jɛs wi hæv ə kɪŋ rum/",
+   "image": "rednote/live-lep022/03.webp",
+   "sourcePanels": [
+    4
+   ],
+   "focus": "king room",
+   "analysis": {
+    "translation": "有的，我们还有一间大床房。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'king room' is the standard US category: a room with a king-size bed, the largest standard bed.",
+     "evidence": [
+      "Bed-size naming (king, queen, double) is how US hotels label rooms.",
+      "The clerk answers availability and type in one line."
+     ]
+    },
+    "terms": [
+     {
+      "term": "king room",
+      "chinese": "大床房",
+      "ipa": "/kɪŋ rum/",
+      "originalMeaning": "A hotel room with a king-size bed (about 76 inches wide).",
+      "synonyms": [
+       "king-bed room",
+       "a king"
+      ],
+      "antonyms": [
+       "queen room",
+       "twin room"
+      ],
+      "examples": [
+       "We have a king room left.",
+       "A king room for tonight is $180."
+      ],
+      "historicalEvolution": "Bed sizes were standardized by US manufacturers in the 20th century; 'king' is the top grade."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/jɛs wi hæv ə kɪŋ rum/",
+     "fastIpa": "/jɛs wi hæv ə kɪŋ rum/",
+     "carefulSpeakerGuide": "YES, / we have a KING ROOM",
+     "fastSpeechFeatures": [
+      "Stress on the category — what kind is the news."
+     ],
+     "intonationAndChunking": "Yes, we have a king room ↘ — good news for a walk-in.",
+     "keyDifference": "No reduction; the offer is stated plainly."
+    },
+    "naturalSpeechIpa": "/jɛs wi hæv ə kɪŋ rum/",
+    "grammar": {
+     "structure": "An affirmative answer naming the room type: 'Yes, we have a king room'.",
+     "points": [
+      {
+       "label": "Category answer",
+       "excerpt": "a king room",
+       "explanation": "The indefinite 'a' introduces the one available unit; the category word does the describing."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "04",
+   "text": "It's one-eighty for tonight, including tax.",
+   "speaker": "前台",
+   "ipa": "/ɪts wʌn ˈeɪɾi fɚ təˈnaɪt ɪnˈkludɪŋ tæks/",
+   "image": "rednote/live-lep022/04.webp",
+   "sourcePanels": [
+    5,
+    6
+   ],
+   "focus": "one-eighty",
+   "analysis": {
+    "translation": "今晚 180 美元，含税。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — prices are quoted in spoken shorthand: 'one-eighty' means $180. The platform transcript says $184; the burned caption says one-eighty, and the caption is authoritative. 'Including tax' is the honest total-price statement US guests listen for.",
+     "evidence": [
+      "Spoken prices drop the dollar word and compress the number.",
+      "US prices are usually quoted before tax, so 'including tax' is real information."
+     ]
+    },
+    "terms": [
+     {
+      "term": "one-eighty",
+      "chinese": "一百八十（美元）",
+      "ipa": "/wʌn ˈeɪti/",
+      "originalMeaning": "The spoken form of 180, standard for prices.",
+      "synonyms": [
+       "a hundred eighty",
+       "180"
+      ],
+      "antonyms": [
+       "one-eight-four (184, the transcript's error)",
+       "eighty"
+      ],
+      "examples": [
+       "It's one-eighty for tonight.",
+       "The room is one-eighty, tax included."
+      ],
+      "historicalEvolution": "American spoken numbers group hundreds this way ('one-fifty', 'two-twenty') in prices."
+     },
+     {
+      "term": "including tax",
+      "chinese": "含税",
+      "ipa": "/ɪnˈkludɪŋ tæks/",
+      "originalMeaning": "With tax already counted in the stated price.",
+      "synonyms": [
+       "tax included",
+       "all-in"
+      ],
+      "antonyms": [
+       "plus tax",
+       "before tax"
+      ],
+      "examples": [
+       "It's one-eighty, including tax.",
+       "Breakfast is eighteen dollars including tax."
+      ],
+      "historicalEvolution": "A transparency formula from retail and hospitality."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɪts wʌn ˈeɪti fɔr təˈnaɪt ɪnˈkludɪŋ tæks/",
+     "fastIpa": "/ɪts wʌn ˈeɪɾi fɚ təˈnaɪt ɪnˈkludɪŋ tæks/",
+     "carefulSpeakerGuide": "It's ONE-EIGHTy / for toNIGHT, / inCLUDing TAX",
+     "fastSpeechFeatures": [
+      "'eighty' flaps to /ˈeɪɾi/ in fluent speech."
+     ],
+     "intonationAndChunking": "It's one-eighty for tonight, / including tax ↘ — the full price, honestly stated.",
+     "keyDifference": "Fluent delivery flaps 'eighty'; careful delivery keeps the price extra clear."
+    },
+    "naturalSpeechIpa": "/ɪts wʌn ˈeɪɾi fɚ təˈnaɪt ɪnˈkludɪŋ tæks/",
+    "grammar": {
+     "structure": "A price statement across two caption halves: 'It's one-eighty for tonight, including tax'.",
+     "points": [
+      {
+       "label": "Spoken price form",
+       "excerpt": "one-eighty",
+       "explanation": "'One-eighty' packs 180 into two beats; the split captions (price, then 'including tax') are one sentence, and the tax phrase is a non-restrictive addition at the end."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "05",
+   "text": "That's within my budget.",
+   "speaker": "客人",
+   "ipa": "/ðæts wɪˈðɪn maɪ ˈbʌdʒət/",
+   "image": "rednote/live-lep022/05.webp",
+   "sourcePanels": [
+    7
+   ],
+   "focus": "within my budget",
+   "analysis": {
+    "translation": "在我的预算之内。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'within my budget' is the standard way to accept a price as affordable.",
+     "evidence": [
+      "'Within' (inside the limit) is the budget preposition.",
+      "It accepts the price without haggling."
+     ]
+    },
+    "terms": [
+     {
+      "term": "within my budget",
+      "chinese": "在我的预算内",
+      "ipa": "/wɪˈðɪn maɪ ˈbʌdʒət/",
+      "originalMeaning": "Costing no more than the amount set aside.",
+      "synonyms": [
+       "in my price range",
+       "affordable"
+      ],
+      "antonyms": [
+       "over budget",
+       "too much"
+      ],
+      "examples": [
+       "That's within my budget.",
+       "Keep it within my budget, please."
+      ],
+      "historicalEvolution": "French 'bougette', a little bag — money carried in a pouch became the spending plan."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ðæts wɪˈðɪn maɪ ˈbʌdʒət/",
+     "fastIpa": "/ðæts wɪˈðɪn maɪ ˈbʌdʒət/",
+     "carefulSpeakerGuide": "That's withIN my BUDget",
+     "fastSpeechFeatures": [
+      "Stress on 'within' and 'budget' — the limit check passed."
+     ],
+     "intonationAndChunking": "That's within my budget ↘ — price accepted.",
+     "keyDifference": "No reduction; the acceptance is complete."
+    },
+    "naturalSpeechIpa": "/ðæts wɪˈðɪn maɪ ˈbʌdʒət/",
+    "grammar": {
+     "structure": "An acceptance statement: 'That's within my budget' — 'that' is the quoted price.",
+     "points": [
+      {
+       "label": "Limit preposition 'within'",
+       "excerpt": "within my budget",
+       "explanation": "'Within' draws the budget as a container with a boundary; the price falls inside it, so she can proceed."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "06",
+   "text": "Are there any additional fees?",
+   "speaker": "客人",
+   "ipa": "/ɑr ðɛr ˈɛni əˈdɪʃənəl fiz/",
+   "image": "rednote/live-lep022/06.webp",
+   "sourcePanels": [
+    8
+   ],
+   "focus": "additional fees",
+   "analysis": {
+    "translation": "还有其他额外费用吗？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the smart traveler's question in the era of resort fees; 'additional fees' is the exact consumer phrase.",
+     "evidence": [
+      "Asking before check-in prevents checkout surprises.",
+      "'Any' keeps the question open to fees of any kind."
+     ]
+    },
+    "terms": [
+     {
+      "term": "additional fees",
+      "chinese": "额外费用",
+      "ipa": "/əˈdɪʃənəl fiz/",
+      "originalMeaning": "Charges beyond the quoted price.",
+      "synonyms": [
+       "extra fees",
+       "hidden fees"
+      ],
+      "antonyms": [
+       "included charges",
+       "the rate"
+      ],
+      "examples": [
+       "Are there any additional fees?",
+       "Watch out for additional fees at checkout."
+      ],
+      "historicalEvolution": "Latin 'addere'; the consumer-vigilance use grew with drip pricing."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɑr ðɛr ˈɛni əˈdɪʃənəl fiz/",
+     "fastIpa": "/ɑr ðɛr ˈɛni əˈdɪʃənəl fiz/",
+     "carefulSpeakerGuide": "Are there ANY / aDDItional FEES?",
+     "fastSpeechFeatures": [
+      "Stress on 'additional fees' — the feared items."
+     ],
+     "intonationAndChunking": "Are there any additional fees? ↗ — total price, please.",
+     "keyDifference": "No reduction; vigilance is articulated."
+    },
+    "naturalSpeechIpa": "/ɑr ðɛr ˈɛni əˈdɪʃənəl fiz/",
+    "grammar": {
+     "structure": "An existential question: 'Are there any additional fees?'",
+     "points": [
+      {
+       "label": "There-question",
+       "excerpt": "Are there any additional fees",
+       "explanation": "'Are there any...' asks whether something exists at all — the right grammar for unknown charges lurking in a bill."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "07",
+   "text": "No other required fees, just a hundred-dollar hold for incidentals.",
+   "speaker": "前台",
+   "ipa": "/noʊ ˈʌðɚ rɪˈkwaɪɚd fiz dʒʌs ə ˈhʌndrəd ˈdɑlɚ hoʊld fɚ ˌɪnsəˈdɛntəlz/",
+   "image": "rednote/live-lep022/07.webp",
+   "sourcePanels": [
+    9,
+    10
+   ],
+   "focus": "hold for incidentals",
+   "analysis": {
+    "translation": "没有其他必须付的费用，只有一笔 100 美元的杂费预授权。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the 'hold for incidentals' is a universal US hotel practice: a temporary card authorization covering possible minibar or damage charges.",
+     "evidence": [
+      "'Incidentals' is the industry's word for small extra charges.",
+      "'Just' minimizes the hold — reassurance built into the sentence."
+     ]
+    },
+    "terms": [
+     {
+      "term": "hold for incidentals",
+      "chinese": "杂费预授权",
+      "ipa": "/hoʊld fɚ ˌɪnsəˈdɛntəlz/",
+      "originalMeaning": "A temporary block on card funds to cover possible extra charges during a stay.",
+      "synonyms": [
+       "incidentals hold",
+       "security deposit (similar)"
+      ],
+      "antonyms": [
+       "a charge",
+       "a fee"
+      ],
+      "examples": [
+       "Just a hundred-dollar hold for incidentals.",
+       "The hold for incidentals drops off after checkout."
+      ],
+      "historicalEvolution": "Latin 'incidere', 'to fall upon' — incidentals are the small things that happen to fall on the bill."
+     },
+     {
+      "term": "required fees",
+      "chinese": "必须支付的费用",
+      "ipa": "/rɪˈkwaɪɚd fiz/",
+      "originalMeaning": "Charges the guest cannot decline.",
+      "synonyms": [
+       "mandatory fees",
+       "must-pay charges"
+      ],
+      "antonyms": [
+       "optional fees",
+       "voluntary charges"
+      ],
+      "examples": [
+       "No other required fees.",
+       "Required fees must be disclosed."
+      ],
+      "historicalEvolution": "The consumer-protection vocabulary of the resort-fee era."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/noʊ ˈʌðɚ rɪˈkwaɪɚd fiz dʒʌst ə ˈhʌndrəd ˈdɑlɚ hoʊld fɔr ˌɪnsəˈdɛntəlz/",
+     "fastIpa": "/noʊ ˈʌðɚ rɪˈkwaɪɚd fiz dʒʌs ə ˈhʌndrəd ˈdɑlɚ hoʊld fɚ ˌɪnsəˈdɛntəlz/",
+     "carefulSpeakerGuide": "No OTHer reQUIRED FEES, / just a HUNdred-dollar HOLD / for inciDENtals",
+     "fastSpeechFeatures": [
+      "'just' clips its /t/; 'for' weakens."
+     ],
+     "intonationAndChunking": "No other required fees, / just a hundred-dollar hold for incidentals ↘ — one exception, minimized.",
+     "keyDifference": "Fluent delivery clips 'just'; careful delivery keeps the terms precise."
+    },
+    "naturalSpeechIpa": "/noʊ ˈʌðɚ rɪˈkwaɪɚd fiz dʒʌs ə ˈhʌndrəd ˈdɑlɚ hoʊld fɚ ˌɪnsəˈdɛntəlz/",
+    "grammar": {
+     "structure": "A two-part answer across split captions: denial of fees + the one exception, the incidentals hold.",
+     "points": [
+      {
+       "label": "Minimizing exception",
+       "excerpt": "just a hundred-dollar hold",
+       "explanation": "'Just' frames the hold as the single, small exception; 'hold' (authorization, not charge) is the distinction the next sentence spells out."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "08",
+   "text": "It's a temporary hold, not an extra charge.",
+   "speaker": "前台",
+   "ipa": "/ɪts ə ˈtɛmpəˌrɛri hoʊld nɑt ən ˈɛkstrə tʃɑrdʒ/",
+   "image": "rednote/live-lep022/08.webp",
+   "sourcePanels": [
+    11,
+    12
+   ],
+   "focus": "temporary hold",
+   "analysis": {
+    "translation": "这只是临时冻结，不是额外收费。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — clerks make this exact distinction daily: a hold ties up credit temporarily but is not a charge.",
+     "evidence": [
+      "The 'not X' correction structure is the standard clarification.",
+      "Guests routinely confuse holds with charges; the sentence preempts it."
+     ]
+    },
+    "terms": [
+     {
+      "term": "temporary hold",
+      "chinese": "临时冻结（预授权）",
+      "ipa": "/ˈtɛmpəˌrɛri hoʊld/",
+      "originalMeaning": "A short-term block on funds that is released later.",
+      "synonyms": [
+       "authorization hold",
+       "pending hold"
+      ],
+      "antonyms": [
+       "permanent charge",
+       "a fee"
+      ],
+      "examples": [
+       "It's a temporary hold, not an extra charge.",
+       "The temporary hold falls off in a few days."
+      ],
+      "historicalEvolution": "Banking language from card authorization systems."
+     },
+     {
+      "term": "extra charge",
+      "chinese": "额外收费",
+      "ipa": "/ˈɛkstrə tʃɑrdʒ/",
+      "originalMeaning": "An additional amount actually charged.",
+      "synonyms": [
+       "additional fee",
+       "surcharge"
+      ],
+      "antonyms": [
+       "included",
+       "no charge"
+      ],
+      "examples": [
+       "It's not an extra charge.",
+       "No extra charge for the hold."
+      ],
+      "historicalEvolution": "Standard consumer vocabulary."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɪts ə ˈtɛmpəˌrɛri hoʊld nɑt ən ˈɛkstrə tʃɑrdʒ/",
+     "fastIpa": "/ɪts ə ˈtɛmpəˌrɛri hoʊld nɑt ən ˈɛkstrə tʃɑrdʒ/",
+     "carefulSpeakerGuide": "It's a TEMporary HOLD, / not an EXtra CHARGE",
+     "fastSpeechFeatures": [
+      "Stress splits between the two poles of the contrast."
+     ],
+     "intonationAndChunking": "It's a temporary hold, / not an extra charge ↘ — distinction made.",
+     "keyDifference": "Little reduction; the contrast must be unmistakable."
+    },
+    "naturalSpeechIpa": "/ɪts ə ˈtɛmpəˌrɛri hoʊld nɑt ən ˈɛkstrə tʃɑrdʒ/",
+    "grammar": {
+     "structure": "A contrastive clarification: 'It's a temporary hold, not an extra charge'.",
+     "points": [
+      {
+       "label": "Contrastive negation",
+       "excerpt": "not an extra charge",
+       "explanation": "The 'not + noun' tail corrects the likely misunderstanding — the sentence is built as definition by contrast."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "09",
+   "text": "Could I see your ID and a credit card?",
+   "speaker": "前台",
+   "ipa": "/kʊd aɪ si jɚ aɪ di ənd ə ˈkrɛdət kɑrd/",
+   "image": "rednote/live-lep022/09.webp",
+   "sourcePanels": [
+    13
+   ],
+   "focus": "your ID",
+   "analysis": {
+    "translation": "可以出示一下您的身份证件和信用卡吗？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the standard check-in request; hotels require a government ID and a card for the hold.",
+     "evidence": [
+      "'Could I see...?' is the polite demand formula.",
+      "'ID' is always letters, pronounced /aɪ di/."
+     ]
+    },
+    "terms": [
+     {
+      "term": "ID",
+      "chinese": "身份证件",
+      "ipa": "/aɪ di/",
+      "originalMeaning": "An identification document, usually a driver's license or passport.",
+      "synonyms": [
+       "identification",
+       "driver's license"
+      ],
+      "antonyms": [
+       "key card",
+       "room key"
+      ],
+      "examples": [
+       "Could I see your ID and a credit card?",
+       "Show your ID at check-in."
+      ],
+      "historicalEvolution": "Initialism of 'identification', standard since the mid-20th century."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/kʊd aɪ si jɔr aɪ di ənd ə ˈkrɛdət kɑrd/",
+     "fastIpa": "/kʊd aɪ si jɚ aɪ di ənd ə ˈkrɛdət kɑrd/",
+     "carefulSpeakerGuide": "Could I SEE your ID / and a CREDit CARD?",
+     "fastSpeechFeatures": [
+      "'your' weakens to /jɚ/ in fluent speech."
+     ],
+     "intonationAndChunking": "Could I see your ID / and a credit card? ↗ — documents, please.",
+     "keyDifference": "Fluent delivery lightens 'your'; the document names stay clear."
+    },
+    "naturalSpeechIpa": "/kʊd aɪ si jɚ aɪ di ənd ə ˈkrɛdət kɑrd/",
+    "grammar": {
+     "structure": "A polite request question: 'Could I see your ID and a credit card?'",
+     "points": [
+      {
+       "label": "Could I see frame",
+       "excerpt": "Could I see your ID",
+       "explanation": "'Could I see' requests a showing, not a handing-over — the guest displays the documents, the standard privacy-preserving formula."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "10",
+   "text": "Here's my passport and my card.",
+   "speaker": "客人",
+   "ipa": "/hɪrz maɪ ˈpæsˌpɔrt ən maɪ kɑrd/",
+   "image": "rednote/live-lep022/10.webp",
+   "sourcePanels": [
+    14
+   ],
+   "focus": "passport",
+   "analysis": {
+    "translation": "这是我的护照和信用卡。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the natural hand-over line. The burned caption writes it with a lowercase 'h' ('here's my passport and my card.'), a caption typo; the sentence itself is standard, so the text here capitalizes it and the original is kept in the source line.",
+     "evidence": [
+      "'Here's...' is the standard presenting formula.",
+      "A passport is the natural ID for an international traveler."
+     ]
+    },
+    "terms": [
+     {
+      "term": "passport",
+      "chinese": "护照",
+      "ipa": "/ˈpæsˌpɔrt/",
+      "originalMeaning": "The government booklet identifying a traveler internationally.",
+      "synonyms": [
+       "travel document",
+       "ID"
+      ],
+      "antonyms": [
+       "visa",
+       "boarding pass"
+      ],
+      "examples": [
+       "Here's my passport and my card.",
+       "Keep your passport in the hotel safe."
+      ],
+      "historicalEvolution": "French 'passeport' — permission to pass a port or gate."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/hɪrz maɪ ˈpæsˌpɔrt ənd maɪ kɑrd/",
+     "fastIpa": "/hɪrz maɪ ˈpæsˌpɔrt ən maɪ kɑrd/",
+     "carefulSpeakerGuide": "HERE'S my PASSport / and my CARD",
+     "fastSpeechFeatures": [
+      "'and' reduces to /ən/ in fluent speech."
+     ],
+     "intonationAndChunking": "Here's my passport and my card ↘ — documents delivered.",
+     "keyDifference": "Fluent delivery lightens 'and'; careful delivery separates the two items."
+    },
+    "naturalSpeechIpa": "/hɪrz maɪ ˈpæsˌpɔrt ən maɪ kɑrd/",
+    "grammar": {
+     "structure": "A presentational sentence: 'Here's my passport and my card' — the original caption's lowercase first letter is a typo, corrected here.",
+     "points": [
+      {
+       "label": "Presentational 'here's'",
+       "excerpt": "Here's my passport and my card",
+       "explanation": "'Here's' presents both documents in one gesture; the caption's lowercase 'h' is a typing slip, not a language feature — worth noticing because learners copy captions exactly."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   },
+   "sourceText": "here's my passport and my card."
+  },
+  {
+   "id": "11",
+   "text": "I'm just staying one night.",
+   "speaker": "客人",
+   "ipa": "/aɪm dʒʌs ˈsteɪŋ wʌn naɪt/",
+   "image": "rednote/live-lep022/11.webp",
+   "sourcePanels": [
+    15
+   ],
+   "focus": "staying one night",
+   "analysis": {
+    "translation": "我只住一晚。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — a routine detail that confirms the rate's scope; 'just' keeps the stay minimal.",
+     "evidence": [
+      "One-night walk-ins are a standard category.",
+      "The clerk needs the length for the rate and the hold."
+     ]
+    },
+    "terms": [
+     {
+      "term": "stay one night",
+      "chinese": "住一晚",
+      "ipa": "/steɪ wʌn naɪt/",
+      "originalMeaning": "To spend a single night at a hotel.",
+      "synonyms": [
+       "stay overnight",
+       "one-night stay"
+      ],
+      "antonyms": [
+       "stay a week",
+       "extend"
+      ],
+      "examples": [
+       "I'm just staying one night.",
+       "We're staying one night in Miami."
+      ],
+      "historicalEvolution": "The hotel sense of 'stay' as a noun/verb pair is centuries old."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/aɪm dʒʌst ˈsteɪŋ wʌn naɪt/",
+     "fastIpa": "/aɪm dʒʌs ˈsteɪŋ wʌn naɪt/",
+     "carefulSpeakerGuide": "I'm JUST STAYing ONE NIGHT",
+     "fastSpeechFeatures": [
+      "'just' clips before 'staying'."
+     ],
+     "intonationAndChunking": "I'm just staying one night ↘ — scope set.",
+     "keyDifference": "Fluent delivery clips 'just'; careful delivery keeps it full."
+    },
+    "naturalSpeechIpa": "/aɪm dʒʌs ˈsteɪŋ wʌn naɪt/",
+    "grammar": {
+     "structure": "A present-continuous statement of the stay's length: 'I'm just staying one night'.",
+     "points": [
+      {
+       "label": "Limiting 'just'",
+       "excerpt": "just staying one night",
+       "explanation": "'Just' scopes the booking to the minimum — one night, no extension implied."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "12",
+   "text": "Is breakfast included?",
+   "speaker": "客人",
+   "ipa": "/ɪz ˈbrɛkfəst ɪnˈkludəd/",
+   "image": "rednote/live-lep022/12.webp",
+   "sourcePanels": [
+    16
+   ],
+   "focus": "breakfast included",
+   "analysis": {
+    "translation": "包含早餐吗？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the standard question; 'included' decides whether the rate covers breakfast or it is an add-on.",
+     "evidence": [
+      "Breakfast inclusion varies by US hotel brand and rate.",
+      "The question mirrors 'Is that included?' from the sandwich episode."
+     ]
+    },
+    "terms": [
+     {
+      "term": "included",
+      "chinese": "包含在内的",
+      "ipa": "/ɪnˈkludəd/",
+      "originalMeaning": "Part of the price already quoted.",
+      "synonyms": [
+       "covered",
+       "part of the rate"
+      ],
+      "antonyms": [
+       "extra",
+       "optional"
+      ],
+      "examples": [
+       "Is breakfast included?",
+       "Parking is included in the rate."
+      ],
+      "historicalEvolution": "Latin 'includere', 'to shut in'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɪz ˈbrɛkfəst ɪnˈkludəd/",
+     "fastIpa": "/ɪz ˈbrɛkfəst ɪnˈkludəd/",
+     "carefulSpeakerGuide": "Is BREAKfast inCLUDed?",
+     "fastSpeechFeatures": [
+      "Stress on 'breakfast' and 'included' — the two variables."
+     ],
+     "intonationAndChunking": "Is breakfast included? ↗ — deciding factor.",
+     "keyDifference": "No reduction; the question is already compact."
+    },
+    "naturalSpeechIpa": "/ɪz ˈbrɛkfəst ɪnˈkludəd/",
+    "grammar": {
+     "structure": "A yes/no question with the participle 'included': 'Is breakfast included?'",
+     "points": [
+      {
+       "label": "Passive-like participle",
+       "excerpt": "breakfast included",
+       "explanation": "'Included' works as a predicate adjective from the passive 'is included (in the price)' — the price phrase is dropped as understood."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "13",
+   "text": "No, it's optional.",
+   "speaker": "前台",
+   "ipa": "/noʊ ɪts ˈɑpʃənəl/",
+   "image": "rednote/live-lep022/13.webp",
+   "sourcePanels": [
+    17
+   ],
+   "focus": "optional",
+   "analysis": {
+    "translation": "不包含，早餐是可选的（另购）。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'optional' is the standard word for an add-on you may buy or skip; the clerk answers the inclusion question precisely.",
+     "evidence": [
+      "'Optional' contrasts with 'included' and 'required' — the episode's three-way distinction.",
+      "The next line prices the option."
+     ]
+    },
+    "terms": [
+     {
+      "term": "optional",
+      "chinese": "可选择的；非强制的",
+      "ipa": "/ˈɑpʃənəl/",
+      "originalMeaning": "Available to choose, but not required or included.",
+      "synonyms": [
+       "add-on",
+       "elective"
+      ],
+      "antonyms": [
+       "included",
+       "required"
+      ],
+      "examples": [
+       "No, it's optional.",
+       "Breakfast is optional at eighteen dollars."
+      ],
+      "historicalEvolution": "Latin 'optio', 'choice'; the consumer sense is modern."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/noʊ ɪts ˈɑpʃənəl/",
+     "fastIpa": "/noʊ ɪts ˈɑpʃənəl/",
+     "carefulSpeakerGuide": "NO, / it's OPtional",
+     "fastSpeechFeatures": [
+      "A clear fall — no ambiguity."
+     ],
+     "intonationAndChunking": "No, it's optional ↘ — available, not included.",
+     "keyDifference": "No reduction; categories stay distinct."
+    },
+    "naturalSpeechIpa": "/noʊ ɪts ˈɑpʃənəl/",
+    "grammar": {
+     "structure": "A negative answer plus classification: 'No, it's optional'.",
+     "points": [
+      {
+       "label": "Category answer",
+       "excerpt": "it's optional",
+       "explanation": "The answer classifies breakfast in the fee taxonomy the episode is teaching: required / optional / included."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "14",
+   "text": "Eighteen dollars including tax.",
+   "speaker": "前台",
+   "ipa": "/eɪˈtin ˈdɑlɚz ɪnˈkludɪŋ tæks/",
+   "image": "rednote/live-lep022/14.webp",
+   "sourcePanels": [
+    18
+   ],
+   "focus": "including tax",
+   "analysis": {
+    "translation": "18 美元，含税。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — pricing the add-on with tax included repeats the honest-total pattern from the room rate.",
+     "evidence": [
+      "Spoken prices name the number and the tax status.",
+      "The fragment answers 'how much?' without a verb."
+     ]
+    },
+    "terms": [
+     {
+      "term": "including tax",
+      "chinese": "含税",
+      "ipa": "/ɪnˈkludɪŋ tæks/",
+      "originalMeaning": "With tax already in the stated amount.",
+      "synonyms": [
+       "tax included",
+       "all-in"
+      ],
+      "antonyms": [
+       "plus tax",
+       "before tax"
+      ],
+      "examples": [
+       "Eighteen dollars including tax.",
+       "The total is forty, including tax."
+      ],
+      "historicalEvolution": "A transparency formula from retail pricing."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/eɪˈtin ˈdɑlɚz ɪnˈkludɪŋ tæks/",
+     "fastIpa": "/eɪˈtin ˈdɑlɚz ɪnˈkludɪŋ tæks/",
+     "carefulSpeakerGuide": "EIGHteen DOLlars / inCLUDing TAX",
+     "fastSpeechFeatures": [
+      "Stress on the amount — the answer's core."
+     ],
+     "intonationAndChunking": "Eighteen dollars including tax ↘ — the option, priced.",
+     "keyDifference": "No reduction; money stays exact."
+    },
+    "naturalSpeechIpa": "/eɪˈtin ˈdɑlɚz ɪnˈkludɪŋ tæks/",
+    "grammar": {
+     "structure": "A price fragment: amount + 'including tax', answering the implied 'how much?'",
+     "points": [
+      {
+       "label": "Price fragment",
+       "excerpt": "Eighteen dollars including tax",
+       "explanation": "The noun phrase alone quotes the price; fragments are the currency of price talk on both sides of the desk."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "15",
+   "text": "We serve it from six-thirty to ten.",
+   "speaker": "前台",
+   "ipa": "/wi sɚv ɪt frʌm sɪks ˈθɚɾi tə tɛn/",
+   "image": "rednote/live-lep022/15.webp",
+   "sourcePanels": [
+    19
+   ],
+   "focus": "from six-thirty to ten",
+   "analysis": {
+    "translation": "早餐供应时间是六点半到十点。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — service hours are given in spoken clock form: 'six-thirty to ten'. Hotels state breakfast windows exactly this way.",
+     "evidence": [
+      "Half hours are read as 'six-thirty', never 'six and a half' on signage speech.",
+      "'Serve' is the standard verb for meal service times."
+     ]
+    },
+    "terms": [
+     {
+      "term": "serve",
+      "chinese": "供应（餐食）",
+      "ipa": "/sɚv/",
+      "originalMeaning": "To provide food or drink during stated hours.",
+      "synonyms": [
+       "offer",
+       "provide"
+      ],
+      "antonyms": [
+       "close",
+       "stop"
+      ],
+      "examples": [
+       "We serve it from six-thirty to ten.",
+       "Breakfast is served until ten."
+      ],
+      "historicalEvolution": "Latin 'servire'; the restaurant-hours sense is standard hospitality."
+     },
+     {
+      "term": "six-thirty",
+      "chinese": "六点半",
+      "ipa": "/sɪks ˈθɚti/",
+      "originalMeaning": "6:30 in spoken clock form.",
+      "synonyms": [
+       "six thirty",
+       "half past six (British-leaning)"
+      ],
+      "antonyms": [
+       "six o'clock",
+       "ten"
+      ],
+      "examples": [
+       "From six-thirty to ten.",
+       "The desk opens at six-thirty."
+      ],
+      "historicalEvolution": "American clock reading favors 'six-thirty' over 'half past six'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/wi sɚv ɪt frʌm sɪks ˈθɚti tə tɛn/",
+     "fastIpa": "/wi sɚv ɪt frʌm sɪks ˈθɚɾi tə tɛn/",
+     "carefulSpeakerGuide": "We SERVE it / from SIX-THIRty to TEN",
+     "fastSpeechFeatures": [
+      "'thirty' flaps to /ˈθɚɾi/ in fluent speech."
+     ],
+     "intonationAndChunking": "We serve it / from six-thirty to ten ↘ — hours stated.",
+     "keyDifference": "Fluent delivery flaps 'thirty'; careful delivery keeps the /t/."
+    },
+    "naturalSpeechIpa": "/wi sɚv ɪt frʌm sɪks ˈθɚɾi tə tɛn/",
+    "grammar": {
+     "structure": "A statement of service hours: 'We serve it from six-thirty to ten'.",
+     "points": [
+      {
+       "label": "From-to frame",
+       "excerpt": "from six-thirty to ten",
+       "explanation": "The 'from X to Y' frame brackets the window; 'it' refers to breakfast, named two lines earlier."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "16",
+   "text": "Got it.",
+   "speaker": "客人",
+   "ipa": "/ɡɑt ɪt/",
+   "image": "rednote/live-lep022/16.webp",
+   "sourcePanels": [
+    20
+   ],
+   "focus": "Got it",
+   "analysis": {
+    "translation": "明白了。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'Got it' is the standard American acknowledgment: understood and noted.",
+     "evidence": [
+      "It closes an information beat without extra words.",
+      "Used for instructions, prices, and directions alike."
+     ]
+    },
+    "terms": [
+     {
+      "term": "got it",
+      "chinese": "明白了；记下了",
+      "ipa": "/ɡɑt ɪt/",
+      "originalMeaning": "Understood; I have registered the information.",
+      "synonyms": [
+       "understood",
+       "noted"
+      ],
+      "antonyms": [
+       "didn't catch that",
+       "what?"
+      ],
+      "examples": [
+       "Breakfast from six-thirty to ten. — Got it.",
+       "Got it, thanks."
+      ],
+      "historicalEvolution": "A modern formula from 'get' in its 'understand' sense."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɡɑt ɪt/",
+     "fastIpa": "/ɡɑt ɪt/",
+     "carefulSpeakerGuide": "GOT it",
+     "fastSpeechFeatures": [
+      "A brisk, confirming fall."
+     ],
+     "intonationAndChunking": "Got it ↘ — noted.",
+     "keyDifference": "No reduction beyond the dropped subject."
+    },
+    "naturalSpeechIpa": "/ɡɑt ɪt/",
+    "grammar": {
+     "structure": "An elliptical acknowledgment: '(I) got it' with the subject dropped.",
+     "points": [
+      {
+       "label": "Subject drop",
+       "excerpt": "Got it",
+       "explanation": "Dropping 'I' is standard in quick acknowledgments; the understanding itself is the message."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "17",
+   "text": "What's the Wi-Fi password?",
+   "speaker": "客人",
+   "ipa": "/wʌts ðə waɪ faɪ ˈpæsˌwɚd/",
+   "image": "rednote/live-lep022/17.webp",
+   "sourcePanels": [
+    21
+   ],
+   "focus": "Wi-Fi password",
+   "analysis": {
+    "translation": "Wi-Fi 密码是什么？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the universal traveler's question; here the answer is charmingly analog (inside the key sleeve).",
+     "evidence": [
+      "Every guest asks it; staff expect it.",
+      "'What's the...?' is the direct information frame."
+     ]
+    },
+    "terms": [
+     {
+      "term": "Wi-Fi password",
+      "chinese": "Wi-Fi 密码",
+      "ipa": "/waɪ faɪ ˈpæsˌwɚd/",
+      "originalMeaning": "The code needed to join a hotel's wireless network.",
+      "synonyms": [
+       "network password",
+       "Wi-Fi code"
+      ],
+      "antonyms": [
+       "room key",
+       "checkout time"
+      ],
+      "examples": [
+       "What's the Wi-Fi password?",
+       "The Wi-Fi password is in the key sleeve."
+      ],
+      "historicalEvolution": "From 'Wireless Fidelity' branding (1999); 'password' is Old English 'word' + 'pass'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/wʌts ðə waɪ faɪ ˈpæsˌwɚd/",
+     "fastIpa": "/wʌts ðə waɪ faɪ ˈpæsˌwɚd/",
+     "carefulSpeakerGuide": "WHAT'S the WI-FI PASSword?",
+     "fastSpeechFeatures": [
+      "Stress on the item sought."
+     ],
+     "intonationAndChunking": "What's the Wi-Fi password? ↗ — the essential question.",
+     "keyDifference": "No reduction; the item name is the payload."
+    },
+    "naturalSpeechIpa": "/wʌts ðə waɪ faɪ ˈpæsˌwɚd/",
+    "grammar": {
+     "structure": "A wh-question with contracted 'What's': 'What's the Wi-Fi password?'",
+     "points": [
+      {
+       "label": "What's frame",
+       "excerpt": "What's the Wi-Fi password",
+       "explanation": "'What's' (= what is) + the definite noun phrase asks for a specific known item — the password exists and she wants it."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "18",
+   "text": "It's inside your key sleeve.",
+   "speaker": "前台",
+   "ipa": "/ɪts ɪnˈsaɪd jɚ ki sliv/",
+   "image": "rednote/live-lep022/18.webp",
+   "sourcePanels": [
+    22
+   ],
+   "focus": "key sleeve",
+   "analysis": {
+    "translation": "在你的房卡套里面。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — many US hotels print the Wi-Fi login on the paper key sleeve; 'key sleeve' is the industry's word for the little envelope.",
+     "evidence": [
+      "The sleeve carries the network name and password (visible on screen: MiamiBay_Guest / Bay2026!).",
+      "'Inside' answers 'where' precisely."
+     ]
+    },
+    "terms": [
+     {
+      "term": "key sleeve",
+      "chinese": "房卡套",
+      "ipa": "/ki sliv/",
+      "originalMeaning": "The small paper envelope that holds a hotel key card, often printed with Wi-Fi details.",
+      "synonyms": [
+       "key envelope",
+       "key packet"
+      ],
+      "antonyms": [
+       "key card",
+       "door hanger"
+      ],
+      "examples": [
+       "It's inside your key sleeve.",
+       "Check the key sleeve for the Wi-Fi password."
+      ],
+      "historicalEvolution": "A hospitality term; 'sleeve' (Old English 'sliefe') for a fitted cover."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɪts ɪnˈsaɪd jɔr ki sliv/",
+     "fastIpa": "/ɪts ɪnˈsaɪd jɚ ki sliv/",
+     "carefulSpeakerGuide": "It's inSIDE / your KEY SLEEVE",
+     "fastSpeechFeatures": [
+      "'your' weakens to /jɚ/ in fluent speech."
+     ],
+     "intonationAndChunking": "It's inside your key sleeve ↘ — check the envelope.",
+     "keyDifference": "Fluent delivery lightens 'your'; the location phrase stays clear."
+    },
+    "naturalSpeechIpa": "/ɪts ɪnˈsaɪd jɚ ki sliv/",
+    "grammar": {
+     "structure": "A location statement: 'It's inside your key sleeve'.",
+     "points": [
+      {
+       "label": "Container preposition",
+       "excerpt": "inside your key sleeve",
+       "explanation": "'Inside' (not 'in') stresses the enclosed space — the password is physically within the envelope."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "19",
+   "text": "And what time is checkout?",
+   "speaker": "客人",
+   "ipa": "/ən wʌt taɪm ɪz ˈtʃɛkˌaʊt/",
+   "image": "rednote/live-lep022/19.webp",
+   "sourcePanels": [
+    23
+   ],
+   "focus": "checkout",
+   "analysis": {
+    "translation": "还有，几点退房？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'what time is checkout?' is the standard form; 'checkout' as a noun names the deadline.",
+     "evidence": [
+      "The leading 'And' adds one more question to her list.",
+      "Checkout times are a standard check-in topic."
+     ]
+    },
+    "terms": [
+     {
+      "term": "checkout",
+      "chinese": "退房（时间）",
+      "ipa": "/ˈtʃɛkˌaʊt/",
+      "originalMeaning": "The time by which a guest must leave the room; also the departure process.",
+      "synonyms": [
+       "check-out time",
+       "departure"
+      ],
+      "antonyms": [
+       "check-in",
+       "late checkout"
+      ],
+      "examples": [
+       "What time is checkout?",
+       "Checkout is at eleven."
+      ],
+      "historicalEvolution": "From the phrasal verb 'check out'; the noun is hotel-era."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ənd wʌt taɪm ɪz ˈtʃɛkˌaʊt/",
+     "fastIpa": "/ən wʌt taɪm ɪz ˈtʃɛkˌaʊt/",
+     "carefulSpeakerGuide": "And WHAT TIME is CHECKout?",
+     "fastSpeechFeatures": [
+      "'and' reduces to /ən/ in fluent speech."
+     ],
+     "intonationAndChunking": "And what time is checkout? ↗ — one more essential.",
+     "keyDifference": "Fluent delivery lightens 'and'; the question stays full."
+    },
+    "naturalSpeechIpa": "/ən wʌt taɪm ɪz ˈtʃɛkˌaʊt/",
+    "grammar": {
+     "structure": "A wh-question about a scheduled time: 'And what time is checkout?'",
+     "points": [
+      {
+       "label": "Add-on 'And'",
+       "excerpt": "And what time is checkout",
+       "explanation": "Initial 'And' chains this question to the previous ones — her checklist is audible in the grammar."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "20",
+   "text": "Eleven tomorrow morning.",
+   "speaker": "前台",
+   "ipa": "/ɪˈlɛvən təˈmɑroʊ ˈmɔrnɪŋ/",
+   "image": "rednote/live-lep022/20.webp",
+   "sourcePanels": [
+    24
+   ],
+   "focus": "tomorrow morning",
+   "analysis": {
+    "translation": "明天上午十一点。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the fragment answer gives the time and the day-part; eleven is the most common US checkout hour.",
+     "evidence": [
+      "Fragment answers mirror the question's focus: the time.",
+      "'Tomorrow morning' disambiguates the eleven."
+     ]
+    },
+    "terms": [
+     {
+      "term": "tomorrow morning",
+      "chinese": "明天上午",
+      "ipa": "/təˈmɑroʊ ˈmɔrnɪŋ/",
+      "originalMeaning": "The morning of the next day.",
+      "synonyms": [
+       "tomorrow at eleven",
+       "in the morning"
+      ],
+      "antonyms": [
+       "tonight",
+       "yesterday morning"
+      ],
+      "examples": [
+       "Eleven tomorrow morning.",
+       "Checkout is eleven tomorrow morning."
+      ],
+      "historicalEvolution": "Old English 'to morgenne', 'in the morning' — 'tomorrow' itself contains 'morning'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ɪˈlɛvən təˈmɑroʊ ˈmɔrnɪŋ/",
+     "fastIpa": "/ɪˈlɛvən təˈmɑroʊ ˈmɔrnɪŋ/",
+     "carefulSpeakerGuide": "eLEVen / toMORrow MORning",
+     "fastSpeechFeatures": [
+      "Stress on the hour — the deadline."
+     ],
+     "intonationAndChunking": "Eleven tomorrow morning ↘ — deadline set.",
+     "keyDifference": "No reduction; times are delivered exactly."
+    },
+    "naturalSpeechIpa": "/ɪˈlɛvən təˈmɑroʊ ˈmɔrnɪŋ/",
+    "grammar": {
+     "structure": "A fragment answer: time + day phrase, standing for 'Checkout is at eleven tomorrow morning'.",
+     "points": [
+      {
+       "label": "Echoic fragment",
+       "excerpt": "Eleven tomorrow morning",
+       "explanation": "Only the requested information is spoken; the frame ('checkout is at') comes from her question."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "21",
+   "text": "Here's your key.",
+   "speaker": "前台",
+   "ipa": "/hɪrz jɚ ki/",
+   "image": "rednote/live-lep022/21.webp",
+   "sourcePanels": [
+    25
+   ],
+   "focus": "Here's your key",
+   "analysis": {
+    "translation": "这是您的房卡。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the check-in's physical climax: 'Here's your key' with the card (in its sleeve) handed over.",
+     "evidence": [
+      "Modern 'key' is a card, but the word and formula never changed.",
+      "The hand-over formula matches 'Here's the password' from the hotspot episode."
+     ]
+    },
+    "terms": [
+     {
+      "term": "here's your key",
+      "chinese": "这是您的房卡",
+      "ipa": "/hɪrz jɚ ki/",
+      "originalMeaning": "The formula for handing a guest their room key card.",
+      "synonyms": [
+       "here's your key card",
+       "your key"
+      ],
+      "antonyms": [
+       "my key",
+       "the password"
+      ],
+      "examples": [
+       "Here's your key.",
+       "Here's your key — room 512, fifth floor."
+      ],
+      "historicalEvolution": "The formula survives the metal-key era unchanged."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/hɪrz jɔr ki/",
+     "fastIpa": "/hɪrz jɚ ki/",
+     "carefulSpeakerGuide": "HERE'S your KEY",
+     "fastSpeechFeatures": [
+      "'your' weakens to /jɚ/; stress on 'key'."
+     ],
+     "intonationAndChunking": "Here's your key ↘ — checked in.",
+     "keyDifference": "Fluent delivery lightens 'your'; the hand-over word stays stressed."
+    },
+    "naturalSpeechIpa": "/hɪrz jɚ ki/",
+    "grammar": {
+     "structure": "A presentational sentence: 'Here's your key' — 'here is' + the object handed over.",
+     "points": [
+      {
+       "label": "Presentational 'here's'",
+       "excerpt": "Here's your key",
+       "explanation": "The same presenting formula as for documents; the transaction completes as the object changes hands."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "22",
+   "text": "You're all set.",
+   "speaker": "前台",
+   "ipa": "/jɚ ɔl sɛt/",
+   "image": "rednote/live-lep022/22.webp",
+   "sourcePanels": [
+    26
+   ],
+   "focus": "all set",
+   "analysis": {
+    "translation": "都办好了。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the standard closing formula of American service encounters, as at the security checkpoint in LEP.17: everything is complete.",
+     "evidence": [
+      "It tells the guest nothing remains to do.",
+      "The phrase closes check-ins, orders, and sign-ups nationwide."
+     ]
+    },
+    "terms": [
+     {
+      "term": "all set",
+      "chinese": "都好了；办妥了",
+      "ipa": "/ɔl sɛt/",
+      "originalMeaning": "Completely finished and ready, with nothing left to do.",
+      "synonyms": [
+       "good to go",
+       "all done"
+      ],
+      "antonyms": [
+       "not ready",
+       "incomplete"
+      ],
+      "examples": [
+       "You're all set.",
+       "Once I sign, you're all set."
+      ],
+      "historicalEvolution": "From 'set' = 'ready, fixed'; 'all set' is 19th-century American."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/jɔr ɔl sɛt/",
+     "fastIpa": "/jɚ ɔl sɛt/",
+     "carefulSpeakerGuide": "You're ALL SET",
+     "fastSpeechFeatures": [
+      "'you're' weakens to /jɚ/ in fluent speech."
+     ],
+     "intonationAndChunking": "You're all set ↘ — check-in complete.",
+     "keyDifference": "Fluent delivery compresses 'you're'; the idiom is invariant."
+    },
+    "naturalSpeechIpa": "/jɚ ɔl sɛt/",
+    "grammar": {
+     "structure": "A formulaic closing statement: 'You're all set'.",
+     "points": [
+      {
+       "label": "Closing formula",
+       "excerpt": "You're all set",
+       "explanation": "The idiom functions as a single predicate meaning 'the process is complete for you' — stored whole, like in LEP.17."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "23",
+   "text": "Perfect.",
+   "speaker": "客人",
+   "ipa": "/ˈpɚfɪkt/",
+   "image": "rednote/live-lep022/23.webp",
+   "sourcePanels": [
+    27
+   ],
+   "focus": "Perfect",
+   "analysis": {
+    "translation": "太好了。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — her one-word receipt of the completed check-in, matching the pattern across this series.",
+     "evidence": [
+      "It accepts everything: price, breakfast terms, checkout time.",
+      "The negotiation ends in satisfaction, not a counter-offer."
+     ]
+    },
+    "terms": [
+     {
+      "term": "perfect",
+      "chinese": "太好了",
+      "ipa": "/ˈpɚfɪkt/",
+      "originalMeaning": "Exactly right; completely satisfactory.",
+      "synonyms": [
+       "great",
+       "excellent"
+      ],
+      "antonyms": [
+       "too much",
+       "not quite"
+      ],
+      "examples": [
+       "You're all set. — Perfect.",
+       "Perfect, thanks for everything."
+      ],
+      "historicalEvolution": "Latin 'perfectus', 'completed'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈpɚfɪkt/",
+     "fastIpa": "/ˈpɚfɪkt/",
+     "carefulSpeakerGuide": "PERfect.",
+     "fastSpeechFeatures": [
+      "A satisfied fall ends the check-in."
+     ],
+     "intonationAndChunking": "PERFECT ↘ — room secured.",
+     "keyDifference": "No reduction; tone carries it."
+    },
+    "naturalSpeechIpa": "/ˈpɚfɪkt/",
+    "grammar": {
+     "structure": "A one-word evaluative acceptance.",
+     "points": [
+      {
+       "label": "Evaluative fragment",
+       "excerpt": "Perfect",
+       "explanation": "The fragment evaluates the whole transaction — the walk-in gamble paid off."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "24",
+   "text": "Thanks for walking me through everything.",
+   "speaker": "客人",
+   "ipa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
+   "image": "rednote/live-lep022/24.webp",
+   "sourcePanels": [
+    28
+   ],
+   "focus": "walking me through",
+   "analysis": {
+    "translation": "谢谢你把一切都给我讲清楚了。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — 'walk me through' is the standard American phrasal verb for guiding someone step by step through a process; thanking for it is the perfect walk-in closing.",
+     "evidence": [
+      "It credits the clerk's patience with a first-timer's questions.",
+      "'Everything' sweeps in fees, breakfast, Wi-Fi, and checkout at once."
+     ]
+    },
+    "terms": [
+     {
+      "term": "walk someone through",
+      "chinese": "带人过一遍；一步步讲清",
+      "ipa": "/wɔk mi θru/",
+      "originalMeaning": "To guide someone through each step of a process.",
+      "synonyms": [
+       "show me step by step",
+       "guide me through"
+      ],
+      "antonyms": [
+       "figure it out alone",
+       "rush through"
+      ],
+      "examples": [
+       "Thanks for walking me through everything.",
+       "Can you walk me through the check-in?"
+      ],
+      "historicalEvolution": "A teaching-era metaphor: walking beside someone through unfamiliar ground."
+     },
+     {
+      "term": "thanks for",
+      "chinese": "谢谢你（做了）",
+      "ipa": "/θæŋks fɚ/",
+      "originalMeaning": "The frame thanking someone for a specific action.",
+      "synonyms": [
+       "thanks for helping",
+       "thank you for"
+      ],
+      "antonyms": [
+       "sorry for",
+       "thanks to"
+      ],
+      "examples": [
+       "Thanks for walking me through everything.",
+       "Thanks for your patience."
+      ],
+      "historicalEvolution": "The standard specific-thanks frame with a gerund."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/θæŋks fɔr ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
+     "fastIpa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
+     "carefulSpeakerGuide": "THANKS for WALKing me THROUGH EVerything",
+     "fastSpeechFeatures": [
+      "'for' weakens to /fɚ/ in fluent speech."
+     ],
+     "intonationAndChunking": "Thanks for walking me through everything ↘ — the walk-in ends in gratitude.",
+     "keyDifference": "Fluent delivery lightens 'for'; the guided-tour metaphor stays vivid."
+    },
+    "naturalSpeechIpa": "/θæŋks fɚ ˈwɔkɪŋ mi θru ˈɛvriˌθɪŋ/",
+    "grammar": {
+     "structure": "A thanking statement: 'Thanks for walking me through everything' with a gerund phrase.",
+     "points": [
+      {
+       "label": "Phrasal verb in gerund",
+       "excerpt": "walking me through everything",
+       "explanation": "'Walk through' keeps its particle in the gerund; the object 'me' sits inside the phrasal verb, and 'everything' totals the clerk's explanations."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo at a hotel front desk at night, a traveler with a suitcase asking about a room while the receptionist checks the screen, warm lobby lighting, medium shot, no text or logos."
+   }
+  }
+ ]
+}

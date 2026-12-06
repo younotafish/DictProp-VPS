@@ -41,12 +41,14 @@ export function useLibraryViews(savedItems: StoredItem[]) {
   // One pass sorts them into the three queues, each in library order. A queue keeps its array while none of its own
   // records changes, so a review in one catalog doesn't hand the other catalog's tab or the Sentences list a new one.
   const sentenceQueues = useMemo(() => {
-    const queues: Record<CatalogKind | 'saved', StoredItem[]> = { 'real-life': [], essay: [], saved: [] };
+    const queues: Record<CatalogKind | 'saved', StoredItem[]> = { 'real-life': [], essay: [], rednote: [], saved: [] };
     for (const item of allSentenceItems) queues[catalogProgressKind(item) ?? 'saved'].push(item);
     return queues;
   }, [allSentenceItems]);
   const realLifeProgressItems = useStableArray(sentenceQueues['real-life']);
   const essayProgressItems = useStableArray(sentenceQueues.essay);
+  // RedNote records stay out of the Sentences tab through the same queue split; the RedNote tab indexes its own
+  // kind out of allSentenceItems, so it needs no stable copy of its own here.
   const sentenceItems = useStableArray(sentenceQueues.saved);
   const sentenceItemsById = useMemo(
     () => new Map(allSentenceItems.map(item => [item.data.id, item])),

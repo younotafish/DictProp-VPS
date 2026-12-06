@@ -9,7 +9,7 @@ export interface SentenceUnderReview {
   currentSentence: StoredItem | null;
   /** A Real Life or essay sentence, reviewed under its catalog identity. */
   catalogSentencePreview: boolean;
-  catalogPreviewKind: 'real-life' | 'essay' | undefined;
+  catalogPreviewKind: 'real-life' | 'essay' | 'rednote' | undefined;
   /** Nothing in the library backs it yet, so reviews and deletes need a save first (catalog Got it creates one). */
   isSentencePreview: boolean;
   /**
@@ -18,7 +18,7 @@ export interface SentenceUnderReview {
    */
   examplePreview: boolean;
   /** Where Back returns to. */
-  sentenceExitLabel: 'Essays' | 'Real Life' | 'Word' | 'Sentences';
+  sentenceExitLabel: 'Essays' | 'Real Life' | 'RedNote' | 'Word' | 'Sentences';
 }
 
 /**
@@ -56,7 +56,7 @@ export function resolveSentenceUnderReview(
   // A caller's preview, an unsaved catalog sentence, or an example under a preview id.
   const isSentencePreview = !savedCopy && !!snapshot && (previewOnly || catalogSentencePreview || isPreviewId);
   const sentenceExitLabel = catalogSentencePreview
-    ? catalogPreviewKind === 'essay' ? 'Essays' : 'Real Life'
+    ? catalogPreviewKind === 'essay' ? 'Essays' : catalogPreviewKind === 'rednote' ? 'RedNote' : 'Real Life'
     : isSentencePreview
       ? 'Word'
       : 'Sentences';

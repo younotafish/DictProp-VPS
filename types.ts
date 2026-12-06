@@ -84,7 +84,7 @@ export interface SentenceData {
   /** Last speech style (Natural, Clear or Casual) this sentence was heard or chosen in. */
   preferredSpeechStyle?: 'natural' | 'clear' | 'casual';
   /** Identifies which read-only learning catalog owns an isolated review record. */
-  catalogKind?: 'real-life' | 'essay';
+  catalogKind?: 'real-life' | 'essay' | 'rednote';
   /** Stable provenance id for a sentence originating in a read-only catalog. */
   catalogSentenceId?: string;
   /** Collection or essay boundary for an isolated memorization record. */
@@ -192,7 +192,7 @@ export interface ItemGroup {
   items: StoredItem[];
 }
 
-export type ViewState = 'notebook' | 'study' | 'sentences' | 'real-life' | 'essays';
+export type ViewState = 'notebook' | 'study' | 'sentences' | 'real-life' | 'essays' | 'rednote';
 
 // Cached per card: the saved-sense set is rebuilt from every card when the library changes, and cards
 // are replaced rather than mutated, so a rebuild builds keys only for the cards that changed.

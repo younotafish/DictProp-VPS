@@ -1,5 +1,5 @@
 import React, { forwardRef } from 'react';
-import { Book, BookOpenText, CalendarCheck2, Compass, Keyboard, MessageSquareQuote } from 'lucide-react';
+import { Book, BookOpenText, CalendarCheck2, Clapperboard, Compass, Keyboard, MessageSquareQuote } from 'lucide-react';
 import type { ViewState } from '../types';
 
 interface NavButtonProps {
@@ -63,6 +63,7 @@ const AppNavigation = forwardRef<HTMLElement, AppNavigationProps>(({
     <NavButton view="sentences" currentView={currentView} onClick={onNavigate} icon={MessageSquareQuote} label="Sentences" badge={sentenceDueCount || undefined} />
     <NavButton view="real-life" currentView={currentView} onClick={onNavigate} icon={Compass} label="Real Life" />
     <NavButton view="essays" currentView={currentView} onClick={onNavigate} icon={BookOpenText} label="Essays" />
+    <NavButton view="rednote" currentView={currentView} onClick={onNavigate} icon={Clapperboard} label="RedNote" />
     <NavButton view="study" currentView={currentView} onClick={onNavigate} icon={CalendarCheck2} label="Today" />
     <button
       onClick={onKeyboardHelp}

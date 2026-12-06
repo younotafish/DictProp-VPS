@@ -1,0 +1,969 @@
+{
+ "id": "live-lep037",
+ "source": "live",
+ "title": "回答 How are you",
+ "eyebrow": "Live English 身临其境学英语",
+ "description": "被问 \"How are you?\" 该怎么答？本集按四个等级拆解：Level 1 情绪倾倒（太多）、Level 2 教科书机器人腔、Level 3 自然日常版、Level 4 地道高阶版。学 been better、hanging in there、not too shabby、living the dream 等各等级的回答方式，以及哪些说法在日常对话里会让人尴尬。",
+ "level": "B1",
+ "accent": "sky",
+ "sourceUrl": "https://www.rednote.com/discovery/item/6a9684c3000000002b000a5b?type=video&xsec_token=ABKhEwUAmUz-4EluVXtO0otmqlfx4NlI88GsO0LzW9EDc=&xsec_source=pc_share",
+ "sourceNote": "原视频 © Live English 身临其境学英语 · 小红书",
+ "sentences": [
+  {
+   "id": "01",
+   "text": "How are you?",
+   "speaker": "女A",
+   "ipa": "/haʊ ɑr jə/",
+   "image": "rednote/live-lep037/01.webp",
+   "sourcePanels": [
+    1
+   ],
+   "focus": "How are you",
+   "analysis": {
+    "translation": "你怎么样？（注：本格中文字幕多译了\"早安\"，英文只有这一句问候。）",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — this is the most common greeting-question in American English, and the episode's whole point is that it is usually a greeting ritual, not a real request for a medical report. (The panel's Chinese subtitle adds \"good morning\" that the English does not say.)",
+     "evidence": [
+      "Between coworkers, 'How are you?' expects a five-word answer, not honesty at full length.",
+      "The real information question would be 'How are you doing lately?' asked by someone who stops and listens."
+     ]
+    },
+    "terms": [
+     {
+      "term": "How are you?",
+      "chinese": "你怎么样？（万能问候语）",
+      "ipa": "/haʊ ɑr ju/",
+      "originalMeaning": "The default American greeting-question. Its social meaning is \"hello, I acknowledge you\" — the episode exists because learners keep answering it literally.",
+      "synonyms": [
+       "How is it going?",
+       "How are you doing?",
+       "What's up? (more casual)"
+      ],
+      "antonyms": [],
+      "examples": [
+       "'How are you?' 'Good, you?'",
+       "He asked how I was without slowing down."
+      ],
+      "historicalEvolution": "A shortening of 'How are you doing/faring?' — the full forms survive in this very episode's robotic version, which is why they sound old-fashioned."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/haʊ ɑr ju/",
+     "fastIpa": "/haʊ ɑr jə/",
+     "carefulSpeakerGuide": "HOW are YOU?",
+     "fastSpeechFeatures": [
+      "'you' can lighten to /jə/ — the greeting is often one smooth wave of sound.",
+      "The rise is small and warm, not an interrogator's rise."
+     ],
+     "intonationAndChunking": "How are you? ↗ — the friendliest three syllables in American English.",
+     "keyDifference": "Fluent delivery shrinks \"you\" and hurries; the warmth is in the smile, not the syllables."
+    },
+    "naturalSpeechIpa": "/haʊ ɑr jə/",
+    "grammar": {
+     "structure": "A greeting-question: \"How\" + \"are\" + subject \"you\", with the participle (\"doing\") long since dropped.",
+     "points": [
+      {
+       "label": "Dropped participle",
+       "excerpt": "How are you",
+       "explanation": "The full historical form is 'How are you doing/faring?'; everyday English dropped the tail, and this episode's Level 2 robotically restores it — which is exactly why it sounds wrong."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of two coworkers meeting at an office coffee machine in the morning, one greeting the other with a smile, bright office light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "02",
+   "text": "Honestly? Awful!",
+   "speaker": "女B",
+   "ipa": "/ˈɑnəstli ˈɔfəl/",
+   "image": "rednote/live-lep037/02.webp",
+   "sourcePanels": [
+    2
+   ],
+   "focus": "Awful",
+   "analysis": {
+    "translation": "说实话？糟透了！",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the words are perfectly natural American English; the episode labels this whole answer \"Cringe\" (Level 1) not because the language is wrong but because a hallway \"How are you?\" is a greeting, and answering it with a full emotional download breaks the ritual. Between close friends, \"Honestly? Awful!\" is a fine, funny opener.",
+     "evidence": [
+      "'Honestly?' as a preface warns that a real answer is coming instead of the ritual one.",
+      "'Awful' here means 'terrible' (a very bad state), not 'awe-inspiring' — its older meaning has fully flipped."
+     ]
+    },
+    "terms": [
+     {
+      "term": "awful",
+      "chinese": "糟透了的，极差的",
+      "ipa": "/ˈɔfəl/",
+      "originalMeaning": "Very bad or very unpleasant. As a one-word state report (\"Awful!\") it is dramatic and comic at once — which is why the overshare works as a joke between friends.",
+      "synonyms": [
+       "terrible",
+       "rough",
+       "horrible"
+      ],
+      "antonyms": [
+       "great",
+       "wonderful",
+       "fantastic"
+      ],
+      "examples": [
+       "'How was the flight?' 'Awful — six hours delayed.'",
+       "I feel awful about forgetting her birthday."
+      ],
+      "historicalEvolution": "From 'awe-full' — originally 'inspiring awe and dread'; by the 1800s the dread won and the word slid to its modern 'very bad'."
+     },
+     {
+      "term": "honestly",
+      "chinese": "说实话（开口前的坦白信号）",
+      "ipa": "/ˈɑnəstli/",
+      "originalMeaning": "As a sentence opener it flags: a candid answer follows, breaking the polite script. Rising intonation (\"Honestly?\") turns it into a check — \"do you want the real answer?\"",
+      "synonyms": [
+       "to be honest",
+       "frankly",
+       "truthfully"
+      ],
+      "antonyms": [
+       "supposedly",
+       "officially"
+      ],
+      "examples": [
+       "Honestly? I have no idea.",
+       "Honestly, the meeting could have been an email."
+      ],
+      "historicalEvolution": "From Latin honestus, 'honorable'; the discourse-marker use ('Honestly,...') is a modern conversational development."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈɑnəstli ˈɔfəl/",
+     "fastIpa": "/ˈɑnəstli ˈɔfəl/",
+     "carefulSpeakerGuide": "HON-est-ly? / AWF-ul!",
+     "fastSpeechFeatures": [
+      "Rise on \"Honestly?\" — she is checking whether to be real; crash down on \"Awful!\"."
+     ],
+     "intonationAndChunking": "Honestly? ↗ / Awful! ↘ — the invitation and the dump in two beats.",
+     "keyDifference": "Careful and fluent versions match; the drama is in the pitch, not reductions."
+    },
+    "naturalSpeechIpa": "/ˈɑnəstli ˈɔfəl/",
+    "grammar": {
+     "structure": "Two fragments: the discourse marker \"Honestly?\" (for \"Do you want me to answer honestly?\") plus the one-word verdict \"Awful!\", an elliptical adjective answer.",
+     "points": [
+      {
+       "label": "One-word verdict answer",
+       "excerpt": "Awful!",
+       "explanation": "Adjective-only answers ('Great!', 'Awful!', 'Exhausted!') are complete conversational moves when a state question precedes them; the missing 'I feel' is supplied by the greeting."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman at an office coffee machine answering a greeting with theatrical misery while her coworker braces herself, bright office light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "03",
+   "text": "I barely slept, my landlord raised the rent, and I cried over a frozen burrito.",
+   "speaker": "女B",
+   "ipa": "/aɪ ˈbɛrli slɛpt maɪ ˈlændlɔrd reɪzd ðə rɛnt ən aɪ kraɪd ˈoʊvɚ ə ˈfroʊzən bəˈriɾoʊ/",
+   "image": "rednote/live-lep037/03.webp",
+   "sourcePanels": [
+    3,
+    4,
+    5
+   ],
+   "focus": "barely slept",
+   "analysis": {
+    "translation": "我几乎没睡着，房东又涨了房租，我还对着一个冷冻墨西哥卷饼哭了。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — linguistically this is flawless, vivid American English; the episode's \"Cringe\" label targets the dosage, not the grammar. This is a best-friend answer delivered to a coworker holding a coffee cup: three escalating disasters, ending in the comic specificity of the frozen burrito, which is exactly the detail that makes it funny — and exactly the detail the greeting ritual cannot hold.",
+     "evidence": [
+      "'Barely slept' (almost not at all) is the standard American way to report a wrecked night.",
+      "The list structure — sleep, money, tears — is a comic crescendo; each item raises the overshare.",
+      "'Cried over' a small thing is the classic signal of exhaustion: the burrito is not the cause, it is the last straw."
+     ]
+    },
+    "terms": [
+     {
+      "term": "barely slept",
+      "chinese": "几乎没睡（着）",
+      "ipa": "/ˈbɛrli slɛpt/",
+      "originalMeaning": "Slept almost not at all. \"Barely\" means \"only just, almost not\" — with sleep it reports a night of tossing, not a short but solid sleep (that would be \"I only slept four hours\").",
+      "synonyms": [
+       "hardly slept",
+       "barely got any sleep",
+       "didn't sleep a wink (stronger)"
+      ],
+      "antonyms": [
+       "slept like a log",
+       "slept through the night"
+      ],
+      "examples": [
+       "I barely slept before the exam.",
+       "She barely slept the first month with the baby."
+      ],
+      "historicalEvolution": "'Bare' + '-ly': originally 'openly, without cover', then 'only just' — the modern minimizer sense is early modern."
+     },
+     {
+      "term": "raised the rent",
+      "chinese": "涨了房租",
+      "ipa": "/reɪzd ðə rɛnt/",
+      "originalMeaning": "Increased the rent. Landlords \"raise\" rent; tenants \"pay\" it; the pairing raise/pay is the fixed vocabulary of American renting.",
+      "synonyms": [
+       "hiked the rent",
+       "put the rent up"
+      ],
+      "antonyms": [
+       "lowered the rent",
+       "cut the rent"
+      ],
+      "examples": [
+       "My landlord raised the rent by two hundred dollars.",
+       "They raise the rent every single year."
+      ],
+      "historicalEvolution": "'Raise' (from Old Norse reisa, to lift) is the standard American verb for increasing prices, salaries and rents; British English also uses 'put up'."
+     },
+     {
+      "term": "frozen burrito",
+      "chinese": "冷冻墨西哥卷饼（微波速食）",
+      "ipa": "/ˈfroʊzən bəˈriɾoʊ/",
+      "originalMeaning": "A supermarket freezer staple — the emblem of a tired, broke, eating-alone night. Crying over one is funny precisely because it is so small and so sad at once.",
+      "synonyms": [
+       "microwave dinner",
+       "frozen meal"
+      ],
+      "antonyms": [
+       "home-cooked feast",
+       "fresh dinner"
+      ],
+      "examples": [
+       "Dinner was a frozen burrito eaten over the sink.",
+       "Grad school ran on frozen burritos and coffee."
+      ],
+      "historicalEvolution": "'Burrito' is Spanish for 'little donkey' — the rolled tortilla supposedly resembled a donkey's pack; frozen versions became an American supermarket fixture in the 1960s."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/aɪ ˈbɛrli slɛpt maɪ ˈlændˌlɔrd reɪzd ðə rɛnt ænd aɪ kraɪd ˈoʊvɚ ə ˈfroʊzən bəˈriɾoʊ/",
+     "fastIpa": "/aɪ ˈbɛrli slɛpt maɪ ˈlændlɔrd reɪzd ðə rɛnt ən aɪ kraɪd ˈoʊvɚ ə ˈfroʊzən bəˈriɾoʊ/",
+     "carefulSpeakerGuide": "I BARE-ly SLEPT, / my LAND-lord RAISED the RENT, / and I CRIED o-ver a FRO-zen bur-RI-to",
+     "fastSpeechFeatures": [
+      "'burrito' flaps its middle t: /bəˈriɾoʊ/.",
+      "'and' reduces to /ən/ before the final item."
+     ],
+     "intonationAndChunking": "I barely slept ↗, / my landlord raised the rent ↗, / and I cried over a frozen burrito ↘ — a list that climbs, then lands on the absurd detail.",
+     "keyDifference": "Fluent delivery hurries the list items so the burrito — the punchline — arrives with room to be enjoyed."
+    },
+    "naturalSpeechIpa": "/aɪ ˈbɛrli slɛpt maɪ ˈlændlɔrd reɪzd ðə rɛnt ən aɪ kraɪd ˈoʊvɚ ə ˈfroʊzən bəˈriɾoʊ/",
+    "grammar": {
+     "structure": "A three-part coordinated statement sharing the subject 'I': 'I barely slept' + '(my landlord raised the rent)' as an inserted parallel clause + 'and I cried over a frozen burrito'.",
+     "points": [
+      {
+       "label": "Comic list of three",
+       "excerpt": "barely slept, my landlord raised the rent, and I cried",
+       "explanation": "English comic timing runs on threes: two misfortunes establish the pattern, the third (crying over a burrito) breaks it into absurdity. The middle clause even changes subject to the landlord for variety."
+      },
+      {
+       "label": "Cry over",
+       "excerpt": "cried over a frozen burrito",
+       "explanation": "'Cry over X' means X triggered the tears, however small X is — the disproportion is the joke, preserved in the idiom 'cry over spilled milk'."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of an exhausted young woman at an office coffee machine dramatically recounting her terrible night to a stunned coworker, bright office light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "04",
+   "text": "Oh, I was just grabbing coffee right now.",
+   "sourceText": "Oh, I was just grabbing coffee right.",
+   "speaker": "女A",
+   "ipa": "/oʊ aɪ wəz dʒʌs ˈɡræbɪŋ ˈkɔfi raɪt naʊ/",
+   "image": "rednote/live-lep037/04.webp",
+   "sourcePanels": [
+    7
+   ],
+   "focus": "grabbing coffee",
+   "analysis": {
+    "translation": "噢，我只是来接杯咖啡的……（原字幕在 \"right\" 处戛然而止、疑似被截断：她想说的是\"……就现在\"，本卡按自然完整的说法出卡，原字幕存档在下方。）",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — the corrected text is natural. No — the burned-in caption as printed, \"Oh, I was just grabbing coffee right.\", stops mid-phrase: \"right\" is dangling because the line was almost certainly cut off from \"right now\" (or \"right here\"). Her meaning is a comic retreat: she only came for coffee and is backing away from the emotional download.",
+     "evidence": [
+      "'Just' minimizes her errand — she is disclaiming any readiness for a therapy session.",
+      "'Grab coffee' (not 'make' or 'buy') is the coffee-run idiom: quick, casual, on the way to something else."
+     ]
+    },
+    "terms": [
+     {
+      "term": "grab coffee",
+      "chinese": "（顺手）接/买杯咖啡",
+      "ipa": "/ɡræb ˈkɔfi/",
+      "originalMeaning": "To get a coffee quickly, especially from a machine or café on the way elsewhere. In her mouth it is an escape line: coffee was the whole mission.",
+      "synonyms": [
+       "get coffee",
+       "pick up coffee"
+      ],
+      "antonyms": [
+       "brew a pot",
+       "sit down for coffee"
+      ],
+      "examples": [
+       "I'm just grabbing coffee — want one?",
+       "He grabbed coffee and ran to the train."
+      ],
+      "historicalEvolution": "'Grab' for quick acquisition is the same hurry as 'grab a bite' in the movie episode — American casual speech's favorite verb of speed."
+     },
+     {
+      "term": "right now",
+      "chinese": "就现在，此刻",
+      "ipa": "/raɪt naʊ/",
+      "originalMeaning": "At this very moment. The \"right\" is an intensifier of time words (right now, right here, right then) — and it is the piece the original caption lost.",
+      "synonyms": [
+       "just now (just a moment ago, in some uses)",
+       "at this moment"
+      ],
+      "antonyms": [
+       "later",
+       "eventually"
+      ],
+      "examples": [
+       "I'm busy right now — call me at lunch.",
+       "She is in a meeting right now."
+      ],
+      "historicalEvolution": "'Right' as a time intensifier ('right after', 'right away') is medieval; 'right now' became the standard American immediacy phrase."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/oʊ aɪ wʌz dʒʌst ˈɡræbɪŋ ˈkɔfi raɪt naʊ/",
+     "fastIpa": "/oʊ aɪ wəz dʒʌs ˈɡræbɪŋ ˈkɔfi raɪt naʊ/",
+     "carefulSpeakerGuide": "Oh, / I was JUST GRAB-bing COF-fee / right NOW",
+     "fastSpeechFeatures": [
+      "'was just' compresses to /wəz dʒʌs/ in fluent speech.",
+      "The delivery backs away — lighter and quicker as it goes."
+     ],
+     "intonationAndChunking": "Oh ↗, / I was just grabbing coffee right now ↘ — a retreat disguised as small talk.",
+     "keyDifference": "Fluent delivery fuses \"was just\" and hurries; careful delivery sounds more like an explanation than an escape."
+    },
+    "naturalSpeechIpa": "/oʊ aɪ wəz dʒʌs ˈɡræbɪŋ ˈkɔfi raɪt naʊ/",
+    "grammar": {
+     "structure": "A past-continuous statement: \"I was just grabbing coffee right now\" — the progressive presents her coffee errand as the ongoing activity the overshare interrupted. The source caption ends at \"right\", apparently truncated.",
+     "points": [
+      {
+       "label": "Just as a minimizer",
+       "excerpt": "I was just grabbing coffee",
+       "explanation": "This 'just' means 'only, merely' — it shrinks her errand to the smallest possible claim on the situation, the classic setup for a polite exit."
+      },
+      {
+       "label": "Truncated caption note",
+       "excerpt": "grabbing coffee right",
+       "explanation": "The burned-in line stops after \"right\", which cannot end the sentence — \"right now\" is the natural completion and is how the card restores it; the original is preserved in sourceText."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman holding a travel mug at an office coffee machine, edging away with a stunned smile after a coworker overshared, bright office light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "05",
+   "text": "Ready for the week?",
+   "speaker": "女A",
+   "ipa": "/ˈrɛdi fɚ ðə wik/",
+   "image": "rednote/live-lep037/05.webp",
+   "sourcePanels": [
+    9
+   ],
+   "focus": "Ready for the week",
+   "analysis": {
+    "translation": "准备好迎接这一周了吗？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — \"Ready for the week?\" is a standard Monday-morning American check-in, the coworker version of \"Ready for the game?\"; the dropped subject and verb are normal in greeting fragments.",
+     "evidence": [
+      "It functions as her rescue line — a fresh, safe question to restart the conversation after the overshare.",
+      "'The week' means the workweek ahead; on Monday it needs no more specification."
+     ]
+    },
+    "terms": [
+     {
+      "term": "ready for",
+      "chinese": "准备好（迎接）……",
+      "ipa": "/ˈrɛdi fɚ/",
+      "originalMeaning": "Prepared for what is coming. The pattern takes events and challenges: ready for the week, ready for winter, ready for the baby.",
+      "synonyms": [
+       "prepared for",
+       "set for"
+      ],
+      "antonyms": [
+       "dreading",
+       "unready for"
+      ],
+      "examples": [
+       "Ready for the holidays?",
+       "The team is ready for the finals."
+      ],
+      "historicalEvolution": "'Ready' is from Old English rǣde, 'prepared, equipped' — originally about horses and riders being made ready."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈrɛdi fɔr ðə wik/",
+     "fastIpa": "/ˈrɛdi fɚ ðə wik/",
+     "carefulSpeakerGuide": "READ-y for the WEEK?",
+     "fastSpeechFeatures": [
+      "'for' reduces to /fɚ/.",
+      "Bright rise — a fresh start after the awkward moment."
+     ],
+     "intonationAndChunking": "Ready for the week? ↗ — Monday energy, slightly forced.",
+     "keyDifference": "Fluent delivery shrinks \"for\"; the question stays brisk either way."
+    },
+    "naturalSpeechIpa": "/ˈrɛdi fɚ ðə wik/",
+    "grammar": {
+     "structure": "An elliptical question: \"(Are you) ready for the week?\" with subject and auxiliary dropped, the standard shape of casual check-ins.",
+     "points": [
+      {
+       "label": "Dropped subject in check-ins",
+       "excerpt": "Ready for the week?",
+       "explanation": "Casual American questions drop 'Are you' when the meaning is unmistakable ('Ready?', 'Hungry?', 'Coming?') — intonation alone marks the question."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman refilling a travel mug at an office coffee machine on a Monday morning, asking her coworker if she is ready for the week, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "06",
+   "text": "That sounds like a quarterly report.",
+   "speaker": "女A",
+   "ipa": "/ðæt saʊndz laɪk ə ˈkwɔrɾɚli rɪˈpɔrt/",
+   "image": "rednote/live-lep037/06.webp",
+   "sourcePanels": [
+    15
+   ],
+   "focus": "quarterly report",
+   "analysis": {
+    "translation": "你这话听起来像季度报告。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — this is the natural American roast of over-formal speech: comparing a person's sentence to a business document. \"Quarterly report\" is the funniest possible document because everyone has suffered through one.",
+     "evidence": [
+      "The tease works because 'sounds like' judges style, not content — she understood every word and is mocking the packaging.",
+      "American workplaces run on quarterly cycles, so the metaphor is universally available."
+     ]
+    },
+    "terms": [
+     {
+      "term": "quarterly report",
+      "chinese": "季度报告，季报",
+      "ipa": "/ˈkwɔrtɚli rɪˈpɔrt/",
+      "originalMeaning": "The formal financial/status document companies produce four times a year — the cultural symbol of bloodless corporate prose.",
+      "synonyms": [
+       "annual report",
+       "status memo"
+      ],
+      "antonyms": [
+       "diary entry",
+       "love letter"
+      ],
+      "examples": [
+       "His email sounded like a quarterly report.",
+       "The quarterly report comes out next week."
+      ],
+      "historicalEvolution": "'Quarterly' is 'quarter' + '-ly' (every quarter of the year); the phrase became a byword for dull formality as public companies standardized reporting in the 20th century."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ðæt saʊndz laɪk ə ˈkwɔrtɚli rɪˈpɔrt/",
+     "fastIpa": "/ðæt saʊndz laɪk ə ˈkwɔrɾɚli rɪˈpɔrt/",
+     "carefulSpeakerGuide": "That SOUNDS like / a QUAR-ter-ly re-PORT",
+     "fastSpeechFeatures": [
+      "'quarterly' can flap in fluent speech: /ˈkwɔrɾɚli/.",
+      "Deadpan delivery — she adjusts her glasses as she says it (per the video), and the voice should match."
+     ],
+     "intonationAndChunking": "That sounds like a quarterly report ↘ — the driest possible fall.",
+     "keyDifference": "Fluent delivery lightens the middle of \"quarterly\"; the mockery is in the flatness."
+    },
+    "naturalSpeechIpa": "/ðæt saʊndz laɪk ə ˈkwɔrɾɚli rɪˈpɔrt/",
+    "grammar": {
+     "structure": "A statement with a simile frame: subject \"That\" (her whole answer) + \"sounds like\" + noun phrase \"a quarterly report\".",
+     "points": [
+      {
+       "label": "Sounds like + document",
+       "excerpt": "sounds like a quarterly report",
+       "explanation": "'Sound like' compares the style of speech to a text genre — a compact American way to criticize register without quoting a single word."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman adjusting her glasses with a deadpan expression as she tells her coworker she sounds like a quarterly report, office coffee machine behind them, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "07",
+   "text": "Morning, how are you?",
+   "speaker": "女A",
+   "ipa": "/ˈmɔrnɪŋ haʊ ɑr jə/",
+   "image": "rednote/live-lep037/07.webp",
+   "sourcePanels": [
+    21
+   ],
+   "focus": "how are you",
+   "analysis": {
+    "translation": "早安，你怎么样？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — Level 3 replays the scene naturally, and this is the correct full greeting: \"Morning\" plus the question, the way coworkers actually open a day.",
+     "evidence": [
+      "'Morning' alone (not 'Good morning') is the casual American form among colleagues.",
+      "Same words as panel 1 — the episode replays them so the answers can change, not the question."
+     ]
+    },
+    "terms": [
+     {
+      "term": "Morning",
+      "chinese": "早上好（同事间的简略版）",
+      "ipa": "/ˈmɔrnɪŋ/",
+      "originalMeaning": "The clipped greeting. Among people who see each other daily, the full \"Good morning\" can feel oddly formal; \"Morning\" is the warm default.",
+      "synonyms": [
+       "Good morning (fuller, more formal)"
+      ],
+      "antonyms": [],
+      "examples": [
+       "'Morning.' 'Morning — coffee?'",
+       "She says morning to everyone in the kitchen."
+      ],
+      "historicalEvolution": "Apheresis — dropping the first word of a set phrase ('good morning' → 'morning') — is a standard intimacy marker in English greetings."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈmɔrnɪŋ haʊ ɑr ju/",
+     "fastIpa": "/ˈmɔrnɪŋ haʊ ɑr jə/",
+     "carefulSpeakerGuide": "MORN-ing, / HOW are YOU?",
+     "fastSpeechFeatures": [
+      "'you' lightens to /jə/.",
+      "Two small rises — greeting, then question."
+     ],
+     "intonationAndChunking": "Morning ↗, how are you? ↗ — the ritual, reset.",
+     "keyDifference": "Fluent delivery shrinks \"you\"; the warmth is unchanged."
+    },
+    "naturalSpeechIpa": "/ˈmɔrnɪŋ haʊ ɑr jə/",
+    "grammar": {
+     "structure": "A two-part greeting: the salutation \"Morning\" + the greeting-question \"how are you?\", mirroring panel 1 with the time word now actually present in the English.",
+     "points": [
+      {
+       "label": "Greeting + ritual question",
+       "excerpt": "Morning, how are you?",
+       "explanation": "Pairing the salutation with the question is the complete form of the ritual; either half alone also works, which is why panel 1's bare 'How are you?' was already natural."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of two coworkers greeting each other at an office coffee machine in the morning, relaxed and natural, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "08",
+   "text": "I'm fine, thanks.",
+   "speaker": "女B",
+   "ipa": "/aɪm faɪn θæŋks/",
+   "image": "rednote/live-lep037/08.webp",
+   "sourcePanels": [
+    22
+   ],
+   "focus": "I'm fine",
+   "analysis": {
+    "translation": "我挺好的，谢谢。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — this is the textbook Level 3 answer: five syllables of ritual, a thank-you for the asking, and no report attached. This is what \"How are you?\" is actually for.",
+     "evidence": [
+      "'Thanks' returns the courtesy — the exchange is symmetrical and closes cleanly.",
+      "Compare the three levels: cringe (a novel), robotic (a report), natural (this)."
+     ]
+    },
+    "terms": [
+     {
+      "term": "I'm fine, thanks",
+      "chinese": "我挺好的，谢谢（标准回答）",
+      "ipa": "/aɪm faɪn θæŋks/",
+      "originalMeaning": "The canonical complete answer to the American greeting ritual: state + gratitude, nothing more.",
+      "synonyms": [
+       "I'm good, thanks",
+       "I'm well, thank you (formal)"
+      ],
+      "antonyms": [],
+      "examples": [
+       "'How are you?' 'I'm fine, thanks. You?'",
+       "I'm fine, thanks for asking."
+      ],
+      "historicalEvolution": "The pairing of a minimal state with thanks is the politeness engine of the ritual — each side gives the other an easy exit."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/aɪm faɪn θæŋks/",
+     "fastIpa": "/aɪm faɪn θæŋks/",
+     "carefulSpeakerGuide": "I'm FINE, THANKS",
+     "fastSpeechFeatures": [
+      "Bright and quick — the ritual should feel weightless."
+     ],
+     "intonationAndChunking": "I'm fine, thanks ↘ — door closed, friendship intact.",
+     "keyDifference": "Careful and fluent versions coincide."
+    },
+    "naturalSpeechIpa": "/aɪm faɪn θæŋks/",
+    "grammar": {
+     "structure": "A complete ritual answer: clause \"I'm fine\" + verbless gratitude \"thanks\".",
+     "points": [
+      {
+       "label": "State + thanks formula",
+       "excerpt": "I'm fine, thanks",
+       "explanation": "The comma joins the two halves of the social move: report and reciprocity. Adding 'you?' after it (as many do) completes the loop."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman giving the brief, natural answer to a morning greeting at an office coffee machine, relaxed smile, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "09",
+   "text": "Just a little tired.",
+   "speaker": "女B",
+   "ipa": "/dʒʌs ə ˈlɪɾəl ˈtaɪɚd/",
+   "image": "rednote/live-lep037/09.webp",
+   "sourcePanels": [
+    23
+   ],
+   "focus": "a little tired",
+   "analysis": {
+    "translation": "就是有点累。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — this fragment is the allowed garnish on the ritual answer: one small true detail, offered after \"I'm fine\", that makes the exchange human without opening the floodgates.",
+     "evidence": [
+      "Placed after 'I'm fine, thanks', it reads as honesty within the ritual — the Level 3 balance.",
+      "The same content in Level 2 dress ('a considerable degree of fatigue') is the episode's running joke."
+     ]
+    },
+    "terms": [
+     {
+      "term": "just a little",
+      "chinese": "就是有点，只是稍微",
+      "ipa": "/dʒʌst ə ˈlɪtəl/",
+      "originalMeaning": "The minimizing frame that keeps a confession small: just + a little + adjective scales any feeling down to greeting size.",
+      "synonyms": [
+       "just a bit",
+       "only slightly"
+      ],
+      "antonyms": [
+       "extremely",
+       "completely"
+      ],
+      "examples": [
+       "Just a little nervous about the talk.",
+       "I'm just a little hungry."
+      ],
+      "historicalEvolution": "'Just' as a minimizer ('merely') plus 'a little' doubles the softening — a politeness double-lock common in American speech."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/dʒʌst ə ˈlɪtəl ˈtaɪɚd/",
+     "fastIpa": "/dʒʌs ə ˈlɪɾəl ˈtaɪɚd/",
+     "carefulSpeakerGuide": "Just a LIT-tle TIRED",
+     "fastSpeechFeatures": [
+      "'little' flaps: /ˈlɪɾəl/.",
+      "'just' compresses to /dʒʌs/ before the article."
+     ],
+     "intonationAndChunking": "Just a little tired ↘ — a small, honest shrug.",
+     "keyDifference": "Fluent delivery flaps \"little\" and lightens \"just a\" into one breath."
+    },
+    "naturalSpeechIpa": "/dʒʌs ə ˈlɪɾəl ˈtaɪɚd/",
+    "grammar": {
+     "structure": "An elliptical fragment: \"(I'm) just a little tired\" — subject and verb carried over from her previous answer.",
+     "points": [
+      {
+       "label": "Continuation fragment",
+       "excerpt": "Just a little tired",
+       "explanation": "Fragments can extend a previous full answer across turns; the grammar is inherited, so the fragment is complete in context even though it starts mid-structure."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman admitting with a smile that she is just a little tired, coffee cup in hand at an office machine, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "10",
+   "text": "Hanging in there.",
+   "speaker": "女B",
+   "ipa": "/ˈhæŋɪŋ ɪn ðɛr/",
+   "image": "rednote/live-lep037/10.webp",
+   "sourcePanels": [
+    25
+   ],
+   "focus": "Hanging in there",
+   "analysis": {
+    "translation": "还撑得住。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — \"Hanging in there\" is the beloved American mid-scale answer: honest about difficulty, cheerful about endurance. It is the warm upgrade of \"I'm managing\" and a greeting-ritual favorite.",
+     "evidence": [
+      "It implies a hard stretch without narrating it — the anti-cringe in three words.",
+      "Often paired with a shrug or a grin; the tone does half the work."
+     ]
+    },
+    "terms": [
+     {
+      "term": "hanging in there",
+      "chinese": "还撑得住，还在坚持",
+      "ipa": "/ˈhæŋɪŋ ɪn ðɛr/",
+      "originalMeaning": "Enduring a difficult period without giving up. As a greeting answer it means: things are not easy, and I am still standing.",
+      "synonyms": [
+       "I'm getting by",
+       "I'm surviving",
+       "I'm holding up"
+      ],
+      "antonyms": [
+       "I'm thriving",
+       "I'm falling apart"
+      ],
+      "examples": [
+       "'How's the new job?' 'Hanging in there.'",
+       "The team is hanging in there despite the injuries."
+      ],
+      "historicalEvolution": "From the image of holding on (to a branch, a rope) — popularized in the 1970s by the famous poster of a kitten hanging from a branch, captioned 'Hang in there'."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈhæŋɪŋ ɪn ðɛr/",
+     "fastIpa": "/ˈhæŋɪŋ ɪn ðɛr/",
+     "carefulSpeakerGuide": "HANG-ing in THERE",
+     "fastSpeechFeatures": [
+      "Land on \"there\" with a resilient little bounce."
+     ],
+     "intonationAndChunking": "Hanging in there ↘ — weary but undefeated.",
+     "keyDifference": "Careful and fluent versions coincide; the shrug is in the voice."
+    },
+    "naturalSpeechIpa": "/ˈhæŋɪŋ ɪn ðɛr/",
+    "grammar": {
+     "structure": "An elliptical progressive fragment: \"(I'm) hanging in there\" — the auxiliary is dropped, the endurance idiom carries the whole answer.",
+     "points": [
+      {
+       "label": "In there",
+       "excerpt": "Hanging in there",
+       "explanation": "The 'in there' is fixed — it means inside the struggle, still in the game; dropping it ('hanging') changes the meaning to physically dangling."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman giving a wry, resilient smile as she answers that she is hanging in there, coffee cup raised at an office machine, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "11",
+   "text": "Coffee's doing the heavy lifting, you?",
+   "speaker": "女B",
+   "ipa": "/ˈkɔfiz ˈduɪŋ ðə ˈhɛvi ˈlɪftɪŋ jə/",
+   "image": "rednote/live-lep037/11.webp",
+   "sourcePanels": [
+    26
+   ],
+   "focus": "doing the heavy lifting",
+   "analysis": {
+    "translation": "全靠咖啡顶着呢，你呢？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — \"doing the heavy lifting\" is the standard American idiom for whatever carries the real burden, and crediting the coffee is the classic office joke; the trailing \"you?\" bounces the ritual question back in one syllable.",
+     "evidence": [
+      "The idiom is used for people, tools and caffeine alike — anything doing the hardest work in a system.",
+      "'You?' alone completes the greeting loop — the full 'How are you?' compressed to a pronoun and a rise."
+     ]
+    },
+    "terms": [
+     {
+      "term": "do the heavy lifting",
+      "chinese": "干最重的活，出最大的力",
+      "ipa": "/du ðə ˈhɛvi ˈlɪftɪŋ/",
+      "originalMeaning": "To perform the hardest, most essential part of a task. Here the coffee, not the woman, is doing the work of keeping her upright — that is the joke and the honesty at once.",
+      "synonyms": [
+       "carry the load",
+       "do the hard part"
+      ],
+      "antonyms": [
+       "coast",
+       "supervise"
+      ],
+      "examples": [
+       "The software does the heavy lifting; we just check the results.",
+       "In this family, grandma does the heavy lifting at holidays."
+      ],
+      "historicalEvolution": "From manual labor vocabulary, generalized in late 20th-century American business and tech speech to any main effort, human or otherwise."
+     },
+     {
+      "term": "you?",
+      "chinese": "你呢？（回问的极简形式）",
+      "ipa": "/ju/",
+      "originalMeaning": "The return serve of the greeting ritual: a lone pronoun with rising intonation asks the whole question back.",
+      "synonyms": [
+       "How about you?",
+       "And you?"
+      ],
+      "antonyms": [],
+      "examples": [
+       "'I'm fine, you?' 'Same.'",
+       "'I'm starving.' 'You?' 'I could eat.'"
+      ],
+      "historicalEvolution": "Extreme ellipsis licensed by ritual: the question is so predictable that one word can carry it."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/ˈkɔfiz ˈduɪŋ ðə ˈhɛvi ˈlɪftɪŋ ju/",
+     "fastIpa": "/ˈkɔfiz ˈduɪŋ ðə ˈhɛvi ˈlɪftɪŋ jə/",
+     "carefulSpeakerGuide": "COF-fee's DO-ing the HEAV-y LIFT-ing, / YOU?",
+     "fastSpeechFeatures": [
+      "'you?' lightens to /jə/ even as the answer's tail.",
+      "'heavy lifting' is one rhythmic unit: HEAV-y LIFT-ing."
+     ],
+     "intonationAndChunking": "Coffee's doing the heavy lifting ↗, / you? ↗ — credit given, question returned.",
+     "keyDifference": "Fluent delivery shrinks the return \"you?\" to a syllable; the idiom stays fully weighted."
+    },
+    "naturalSpeechIpa": "/ˈkɔfiz ˈduɪŋ ðə ˈhɛvi ˈlɪftɪŋ jə/",
+    "grammar": {
+     "structure": "A statement plus return question: \"Coffee's (= Coffee is) doing the heavy lifting\" + the elliptical \"you?\" (= How are you?).",
+     "points": [
+      {
+       "label": "Idiom as subject workhorse",
+       "excerpt": "Coffee's doing the heavy lifting",
+       "explanation": "The progressive ('is doing') presents the coffee's work as ongoing right now — she is, at this moment, being held up by caffeine. The grammar makes the joke literal."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a laughing woman raising her coffee mug as the real hero of her morning, coworker beside her at the office machine, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "12",
+   "text": "Same. Second cup?",
+   "speaker": "女A",
+   "ipa": "/seɪm ˈsɛkənd kʌp/",
+   "image": "rednote/live-lep037/12.webp",
+   "sourcePanels": [
+    28
+   ],
+   "focus": "Second cup",
+   "analysis": {
+    "translation": "一样。我也（靠咖啡顶着）。再来一杯？",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — \"Same.\" plus an offer fragment is peak natural American coworker talk: agreement in one word, hospitality in two. The episode ends its lesson by showing the ritual working perfectly.",
+     "evidence": [
+      "'Second cup?' is an offer with the verb phrase ('Want a...?') fully ellipted.",
+      "'Same.' here means 'coffee is doing my heavy lifting too' — the shared joke acknowledged."
+     ]
+    },
+    "terms": [
+     {
+      "term": "second cup",
+      "chinese": "第二杯（续杯）",
+      "ipa": "/ˈsɛkənd kʌp/",
+      "originalMeaning": "The refill round of coffee culture. As a fragment question it is an offer: shall I pour you another?",
+      "synonyms": [
+       "refill",
+       "another cup"
+      ],
+      "antonyms": [
+       "first cup",
+       "last cup"
+      ],
+      "examples": [
+       "'Second cup?' 'Please — I barely slept.'",
+       "He is on his second cup by eight."
+      ],
+      "historicalEvolution": "Coffee-counting is an American office ritual of its own; 'on my third cup' is a complete status report."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/seɪm ˈsɛkənd kʌp/",
+     "fastIpa": "/seɪm ˈsɛkənd kʌp/",
+     "carefulSpeakerGuide": "SAME. / SE-cond CUP?",
+     "fastSpeechFeatures": [
+      "Two light beats; the offer rises at the end."
+     ],
+     "intonationAndChunking": "Same ↘. / Second cup? ↗ — solidarity, then coffee.",
+     "keyDifference": "Careful and fluent versions coincide."
+    },
+    "naturalSpeechIpa": "/seɪm ˈsɛkənd kʌp/",
+    "grammar": {
+     "structure": "Two fragments: the agreement \"Same.\" (= The same is true for me) plus the offer question \"Second cup?\" (= Would you like a second cup?).",
+     "points": [
+      {
+       "label": "Offer fragments",
+       "excerpt": "Second cup?",
+       "explanation": "Offers between familiars drop everything but the item and the rise ('Coffee?', 'Second cup?', 'Ride home?') — the relationship supplies the grammar."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman offering her coworker a second cup at the office coffee machine, both laughing, bright light, medium shot, no text or logos."
+   }
+  },
+  {
+   "id": "13",
+   "text": "Make it a double.",
+   "speaker": "女B",
+   "ipa": "/meɪk ɪɾ ə ˈdʌbəl/",
+   "image": "rednote/live-lep037/13.webp",
+   "sourcePanels": [
+    30
+   ],
+   "focus": "Make it a double",
+   "analysis": {
+    "translation": "给我来个双份（浓缩）。",
+    "americanEnglish": {
+     "status": "american",
+     "explanation": "Yes — \"Make it a double\" is borrowed from bar language (a double shot) and applied to coffee for comic effect: she accepts the second cup and upgrades it in one idiom.",
+     "evidence": [
+      "At a bar, 'a double' is a double measure of spirits; at the coffee machine it means a double espresso shot — the borrowing is the joke.",
+      "'Make it...' is the standard order-adjustment formula ('Make it two', 'Make it to go')."
+     ]
+    },
+    "terms": [
+     {
+      "term": "make it a double",
+      "chinese": "来双份的（双份浓缩/双份酒）",
+      "ipa": "/meɪk ɪt ə ˈdʌbəl/",
+      "originalMeaning": "Upgrade my order to a double measure. Said of espresso shots here; of whiskey at a bar. It signals: the situation requires reinforcement.",
+      "synonyms": [
+       "make it a large",
+       "double it"
+      ],
+      "antonyms": [
+       "make it a single",
+       "just a regular"
+      ],
+      "examples": [
+       "'One espresso?' 'Make it a double — I barely slept.'",
+       "Rough day — make it a double."
+      ],
+      "historicalEvolution": "Bar terminology from the age of measured pours; the coffee use rides the espresso era, where 'double shot' is standard café vocabulary."
+     }
+    ],
+    "pronunciation": {
+     "slowIpa": "/meɪk ɪt ə ˈdʌbəl/",
+     "fastIpa": "/meɪk ɪɾ ə ˈdʌbəl/",
+     "carefulSpeakerGuide": "MAKE it a DOU-ble",
+     "fastSpeechFeatures": [
+      "'it' flaps lightly after 'make': /meɪk ɪɾ/.",
+      "Deliver it like ordering at a bar — that borrowed confidence is the humor."
+     ],
+     "intonationAndChunking": "Make it a double ↘ — the episode's last laugh.",
+     "keyDifference": "Fluent delivery taps \"it\"; the order lands with mock-bar authority."
+    },
+    "naturalSpeechIpa": "/meɪk ɪɾ ə ˈdʌbəl/",
+    "grammar": {
+     "structure": "An imperative with a double object pattern: \"Make\" + object \"it\" + complement \"a double\" — adjust the order to be a double.",
+     "points": [
+      {
+       "label": "Make it + noun phrase",
+       "excerpt": "Make it a double",
+       "explanation": "The 'make it X' frame revises a standing order or plan ('Make it five o'clock', 'Make it a large') — the 'it' is the whole arrangement, not a physical object."
+      }
+     ]
+    },
+    "imagePrompt": "Photorealistic photo of a woman laughing as she asks for a double espresso at the office coffee machine, holding out her mug, bright light, medium shot, no text or logos."
+   }
+  }
+ ]
+}

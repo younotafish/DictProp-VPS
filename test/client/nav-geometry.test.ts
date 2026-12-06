@@ -89,8 +89,8 @@ test('a screen reader hears the Sentences badge as the sentences to review, neve
 });
 
 test('the bar\'s ? button is named for the sheet it opens, Gestures & shortcuts, and its tooltip names the key too', () => {
-  // The bar's last button, after the five tabs.
-  const button = [...renderToStaticMarkup(createElement(AppNavigation, nav)).matchAll(/<button [^>]*>/g)].map(tag => tag[0])[5];
+  // The bar's last button, after the six tabs.
+  const button = [...renderToStaticMarkup(createElement(AppNavigation, nav)).matchAll(/<button [^>]*>/g)].map(tag => tag[0])[6];
   const sheet = renderToStaticMarkup(createElement(KeyboardHelpModal, { onClose: () => {}, touchFirst: false, isMac: true }));
   const sheetName = sheet.match(/role="dialog" aria-modal="true" aria-label="([^"]*)"/)![1];
   assert.equal(sheetName, 'Gestures &amp; shortcuts');

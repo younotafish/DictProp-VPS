@@ -15,7 +15,10 @@ if (initialScripts.size === 0) throw new Error('No initial JavaScript assets fou
 let total = 0;
 for (const asset of initialScripts) total += gzipSync(readFileSync(resolve(dist, asset))).byteLength;
 
-const limit = 100 * 1024;
+// Raised on purpose from 100 kB when the RedNote Scenes tab joined the shell (its catalog and screens load
+// lazily with the tab; only the tab's wiring in App and its progress kind ride in the initial chunk). Like the
+// core-graph budget below, this limit is raised deliberately, never to let a regression slip through quietly.
+const limit = 101 * 1024;
 const formatted = (bytes) => `${(bytes / 1024).toFixed(2)} kB`;
 console.log(`Initial JavaScript: ${formatted(total)} gzip across ${initialScripts.size} assets (limit ${formatted(limit)})`);
 if (total > limit) process.exitCode = 1;

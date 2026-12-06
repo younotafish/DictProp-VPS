@@ -59,7 +59,7 @@ export function keyChords(keys: readonly string[]): string[][] {
 
 /** The tab names, as the tab bar shows them. */
 const TAB_NAMES: Record<ViewState, string> = {
-  notebook: 'Notebook', sentences: 'Sentences', 'real-life': 'Real Life', essays: 'Essays', study: 'Today',
+  notebook: 'Notebook', sentences: 'Sentences', 'real-life': 'Real Life', essays: 'Essays', study: 'Today', rednote: 'RedNote',
 };
 
 /**
