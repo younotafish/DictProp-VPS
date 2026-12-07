@@ -178,7 +178,7 @@ export function RealLifeCollectionScreen({
   // the escape stack leaves an Esc that ends a composition in the input method (which Safari reports as keyCode 229) to
   // the input method.
   useReadingEscape(() => (query ? setQuery('') : onClose()));
-  // A left-edge swipe right goes back the same way (useEdgeSwipeBack): with a search typed, it clears that first.
+  // A rightward swipe anywhere goes back the same way (useEdgeSwipeBack): with a search typed, it clears that first.
   const edgeSwipeBack = useEdgeSwipeBack(() => (query ? setQuery('') : onClose()));
 
   const progress = useMemo(
@@ -261,7 +261,7 @@ export function RealLifeCollectionScreen({
   ].filter(Boolean).join(' ');
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-slate-50" {...edgeSwipeBack}>
+    <div className="flex h-full min-h-0 flex-col bg-slate-50" style={{ touchAction: 'pan-y pinch-zoom' }} {...edgeSwipeBack}>
       <header className="z-10 shrink-0 border-b border-slate-200 bg-white px-3 pb-3 pt-3 sm:px-4">
         <div className="mx-auto max-w-5xl">
           <div className="flex items-center gap-3">
@@ -419,6 +419,7 @@ export function RealLifeCollectionScreen({
       ) : (
         <Virtuoso
           className="min-h-0 flex-1"
+          style={{ touchAction: 'pan-y pinch-zoom' }}
           data={filtered}
           overscan={400}
           onScroll={onScroll}

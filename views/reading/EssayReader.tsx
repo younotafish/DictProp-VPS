@@ -236,13 +236,13 @@ export function EssayReader({
   // Esc goes back to the essays, unless a layer above (a lesson, a dialog, the search sheet) takes it first, or a lesson
   // or popup still loading, or crashed, covers the page.
   useReadingEscape(back);
-  // A left-edge swipe right goes back the same way (useEdgeSwipeBack).
+  // A rightward swipe anywhere goes back the same way (useEdgeSwipeBack).
   const edgeSwipeBack = useEdgeSwipeBack(back);
 
   const style = essayStyle[essay.accent];
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3] dark:bg-stone-50" {...edgeSwipeBack}>
+    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3] dark:bg-stone-50" style={{ touchAction: 'pan-y pinch-zoom' }} {...edgeSwipeBack}>
       <header className="z-10 shrink-0 border-b border-stone-200 bg-[#fdfcf8] dark:bg-stone-50 px-3 py-3 sm:px-5">
         <div className="mx-auto flex max-w-4xl items-center gap-3">
           <button
@@ -271,7 +271,7 @@ export function EssayReader({
         </div>
       </header>
 
-      <div ref={scrollerRef} className="min-h-0 flex-1 overflow-y-auto" onScroll={handleScroll}>
+      <div ref={scrollerRef} className="min-h-0 flex-1 overflow-y-auto" style={{ touchAction: 'pan-y pinch-zoom' }} onScroll={handleScroll}>
         <article className={`mx-auto max-w-4xl px-5 pb-[calc(8rem+env(safe-area-inset-bottom))] pt-8 sm:px-10 sm:pt-14 ${style.reader}`}>
           <header className="mx-auto max-w-3xl border-b border-stone-300 pb-8 text-center sm:pb-10">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-stone-500">{essay.eyebrow}</p>
