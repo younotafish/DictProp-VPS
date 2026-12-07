@@ -75,6 +75,24 @@ export type {
   SentencePronunciationGuide,
 } from './server/src/sentence-analysis';
 
+// The themed vocabulary catalog's word analysis (content/vocab-source fragments, merged by
+// scripts/build-vocab-catalog.mjs and checked against scripts/offline/word-analysis-contract.mjs). It is the
+// catalog's own contract — no server code generates it — so the type lives here with the other client types.
+export type WordRegisterLevel = '日常口语' | '中性' | '正式' | '医学/专业' | '粗俗';
+export type WordAmericanStatus = 'american' | 'shared' | 'british-leaning';
+
+export interface WordAnalysis {
+  definition: string;
+  register: { level: WordRegisterLevel; explanation: string };
+  americanEnglish: { status: WordAmericanStatus; explanation: string; evidence: string[] };
+  synonyms: string[];
+  /** Exactly two example sentences, each a real line the word lives in. */
+  examples: string[];
+  pronunciation: { slowIpa: string; fastIpa: string; notes: string };
+  usageNotes: string;
+  memoryHook: string;
+}
+
 // Sentence — saved example sentence from a vocabulary card
 export interface SentenceData {
   id: string;
@@ -84,7 +102,7 @@ export interface SentenceData {
   /** Last speech style (Natural, Clear or Casual) this sentence was heard or chosen in. */
   preferredSpeechStyle?: 'natural' | 'clear' | 'casual';
   /** Identifies which read-only learning catalog owns an isolated review record. */
-  catalogKind?: 'real-life' | 'essay' | 'rednote';
+  catalogKind?: 'real-life' | 'essay' | 'rednote' | 'vocab';
   /** Stable provenance id for a sentence originating in a read-only catalog. */
   catalogSentenceId?: string;
   /** Collection or essay boundary for an isolated memorization record. */
@@ -100,6 +118,12 @@ export interface SentenceData {
   rednoteFavoriteOf?: string;
   imageUrl?: string; // Attached or prepared image (base64/API URL in memory; IDB/server marker once offloaded)
   analysis?: SentenceAnalysis;
+  /**
+   * A themed-vocabulary word's detailed analysis, carried by its catalog progress record (catalogKind
+   * 'vocab', services/vocabProgress.ts) so the word card's back opens on it. A vocab record never carries a
+   * sentence `analysis`; the two never mix.
+   */
+  wordAnalysis?: WordAnalysis;
   analysisGeneratedAt?: number;
   usageAudit?: UsageAudit;
   localImageEnrichment?: LocalImageEnrichmentMarker;

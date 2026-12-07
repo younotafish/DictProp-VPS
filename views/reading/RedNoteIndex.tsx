@@ -1,5 +1,5 @@
 import React, { useLayoutEffect, useMemo, useRef } from 'react';
-import { ArrowRight, Clapperboard, Sparkles } from 'lucide-react';
+import { ArrowRight, BookOpenText, Clapperboard, Sparkles } from 'lucide-react';
 import { REDNOTE_COLLECTIONS, REDNOTE_SOURCE_GROUPS, type RedNoteCollection } from '../../services/rednoteCatalog';
 import { summarizeCatalogProgress, type CatalogProgressIndex } from '../../services/catalogProgress';
 import { dueNewLine } from '../../services/catalogQueue';
@@ -69,6 +69,14 @@ const CollectionTile: React.FC<{
   );
 };
 
+/** What the vocabulary entry card says: how many themes and words wait there, and how many words are due. */
+export interface VocabEntrySummary {
+  themes: number;
+  words: number;
+  due: number;
+  fresh: number;
+}
+
 interface RedNoteIndexProps {
   progressIndex: CatalogProgressIndex;
   now: number;
@@ -76,10 +84,18 @@ interface RedNoteIndexProps {
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   /** Where the page is scrolled, kept while it's away (an episode open over it) and put back when it mounts again. */
   scrollMemory?: { current: number };
+  /**
+   * The themed-vocabulary section's entry, or null while it has no themes. The section lives behind this card
+   * rather than in a bottom tab of its own: the bar's six tabs are flex-1 with nowrap labels, and a seventh
+   * would leave each about 53 px on a 390 px phone — less than the longest label (SENTENCES, ~66 px at its
+   * 10 px bold uppercase) needs, so the labels would overflow their slots.
+   */
+  vocabEntry?: VocabEntrySummary | null;
+  onOpenVocab?: () => void;
 }
 
 /** The RedNote Scenes landing page: an episode tile for each collection, grouped by its RedNote source. */
-export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, scrollMemory }: RedNoteIndexProps) {
+export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, scrollMemory, vocabEntry, onOpenVocab }: RedNoteIndexProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     if (scrollMemory && scrollerRef.current) scrollerRef.current.scrollTop = scrollMemory.current;
@@ -112,6 +128,29 @@ export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, s
             left, the complete sentence and its IPA on the right, and the full analysis on the back of the card.
           </p>
         </header>
+
+        {vocabEntry && onOpenVocab && (
+          <button
+            type="button"
+            onClick={onOpenVocab}
+            className="group mb-8 flex w-full items-center gap-3 rounded-3xl bg-gradient-to-r from-teal-600 via-emerald-600 to-cyan-600 p-4 text-left text-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 sm:p-5"
+          >
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white/15">
+              <BookOpenText size={22} />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span lang="zh-CN" className="block text-base font-bold leading-snug sm:text-lg">主题词汇 · Word Topics</span>
+              <span className="mt-0.5 block text-xs leading-relaxed text-white/80">
+                {vocabEntry.themes} themes · {vocabEntry.words} words
+                {vocabEntry.due > 0 && <span> · {vocabEntry.due} due</span>}
+                {vocabEntry.due === 0 && vocabEntry.fresh > 0 && <span> · {vocabEntry.fresh} new</span>}
+              </span>
+            </span>
+            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white/15 transition-transform group-hover:translate-x-0.5">
+              <ArrowRight size={16} />
+            </span>
+          </button>
+        )}
 
         {REDNOTE_SOURCE_GROUPS.map(group => {
           const collections = REDNOTE_COLLECTIONS.filter(collection => collection.source === group.source);

@@ -1,11 +1,18 @@
-import React, { useMemo, useRef, useState } from 'react';
+import React, { Suspense, useMemo, useRef, useState } from 'react';
+import { Loader2 } from 'lucide-react';
 import type { ReviewRating, StoredItem } from '../types';
 import { REDNOTE_COLLECTIONS, type RedNoteSentence } from '../services/rednoteCatalog';
+import { VOCAB_THEMES } from '../services/vocabCatalog';
 import { indexRedNoteProgress } from '../services/rednoteProgress';
+import { indexVocabProgress } from '../services/vocabProgress';
+import { summarizeCatalogProgress } from '../services/catalogProgress';
 import { indexRedNoteFavorites } from '../services/rednoteFavorites';
 import { useNow } from '../hooks/useNow';
-import { RedNoteIndex } from './reading/RedNoteIndex';
+import { RedNoteIndex, type VocabEntrySummary } from './reading/RedNoteIndex';
 import { RedNoteCollectionScreen } from './reading/RedNoteCollectionScreen';
+
+// The themed-vocabulary section, catalog and screens, loads only when its entry card on the index is tapped.
+const VocabView = React.lazy(() => import('./VocabView').then(module => ({ default: module.VocabView })));
 
 interface RedNoteViewProps {
   onOpenSentence: (ordered: StoredItem[], index: number) => void;
@@ -31,14 +38,37 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   onOpenCard,
 }) => {
   const [selectedCollectionId, setSelectedCollectionId] = useState<string | null>(null);
+  const [vocabOpen, setVocabOpen] = useState(false);
 
   const selectedCollection = REDNOTE_COLLECTIONS.find(collection => collection.id === selectedCollectionId) ?? null;
   const now = useNow(selectedCollectionId);
   const progressIndex = useMemo(() => indexRedNoteProgress(progressItems), [progressItems]);
   // The favorites live among the same items (they are ordinary saved sentences), indexed by their line.
   const favorites = useMemo(() => indexRedNoteFavorites(progressItems), [progressItems]);
+  // The vocabulary section's entry card: its themes and words out of the same catalog, its standing out of the
+  // same items (indexVocabProgress). No themes yet, no card.
+  const vocabProgressIndex = useMemo(() => indexVocabProgress(progressItems), [progressItems]);
+  const vocabEntry = useMemo<VocabEntrySummary | null>(() => {
+    if (VOCAB_THEMES.length === 0) return null;
+    const words = VOCAB_THEMES.flatMap(theme => theme.words);
+    const summary = summarizeCatalogProgress(words, vocabProgressIndex, now);
+    return { themes: VOCAB_THEMES.length, words: words.length, due: summary.due, fresh: summary.unreviewed };
+  }, [vocabProgressIndex, now]);
   // Back from an episode finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
+
+  if (vocabOpen) {
+    return (
+      <Suspense fallback={<div className="grid h-full place-items-center bg-slate-50"><Loader2 className="animate-spin text-teal-600" /></div>}>
+        <VocabView
+          progressItems={progressItems}
+          onUpdateSRS={onUpdateSRS}
+          onScroll={onScroll}
+          onClose={() => setVocabOpen(false)}
+        />
+      </Suspense>
+    );
+  }
 
   if (!selectedCollection) {
     return (
@@ -48,6 +78,8 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
         onOpenCollection={setSelectedCollectionId}
         onScroll={onScroll}
         scrollMemory={landingScroll}
+        vocabEntry={vocabEntry}
+        onOpenVocab={() => setVocabOpen(true)}
       />
     );
   }

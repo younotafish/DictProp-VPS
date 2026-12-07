@@ -183,6 +183,7 @@ These modules are imported by other scripts and never run on their own.
 - `codex-process.mjs` — Starts and stops `codex` child processes, and stops them when the parent gets a signal.
 - `vocab-card-contract.mjs` — What a complete vocabulary card is. Both the vocabulary selector and the completion stage use it. Its usage-audit and example rules are the server's own, imported from `server/src/shared/usage-audit.ts` and `server/src/example-rules.ts`.
 - `sentence-analysis-contract.mjs` — The detailed analysis schema and prompt, and the repairs for grammar excerpts. The import contract for sentence analyses is the server's own, imported from `server/src/sentence-analysis.ts`.
+- `word-analysis-contract.mjs` — What a complete detailed word analysis for the themed-vocabulary catalog is: its definition, register and American-English calls, examples and pronunciation. `scripts/build-vocab-catalog.mjs` checks every fragment's words against it. The contract is the catalog's own; no server code generates a word analysis.
 - `local-advanced-enrichment.mjs` — Writes the `advancedEnrichment` marker, which ties a card's advanced rewrite to a hash of its content. The hash, and what makes a marker current, are the server's own, imported from `server/src/local-enrichment-markers.ts`.
 
 ## Manual content tools

@@ -38,10 +38,10 @@ export function useLibraryViews(savedItems: StoredItem[]) {
     [savedItems],
   );
   const allSentenceItems = useStableArray(filteredSentenceItems);
-  // One pass sorts them into the three queues, each in library order. A queue keeps its array while none of its own
+  // One pass sorts them into the catalog queues and the saved one, each in library order. A queue keeps its array while none of its own
   // records changes, so a review in one catalog doesn't hand the other catalog's tab or the Sentences list a new one.
   const sentenceQueues = useMemo(() => {
-    const queues: Record<CatalogKind | 'saved', StoredItem[]> = { 'real-life': [], essay: [], rednote: [], saved: [] };
+    const queues: Record<CatalogKind | 'saved', StoredItem[]> = { 'real-life': [], essay: [], rednote: [], vocab: [], saved: [] };
     for (const item of allSentenceItems) queues[catalogProgressKind(item) ?? 'saved'].push(item);
     return queues;
   }, [allSentenceItems]);

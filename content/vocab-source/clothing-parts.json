@@ -1,0 +1,3637 @@
+{
+  "id": "clothing-parts",
+  "theme": "衣服部件",
+  "themeEn": "Clothing Parts & Details",
+  "title": "别只会说clothes｜这些英文你会吗？",
+  "sourceLabel": "草莓英语屋 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b0af193000000001c0313aa?xsec_token=CBmQdjmO5Z672-d2QW00CgDFmGIIRVUdgdKxqAHjpDoEw=&xsec_source=pc_share",
+  "sourceKind": "note",
+  "accent": "amber",
+  "words": [
+    {
+      "id": "01",
+      "word": "collar",
+      "ipa": "ˈkɑlər",
+      "chinese": "衣领",
+      "image": "vocab/clothing-parts/01.webp",
+      "analysis": {
+        "definition": "The band of fabric around the neck of a shirt, coat, or dress, which may fold down or stand up.",
+        "register": {
+          "level": "中性",
+          "explanation": "买衬衫、外套时天天用到的基础词，商品页和日常对话都高频出现。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美式日常词，无英式差异；注意美式口语里 blue-collar（蓝领）/ white-collar（白领）就是从衬衫领子来的。",
+          "evidence": [
+            "a button-down collar",
+            "Pop your collar."
+          ]
+        },
+        "synonyms": [
+          "neckband",
+          "shirt collar"
+        ],
+        "examples": [
+          "This shirt has a stiff collar that stays up all day.",
+          "He loosened his tie and unbuttoned his collar."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɑl·ər",
+          "fastIpa": "ˈkɑlər",
+          "notes": "重音在第一音节；尾音 ər 是美式卷舌的弱读，不要读成「拉」。"
+        },
+        "usageNotes": "搭配：collar size 指衬衫领围（买正装衬衫按 neck size 选码）；宠物项圈也叫 collar。",
+        "memoryHook": "领子像给脖子戴的「圈」，collar 和项圈是同一个词。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "cuff",
+      "ipa": "kʌf",
+      "chinese": "袖口",
+      "image": "vocab/clothing-parts/02.webp",
+      "analysis": {
+        "definition": "The folded or banded end of a sleeve, usually fastened with a button or cufflink.",
+        "register": {
+          "level": "中性",
+          "explanation": "衬衫、毛衣袖口的常用词，购物和洗衣说明里都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美式里 cuff 还有一义：裤脚的翻边（cuffed jeans / cuff your pants），英式管裤脚翻边叫 turn-ups；袖口两边通用。",
+          "evidence": [
+            "French cuffs need cufflinks.",
+            "He cuffed his jeans twice."
+          ]
+        },
+        "synonyms": [
+          "sleeve band",
+          "shirt cuff"
+        ],
+        "examples": [
+          "The cuff of his dress shirt was frayed.",
+          "Roll up the cuffs so they don't get wet."
+        ],
+        "pronunciation": {
+          "slowIpa": "kʌf",
+          "fastIpa": "kʌf",
+          "notes": "单音节，ʌ 是短促的「啊」，别拖长。"
+        },
+        "usageNotes": "动词也常用：cuff your sleeves 把袖口卷/翻起来；French cuff 法式双层袖口，要用袖扣。",
+        "memoryHook": "cuff 和「铐」手铐 handcuffs 同源——都是套在腕部的圈。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "button",
+      "ipa": "ˈbʌtən",
+      "chinese": "纽扣",
+      "image": "vocab/clothing-parts/03.webp",
+      "analysis": {
+        "definition": "A small round disc sewn onto clothing, used to fasten two parts together by passing through a buttonhole.",
+        "register": {
+          "level": "中性",
+          "explanation": "最基础的服装词之一，动词「扣上」也是同一个词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式口语 Button up! 既是「扣好扣子」也是「闭嘴别说了」，听语境区分。",
+          "evidence": [
+            "Button up your coat.",
+            "a missing button"
+          ]
+        },
+        "synonyms": [
+          "fastener"
+        ],
+        "examples": [
+          "One button on my coat is loose.",
+          "She buttoned the baby's onesie with little snaps and buttons."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbʌt·ən",
+          "fastIpa": "ˈbʌtən",
+          "notes": "美式口语里 t 常读成闪音或喉塞，听起来接近「八-恩」连读。"
+        },
+        "usageNotes": "button-down collar / button-down shirt 是美式经典衬衫款（领尖扣住的衬衫）。",
+        "memoryHook": "button 既是名词纽扣也是动词扣上，一个词搞定穿衬衫全流程。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "zipper",
+      "ipa": "ˈzɪpər",
+      "chinese": "拉链",
+      "image": "vocab/clothing-parts/04.webp",
+      "analysis": {
+        "definition": "A fastener with two rows of metal or plastic teeth that are joined or separated by sliding a tab up or down.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常高频词，衣服、包、靴子都用。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "zipper 本是美国商标名（源自 Zipper 商标），在美国是拉链的通称；英国人说 zip（a zip on a jacket）。在美国说 zipper 最自然，Your zipper is down 是提醒对方拉链没拉好的固定说法。",
+          "evidence": [
+            "Your zipper is down.",
+            "Zip up your jacket."
+          ]
+        },
+        "synonyms": [
+          "zip (英式)",
+          "zip fastener"
+        ],
+        "examples": [
+          "The zipper on my backpack broke at the airport.",
+          "Zip up — it's freezing outside."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈzɪp·ər",
+          "fastIpa": "ˈzɪpər",
+          "notes": "重音在第一音节；pp 读短促的 p，尾音卷舌 ər。"
+        },
+        "usageNotes": "动词 zip up / unzip；zipper pull 是拉链头（见 37）；zipper fly 指裤门襟拉链。",
+        "memoryHook": "拉链拉动的声音 zip——美式把拟声词做成了名词 zipper。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "pocket",
+      "ipa": "ˈpɑkət",
+      "chinese": "口袋",
+      "image": "vocab/clothing-parts/05.webp",
+      "analysis": {
+        "definition": "A small pouch sewn into or onto a piece of clothing, used for carrying small items.",
+        "register": {
+          "level": "中性",
+          "explanation": "基础高频词，买裤子时还会细分贴袋、工装袋等（见 33、35）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式习语 out of pocket 现在多指「自掏腰包」，在口语里也有人误用为「联系不上」，正式场合慎用后者。",
+          "evidence": [
+            "front pockets",
+            "Put it in your pocket."
+          ]
+        },
+        "synonyms": [
+          "pouch"
+        ],
+        "examples": [
+          "These pants have deep pockets — my phone actually fits.",
+          "He kept his hands in his pockets."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpɑk·ət",
+          "fastIpa": "ˈpɑkət",
+          "notes": "重音在第一音节，第二音节弱读成 ət。"
+        },
+        "usageNotes": "back pocket / front pocket / inside pocket；商品页常写 five-pocket jeans（五袋款牛仔裤）。",
+        "memoryHook": "pocket 词根是小袋子 poke（古法语布袋），加 -et 小词缀。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "belt",
+      "ipa": "bɛlt",
+      "chinese": "腰带",
+      "image": "vocab/clothing-parts/06.webp",
+      "analysis": {
+        "definition": "A strip of leather or fabric worn around the waist to hold up pants or decorate an outfit.",
+        "register": {
+          "level": "中性",
+          "explanation": "基础词，穿搭和购物高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式还有 seat belt（安全带）、Bible Belt 等复合词，belt 作动词口语里是「猛击/高歌」，与服装无关时别混淆。",
+          "evidence": [
+            "a leather belt",
+            "tighten your belt"
+          ]
+        },
+        "synonyms": [
+          "waist belt"
+        ],
+        "examples": [
+          "This dress comes with a matching belt.",
+          "He wears a brown belt with everything."
+        ],
+        "pronunciation": {
+          "slowIpa": "bɛlt",
+          "fastIpa": "bɛlt",
+          "notes": "单音节，结尾 lt 连读要干脆。"
+        },
+        "usageNotes": "belt loop 裤袢（见 07）、belt buckle 带扣（见 19）；below the belt 是习语「不地道」。 ",
+        "memoryHook": "belt 一词多用：腰带、安全带都是「带子」。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "belt loop",
+      "ipa": "ˈbɛlt ˌlup",
+      "chinese": "裤袢（腰带袢）",
+      "image": "vocab/clothing-parts/07.webp",
+      "analysis": {
+        "definition": "One of the small vertical loops of fabric around a waistband that a belt passes through to stay in place.",
+        "register": {
+          "level": "中性",
+          "explanation": "买裤子、看商品详情时会碰到；日常口头交流用得少，但认得它能看懂裤子结构描述。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用说法，无地域差异。",
+          "evidence": [
+            "The belt loop tore off.",
+            "seven belt loops"
+          ]
+        },
+        "synonyms": [
+          "loop",
+          "belt keeper"
+        ],
+        "examples": [
+          "One of the belt loops on my jeans ripped.",
+          "Thread the belt through all the loops."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbɛlt ˈlup",
+          "fastIpa": "ˈbɛlt ˌlup",
+          "notes": "loop 的 u 是长音「路普」，两个词之间轻微连读。"
+        },
+        "usageNotes": "商品页常用复数 belt loops；牛仔裤通常 5–7 个裤袢。",
+        "memoryHook": "loop 是环，belt loop 就是让腰带穿过的环。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "drawstring",
+      "ipa": "ˈdrɔˌstrɪŋ",
+      "chinese": "抽绳",
+      "image": "vocab/clothing-parts/08.webp",
+      "analysis": {
+        "definition": "A cord or string threaded through a casing at a waistband, hood, or bag opening, pulled to tighten it.",
+        "register": {
+          "level": "中性",
+          "explanation": "卫衣、运动裤、束口袋的标配词，美国日常购物非常常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；商品页常写 drawstring waist（抽绳腰头）、drawstring hood。",
+          "evidence": [
+            "drawstring sweatpants",
+            "Pull the drawstring tight."
+          ]
+        },
+        "synonyms": [
+          "drawcord",
+          "tie"
+        ],
+        "examples": [
+          "These joggers have a drawstring waist.",
+          "The drawstring on my hoodie came out in the wash."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈdrɔ·ˌstrɪŋ",
+          "fastIpa": "ˈdrɔˌstrɪŋ",
+          "notes": "draw 读「卓」长音 ɔ；string 的 ŋ 收尾不要加 g 音。"
+        },
+        "usageNotes": "抽绳末端的小套叫 aglet（见 46），锁绳的扣叫 cord stopper（见 47）。",
+        "memoryHook": "draw（拉）+ string（绳）：能拉紧的绳就是抽绳。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "elastic",
+      "ipa": "ɪˈlæstɪk",
+      "chinese": "松紧带",
+      "image": "vocab/clothing-parts/09.webp",
+      "analysis": {
+        "definition": "A stretchy woven material containing rubber or spandex threads, used in waistbands, cuffs, and straps so clothing stretches to fit.",
+        "register": {
+          "level": "中性",
+          "explanation": "运动裤、内衣、袜口都靠它，商品页高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美式里 elastic 既是形容词「有弹性的」也是名词「松紧带」；注意橡皮筋美国人说 rubber band，不说 elastic。",
+          "evidence": [
+            "an elastic waistband",
+            "The elastic wore out."
+          ]
+        },
+        "synonyms": [
+          "elastic band",
+          "stretch band"
+        ],
+        "examples": [
+          "The elastic in these old socks is shot.",
+          "Kids' pants with elastic waists are easier."
+        ],
+        "pronunciation": {
+          "slowIpa": "ɪ·ˈlæs·tɪk",
+          "fastIpa": "ɪˈlæstɪk",
+          "notes": "重音在第二音节 læs；开头 ɪ 弱读。"
+        },
+        "usageNotes": "口语 worn out / shot 描述松紧带老化没弹性；elastic waist 是卖场常用描述。",
+        "memoryHook": "elastic = 能伸能缩的材料，和橡皮筋 rubber band 分工不同。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "pleat",
+      "ipa": "plit",
+      "chinese": "褶裥",
+      "image": "vocab/clothing-parts/10.webp",
+      "analysis": {
+        "definition": "A flat fold of fabric sewn or pressed into a garment, common on skirts, dress pants, and curtains.",
+        "register": {
+          "level": "中性",
+          "explanation": "百褶裙、西裤褶会用到；细分有 box pleat、knife pleat 等（见 91、92）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式男裤描述里 pleated pants（打褶裤）vs flat front（无褶）是选购关键词。",
+          "evidence": [
+            "pleated pants",
+            "a pleated skirt"
+          ]
+        },
+        "synonyms": [
+          "fold"
+        ],
+        "examples": [
+          "She wore a navy skirt with neat pleats.",
+          "Pleated trousers are coming back in style."
+        ],
+        "pronunciation": {
+          "slowIpa": "plit",
+          "fastIpa": "plit",
+          "notes": "ea 读长音 i，别读成「普利特」两拍。"
+        },
+        "usageNotes": "pleated 作形容词最常见；熨斗压出的褶也叫 pleat，与 crease（裤线）区别：pleat 是缝/烫出的活褶。",
+        "memoryHook": "pleat 和 fold 同根：布被「折」出来的造型。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "ruffle",
+      "ipa": "ˈrʌfəl",
+      "chinese": "荷叶边",
+      "image": "vocab/clothing-parts/11.webp",
+      "analysis": {
+        "definition": "A strip of fabric gathered along one edge to form a wavy, frilly decoration on collars, sleeves, or hems.",
+        "register": {
+          "level": "中性",
+          "explanation": "女装、童装描述高频词，看电商图识款必备。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；ruffle 作动词还有「弄乱（头发/羽毛）」义，a ruffled shirt 是荷叶边衬衫，别混淆。",
+          "evidence": [
+            "a ruffle hem",
+            "ruffle sleeves"
+          ]
+        },
+        "synonyms": [
+          "frill",
+          "flounce"
+        ],
+        "examples": [
+          "The blouse has ruffles down the front.",
+          "A ruffle trim makes the plain dress look dressy."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈrʌf·əl",
+          "fastIpa": "ˈrʌfəl",
+          "notes": "重音在第一音节；ffle 读成轻弱的 fəl。"
+        },
+        "usageNotes": "商品页常写 ruffled / ruffle-trimmed；与 gathering（抽褶，见 72）区别：ruffle 是波浪边成品效果。",
+        "memoryHook": "ruffle 的波浪边像被风吹乱（ruffle 也有弄乱义），一词双关。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "lace",
+      "ipa": "leɪs",
+      "chinese": "蕾丝",
+      "image": "vocab/clothing-parts/12.webp",
+      "analysis": {
+        "definition": "A delicate openwork fabric with intricate patterns, made by looping or knotting threads; used for trim and overlays.",
+        "register": {
+          "level": "中性",
+          "explanation": "婚纱、内衣、女装面料基础词；注意它还有「鞋带」义。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式口语里 lace 单独出现时按语境分：鞋上的是 shoelace，衣服上的是蕾丝花边。",
+          "evidence": [
+            "a lace dress",
+            "lace trim"
+          ]
+        },
+        "synonyms": [
+          "lace fabric",
+          "lacework"
+        ],
+        "examples": [
+          "Her wedding dress was covered in lace.",
+          "These curtains have a lace edge."
+        ],
+        "pronunciation": {
+          "slowIpa": "leɪs",
+          "fastIpa": "leɪs",
+          "notes": "单音节长音 eɪ，别读成 less。"
+        },
+        "usageNotes": "lacy 是形容词「蕾丝般的」；lace-up 指系带款（鞋、靴、紧身衣）。",
+        "memoryHook": "lace 一词两义：鞋带是「线」，蕾丝是「线织的花」。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "embroidery",
+      "ipa": "ɪmˈbrɔɪdəri",
+      "chinese": "刺绣",
+      "image": "vocab/clothing-parts/13.webp",
+      "analysis": {
+        "definition": "Decorative stitching worked onto fabric with a needle and thread, forming patterns, logos, or pictures.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔裤、棒球帽、民族风上衣的工艺词，商品页常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售爱写 embroidered logo（刺绣标），定制帽子和队服都用这个词。",
+          "evidence": [
+            "floral embroidery",
+            "an embroidered logo"
+          ]
+        },
+        "synonyms": [
+          "needlework",
+          "stitchwork"
+        ],
+        "examples": [
+          "The jacket has floral embroidery on the back.",
+          "Embroidery adds texture to the plain denim."
+        ],
+        "pronunciation": {
+          "slowIpa": "ɪm·ˈbrɔɪ·dər·i",
+          "fastIpa": "ɪmˈbrɔɪdəri",
+          "notes": "重音在第二音节 brɔɪ；oi 是双元音「欧衣」连读。"
+        },
+        "usageNotes": "动词 embroider；机器刺绣 machine embroidery；与 appliqué（贴布，见 71）区别：刺绣是线直接绣在布上。",
+        "memoryHook": "embroider 词根有「边缘装饰」意，刺绣就是给布加花边图案。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "sequin",
+      "ipa": "ˈsikwɪn",
+      "chinese": "亮片",
+      "image": "vocab/clothing-parts/14.webp",
+      "analysis": {
+        "definition": "A small, shiny, flat disc sewn onto clothing in rows or patterns to make it sparkle, typical of evening and party wear.",
+        "register": {
+          "level": "中性",
+          "explanation": "派对裙、舞台装、节日毛衣的标志性词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；商品页多用形容词 sequined 或名词作定语 sequin dress。",
+          "evidence": [
+            "a sequin top",
+            "sequined gown"
+          ]
+        },
+        "synonyms": [
+          "spangle",
+          "paillette"
+        ],
+        "examples": [
+          "Her sequin dress caught every light in the room.",
+          "A few sequins fell off after washing."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈsi·kwɪn",
+          "fastIpa": "ˈsikwɪn",
+          "notes": "qu 读 kw；重音在第一音节，别按法语读。"
+        },
+        "usageNotes": "亮片衣物通常建议手洗或装洗衣袋；sequin 与 beading（珠饰，见 15）常一起出现。",
+        "memoryHook": "sequin 源自威尼斯金币名——亮片最初就是仿金币的闪片。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "beading",
+      "ipa": "ˈbidɪŋ",
+      "chinese": "珠饰",
+      "image": "vocab/clothing-parts/15.webp",
+      "analysis": {
+        "definition": "Decoration made of small beads sewn onto a garment, often along necklines, straps, or bodices of formal dresses.",
+        "register": {
+          "level": "中性",
+          "explanation": "礼服、婚纱工艺词；日常休闲装少见，偏正式场合服装。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；婚纱行业常说 beaded bodice（珠饰胸衣）、hand beading（手工钉珠）。",
+          "evidence": [
+            "beaded straps",
+            "intricate beading"
+          ]
+        },
+        "synonyms": [
+          "beadwork"
+        ],
+        "examples": [
+          "The gown's beading took hours of hand sewing.",
+          "Beading around the neckline makes it look expensive."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbid·ɪŋ",
+          "fastIpa": "ˈbidɪŋ",
+          "notes": "bea 读长音 i；尾音 ŋ 别读成「丁」。"
+        },
+        "usageNotes": "bead 是单颗珠子；beading 是钉珠工艺/成品效果的总称。",
+        "memoryHook": "bead（珠子）+ -ing：一排珠子钉上去的工艺。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "fringe",
+      "ipa": "frɪndʒ",
+      "chinese": "流苏",
+      "image": "vocab/clothing-parts/16.webp",
+      "analysis": {
+        "definition": "A decorative border of hanging threads or strips of leather/fabric attached to the edge of a garment, bag, or scarf.",
+        "register": {
+          "level": "中性",
+          "explanation": "西部风皮衣、麂皮包、围巾的经典元素。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "在美国 fringe 指衣服/包上的流苏；「刘海」美国人说 bangs，而英国人把刘海叫 fringe——在美国理发店说 fringe 店员可能愣一下。",
+          "evidence": [
+            "a fringe jacket",
+            "fringe trim"
+          ]
+        },
+        "synonyms": [
+          "tassel trim"
+        ],
+        "examples": [
+          "Her suede jacket has fringe along the sleeves.",
+          "The boho bag comes with long fringe."
+        ],
+        "pronunciation": {
+          "slowIpa": "frɪndʒ",
+          "fastIpa": "frɪndʒ",
+          "notes": "结尾 dʒ 是「之」的浊音，一拍收住。"
+        },
+        "usageNotes": "与 tassel（见 17）区别：fringe 是成排的垂条，tassel 是成束的穗子。",
+        "memoryHook": "fringe 本义「边缘」：长在衣服边缘的一排穗。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "tassel",
+      "ipa": "ˈtæsəl",
+      "chinese": "流苏穗（穗子）",
+      "image": "vocab/clothing-parts/17.webp",
+      "analysis": {
+        "definition": "A bunch of threads or cords tied together at the top and hanging loose, used as decoration on garments, curtains, and graduation caps.",
+        "register": {
+          "level": "中性",
+          "explanation": "乐福鞋、包包挂饰、毕业帽上都有；desc 原 gloss「吊穗」不常用，已改为流苏穗。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国毕业季最典型的 tassel 是学士帽上的流苏，典礼上把 tassel 从右拨到左是标志性动作。",
+          "evidence": [
+            "tassel loafers",
+            "Turn your tassel!"
+          ]
+        },
+        "synonyms": [
+          "pendant tassel"
+        ],
+        "examples": [
+          "These loafers have little leather tassels.",
+          "She hung a tassel charm on her tote."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈtæs·əl",
+          "fastIpa": "ˈtæsəl",
+          "notes": "重音在第一音节，a 是大口 æ 音。"
+        },
+        "usageNotes": "与 fringe 区别记：tassel 是一束一束的，fringe 是一整排的。",
+        "memoryHook": "毕业帽上的那根穗子就是 tassel，想想毕业照。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "bow",
+      "ipa": "boʊ",
+      "chinese": "蝴蝶结",
+      "image": "vocab/clothing-parts/18.webp",
+      "analysis": {
+        "definition": "A knot with two loops and two loose ends, tied from ribbon or fabric and used to decorate clothing, shoes, and hair.",
+        "register": {
+          "level": "中性",
+          "explanation": "鞋带结、发饰、礼服装饰的日常词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "拼写相同读音不同：蝴蝶结读 boʊ；鞠躬/弓读 baʊ。美式商品页 bow 作定语很常见（bow flats 蝴蝶结平底鞋）。",
+          "evidence": [
+            "a bow at the neckline",
+            "bow-tie"
+          ]
+        },
+        "synonyms": [
+          "ribbon bow",
+          "knot bow"
+        ],
+        "examples": [
+          "The dress has a big bow at the back.",
+          "She tied her hair with a velvet bow."
+        ],
+        "pronunciation": {
+          "slowIpa": "boʊ",
+          "fastIpa": "boʊ",
+          "notes": "读「波欧」一拍；千万别读成鞠躬的 baʊ。"
+        },
+        "usageNotes": "bow tie 是领结；tie a bow 打蝴蝶结；鞋带结也叫 bow。",
+        "memoryHook": "蝴蝶结 boʊ，鞠躬 baʊ——听见 boʊ 就想蝴蝶结。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "buckle",
+      "ipa": "ˈbʌkəl",
+      "chinese": "带扣",
+      "image": "vocab/clothing-parts/19.webp",
+      "analysis": {
+        "definition": "A metal or plastic frame with a pin, used to fasten a belt or strap by threading it through and locking it in place.",
+        "register": {
+          "level": "中性",
+          "explanation": "腰带、鞋带扣、包带扣都用它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；动词 buckle up 在美国是「系好安全带」的固定说法，开车必听。",
+          "evidence": [
+            "a belt buckle",
+            "Buckle up!"
+          ]
+        },
+        "synonyms": [
+          "belt clasp"
+        ],
+        "examples": [
+          "The buckle on this belt is solid brass.",
+          "His sandal buckle broke on the trail."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbʌk·əl",
+          "fastIpa": "ˈbʌkəl",
+          "notes": "重音在第一音节；kle 弱读成 kəl。"
+        },
+        "usageNotes": "与 clasp（见 20）区别：buckle 靠针穿孔锁定（皮带式），clasp 是钩合/夹合。",
+        "memoryHook": "buckle up 是美国司机口头禅，扣的源头就是带扣。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "clasp",
+      "ipa": "klæsp",
+      "chinese": "搭扣",
+      "image": "vocab/clothing-parts/20.webp",
+      "analysis": {
+        "definition": "A small metal fastener that hooks or snaps two parts together, used on necklaces, bracelets, bags, and some garments.",
+        "register": {
+          "level": "中性",
+          "explanation": "首饰、包袋描述高频；衣服上多见于钩扣类（参见 59）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；珠宝电商常写 lobster clasp（龙虾扣）、spring clasp（弹簧扣）。",
+          "evidence": [
+            "a lobster clasp",
+            "The clasp won't close."
+          ]
+        },
+        "synonyms": [
+          "fastener",
+          "catch"
+        ],
+        "examples": [
+          "The necklace has a sturdy clasp.",
+          "She struggled with the tiny clasp on her bracelet."
+        ],
+        "pronunciation": {
+          "slowIpa": "klæsp",
+          "fastIpa": "klæsp",
+          "notes": "a 是大口 æ；结尾 sp 连读干脆。"
+        },
+        "usageNotes": "clasp 作动词是「紧握/扣住」；手包 frame clasp 是那种啪嗒扣的蚌壳包扣。",
+        "memoryHook": "clasp = 一夹就合的扣，想象项链后面的小扣子。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "hood",
+      "ipa": "hʊd",
+      "chinese": "兜帽",
+      "image": "vocab/clothing-parts/21.webp",
+      "analysis": {
+        "definition": "A fabric covering for the head and neck attached to a jacket or sweatshirt, which can be pulled up or left hanging at the back.",
+        "register": {
+          "level": "中性",
+          "explanation": "卫衣之所以叫 hoodie 就是因为这个帽子；desc 原 gloss「连帽」是款式说法，部件本身叫兜帽。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "汽车「引擎盖」美国说 hood、英国说 bonnet；衣服兜帽两边都叫 hood。美国人穿的连帽衫叫 hoodie。",
+          "evidence": [
+            "Pull up your hood.",
+            "a detachable hood"
+          ]
+        },
+        "synonyms": [
+          "cowl (近似)"
+        ],
+        "examples": [
+          "Put your hood up — it's starting to rain.",
+          "This parka has a removable fur-trimmed hood."
+        ],
+        "pronunciation": {
+          "slowIpa": "hʊd",
+          "fastIpa": "hʊd",
+          "notes": "oo 是短音 ʊ，和 food 的长音 u 不同，别拉长。"
+        },
+        "usageNotes": "hooded 是形容词（hooded sweatshirt = hoodie）；drawstring hood 抽绳兜帽。",
+        "memoryHook": "hoodie 的 hood，罗宾汉 Robin Hood 戴的也是它。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "lining",
+      "ipa": "ˈlaɪnɪŋ",
+      "chinese": "里衬",
+      "image": "vocab/clothing-parts/22.webp",
+      "analysis": {
+        "definition": "A layer of fabric sewn inside a garment to make it smoother, warmer, or more durable and to hide inner seams.",
+        "register": {
+          "level": "中性",
+          "explanation": "西装、大衣、包的品质描述词；fully lined（全里衬）是卖点。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；习语 every cloud has a silver lining（塞翁失马）里的 lining 是另一义「内衬般的亮边」，服装义最常见。",
+          "evidence": [
+            "a satin lining",
+            "fully lined"
+          ]
+        },
+        "synonyms": [
+          "inner lining"
+        ],
+        "examples": [
+          "The coat has a warm quilted lining.",
+          "Check the lining — cheap jackets often skip it."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈlaɪn·ɪŋ",
+          "fastIpa": "ˈlaɪnɪŋ",
+          "notes": "重音在第一音节；line 的 ai 别读成「来宁」两拍拖长。"
+        },
+        "usageNotes": "lined / unlined 是商品页关键词；里衬材质常写 polyester lining、satin lining。",
+        "memoryHook": "line 是线/内层，lining 就是衣服里面的那层「内衣」。"
+      }
+    },
+    {
+      "id": "23",
+      "word": "padding",
+      "ipa": "ˈpædɪŋ",
+      "chinese": "填充棉",
+      "image": "vocab/clothing-parts/23.webp",
+      "analysis": {
+        "definition": "Soft material stuffed inside a garment — such as a puffer jacket, bra, or shoulder — to add warmth, shape, or protection.",
+        "register": {
+          "level": "中性",
+          "explanation": "羽绒服/棉服填充、内衣衬垫、护具都用它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；padded 是高频形容词（padded jacket 棉服、padded bra 带垫内衣、padded seat 加垫座椅）。",
+          "evidence": [
+            "light padding",
+            "a padded coat"
+          ]
+        },
+        "synonyms": [
+          "fill",
+          "wadding"
+        ],
+        "examples": [
+          "This puffer has synthetic padding, not real down.",
+          "The bike shorts have padding in the seat."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpæd·ɪŋ",
+          "fastIpa": "ˈpædɪŋ",
+          "notes": "重音在第一音节；dd 美式口语常读成闪音，近「派丁」。"
+        },
+        "usageNotes": "羽绒填充说 down fill，化纤填充说 synthetic padding/fill；shoulder padding 与 shoulder pad（见 75）相关。",
+        "memoryHook": "pad 是垫子，padding 就是塞进去的垫料。"
+      }
+    },
+    {
+      "id": "24",
+      "word": "hem",
+      "ipa": "hɛm",
+      "chinese": "下摆",
+      "image": "vocab/clothing-parts/24.webp",
+      "analysis": {
+        "definition": "The folded, sewn edge at the bottom of a garment — the bottom of a skirt, dress, or pant leg — that keeps the fabric from fraying.",
+        "register": {
+          "level": "中性",
+          "explanation": "改衣店最高频词之一：裤子改短就是 hem。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国裁缝店固定说法 Can you hem these pants?（能帮我把裤脚改短吗），hem 作动词就是收边/改短。",
+          "evidence": [
+            "Hem these pants, please.",
+            "a raw hem"
+          ]
+        },
+        "synonyms": [
+          "hemline (下摆线)"
+        ],
+        "examples": [
+          "The hem of her dress dragged on the ground.",
+          "I need these jeans hemmed by Friday."
+        ],
+        "pronunciation": {
+          "slowIpa": "hɛm",
+          "fastIpa": "hɛm",
+          "notes": "单音节短 e，别读成「海姆」。"
+        },
+        "usageNotes": "hemline 指下摆线条/长度（裙长潮流）；blind hem、rolled hem 是两种工艺（见 83、84）。",
+        "memoryHook": "去美国改裤子只说一个词就够了：hem!"
+      }
+    },
+    {
+      "id": "25",
+      "word": "slit",
+      "ipa": "slɪt",
+      "chinese": "开衩",
+      "image": "vocab/clothing-parts/25.webp",
+      "analysis": {
+        "definition": "A long, narrow cut or opening in a garment, such as up the side of a skirt or dress, allowing movement or showing the leg.",
+        "register": {
+          "level": "中性",
+          "explanation": "裙装、旗袍、礼服描述常见；商品页常写 side slit。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；注意 slit 也有「细长切口」的普通义（a slit in the fabric 布被划开一道口子），按语境区分设计开衩与破损。",
+          "evidence": [
+            "a side slit",
+            "a thigh-high slit"
+          ]
+        },
+        "synonyms": [
+          "split opening",
+          "vent (近似)"
+        ],
+        "examples": [
+          "The skirt has a slit up the left side.",
+          "A high slit makes the long dress easier to walk in."
+        ],
+        "pronunciation": {
+          "slowIpa": "slɪt",
+          "fastIpa": "slɪt",
+          "notes": "sl 连读一气呵成，别加元音读成「斯利特」。"
+        },
+        "usageNotes": "与 vent（见 74）区别：slit 多在裙摆侧面偏装饰/性感，vent 多在外套后摆偏功能。",
+        "memoryHook": "slit = 在布上 slit（切）开的一道口子。"
+      }
+    },
+    {
+      "id": "26",
+      "word": "neckline",
+      "ipa": "ˈnɛkˌlaɪn",
+      "chinese": "领口",
+      "image": "vocab/clothing-parts/26.webp",
+      "analysis": {
+        "definition": "The shape and edge of a garment's opening around the neck — for example a V-neck, crew neck, or scoop neck.",
+        "register": {
+          "level": "中性",
+          "explanation": "挑上衣、连衣裙时必看的词，电商筛选和描述都离不开它；desc gloss「领型」较宽泛，部件说法是领口。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国电商高频款型词：crew neck（圆领）、scoop neck（大圆领）、boat neck（一字领）。",
+          "evidence": [
+            "a plunging neckline",
+            "square neckline"
+          ]
+        },
+        "synonyms": [
+          "neck opening"
+        ],
+        "examples": [
+          "I love the square neckline on that top.",
+          "A high neckline feels more modest."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈnɛk·ˌlaɪn",
+          "fastIpa": "ˈnɛkˌlaɪn",
+          "notes": "重音在第一音节；neckline 是 neck + line 的复合词，连读成一拍。"
+        },
+        "usageNotes": "领口深浅用 high / low / plunging 描述；neckline 与 collar（衣领）区别：无领上衣只有 neckline。",
+        "memoryHook": "neck（脖子）+ line（线条）：脖子那一圈的线条。"
+      }
+    },
+    {
+      "id": "27",
+      "word": "sleeve",
+      "ipa": "sliv",
+      "chinese": "袖子",
+      "image": "vocab/clothing-parts/27.webp",
+      "analysis": {
+        "definition": "The part of a garment that covers some or all of the arm.",
+        "register": {
+          "level": "中性",
+          "explanation": "基础词，款式描述全靠它加前缀：short / long / puff sleeve。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式习语 wear your heart on your sleeve（喜怒形于色）里的 sleeve 就是袖子。",
+          "evidence": [
+            "puff sleeves",
+            "three-quarter sleeves"
+          ]
+        },
+        "synonyms": [
+          "arm covering"
+        ],
+        "examples": [
+          "This tee has slightly puffed sleeves.",
+          "He rolled up his sleeves and got to work."
+        ],
+        "pronunciation": {
+          "slowIpa": "sliv",
+          "fastIpa": "sliv",
+          "notes": "ee 读长音 i，别读成「斯利夫」短音。"
+        },
+        "usageNotes": "sleeveless 无袖；raglan sleeve 插肩袖；袖长是选码关键信息，常写在商品页。",
+        "memoryHook": "roll up your sleeves 卷起袖子干活——美国习语也来自它。"
+      }
+    },
+    {
+      "id": "28",
+      "word": "armhole",
+      "ipa": "ˈɑrmˌhoʊl",
+      "chinese": "袖窿",
+      "image": "vocab/clothing-parts/28.webp",
+      "analysis": {
+        "definition": "The opening in a garment through which the arm passes, where the sleeve is set into the body.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "版型和制衣术语，普通消费者很少说；但运动背心、健身服商品页会用它描述袖窿深浅（如 low armhole）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；健身圈商品爱写 dropped armhole（大袖窿背心）。",
+          "evidence": [
+            "a low armhole",
+            "armhole depth"
+          ]
+        },
+        "synonyms": [
+          "armscye (制衣术语)"
+        ],
+        "examples": [
+          "The tank top has deep armholes for airflow.",
+          "A tight armhole will dig into your shoulder."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɑrm·ˌhoʊl",
+          "fastIpa": "ˈɑrmˌhoʊl",
+          "notes": "arm 的 r 要卷舌；hole 的 h 别吞掉。"
+        },
+        "usageNotes": "制衣行话里袖窿的曲线叫 armscye；日常只需认得 armhole 即可。",
+        "memoryHook": "arm（胳膊）+ hole（洞）：胳膊穿过去的洞。"
+      }
+    },
+    {
+      "id": "29",
+      "word": "waistband",
+      "ipa": "ˈweɪstˌbænd",
+      "chinese": "腰头",
+      "image": "vocab/clothing-parts/29.webp",
+      "analysis": {
+        "definition": "The band of fabric at the top of pants, a skirt, or shorts that sits around the waist, often with elastic, a drawstring, or a closure.",
+        "register": {
+          "level": "中性",
+          "explanation": "买裤子必看：elastic waistband、drawstring waistband 直接决定舒适度。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国电商常写 elastic waistband / ribbed waistband，是运动裤和孕妇裤的核心卖点词。",
+          "evidence": [
+            "an elastic waistband",
+            "a wide waistband"
+          ]
+        },
+        "synonyms": [
+          "waist belt (旧称)"
+        ],
+        "examples": [
+          "These shorts have a stretchy waistband.",
+          "The waistband is digging into my stomach."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈweɪst·ˌbænd",
+          "fastIpa": "ˈweɪstˌbænd",
+          "notes": "waist 与 waste 同音；band 的 æ 大口音。"
+        },
+        "usageNotes": "与 belt loop、drawstring 常同框出现（见 07、08）；high-waisted 的腰头位置更高。",
+        "memoryHook": "waist（腰）+ band（带）：围在腰上的那条带。"
+      }
+    },
+    {
+      "id": "30",
+      "word": "shoulder strap",
+      "ipa": "ˈʃoʊldər ˌstræp",
+      "chinese": "肩带",
+      "image": "vocab/clothing-parts/30.webp",
+      "analysis": {
+        "definition": "A narrow band of fabric passing over the shoulder to hold up a dress, top, bag, or undergarment.",
+        "register": {
+          "level": "中性",
+          "explanation": "吊带裙、内衣、背包都离不开的日常词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；细肩带款美国人常直接说 spaghetti straps（细面条肩带），是吊带上衣的代称。",
+          "evidence": [
+            "adjustable shoulder straps",
+            "spaghetti straps"
+          ]
+        },
+        "synonyms": [
+          "strap"
+        ],
+        "examples": [
+          "One shoulder strap keeps sliding down.",
+          "This bra has convertible straps."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈʃoʊl·dər ˈstræp",
+          "fastIpa": "ˈʃoʊldər ˌstræp",
+          "notes": "shoulder 的 ou 读 oʊ；strap 的 æ 要张口。"
+        },
+        "usageNotes": "strapless 是无肩带款；strap 单独用也常指肩带/带子（bag strap 包带）。",
+        "memoryHook": "strap 是带子，过肩的 strap 就是 shoulder strap。"
+      }
+    },
+    {
+      "id": "31",
+      "word": "fly",
+      "ipa": "flaɪ",
+      "chinese": "裤门襟",
+      "image": "vocab/clothing-parts/31.webp",
+      "analysis": {
+        "definition": "The flap of fabric covering the zipper or buttons at the front of a pair of pants.",
+        "register": {
+          "level": "中性",
+          "explanation": "生活高频：提醒别人拉链没拉好就靠它；desc 把它和 placket 都译成「门襟」，fly 特指裤子前裆这一片。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美国经典尴尬提醒 Your fly is down / XYZ（examine your zipper）。fly 作名词还有苍蝇、飞等义，裤门襟义靠语境和 pants 连用判断。",
+          "evidence": [
+            "Your fly is down.",
+            "a button fly"
+          ]
+        },
+        "synonyms": [
+          "fly front",
+          "zipper fly"
+        ],
+        "examples": [
+          "He forgot to zip his fly.",
+          "Jeans with a button fly feel more vintage."
+        ],
+        "pronunciation": {
+          "slowIpa": "flaɪ",
+          "fastIpa": "flaɪ",
+          "notes": "与「飞」fly 同音同形，靠语境分义。"
+        },
+        "usageNotes": "button fly 纽扣门襟 vs zip fly 拉链门襟是牛仔裤选购词；女士衣物一般不说 fly。",
+        "memoryHook": "记住救命句：Your fly is down. ——说错场合最尴尬的词。"
+      }
+    },
+    {
+      "id": "32",
+      "word": "pocket flap",
+      "ipa": "ˈpɑkət ˌflæp",
+      "chinese": "袋盖",
+      "image": "vocab/clothing-parts/32.webp",
+      "analysis": {
+        "definition": "A flap of fabric sewn above a pocket opening that folds down over it, common on cargo, shirt, and jacket pockets.",
+        "register": {
+          "level": "中性",
+          "explanation": "工装裤、西装上衣口袋的识别词，商品页常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；西装礼仪里 flap pocket（带盖口袋）比贴袋正式度低一点，美国男装介绍常提。",
+          "evidence": [
+            "flap pockets",
+            "a buttoned pocket flap"
+          ]
+        },
+        "synonyms": [
+          "flap"
+        ],
+        "examples": [
+          "The jacket has flap pockets with hidden snaps.",
+          "He tucked the pocket flap in for a cleaner look."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpɑk·ət ˈflæp",
+          "fastIpa": "ˈpɑkət ˌflæp",
+          "notes": "flap 的 æ 张口，p 收尾干脆。"
+        },
+        "usageNotes": "flap 单独作名词就是「盖片」；有盖口袋整体叫 flap pocket。",
+        "memoryHook": "flap 是能掀动的片，盖在口袋上的就是 pocket flap。"
+      }
+    },
+    {
+      "id": "33",
+      "word": "patch pocket",
+      "ipa": "ˈpætʃ ˌpɑkət",
+      "chinese": "贴袋",
+      "image": "vocab/clothing-parts/33.webp",
+      "analysis": {
+        "definition": "A pocket made by sewing a separate piece of fabric onto the outside of a garment, like the back pockets of jeans.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔裤后袋、衬衫胸袋都是贴袋，看商品结构描述必备。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式休闲衬衫常写 a patch pocket at the chest。",
+          "evidence": [
+            "a chest patch pocket",
+            "back patch pockets"
+          ]
+        },
+        "synonyms": [
+          "applied pocket"
+        ],
+        "examples": [
+          "The shirt has a single patch pocket on the chest.",
+          "Jeans back pockets are classic patch pockets."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpætʃ ˈpɑk·ət",
+          "fastIpa": "ˈpætʃ ˌpɑkət",
+          "notes": "patch 的 tʃ 是「吃」的近似音，别读成 pats。"
+        },
+        "usageNotes": "与 welt pocket（嵌线袋，见 34）相对：贴袋在表面看得见整块布，嵌线袋只露一条缝。",
+        "memoryHook": "patch 是补丁，贴袋就像在衣服上贴了一块小布袋。"
+      }
+    },
+    {
+      "id": "34",
+      "word": "welt pocket",
+      "ipa": "ˈwɛlt ˌpɑkət",
+      "chinese": "嵌线袋",
+      "image": "vocab/clothing-parts/34.webp",
+      "analysis": {
+        "definition": "A pocket set into a garment with a narrow stitched strip (a welt) edging its opening, giving a flat, tailored look on blazers and trousers.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "西装和正装裤的工艺词，日常口语几乎不用，但看高端男装介绍绕不开。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；美国男装零售（西装、礼服）商品页会写 welt pocket，胸前插手巾的口袋叫 breast welt pocket。",
+          "evidence": [
+            "a welt chest pocket",
+            "double welt pockets"
+          ]
+        },
+        "synonyms": [
+          "bound pocket"
+        ],
+        "examples": [
+          "The blazer has two welt pockets and a ticket pocket.",
+          "Welt pockets sit flatter than patch pockets."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈwɛlt ˈpɑk·ət",
+          "fastIpa": "ˈwɛlt ˌpɑkət",
+          "notes": "welt 的 e 短音，别读成「外套」的音。"
+        },
+        "usageNotes": "单嵌线 single welt、双嵌线 double welt；西装插手巾袋就是 welt pocket。",
+        "memoryHook": "welt 是袋口那条窄布边——只露一条线的口袋。"
+      }
+    },
+    {
+      "id": "35",
+      "word": "cargo pocket",
+      "ipa": "ˈkɑrɡoʊ ˌpɑkət",
+      "chinese": "工装口袋",
+      "image": "vocab/clothing-parts/35.webp",
+      "analysis": {
+        "definition": "A large pocket with a flap and often pleats, sewn onto the side of a pant leg, designed to carry bulky items.",
+        "register": {
+          "level": "中性",
+          "explanation": "工装裤 cargo pants 的灵魂部件，美国街头穿搭高频词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "cargo 本义货物，美式休闲穿搭里 cargo pants / cargo shorts 是国民单品，口袋就是 cargo pocket。",
+          "evidence": [
+            "cargo shorts",
+            "side cargo pockets"
+          ]
+        },
+        "synonyms": [
+          "bellows pocket"
+        ],
+        "examples": [
+          "His cargo pockets are stuffed with snacks.",
+          "Cargo pockets are back in fashion again."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɑr·ɡoʊ ˈpɑk·ət",
+          "fastIpa": "ˈkɑrɡoʊ ˌpɑkət",
+          "notes": "cargo 的 r 卷舌，goʊ 别读成「高」。"
+        },
+        "usageNotes": "工装裤整体叫 cargos（口语复数）；口袋带盖+风琴褶是典型特征（见 32 袋盖）。",
+        "memoryHook": "cargo 是货——裤腿上能装货的大口袋。"
+      }
+    },
+    {
+      "id": "36",
+      "word": "collar stand",
+      "ipa": "ˈkɑlər ˌstænd",
+      "chinese": "领座",
+      "image": "vocab/clothing-parts/36.webp",
+      "analysis": {
+        "definition": "The upright band of fabric that supports a shirt collar and fastens around the neck, to which the fold-down collar leaf is attached.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "衬衫版型术语，普通买家很少说；但立领、中山装的领型描述会用到它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；无领座的立领在美国商品页常叫 band collar / mandarin collar。",
+          "evidence": [
+            "a 1-inch collar stand",
+            "band collar shirt"
+          ]
+        },
+        "synonyms": [
+          "neckband",
+          "collar band"
+        ],
+        "examples": [
+          "A higher collar stand makes the collar sit crisper.",
+          "Mandarin collars have a stand but no fold-down leaf."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɑl·ər ˈstænd",
+          "fastIpa": "ˈkɑlər ˌstænd",
+          "notes": "stand 别读成「斯坦德」，æ 要张口。"
+        },
+        "usageNotes": "领座+领面（collar leaf）合起来才是完整的 collar（见 01）。",
+        "memoryHook": "stand 是站立的底座——领子站着的那截就是领座。"
+      }
+    },
+    {
+      "id": "37",
+      "word": "zipper pull",
+      "ipa": "ˈzɪpər ˌpʊl",
+      "chinese": "拉链头",
+      "image": "vocab/clothing-parts/37.webp",
+      "analysis": {
+        "definition": "The small tab attached to the zipper slider that you grip and pull to open or close the zipper.",
+        "register": {
+          "level": "中性",
+          "explanation": "拉链头断了、丢了时要买配件就得知道它；户外服装商品页也常提。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国户外品牌爱写 oversized zipper pulls（戴手套也能拉的大拉头）作为卖点。",
+          "evidence": [
+            "a broken zipper pull",
+            "zipper pull tab"
+          ]
+        },
+        "synonyms": [
+          "pull tab",
+          "slider pull"
+        ],
+        "examples": [
+          "The zipper pull snapped off my jacket.",
+          "She added a cord zipper pull to her boots."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈzɪp·ər ˈpʊl",
+          "fastIpa": "ˈzɪpər ˌpʊl",
+          "notes": "pull 的 u 是短音 ʊ，和 pool 的长音区分。"
+        },
+        "usageNotes": "拉链头本体（滑块）叫 slider，拉片叫 pull；整个拉链见 04。",
+        "memoryHook": "pull 是拉——拉链上你捏着拉的那片就是 zipper pull。"
+      }
+    },
+    {
+      "id": "38",
+      "word": "toggle",
+      "ipa": "ˈtɑɡəl",
+      "chinese": "牛角扣",
+      "image": "vocab/clothing-parts/38.webp",
+      "analysis": {
+        "definition": "A long, tapered wooden or horn-shaped button passed through a loop of cord or leather to fasten a coat, classic on duffle coats.",
+        "register": {
+          "level": "中性",
+          "explanation": "粗呢大衣（duffle coat）的标志扣子；冬天买大衣会碰到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "toggle 在美国日常语境更多是电子界面的「开关切换」（toggle switch / 动词切换），服装义靠 duffle coat 语境识别。",
+          "evidence": [
+            "toggle buttons",
+            "a duffle coat with toggles"
+          ]
+        },
+        "synonyms": [
+          "toggle button",
+          "duffle button"
+        ],
+        "examples": [
+          "The duffle coat fastens with wooden toggles.",
+          "Kids can manage toggles easier than buttons."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈtɑɡ·əl",
+          "fastIpa": "ˈtɑɡəl",
+          "notes": "重音在第一音节，o 读 ɑ 大口音。"
+        },
+        "usageNotes": "牛角扣的绳环叫 loop；成套说法 toggle closure（牛角扣门襟）。",
+        "memoryHook": "形状像小牛角的扣子，toggle 也指来回拨的开关——都是「一拨就变」。"
+      }
+    },
+    {
+      "id": "39",
+      "word": "thumb hole",
+      "ipa": "ˈθʌm ˌhoʊl",
+      "chinese": "拇指洞",
+      "image": "vocab/clothing-parts/39.webp",
+      "analysis": {
+        "definition": "A small opening in the cuff of a long-sleeved athletic top that the thumb slips through, keeping the sleeve pulled down over the hand.",
+        "register": {
+          "level": "中性",
+          "explanation": "跑步服、瑜伽服的常见设计，北美运动品牌商品页高频；原图把两词连写成 THUMBHOLE，词典里分写 thumb hole 更常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美式运动零售（Lululemon、Nike 等）直接写 thumbholes 作卖点，是北美运动穿搭的典型词。",
+          "evidence": [
+            "sleeves with thumbholes",
+            "thumbhole cuffs"
+          ]
+        },
+        "synonyms": [
+          "thumbhole"
+        ],
+        "examples": [
+          "I love running tops with thumb holes in winter.",
+          "Thumb holes keep your sleeves from riding up."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈθʌm ˈhoʊl",
+          "fastIpa": "ˈθʌm ˌhoʊl",
+          "notes": "th 咬舌音别读成 s；thumb 的 b 不发音。"
+        },
+        "usageNotes": "商品页多用复数 thumbholes；带拇指洞的袖口整体有时叫 thumbhole cuff。",
+        "memoryHook": "拇指穿过去的洞——冬天跑步手不缩回袖子里。"
+      }
+    },
+    {
+      "id": "40",
+      "word": "interfacing",
+      "ipa": "ˈɪntərˌfeɪsɪŋ",
+      "chinese": "粘合衬",
+      "image": "vocab/clothing-parts/40.webp",
+      "analysis": {
+        "definition": "A layer of material fused or sewn between the outer fabric and lining of collars, cuffs, and waistbands to add stiffness and hold their shape.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "制衣辅料术语，消费者几乎不说；自己做衣服或看衬衫品质分析时才会遇到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；可粘合的叫 fusible interfacing，美国手工店（JOANN 等）按这个名卖。",
+          "evidence": [
+            "fusible interfacing",
+            "stiff interfacing in the collar"
+          ]
+        },
+        "synonyms": [
+          "interlining"
+        ],
+        "examples": [
+          "Good interfacing keeps a collar from curling.",
+          "She ironed the interfacing onto the waistband."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɪn·tər·ˌfeɪs·ɪŋ",
+          "fastIpa": "ˈɪntərˌfeɪsɪŋ",
+          "notes": "重音在第一音节；face 部分读「菲斯」长音 eɪ。"
+        },
+        "usageNotes": "衬衫领子挺不挺，全看 interfacing；与 lining（里衬，见 22）区别：粘合衬藏在面料中间层。",
+        "memoryHook": "interface 是界面——夹在两层布「之间的一面」就是粘合衬。"
+      }
+    },
+    {
+      "id": "41",
+      "word": "quilting",
+      "ipa": "ˈkwɪltɪŋ",
+      "chinese": "绗缝",
+      "image": "vocab/clothing-parts/41.webp",
+      "analysis": {
+        "definition": "The technique of stitching through two or more layers of fabric with soft filling between them in a pattern, as on puffer jackets and bed quilts.",
+        "register": {
+          "level": "中性",
+          "explanation": "绗缝外套（quilted jacket）是美国秋冬国民款，购物必认；desc 原 gloss 误写「衍缝」，正确是绗缝（héng）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售高频词 quilted jacket / quilted vest，菱格绗缝叫 diamond quilting。",
+          "evidence": [
+            "a quilted jacket",
+            "diamond quilting"
+          ]
+        },
+        "synonyms": [
+          "quilted stitching"
+        ],
+        "examples": [
+          "The quilted jacket is light but warm.",
+          "Quilting keeps the down from shifting around."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkwɪlt·ɪŋ",
+          "fastIpa": "ˈkwɪltɪŋ",
+          "notes": "qu 读 kw 一拍带过；别把 quilt 读成「奎尔特」三拍。"
+        },
+        "usageNotes": "成品形容词 quilted；被子的 quilt 也是同源词（绗缝被）。",
+        "memoryHook": "quilt 是被子，quilting 就是把填充层缝住的工艺。"
+      }
+    },
+    {
+      "id": "42",
+      "word": "mesh panel",
+      "ipa": "ˈmɛʃ ˌpænəl",
+      "chinese": "网眼布拼接",
+      "image": "vocab/clothing-parts/42.webp",
+      "analysis": {
+        "definition": "A section of open, net-like fabric built into a garment — often under the arms or on the back — to let air flow through.",
+        "register": {
+          "level": "中性",
+          "explanation": "运动服透气设计的标准说法；desc gloss「网纱」偏指婚纱薄纱，运动网眼布应作网眼布拼接。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国运动品牌商品页高频：mesh panels for ventilation（透气网布拼接）。",
+          "evidence": [
+            "breathable mesh panels",
+            "mesh panel inserts"
+          ]
+        },
+        "synonyms": [
+          "mesh insert"
+        ],
+        "examples": [
+          "The running shirt has mesh panels under the arms.",
+          "Mesh panels keep the jersey from overheating."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈmɛʃ ˈpæn·əl",
+          "fastIpa": "ˈmɛʃ ˌpænəl",
+          "notes": "mesh 的 e 短音；panel 重音在第一音节。"
+        },
+        "usageNotes": "panel 单独用就是「拼接布片」（见对比色拼接、侧片）；mesh 特指网眼材质。",
+        "memoryHook": "mesh 是网，panel 是布片：衣服上拼的那块网布。"
+      }
+    },
+    {
+      "id": "43",
+      "word": "cutout",
+      "ipa": "ˈkʌtˌaʊt",
+      "chinese": "镂空剪裁",
+      "image": "vocab/clothing-parts/43.webp",
+      "analysis": {
+        "definition": "A shaped opening deliberately cut out of a garment — at the back, waist, or shoulders — that shows skin as part of the design.",
+        "register": {
+          "level": "中性",
+          "explanation": "近几年女装大热元素，美国快时尚商品页天天见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售固定搭配 cutout dress / side cutouts，节日派对款尤其多。",
+          "evidence": [
+            "a cutout waist",
+            "back cutouts"
+          ]
+        },
+        "synonyms": [
+          "keyhole cutout (近似)"
+        ],
+        "examples": [
+          "The dress has cutouts at the waist.",
+          "Cutout tops were everywhere this summer."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkʌt·ˌaʊt",
+          "fastIpa": "ˈkʌtˌaʊt",
+          "notes": "cut + out 连读，out 的 aʊ 要饱满。"
+        },
+        "usageNotes": "与 keyhole opening（见 87）区别：cutout 泛指各种镂空，keyhole 特指钥匙孔形的那一种。",
+        "memoryHook": "cut out（剪掉）变名词：被剪掉布的那块设计。"
+      }
+    },
+    {
+      "id": "44",
+      "word": "train",
+      "ipa": "treɪn",
+      "chinese": "（礼服）拖尾",
+      "image": "vocab/clothing-parts/44.webp",
+      "analysis": {
+        "definition": "The long back part of a wedding dress or gown that trails along the floor behind the wearer.",
+        "register": {
+          "level": "中性",
+          "explanation": "婚纱语境专属词；日常衣服没有拖尾，看婚礼内容才用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "train 最常见义是火车，美式婚礼语境里 the train of the dress 专指拖尾，靠 dress/gown 语境识别；婚纱店会问 train length。",
+          "evidence": [
+            "a chapel-length train",
+            "bustle the train"
+          ]
+        },
+        "synonyms": [
+          "gown train"
+        ],
+        "examples": [
+          "Her train swept across the floor as she walked.",
+          "The bridesmaid carried the bride's train."
+        ],
+        "pronunciation": {
+          "slowIpa": "treɪn",
+          "fastIpa": "treɪn",
+          "notes": "与火车 train 完全同音，别读出区别来。"
+        },
+        "usageNotes": "拖尾收起来叫 bustle（见 88）；拖尾长度分 sweep、chapel、cathedral 等级。",
+        "memoryHook": "拖尾像火车一样拖在新娘身后一长串——同一个词 train。"
+      }
+    },
+    {
+      "id": "45",
+      "word": "peplum",
+      "ipa": "ˈpɛpləm",
+      "chinese": "荷叶腰摆",
+      "image": "vocab/clothing-parts/45.webp",
+      "analysis": {
+        "definition": "A short, flared strip of fabric attached at the waist of a top, jacket, or dress, sticking out over the hips.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "时尚行业词，普通消费者多半叫它「腰上那圈荷叶边」；看时装介绍和复古款商品页会遇到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用时尚词；美式零售有 peplum top（荷叶腰摆上衣）这一固定品类词。",
+          "evidence": [
+            "a peplum top",
+            "peplum waist"
+          ]
+        },
+        "synonyms": [
+          "waist flounce"
+        ],
+        "examples": [
+          "A peplum top balances out skinny jeans.",
+          "The jacket's peplum gives it a retro shape."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpɛp·ləm",
+          "fastIpa": "ˈpɛpləm",
+          "notes": "重音在第一音节，别按法语读尾音。"
+        },
+        "usageNotes": "与 ruffle（见 11）区别：peplum 是腰部一整圈外张的短摆，位置固定在腰。",
+        "memoryHook": "peplum 源自希腊语「外衣」，记它长在腰上像小裙子。"
+      }
+    },
+    {
+      "id": "46",
+      "word": "aglet",
+      "ipa": "ˈæɡlət",
+      "chinese": "鞋带头",
+      "image": "vocab/clothing-parts/46.webp",
+      "analysis": {
+        "definition": "The small plastic or metal tip at the end of a shoelace or drawstring that keeps it from fraying and makes it easy to thread.",
+        "register": {
+          "level": "中性",
+          "explanation": "冷知识型单词：美国人也多半是看了冷知识视频才学会它，但它确实是鞋带头、抽绳头的正名。desc gloss「绳头套」也能懂，通行说法是鞋带头。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国冷知识文化名词，出现在 trivia 和脱口秀段子里（the plastic tip of a shoelace has a name: aglet）。",
+          "evidence": [
+            "The aglet came off my shoelace.",
+            "plastic aglets"
+          ]
+        },
+        "synonyms": [
+          "shoelace tip"
+        ],
+        "examples": [
+          "Once the aglet cracks, the lace starts to fray.",
+          "Hoodie drawstrings have metal aglets."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈæɡ·lət",
+          "fastIpa": "ˈæɡlət",
+          "notes": "a 是大口 æ；g 后直接接弱音 ət。"
+        },
+        "usageNotes": "本图画的是抽绳头，鞋带头最常用；aglet 坏了鞋带就会散开起毛。",
+        "memoryHook": "记住它，下次 trivia night 你能赢一题：鞋带头叫 aglet。"
+      }
+    },
+    {
+      "id": "47",
+      "word": "cord stopper",
+      "ipa": "ˈkɔrd ˌstɑpər",
+      "chinese": "绳扣",
+      "image": "vocab/clothing-parts/47.webp",
+      "analysis": {
+        "definition": "A small spring-loaded bead or barrel that slides along a drawstring and locks it at a chosen length, common on jackets, hoods, and gear bags.",
+        "register": {
+          "level": "中性",
+          "explanation": "户外和机能风服装常见小配件，买替换件时要认。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国户外零售常写 cord lock（同物异名），两个词都通用。",
+          "evidence": [
+            "a spring cord stopper",
+            "cord lock toggles"
+          ]
+        },
+        "synonyms": [
+          "cord lock"
+        ],
+        "examples": [
+          "Pinch the cord stopper to adjust the hood.",
+          "The cord stopper on my windbreaker cracked."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɔrd ˈstɑp·ər",
+          "fastIpa": "ˈkɔrd ˌstɑpər",
+          "notes": "cord 的 or 卷舌长音；stopper 重音在第一音节。"
+        },
+        "usageNotes": "与 toggle（牛角扣，见 38）别混：cord stopper 是弹簧锁珠，toggle 是装饰扣棒。",
+        "memoryHook": "stopper 是塞子——把绳子「塞停」的扣就是绳扣。"
+      }
+    },
+    {
+      "id": "48",
+      "word": "boning",
+      "ipa": "ˈboʊnɪŋ",
+      "chinese": "鱼骨衬",
+      "image": "vocab/clothing-parts/48.webp",
+      "analysis": {
+        "definition": "Strips of flexible plastic or steel sewn into channels in a corset, bustier, or strapless dress to keep its shape upright and structured.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "紧身衣、婚纱内衬的专业词，日常买家极少接触，但看礼服结构介绍会遇到。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；婚纱零售会写 steel boning / plastic boning 区分档次。历史上用鲸须，所以叫 boning。",
+          "evidence": [
+            "steel boning",
+            "boning channels"
+          ]
+        },
+        "synonyms": [
+          "corset stays"
+        ],
+        "examples": [
+          "The strapless gown stays up thanks to boning.",
+          "Flexible boning shapes the bodice without digging in."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈboʊn·ɪŋ",
+          "fastIpa": "ˈboʊnɪŋ",
+          "notes": "bon- 读 boʊ 长音，别读成「波宁」短音。"
+        },
+        "usageNotes": "老式叫法 stays（鲸骨条）；现代多为塑料或螺旋钢骨。",
+        "memoryHook": "bone 是骨头：给衣服装上「骨头」撑住形状。"
+      }
+    },
+    {
+      "id": "49",
+      "word": "godet",
+      "ipa": "ɡoʊˈdɛt",
+      "chinese": "三角插布",
+      "image": "vocab/clothing-parts/49.webp",
+      "analysis": {
+        "definition": "A triangular piece of fabric inserted into a seam of a skirt or dress to add extra flare and movement at the hem.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "裙装版型术语，普通消费者基本不说；鱼尾裙、伞裙的结构介绍会出现。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "法语借词，美英时装界通用；发音按英语读 goʊˈdɛt，重音在后。",
+          "evidence": [
+            "godet inserts",
+            "a godet skirt"
+          ]
+        },
+        "synonyms": [
+          "gore (近似)"
+        ],
+        "examples": [
+          "Godets make the skirt flare out when she spins.",
+          "The designer added lace godets to the hem."
+        ],
+        "pronunciation": {
+          "slowIpa": "ɡoʊ·ˈdɛt",
+          "fastIpa": "ɡoʊˈdɛt",
+          "notes": "重音在第二音节；尾 t 轻收，不要读成「戈德」。"
+        },
+        "usageNotes": "与 gusset（见 68）区别：godet 在下摆加摆量（装饰+放量），gusset 在受力处加活动量（功能）。",
+        "memoryHook": "godet 是裙摆里的小三角——转圈时裙子开花靠它。"
+      }
+    },
+    {
+      "id": "50",
+      "word": "scalloped edge",
+      "ipa": "ˈskɑləpt ˌɛdʒ",
+      "chinese": "扇贝边",
+      "image": "vocab/clothing-parts/50.webp",
+      "analysis": {
+        "definition": "A garment edge finished with a row of small, rounded curves resembling the shell of a scallop, often with embroidery or eyelets.",
+        "register": {
+          "level": "中性",
+          "explanation": "女装、童装、桌布窗帘的常见边饰，电商描述高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "scallop（扇贝）在美国有两种读法 ˈskɑləp 和 ˈskæləp，都通用；商品页固定搭配 scalloped hem（扇贝边下摆）。",
+          "evidence": [
+            "a scalloped hem",
+            "scalloped-edge shorts"
+          ]
+        },
+        "synonyms": [
+          "scallop trim"
+        ],
+        "examples": [
+          "These shorts have a cute scalloped edge.",
+          "The scalloped edge makes the plain top look feminine."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈskɑl·əpt ˈɛdʒ",
+          "fastIpa": "ˈskɑləpt ˌɛdʒ",
+          "notes": "scallop 也可读 ˈskæl-，两种都对；edge 的 dʒ 收尾。"
+        },
+        "usageNotes": "常与 eyelet（镂空刺绣，见 61）组合出现：eyelet scalloped edge 是经典女装边。",
+        "memoryHook": "edge 像一排小扇贝壳排队——scallop 就是扇贝。"
+      }
+    },
+    {
+      "id": "51",
+      "word": "seam",
+      "ipa": "sim",
+      "chinese": "接缝",
+      "image": "vocab/clothing-parts/51.webp",
+      "analysis": {
+        "definition": "The line where two pieces of fabric are stitched together to make a garment.",
+        "register": {
+          "level": "中性",
+          "explanation": "衣服结构最基础的词，裤长、围度描述全绕不开它。desc gloss 把「缝份」也并了进来——缝份是 seam allowance（留给缝纫的布边），与 seam 本身不是一回事，已纠正。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国买裤子必看的 inseam（内缝长，见 76）就是 seam 的复合词，尺码 30/32 指的就是它。",
+          "evidence": [
+            "side seams",
+            "The seam split."
+          ]
+        },
+        "synonyms": [
+          "stitch line"
+        ],
+        "examples": [
+          "The seam on my jeans is coming apart.",
+          "Check the seams before you buy it."
+        ],
+        "pronunciation": {
+          "slowIpa": "sim",
+          "fastIpa": "sim",
+          "notes": "与 seem（看起来）同音；ea 读长音 i。"
+        },
+        "usageNotes": "seam allowance 才是缝份；seam ripper 是拆线器，改衣常用小工具。",
+        "memoryHook": "两块布相逢（seam）的地方——和 seem 同音，靠语境分。"
+      }
+    },
+    {
+      "id": "52",
+      "word": "stitching",
+      "ipa": "ˈstɪtʃɪŋ",
+      "chinese": "车线（缝线）",
+      "image": "vocab/clothing-parts/52.webp",
+      "analysis": {
+        "definition": "The rows of stitches that join or decorate fabric on a garment, visible as lines of thread.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔裤的金色车线就是它；品质点评常拿 stitching 说事。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式产品评价高频句 the stitching is coming loose（线开了）。",
+          "evidence": [
+            "contrast stitching",
+            "neat stitching"
+          ]
+        },
+        "synonyms": [
+          "stitchwork"
+        ],
+        "examples": [
+          "Orange stitching is a signature on these jeans.",
+          "The stitching around the pocket is uneven."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈstɪtʃ·ɪŋ",
+          "fastIpa": "ˈstɪtʃɪŋ",
+          "notes": "stitch 的 tʃ 别读成 s；重音在第一音节。"
+        },
+        "usageNotes": "单根线迹是 a stitch；stitching 是线迹的整体/工艺。装饰性明线专称 topstitching（见 53）。",
+        "memoryHook": "stitch 是一针，stitching 是排成线的针脚。"
+      }
+    },
+    {
+      "id": "53",
+      "word": "topstitching",
+      "ipa": "ˈtɑpˌstɪtʃɪŋ",
+      "chinese": "明线",
+      "image": "vocab/clothing-parts/53.webp",
+      "analysis": {
+        "definition": "Stitching done on the outside of a garment, visible by design, often in a contrasting thread color, as on jeans pockets and seams.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔和皮具的标志性工艺，美国零售商品页常写 contrast topstitching，是能看懂详情页的词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式牛仔品牌介绍必提 gold topstitching（金线明线）。",
+          "evidence": [
+            "contrast topstitching",
+            "double-needle topstitching"
+          ]
+        },
+        "synonyms": [
+          "edge stitching (近似)"
+        ],
+        "examples": [
+          "The jeans have gold topstitching on the back pockets.",
+          "Topstitching keeps the pocket edge flat."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈtɑp·ˌstɪtʃ·ɪŋ",
+          "fastIpa": "ˈtɑpˌstɪtʃɪŋ",
+          "notes": "top + stitching 复合词，重音在 top。"
+        },
+        "usageNotes": "与普通 stitching 区别：topstitching 在表面、兼装饰；压在边缘的近似工艺叫 edgestitching。",
+        "memoryHook": "top = 表面：在表面看得见的线就是明线。"
+      }
+    },
+    {
+      "id": "54",
+      "word": "dart",
+      "ipa": "dɑrt",
+      "chinese": "省道",
+      "image": "vocab/clothing-parts/54.webp",
+      "analysis": {
+        "definition": "A tapered, stitched fold of fabric that shapes a flat garment to fit the curves of the body, as at the bust, waist, or back.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "版型术语，消费者很少说；desc gloss「省位」非常用说法，行业通行叫省道（收省）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "dart 日常义是飞镖，美式服装语境里 bust dart（胸省）、waist dart 是制衣和改衣的专业词，靠语境区分。",
+          "evidence": [
+            "bust darts",
+            "back waist darts"
+          ]
+        },
+        "synonyms": [
+          "shaping fold"
+        ],
+        "examples": [
+          "Darts give the blouse its fitted shape.",
+          "The tailor added darts to take in the waist."
+        ],
+        "pronunciation": {
+          "slowIpa": "dɑrt",
+          "fastIpa": "dɑrt",
+          "notes": "r 卷舌；与「飞镖」同音同词。"
+        },
+        "usageNotes": "改衣沟通神器：Can you add darts? 能帮我收省吗——西装、衬衫改合身常这么说。",
+        "memoryHook": "省道的形状像小飞镖（dart）：一头尖一头宽的收褶。"
+      }
+    },
+    {
+      "id": "55",
+      "word": "lapel",
+      "ipa": "ləˈpɛl",
+      "chinese": "翻领（驳头）",
+      "image": "vocab/clothing-parts/55.webp",
+      "analysis": {
+        "definition": "The folded flap of fabric below the collar on the front of a suit jacket, blazer, or coat, on each side of the opening.",
+        "register": {
+          "level": "中性",
+          "explanation": "西装、风衣的门面部件，买正装必认；desc gloss「西装翻领」准确。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国男装高频款型词 notch lapel（平驳领）、peak lapel（尖驳领）、shawl lapel（青果领）。",
+          "evidence": [
+            "notch lapels",
+            "a wide lapel"
+          ]
+        },
+        "synonyms": [
+          "jacket lapel"
+        ],
+        "examples": [
+          "He wore a pin on his lapel.",
+          "Peak lapels look sharper on a tuxedo."
+        ],
+        "pronunciation": {
+          "slowIpa": "lə·ˈpɛl",
+          "fastIpa": "ləˈpɛl",
+          "notes": "重音在第二音节；开头 lə 弱读，别读成「拉佩尔」平均用力。"
+        },
+        "usageNotes": "lapel pin 领针、lapel mic 领夹麦都是从它派生；翻领与 collar（见 01）相连但不是一回事。",
+        "memoryHook": "西装胸前翻出来的那两片就是 lapel，戴领针的地方。"
+      }
+    },
+    {
+      "id": "56",
+      "word": "placket",
+      "ipa": "ˈplækət",
+      "chinese": "门襟",
+      "image": "vocab/clothing-parts/56.webp",
+      "analysis": {
+        "definition": "An opening at the neck, front, or cuff of a garment, faced with a band of fabric that usually holds buttons or snaps.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "零售和制衣用词，普通消费者多半只说「扣子那一条」；但美国电商详情页频繁出现 button placket，认得不亏。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式男装品类词 henley 的标志就是短门襟：a henley placket。",
+          "evidence": [
+            "a button placket",
+            "a hidden placket"
+          ]
+        },
+        "synonyms": [
+          "button band"
+        ],
+        "examples": [
+          "The shirt has a clean hidden placket.",
+          "Polo shirts have a short placket at the neck."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈplæk·ət",
+          "fastIpa": "ˈplækət",
+          "notes": "重音在第一音节；pl æ 是大口音。"
+        },
+        "usageNotes": "与 fly（见 31）区别：placket 泛指各处门襟（衬衫前襟、袖口），fly 特指裤子前裆。",
+        "memoryHook": "门襟就是衣服的「门」——placket 是带扣眼的那扇门框。"
+      }
+    },
+    {
+      "id": "57",
+      "word": "buttonhole",
+      "ipa": "ˈbʌtənˌhoʊl",
+      "chinese": "扣眼",
+      "image": "vocab/clothing-parts/57.webp",
+      "analysis": {
+        "definition": "A slit or loop in fabric, finished with stitching, through which a button passes to fasten a garment.",
+        "register": {
+          "level": "中性",
+          "explanation": "和纽扣成对出现的基础词，自己缝扣子、看衬衫做工时会用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；婚礼上新郎西装领眼插花也叫 boutonnière hole，但日常就说 buttonhole。",
+          "evidence": [
+            "a loose buttonhole",
+            "keyhole buttonhole"
+          ]
+        },
+        "synonyms": [
+          "button hole"
+        ],
+        "examples": [
+          "The button is too big for the buttonhole.",
+          "Keyhole buttonholes are common on suits."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbʌt·ən·ˌhoʊl",
+          "fastIpa": "ˈbʌtənˌhoʊl",
+          "notes": "button 的 t 美式常读喉塞音；hole 的 h 要送气。"
+        },
+        "usageNotes": "西装袖口的真扣眼叫 working buttonholes / surgeon's cuffs，是高级西装标志。",
+        "memoryHook": "button（扣子）+ hole（眼）：扣子穿的眼。"
+      }
+    },
+    {
+      "id": "58",
+      "word": "snap fastener",
+      "ipa": "ˈsnæp ˌfæsənər",
+      "chinese": "按扣",
+      "image": "vocab/clothing-parts/58.webp",
+      "analysis": {
+        "definition": "A two-part metal or plastic fastener whose stud clicks into a socket when pressed, used on jackets, baby clothes, and bags.",
+        "register": {
+          "level": "中性",
+          "explanation": "婴儿连体衣、牛仔外套、钱包都用它；口语里美国人直接说 snap。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "正式名 snap fastener，日常美国人就说 snaps：The baby's onesie has snaps. 英国人也叫 press studs，在美国说 snap 最稳。",
+          "evidence": [
+            "snap buttons",
+            "The snaps popped open."
+          ]
+        },
+        "synonyms": [
+          "snap button",
+          "press stud (英式)"
+        ],
+        "examples": [
+          "Snap fasteners are faster than buttons for kids.",
+          "The jacket closes with hidden snap fasteners."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈsnæp ˈfæs·ə·nər",
+          "fastIpa": "ˈsnæp ˌfæsənər",
+          "notes": "snap 一拍干脆，模仿「啪」的声音；fastener 重音在第一音节。"
+        },
+        "usageNotes": "fastener 是「扣件」总称（拉链、按扣、魔术贴都算 fastener）；snap 单用即指按扣。",
+        "memoryHook": "snap 是「啪」的一声——按下去啪地合上的扣。"
+      }
+    },
+    {
+      "id": "59",
+      "word": "hook and eye",
+      "ipa": "ˈhʊk ənd ˈaɪ",
+      "chinese": "风纪扣",
+      "image": "vocab/clothing-parts/59.webp",
+      "analysis": {
+        "definition": "A small two-part fastener made of a metal hook that catches into a loop or bar (the eye), used at waistbands, necklines, and bra backs.",
+        "register": {
+          "level": "中性",
+          "explanation": "裙子腰头、连衣裙领口的隐藏小扣，买正装裙和改衣时会碰到；中文「风纪扣」正是它的老名字。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国成衣详情页常写 hook-and-eye closure（风纪扣闭合），内衣排扣也叫 hook and eye。",
+          "evidence": [
+            "a hook-and-eye closure",
+            "hook and eye tape"
+          ]
+        },
+        "synonyms": [
+          "hook-and-bar (近似)"
+        ],
+        "examples": [
+          "The skirt has a zipper and a hook and eye at the waist.",
+          "Sew a hook and eye above the zipper so it lies flat."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈhʊk ənd ˈaɪ",
+          "fastIpa": "ˈhʊk ənd ˈaɪ",
+          "notes": "and 弱读成 ənd；eye 与字母 I 同音。"
+        },
+        "usageNotes": "eye 有两种：线绕的环（thread eye）和金属条（bar）；裤腰常用 hook and bar。",
+        "memoryHook": "一个钩（hook）勾住一个环（eye），风纪扣就是钩+环。"
+      }
+    },
+    {
+      "id": "60",
+      "word": "hook-and-loop fastener",
+      "ipa": "ˈhʊk ənd ˈlup ˌfæsənər",
+      "chinese": "魔术贴",
+      "image": "vocab/clothing-parts/60.webp",
+      "analysis": {
+        "definition": "A fastener made of two fabric strips — one covered in tiny hooks, the other in tiny loops — that stick together when pressed and peel apart with a ripping sound.",
+        "register": {
+          "level": "中性",
+          "explanation": "儿童鞋、护具、背包的常用闭合方式；正式名长，日常没人这么说。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美国人一律叫它 Velcro——本是品牌名（Velcro 公司），已通用化成普通名词；正式文本/商品规格才写 hook-and-loop fastener。就像创可贴说 Band-Aid 一样。",
+          "evidence": [
+            "Velcro straps",
+            "a hook-and-loop closure"
+          ]
+        },
+        "synonyms": [
+          "Velcro (商标通用名)",
+          "touch fastener"
+        ],
+        "examples": [
+          "Toddler shoes use Velcro instead of laces.",
+          "The hook-and-loop fastener lost its grip after many washes."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈhʊk ənd ˈlup ˈfæs·ə·nər",
+          "fastIpa": "ˈhʊk ənd ˈlup ˌfæsənər",
+          "notes": "loop 的 u 是长音；日常直接说 Velcro /ˈvɛlkroʊ/ 更省事。"
+        },
+        "usageNotes": "购物时搜 Velcro 比搜全名快得多；魔术贴失效口语说 it doesn't stick anymore。",
+        "memoryHook": "钩（hooks）勾住环（loops）——但美国人只记得 Velcro。"
+      }
+    },
+    {
+      "id": "61",
+      "word": "eyelet",
+      "ipa": "ˈaɪlət",
+      "chinese": "气眼（鸡眼孔）",
+      "image": "vocab/clothing-parts/61.webp",
+      "analysis": {
+        "definition": "A small round hole reinforced with stitching or a metal ring, through which a lace, cord, or drawstring passes — as on shoes and hoodies.",
+        "register": {
+          "level": "中性",
+          "explanation": "鞋带孔、抽绳孔就是它；它还有个同名面料义：镂空刺绣布。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式女装里 eyelet 作面料名很高频：eyelet dress 指白色镂空刺绣布连衣裙，和鞋上的小孔是同词异义。",
+          "evidence": [
+            "shoelace eyelets",
+            "an eyelet lace top"
+          ]
+        },
+        "synonyms": [
+          "lace hole"
+        ],
+        "examples": [
+          "The top eyelet on my sneaker tore out.",
+          "She wore a white eyelet sundress."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈaɪ·lət",
+          "fastIpa": "ˈaɪlət",
+          "notes": "eye + let（小）：读「爱-勒特」，重音在第一音节。"
+        },
+        "usageNotes": "与 grommet（见 62）区别：eyelet 小而轻（鞋、衣服），grommet 大而厚实（帆布、窗帘）。",
+        "memoryHook": "eye（眼）+ -let（小）：衣服上的小眼睛就是气眼。"
+      }
+    },
+    {
+      "id": "62",
+      "word": "grommet",
+      "ipa": "ˈɡrɑmət",
+      "chinese": "金属气眼",
+      "image": "vocab/clothing-parts/62.webp",
+      "analysis": {
+        "definition": "A sturdy metal or plastic ring set into a hole in thick fabric — such as canvas, tarps, or curtains — to reinforce it for a rope or rod.",
+        "register": {
+          "level": "中性",
+          "explanation": "浴帘孔、帆布孔、束口袋大孔都用它；比 eyelet 大一号、结实一号。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国家居零售（窗帘、浴帘）常写 grommet-top curtains（气眼窗帘）。",
+          "evidence": [
+            "grommet curtains",
+            "brass grommets"
+          ]
+        },
+        "synonyms": [
+          "reinforced eyelet"
+        ],
+        "examples": [
+          "The shower curtain hangs from metal grommets.",
+          "Grommets keep the tarp holes from ripping."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɡrɑm·ət",
+          "fastIpa": "ˈɡrɑmət",
+          "notes": "重音在第一音节，o 读 ɑ 大口音。"
+        },
+        "usageNotes": "记忆分工：小孔 eyelet，大环 grommet；冲浪俚语 grommet 指小冲浪手，与此无关别混淆。",
+        "memoryHook": "grommet 是 eyelet 的大哥——同是穿绳孔，它穿金属甲。"
+      }
+    },
+    {
+      "id": "63",
+      "word": "rivet",
+      "ipa": "ˈrɪvət",
+      "chinese": "铆钉",
+      "image": "vocab/clothing-parts/63.webp",
+      "analysis": {
+        "definition": "A short metal pin hammered flat at both ends to fasten layers together; on jeans, the small copper studs reinforcing pocket corners.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔裤口袋角那几颗铜钉就是它——牛仔裤就是为铆钉加固而发明的。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；牛仔裤铆钉是美国西部工装遗产，Levi's 的经典卖点就是 riveted pockets。",
+          "evidence": [
+            "copper rivets",
+            "riveted jeans"
+          ]
+        },
+        "synonyms": [
+          "stud (近似)"
+        ],
+        "examples": [
+          "Rivets keep the pocket corners from tearing.",
+          "The leather bag is joined with brass rivets."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈrɪv·ət",
+          "fastIpa": "ˈrɪvət",
+          "notes": "重音在第一音节，i 是短音，别读成「瑞维特」长音。"
+        },
+        "usageNotes": "动词 rivet 还有「吸引住」义（riveting 引人入胜），服装语境指铆钉本体。",
+        "memoryHook": "牛仔裤口袋角的铜钉——rivet 是牛仔裤的出生证明。"
+      }
+    },
+    {
+      "id": "64",
+      "word": "piping",
+      "ipa": "ˈpaɪpɪŋ",
+      "chinese": "滚边",
+      "image": "vocab/clothing-parts/64.webp",
+      "analysis": {
+        "definition": "A narrow cord covered in fabric, sewn into a seam as a raised decorative edge, often in a contrasting color, as on pajamas and cushions.",
+        "register": {
+          "level": "中性",
+          "explanation": "睡衣、靠垫、制服边缘的经典装饰，零售描述常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式家居和睡衣零售爱写 contrast piping（撞色滚边）。",
+          "evidence": [
+            "white piping on navy pajamas",
+            "piped edges"
+          ]
+        },
+        "synonyms": [
+          "corded trim",
+          "welt cord"
+        ],
+        "examples": [
+          "The pajamas have white piping along the collar.",
+          "Piping gives the cushion a tailored finish."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpaɪp·ɪŋ",
+          "fastIpa": "ˈpaɪpɪŋ",
+          "notes": "pipe 的 ai 双元音要滑开；别读成「派平」。"
+        },
+        "usageNotes": "与 binding（见 65）区别：piping 中间有芯、凸起成圆条；binding 是扁布条包住边缘。",
+        "memoryHook": "pipe 是管子：边缘藏了根「管子」的滚边就是 piping。"
+      }
+    },
+    {
+      "id": "65",
+      "word": "binding",
+      "ipa": "ˈbaɪndɪŋ",
+      "chinese": "包边",
+      "image": "vocab/clothing-parts/65.webp",
+      "analysis": {
+        "definition": "A strip of fabric folded over and sewn along a raw edge — of a neckline, armhole, or blanket — to cover and protect it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "制衣收边术语，消费者少说；但 bias binding（斜裁包边条）是手工和改衣的高频材料词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "binding 日常更常见义是书的「装订」和滑雪板的固定器；服装义靠 bias binding / neckline binding 语境识别。",
+          "evidence": [
+            "bias binding",
+            "a bound neckline"
+          ]
+        },
+        "synonyms": [
+          "edge binding",
+          "bias tape (材料)"
+        ],
+        "examples": [
+          "The tank's neckline is finished with binding.",
+          "She used floral binding on the baby blanket."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbaɪnd·ɪŋ",
+          "fastIpa": "ˈbaɪndɪŋ",
+          "notes": "bi 读 baɪ 长双元音；别读成「宾丁」。"
+        },
+        "usageNotes": "包边材料成卷卖的叫 bias tape；与 piping 区别：binding 是扁的包覆，piping 是圆的嵌条。",
+        "memoryHook": "bind 是捆绑：把毛边「包捆」起来就是 binding。"
+      }
+    },
+    {
+      "id": "66",
+      "word": "facing",
+      "ipa": "ˈfeɪsɪŋ",
+      "chinese": "贴边",
+      "image": "vocab/clothing-parts/66.webp",
+      "analysis": {
+        "definition": "A piece of fabric sewn to the inside edge of a neckline, armhole, or opening to finish it neatly and help it hold its shape.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "藏在衣服内侧的工艺布，消费者看不见摸得着；自学缝纫才会频繁接触。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；与 interfacing（粘合衬，见 40）常配合：facing 里贴 interfacing 定型。",
+          "evidence": [
+            "a neckline facing",
+            "self-fabric facing"
+          ]
+        },
+        "synonyms": [
+          "inner facing"
+        ],
+        "examples": [
+          "The facing keeps peeking out at the neckline.",
+          "Press the facing flat so the edge lies smooth."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈfeɪs·ɪŋ",
+          "fastIpa": "ˈfeɪsɪŋ",
+          "notes": "face 的 a 读 eɪ；重音在第一音节。"
+        },
+        "usageNotes": "与 lining（里衬）区别：facing 只贴边缘一小片，lining 覆盖整个内里。",
+        "memoryHook": "facing 朝着你的脸（内侧）——领口内侧那片布。"
+      }
+    },
+    {
+      "id": "67",
+      "word": "yoke",
+      "ipa": "joʊk",
+      "chinese": "过肩（约克）",
+      "image": "vocab/clothing-parts/67.webp",
+      "analysis": {
+        "definition": "A shaped panel across the shoulders or hips of a garment — the back piece of a western shirt or the top band of jeans — from which the rest of the garment hangs.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "牛仔裤后腰和西部衬衫的标志结构；desc 给的「约克」是行业音译，「过肩」是意译，两个都用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "yoke 与 yolk（蛋黄）同音不同词，美国西部衬衫的 western yoke 是国民款式标志，牛仔裤的后过肩决定翘臀效果。",
+          "evidence": [
+            "a western yoke",
+            "the back yoke of jeans"
+          ]
+        },
+        "synonyms": [
+          "shoulder panel"
+        ],
+        "examples": [
+          "The shirt has a pointed western yoke.",
+          "A curved yoke makes jeans fit better in back."
+        ],
+        "pronunciation": {
+          "slowIpa": "joʊk",
+          "fastIpa": "joʊk",
+          "notes": "与 yolk 蛋黄完全同音；拼写少个 l。"
+        },
+        "usageNotes": "牛仔裤后片上方的 V 形拼接就是 yoke；蛋黄是 yolk，写错很常见。",
+        "memoryHook": "yoke 本是牛轭（架在肩上的横木）——衣服肩上那片横布同名。"
+      }
+    },
+    {
+      "id": "68",
+      "word": "gusset",
+      "ipa": "ˈɡʌsət",
+      "chinese": "三角插布",
+      "image": "vocab/clothing-parts/68.webp",
+      "analysis": {
+        "definition": "A triangular or diamond-shaped piece of fabric inserted into a seam — at an underarm, crotch, or bag corner — to add room, strength, and freedom of movement.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "瑜伽裤裆部、衬衫腋下的隐形功臣。desc 里这个词的 gloss 缺失，此处由我补：三角插布（按其形状与功能拟译）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；美国运动品牌爱在瑜伽裤详情页写 gusseted crotch（插布裆，防尴尬线）作为卖点。",
+          "evidence": [
+            "a gusseted crotch",
+            "diamond gusset"
+          ]
+        },
+        "synonyms": [
+          "insert panel"
+        ],
+        "examples": [
+          "These leggings have a gusset so they don't ride up.",
+          "A gusset under the arm lets you reach overhead."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɡʌs·ət",
+          "fastIpa": "ˈɡʌsət",
+          "notes": "重音在第一音节，u 是短 ʌ，别读成「嘎塞特」三拍平均。"
+        },
+        "usageNotes": "与 godet（见 49）区别：gusset 在受力点加活动量（功能），godet 在下摆加摆量（造型）。",
+        "memoryHook": "gusset 是塞进接缝的小三角——给紧绷处「加塞」一块布。"
+      }
+    },
+    {
+      "id": "69",
+      "word": "epaulette",
+      "ipa": "ˌɛpəˈlɛt",
+      "chinese": "肩章（肩袢）",
+      "image": "vocab/clothing-parts/69.webp",
+      "analysis": {
+        "definition": "A strap or ornamental flap on the shoulder of a coat or uniform, originally marking rank and now mostly decorative, as on trench coats.",
+        "register": {
+          "level": "中性",
+          "explanation": "风衣、军装风外套的标志细节，desc 词表未收，是图上多出的词，中文由我补。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "法语借词，美式常拼作 epaulet（少一个 te）也通用；风衣商品页多写 shoulder epaulettes。",
+          "evidence": [
+            "shoulder epaulettes",
+            "a trench with epaulettes"
+          ]
+        },
+        "synonyms": [
+          "shoulder strap (近似)",
+          "shoulder tab"
+        ],
+        "examples": [
+          "The trench coat has buttoned epaulettes.",
+          "Epaulettes make a plain coat look military."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˌɛp·ə·ˈlɛt",
+          "fastIpa": "ˌɛpəˈlɛt",
+          "notes": "重音在最后一节；开头弱读 ɛpə，别逐字硬读。"
+        },
+        "usageNotes": "军衔肩章和装饰肩袢是同一个词；风衣肩袢还能固定包带，算功能遗产。",
+        "memoryHook": "法语 épaule 是肩膀——长在肩膀上的小片就是 epaulette。"
+      }
+    },
+    {
+      "id": "70",
+      "word": "patch",
+      "ipa": "pætʃ",
+      "chinese": "徽章贴布（补丁）",
+      "image": "vocab/clothing-parts/70.webp",
+      "analysis": {
+        "definition": "A piece of fabric sewn or ironed onto a garment — either to repair a worn spot or as a decorative badge, logo, or elbow reinforcement.",
+        "register": {
+          "level": "中性",
+          "explanation": "牛仔裤补丁、夹克徽章、肘部贴布都用它，日常高频多义词。图上是刺绣徽章贴，中文取「徽章贴布（补丁）」。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国校园/军旅文化里 patch 是身份徽章，iron-on patch（熨烫贴）是 DIY 高频商品词。",
+          "evidence": [
+            "an iron-on patch",
+            "elbow patches"
+          ]
+        },
+        "synonyms": [
+          "appliqué badge (近似)"
+        ],
+        "examples": [
+          "He covered the hole with a denim patch.",
+          "Her jacket is covered in travel patches."
+        ],
+        "pronunciation": {
+          "slowIpa": "pætʃ",
+          "fastIpa": "pætʃ",
+          "notes": "a 大口 æ，tʃ 收尾一拍。"
+        },
+        "usageNotes": "动词 patch up 是修补；与 appliqué（见 71）区别：patch 偏功能/徽章，appliqué 偏装饰图案。",
+        "memoryHook": "patch 又补又秀：补衣服是补丁，秀个性是徽章。"
+      }
+    },
+    {
+      "id": "71",
+      "word": "appliqué",
+      "ipa": "əˈpliˌkeɪ",
+      "chinese": "贴花（贴布绣）",
+      "image": "vocab/clothing-parts/71.webp",
+      "analysis": {
+        "definition": "A decoration made by sewing or fusing a cut-out piece of fabric onto a garment to form a picture or design.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "童装、卫衣图案的常见工艺，手工圈术语；desc 未收，图上词，中文由我补。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "法语借词，美式发音已英语化（ə-PLEE-kay）；美国童装零售常用 appliqué tee（贴布图案 T 恤）。",
+          "evidence": [
+            "a floral appliqué",
+            "appliquéd sweatshirt"
+          ]
+        },
+        "synonyms": [
+          "applied design",
+          "fabric appliqué"
+        ],
+        "examples": [
+          "The kids' tee has a dinosaur appliqué.",
+          "Appliqué is faster than embroidery for big shapes."
+        ],
+        "pronunciation": {
+          "slowIpa": "ə·ˈpli·ˌkeɪ",
+          "fastIpa": "əˈpliˌkeɪ",
+          "notes": "重音在第二音节 pli；qué 读 keɪ 不是法语腔。"
+        },
+        "usageNotes": "与 embroidery（见 13）区别：appliqué 是贴一整块布成图案，刺绣是线迹成画。",
+        "memoryHook": "appliqué 来自法语 appliquer（贴上）——贴上去的花。"
+      }
+    },
+    {
+      "id": "72",
+      "word": "gathering",
+      "ipa": "ˈɡæðərɪŋ",
+      "chinese": "抽褶",
+      "image": "vocab/clothing-parts/72.webp",
+      "analysis": {
+        "definition": "The effect produced by pulling a thread to bunch fabric into many small, soft folds, used at waistlines, sleeves, and necklines.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "缝纫术语义是抽褶；注意这个词日常更常见的意思是「聚会」，别被带偏。中文由我补（desc 未收）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美国人日常说 gathering 默认是聚会（a family gathering）；服装语境靠 sewing / at the waist 等搭配识别，美国手工教程里 gather 是动词高频：gather the skirt。",
+          "evidence": [
+            "gathering at the waist",
+            "soft gathers"
+          ]
+        },
+        "synonyms": [
+          "gathers",
+          "shirring (近似)"
+        ],
+        "examples": [
+          "Gathering at the waist gives the skirt fullness.",
+          "The sleeves have light gathering at the shoulder."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɡæð·ər·ɪŋ",
+          "fastIpa": "ˈɡæðərɪŋ",
+          "notes": "th 是浊音 ð（舌尖轻咬），别读成 s 或 z。"
+        },
+        "usageNotes": "成品效果也直接叫 gathers（复数）；与 shirring（见 96）区别：gathering 靠抽线，shirring 靠松紧线多排缝。",
+        "memoryHook": "gather 是聚集——把布「聚集」成一堆小褶就是抽褶。"
+      }
+    },
+    {
+      "id": "73",
+      "word": "smocking",
+      "ipa": "ˈsmɑkɪŋ",
+      "chinese": "司马克打褶",
+      "image": "vocab/clothing-parts/73.webp",
+      "analysis": {
+        "definition": "A decorative embroidery technique that gathers fabric into a honeycomb pattern of stitched pleats, classic on children's dresses and peasant blouses.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "童装经典工艺，行业里用音译「司马克」；desc 未收，图上词，中文由我补。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用工艺词；美国南方童装文化里 smocked dresses（打褶童裙）是经典品类，精品童装店常见。",
+          "evidence": [
+            "a smocked dress",
+            "hand smocking"
+          ]
+        },
+        "synonyms": [
+          "honeycomb stitching"
+        ],
+        "examples": [
+          "The baby dress has pink smocking across the chest.",
+          "Smocking lets the bodice stretch without elastic."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈsmɑk·ɪŋ",
+          "fastIpa": "ˈsmɑkɪŋ",
+          "notes": "重音在第一音节；smock 的 o 读 ɑ。"
+        },
+        "usageNotes": "smock 本是罩衫；smocking 是先打褶再在褶上刺绣的复合工艺，和 shirring 的松紧抽褶不同。",
+        "memoryHook": "蜂窝状的小格子褶+刺绣，看到菱格打褶就想 smocking。"
+      }
+    },
+    {
+      "id": "74",
+      "word": "vent",
+      "ipa": "vɛnt",
+      "chinese": "开衩（后衩）",
+      "image": "vocab/clothing-parts/74.webp",
+      "analysis": {
+        "definition": "A slit cut into the lower back or side of a jacket, coat, or skirt that allows freer movement when walking or sitting.",
+        "register": {
+          "level": "中性",
+          "explanation": "西装后摆的单衩/双衩是买西装的知识点；desc 未收，图上词，中文由我补。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "vent 日常高频义是通风口（空调出风口）；西装语境 single vent / double vent（双衩）是美国男装选购固定说法。",
+          "evidence": [
+            "a center vent",
+            "double vents"
+          ]
+        },
+        "synonyms": [
+          "jacket slit"
+        ],
+        "examples": [
+          "A double vent sits better when you sit down.",
+          "The coat's back vent was still stitched shut."
+        ],
+        "pronunciation": {
+          "slowIpa": "vɛnt",
+          "fastIpa": "vɛnt",
+          "notes": "v 要咬下唇，别读成 went。"
+        },
+        "usageNotes": "新西装后衩常有假线（tack stitch），穿前要拆；与 slit（见 25）区别：vent 偏功能（外套后摆），slit 偏装饰（裙摆）。",
+        "memoryHook": "vent 是出口——给身体活动留的「出口」就是开衩。"
+      }
+    },
+    {
+      "id": "75",
+      "word": "shoulder pad",
+      "ipa": "ˈʃoʊldər ˌpæd",
+      "chinese": "垫肩",
+      "image": "vocab/clothing-parts/75.webp",
+      "analysis": {
+        "definition": "A shaped piece of foam or wadding sewn into the shoulder of a jacket or dress to make the shoulders look broader and more structured.",
+        "register": {
+          "level": "中性",
+          "explanation": "西装和 80 年代廓形装的标志部件；美式橄榄球护具也叫 shoulder pads。desc 未收，图上词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国语境里 shoulder pads 首先让人想到橄榄球装备，服装义靠 blazer / jacket 语境区分。",
+          "evidence": [
+            "removable shoulder pads",
+            "80s shoulder pads"
+          ]
+        },
+        "synonyms": [
+          "shoulder padding"
+        ],
+        "examples": [
+          "The blazer has light shoulder pads for structure.",
+          "She cut the shoulder pads out of the vintage dress."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈʃoʊl·dər ˈpæd",
+          "fastIpa": "ˈʃoʊldər ˌpæd",
+          "notes": "pad 的 æ 张口；两词重音在 shoulder。"
+        },
+        "usageNotes": "与 padding（填充，见 23）区别：shoulder pad 是成型的单件垫，padding 是泛填充物。",
+        "memoryHook": "pad 是垫子，垫在肩膀上就是 shoulder pad。"
+      }
+    },
+    {
+      "id": "76",
+      "word": "inseam",
+      "ipa": "ˈɪnˌsim",
+      "chinese": "裤腿内缝（内长）",
+      "image": "vocab/clothing-parts/76.webp",
+      "analysis": {
+        "definition": "The seam running down the inside of a pant leg from the crotch to the hem; its length is the standard measurement for pants sizing.",
+        "register": {
+          "level": "中性",
+          "explanation": "美国买裤子的第一数据：牛仔裤尺码 W32/L30 里的 L 就是 inseam。desc 未收此词，中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美国裤子尺码直接用英寸报 inseam（a 30-inch inseam）；不知道自己的 inseam 在美国买不到合身裤子。",
+          "evidence": [
+            "a 32-inch inseam",
+            "What's your inseam?"
+          ]
+        },
+        "synonyms": [
+          "inside leg"
+        ],
+        "examples": [
+          "I need a 30-inch inseam so the jeans don't drag.",
+          "Measure the inseam from the crotch seam to the hem."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈɪn·ˌsim",
+          "fastIpa": "ˈɪnˌsim",
+          "notes": "in + seam 连读；ea 是长音 i。"
+        },
+        "usageNotes": "与 outseam（见 77）相对；量体时 inseam 从裆底量到脚口。",
+        "memoryHook": "in（内）+ seam（缝）：裤腿内侧那条缝，也是你的裤长密码。"
+      }
+    },
+    {
+      "id": "77",
+      "word": "outseam",
+      "ipa": "ˈaʊtˌsim",
+      "chinese": "外侧缝（外长）",
+      "image": "vocab/clothing-parts/77.webp",
+      "analysis": {
+        "definition": "The seam running down the outside of a pant leg from the waistband to the hem; its length is sometimes used in size charts.",
+        "register": {
+          "level": "中性",
+          "explanation": "尺码表里偶尔出现，远不如 inseam 常用；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国电商尺码表多给 inseam，outseam 多见于短裤总长和定制量体单。",
+          "evidence": [
+            "an outseam of 18 inches (短裤)"
+          ]
+        },
+        "synonyms": [
+          "outside seam"
+        ],
+        "examples": [
+          "The shorts have an 18-inch outseam.",
+          "Outseam minus inseam tells you the rise."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈaʊt·ˌsim",
+          "fastIpa": "ˈaʊtˌsim",
+          "notes": "out 的 aʊ 双元音要滑到位。"
+        },
+        "usageNotes": "outseam − inseam ≈ 裤裆深（rise），量体小知识。",
+        "memoryHook": "out（外）+ seam：裤腿外侧的缝，和 inseam 是一对。"
+      }
+    },
+    {
+      "id": "78",
+      "word": "side seam",
+      "ipa": "ˈsaɪd ˌsim",
+      "chinese": "侧缝",
+      "image": "vocab/clothing-parts/78.webp",
+      "analysis": {
+        "definition": "The seam running down the side of a garment, joining the front and back panels at each side.",
+        "register": {
+          "level": "中性",
+          "explanation": "试衣时判断合身（侧缝歪不歪）的常用词；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式健身背心爱写 side-seam free / seamless，减少摩擦。",
+          "evidence": [
+            "twisted side seams",
+            "a side-seam pocket"
+          ]
+        },
+        "synonyms": [
+          "side stitching"
+        ],
+        "examples": [
+          "Cheap tees twist so the side seam creeps forward.",
+          "The dress has pockets hidden in the side seams."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈsaɪd ˈsim",
+          "fastIpa": "ˈsaɪd ˌsim",
+          "notes": "side 的 ai 别读扁；seam 长音 i。"
+        },
+        "usageNotes": "侧缝藏口袋叫 side-seam pocket，是连衣裙的加分设计。",
+        "memoryHook": "side（侧边）+ seam：身体两侧的缝。"
+      }
+    },
+    {
+      "id": "79",
+      "word": "princess seam",
+      "ipa": "ˈprɪnsɛs ˌsim",
+      "chinese": "公主线",
+      "image": "vocab/clothing-parts/79.webp",
+      "analysis": {
+        "definition": "A long, curved seam running from the shoulder or armhole down over the bust to the hem, shaping a dress or jacket closely to the body without darts.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "女装版型术语，用曲线接缝代替省道塑形；中文「公主线」是行业通行译法，由我补。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；婚纱和晚装介绍里高频，princess silhouette 与之相关。",
+          "evidence": [
+            "princess-seam bodice",
+            "princess lines"
+          ]
+        },
+        "synonyms": [
+          "princess line"
+        ],
+        "examples": [
+          "Princess seams give the gown its hourglass shape.",
+          "The jacket uses princess seams instead of darts."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈprɪn·sɛs ˈsim",
+          "fastIpa": "ˈprɪnsɛs ˌsim",
+          "notes": "princess 重音在第一音节，别读成「普林塞斯」平均三拍。"
+        },
+        "usageNotes": "与 dart（省道，见 54）是两种塑形手段：公主线是接缝，省道是折缝。",
+        "memoryHook": "公主裙上那两条优雅的弧线就是 princess seam。"
+      }
+    },
+    {
+      "id": "80",
+      "word": "french seam",
+      "ipa": "ˈfrɛntʃ ˌsim",
+      "chinese": "法式缝（来去缝）",
+      "image": "vocab/clothing-parts/80.webp",
+      "analysis": {
+        "definition": "A strong, neat seam that encloses the raw edges inside two lines of stitching, used on sheer or fine fabrics so no fraying edge shows.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "把毛边藏起来的高级接缝工艺，中文老裁缝叫「来去缝」；由我补 gloss。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英缝纫界通用名；美国手工教程提到轻薄面料收边首推 french seam。",
+          "evidence": [
+            "Finish it with a French seam.",
+            "French seams on silk"
+          ]
+        },
+        "synonyms": [
+          "double-stitched seam"
+        ],
+        "examples": [
+          "She used French seams so the chiffon won't fray.",
+          "A French seam looks clean from both sides."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈfrɛntʃ ˈsim",
+          "fastIpa": "ˈfrɛntʃ ˌsim",
+          "notes": "french 的 e 短音，tʃ 收尾。"
+        },
+        "usageNotes": "做法是反面先缝再正面再缝（来去各一次），故名来去缝。",
+        "memoryHook": "法国式的精致：把毛边「藏」进缝里，来去缝。"
+      }
+    },
+    {
+      "id": "81",
+      "word": "flat-felled seam",
+      "ipa": "ˈflæt ˌfɛld ˌsim",
+      "chinese": "平伏缝",
+      "image": "vocab/clothing-parts/81.webp",
+      "analysis": {
+        "definition": "A very strong seam in which both raw edges are folded flat and stitched down on the outside, seen on jeans side seams and work shirts.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "牛仔裤外侧那条双线压缝就是它，耐磨又平整；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；美国工装（牛仔、工装衬衫）介绍常以 flat-felled seams 为耐用卖点。",
+          "evidence": [
+            "flat-felled seams on jeans",
+            "double-needle flat-felled seam"
+          ]
+        },
+        "synonyms": [
+          "felled seam"
+        ],
+        "examples": [
+          "Jeans use flat-felled seams because they take a beating.",
+          "A flat-felled seam lies flat with no raw edges."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈflæt ˈfɛld ˈsim",
+          "fastIpa": "ˈflæt ˌfɛld ˌsim",
+          "notes": "felled 的 e 短音；三词连读注意节奏。"
+        },
+        "usageNotes": "与 french seam 区别：平伏缝的线迹露在外面（双明线），法式缝把边藏在里面。",
+        "memoryHook": "flat（平）+ fell（放倒）：把缝份放平压住的强缝。"
+      }
+    },
+    {
+      "id": "82",
+      "word": "overlock stitching",
+      "ipa": "ˈoʊvərˌlɑk ˌstɪtʃɪŋ",
+      "chinese": "包缝（锁边）线迹",
+      "image": "vocab/clothing-parts/82.webp",
+      "analysis": {
+        "definition": "Stitching that wraps thread around a fabric edge to stop it fraying, done on a serger/overlock machine; the standard inside finish of most ready-to-wear clothes.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "T 恤内侧那圈包边线就是它；中文由我拟（包缝/锁边）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "在美国，家用包缝机更常叫 serger，动词说 serged；overlock 是行业和国际说法。美国手工圈问 'Do I need a serger?' 就是问要不要包缝机。",
+          "evidence": [
+            "a serged edge",
+            "overlocked seams"
+          ]
+        },
+        "synonyms": [
+          "serging",
+          "overcasting"
+        ],
+        "examples": [
+          "The tee's inside seams are finished with overlock stitching.",
+          "Overlock stitching keeps knit fabric from unraveling."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈoʊ·vər·ˌlɑk ˈstɪtʃ·ɪŋ",
+          "fastIpa": "ˈoʊvərˌlɑk ˌstɪtʃɪŋ",
+          "notes": "over 的 oʊ 别读成「欧沃」两拍拖长；lock 的 o 读 ɑ。"
+        },
+        "usageNotes": "在美国买机器搜 serger，买成衣看描述搜 overlock，两边都懂最稳。",
+        "memoryHook": "over（绕过）+ lock（锁住）：线绕着布边把它锁住。"
+      }
+    },
+    {
+      "id": "83",
+      "word": "blind hem",
+      "ipa": "ˈblaɪnd ˌhɛm",
+      "chinese": "暗缝下摆",
+      "image": "vocab/clothing-parts/83.webp",
+      "analysis": {
+        "definition": "A hem sewn with stitches that are nearly invisible from the outside of the garment, standard on dress pants and skirts.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "正装裤脚看不见线就是它；改衣服务单上常见 blind hem 这一项。中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国改衣店价目表常列 blind hem（暗缝折边）与 original hem（牛仔裤保留原边改短）两项。",
+          "evidence": [
+            "a blind-hem stitch",
+            "blind hem trousers"
+          ]
+        },
+        "synonyms": [
+          "invisible hem"
+        ],
+        "examples": [
+          "Dress pants usually have a blind hem.",
+          "The machine's blind hem foot makes it easy."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈblaɪnd ˈhɛm",
+          "fastIpa": "ˈblaɪnd ˌhɛm",
+          "notes": "blind 的 ai 别读扁；hem 一拍收。"
+        },
+        "usageNotes": "hem（下摆，见 24）的工艺变体；正装场合忌用明线折边。",
+        "memoryHook": "blind 是看不见——从外面看不见线的下摆。"
+      }
+    },
+    {
+      "id": "84",
+      "word": "rolled hem",
+      "ipa": "ˈroʊld ˌhɛm",
+      "chinese": "细卷边",
+      "image": "vocab/clothing-parts/84.webp",
+      "analysis": {
+        "definition": "A very narrow hem made by rolling the fabric edge tightly and stitching it, used on scarves, napkins, and sheer or lightweight garments.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "丝巾、雪纺裙的细边工艺；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国手工/缝纫零售里 rolled hem foot（卷边压脚）是常见配件词。",
+          "evidence": [
+            "a rolled hem on chiffon",
+            "rolled-hem foot"
+          ]
+        },
+        "synonyms": [
+          "narrow hem"
+        ],
+        "examples": [
+          "The scarf is finished with a rolled hem.",
+          "A rolled hem keeps the floaty skirt light."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈroʊld ˈhɛm",
+          "fastIpa": "ˈroʊld ˌhɛm",
+          "notes": "rolled 的 oʊ + ld 连读，别吞掉 d。"
+        },
+        "usageNotes": "与 blind hem 区别：卷边看得见一条细边，暗缝几乎看不见线。",
+        "memoryHook": "roll 是卷：把布边卷成小细管再缝住。"
+      }
+    },
+    {
+      "id": "85",
+      "word": "raw edge",
+      "ipa": "ˈrɔ ˌɛdʒ",
+      "chinese": "毛边",
+      "image": "vocab/clothing-parts/85.webp",
+      "analysis": {
+        "definition": "The unfinished, cut edge of fabric left without hemming or binding; left visible on purpose in distressed denim styles, or a sign of cheap finishing elsewhere.",
+        "register": {
+          "level": "中性",
+          "explanation": "毛边牛仔裤是时尚款，但正装上出现毛边就是做工问题，语境决定褒贬；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售时尚词 raw-hem jeans（毛边牛仔裤）常年有售。",
+          "evidence": [
+            "raw-edge jeans",
+            "a raw hem"
+          ]
+        },
+        "synonyms": [
+          "unfinished edge"
+        ],
+        "examples": [
+          "These jeans have a trendy raw edge.",
+          "Check for raw edges inside — good coats bind them."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈrɔ ˈɛdʒ",
+          "fastIpa": "ˈrɔ ˌɛdʒ",
+          "notes": "raw 的 aw 读 ɔ 大口；edge 收尾 dʒ。"
+        },
+        "usageNotes": "时尚语境说 raw hem 更常见；评价做工时 raw edge 偏负面。",
+        "memoryHook": "raw 是生的、未加工的：没收过的边就是毛边。"
+      }
+    },
+    {
+      "id": "86",
+      "word": "contrast trim",
+      "ipa": "ˈkɑnˌtræst ˌtrɪm",
+      "chinese": "撞色饰边",
+      "image": "vocab/clothing-parts/86.webp",
+      "analysis": {
+        "definition": "Edging or piping in a color that stands out sharply against the main fabric, used to outline collars, cuffs, and pockets.",
+        "register": {
+          "level": "中性",
+          "explanation": "睡衣、运动服、校服的经典设计，电商描述高频；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售搭配 contrast piping / contrast stitching 一起出现，都是撞色细节。",
+          "evidence": [
+            "white contrast trim",
+            "contrast-trim pajamas"
+          ]
+        },
+        "synonyms": [
+          "contrast piping (近似)"
+        ],
+        "examples": [
+          "The navy pajamas have white contrast trim.",
+          "Contrast trim makes the plain jacket pop."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɑn·ˌtræst ˈtrɪm",
+          "fastIpa": "ˈkɑnˌtræst ˌtrɪm",
+          "notes": "contrast 作名词重音在第一音节（动词在第二音节），这里读 CON-trast。"
+        },
+        "usageNotes": "trim 本义是饰边/镶边；contrast 在服装描述里就是撞色。",
+        "memoryHook": "contrast 是对比，trim 是边：用对比色勾的边。"
+      }
+    },
+    {
+      "id": "87",
+      "word": "keyhole opening",
+      "ipa": "ˈkiˌhoʊl ˌoʊpənɪŋ",
+      "chinese": "钥匙孔领口",
+      "image": "vocab/clothing-parts/87.webp",
+      "analysis": {
+        "definition": "A small, round or teardrop-shaped opening at the neckline or back of a garment, usually fastened above with a single button, resembling an old-fashioned keyhole.",
+        "register": {
+          "level": "中性",
+          "explanation": "女上衣、连衣裙的常见小心机设计，电商多写 keyhole neckline；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售高频款型词 keyhole back（后背钥匙孔）。",
+          "evidence": [
+            "a keyhole neckline",
+            "keyhole back detail"
+          ]
+        },
+        "synonyms": [
+          "keyhole neckline"
+        ],
+        "examples": [
+          "The blouse has a keyhole opening at the back.",
+          "A keyhole opening shows just a hint of skin."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈki·ˌhoʊl ˈoʊ·pə·nɪŋ",
+          "fastIpa": "ˈkiˌhoʊl ˌoʊpənɪŋ",
+          "notes": "key 的 ey 读 i 长音；opening 重音在第一音节。"
+        },
+        "usageNotes": "是 cutout（见 43）的一种：特指圆/水滴形、常带一颗扣的那种。",
+        "memoryHook": "形状就是老式钥匙孔——圆孔带小尾巴。"
+      }
+    },
+    {
+      "id": "88",
+      "word": "bustle",
+      "ipa": "ˈbʌsəl",
+      "chinese": "后腰蓬裙摆（臀垫）",
+      "image": "vocab/clothing-parts/88.webp",
+      "analysis": {
+        "definition": "A framework or padding worn at the back of a skirt to push it out (historical), or the gathering-up of a wedding train so it can be worn at the reception.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "维多利亚时代的裙撑名词；现代婚纱语境里指把拖尾收起的工艺。中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "bustle 日常高频义是「熙熙攘攘」（hustle and bustle）；婚纱店里 bustle the train 是固定说法，改衣师会问要不要加 bustle。",
+          "evidence": [
+            "bustle the train",
+            "a bustled skirt"
+          ]
+        },
+        "synonyms": [
+          "train bustle (婚纱义)"
+        ],
+        "examples": [
+          "The seamstress added a bustle so the bride could dance.",
+          "Victorian dresses used a cage bustle."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbʌs·əl",
+          "fastIpa": "ˈbʌsəl",
+          "notes": "t 不发音！读「巴瑟」，别读出 t。"
+        },
+        "usageNotes": "与 train（拖尾，见 44）配套：先有 train，再 bustle 它；日常义「喧闹」靠语境分。",
+        "memoryHook": "婚礼上把长拖尾「忙乎」地收起来——bustle 也有忙乱义，双关好记。"
+      }
+    },
+    {
+      "id": "89",
+      "word": "capelet",
+      "ipa": "ˈkeɪplət",
+      "chinese": "小披肩（短斗篷）",
+      "image": "vocab/clothing-parts/89.webp",
+      "analysis": {
+        "definition": "A very short cape worn over the shoulders, ending above the elbows, sometimes attached to a dress or coat as a decorative layer.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "复古和婚纱配饰词，日常衣橱少见；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式复古/婚礼零售有 capelet 这一品类词，常配 embroidery 或 lace。",
+          "evidence": [
+            "a lace capelet",
+            "bridal capelet"
+          ]
+        },
+        "synonyms": [
+          "short cape"
+        ],
+        "examples": [
+          "She wore an embroidered capelet over her dress.",
+          "A capelet adds coverage without hiding the gown."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkeɪp·lət",
+          "fastIpa": "ˈkeɪplət",
+          "notes": "cape 读 keɪp 长音；-let 是小后缀弱读。"
+        },
+        "usageNotes": "cape 是长斗篷，capelet 是短款（到肘以上）；-let 表示小号，如 booklet 小册子。",
+        "memoryHook": "cape（斗篷）+ -let（小）：小号斗篷。"
+      }
+    },
+    {
+      "id": "90",
+      "word": "inverted pleat",
+      "ipa": "ɪnˈvɜrtəd ˌplit",
+      "chinese": "倒箱褶（暗褶）",
+      "image": "vocab/clothing-parts/90.webp",
+      "analysis": {
+        "definition": "A pleat formed by bringing two folds together so they meet in the center and hide the fold underneath, used on skirt backs and coats for room to move.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "裙后、风衣后的活动褶，藏在里面看不见；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用专业词；男士衬衫后背的 box pleat 与之是亲戚，inverted 版褶子朝内。",
+          "evidence": [
+            "an inverted pleat at the back",
+            "inverted pleat skirt"
+          ]
+        },
+        "synonyms": [
+          "inverted box pleat"
+        ],
+        "examples": [
+          "The skirt's inverted pleat lets her climb stairs easily.",
+          "An inverted pleat hides extra fullness until you move."
+        ],
+        "pronunciation": {
+          "slowIpa": "ɪn·ˈvɜr·təd ˈplit",
+          "fastIpa": "ɪnˈvɜrtəd ˌplit",
+          "notes": "inverted 重音在第二音节，r 卷舌。"
+        },
+        "usageNotes": "与 box pleat（见 91）区别：box pleat 褶在表面朝外，inverted pleat 两褶相对、开口朝内。",
+        "memoryHook": "invert 是翻转——褶子翻到里面藏起来的就是倒褶。"
+      }
+    },
+    {
+      "id": "91",
+      "word": "box pleat",
+      "ipa": "ˈbɑks ˌplit",
+      "chinese": "箱形褶（工字褶）",
+      "image": "vocab/clothing-parts/91.webp",
+      "analysis": {
+        "definition": "A double pleat made by folding the fabric away from the center on both sides, forming a raised rectangular fold, common on skirts and shirt backs.",
+        "register": {
+          "level": "中性",
+          "explanation": "校服裙、男衬衫后背的经典褶型，看图能认即可；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式男衬衫商品页常写 a center box pleat（后背中央工字褶）。",
+          "evidence": [
+            "a box pleat at the back",
+            "box-pleated skirt"
+          ]
+        },
+        "synonyms": [
+          "double pleat"
+        ],
+        "examples": [
+          "The uniform skirt has neat box pleats.",
+          "A box pleat gives the shirt back some room."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈbɑks ˈplit",
+          "fastIpa": "ˈbɑks ˌplit",
+          "notes": "box 的 o 读 ɑ；pleat 长音 i 一拍。"
+        },
+        "usageNotes": "形状像工字/箱子侧面而得名；与 knife pleat（全朝一个方向）相对。",
+        "memoryHook": "褶子立起来像个小箱子——box pleat。"
+      }
+    },
+    {
+      "id": "92",
+      "word": "knife pleat",
+      "ipa": "ˈnaɪf ˌplit",
+      "chinese": "刀褶（顺褶）",
+      "image": "vocab/clothing-parts/92.webp",
+      "analysis": {
+        "definition": "A series of narrow, sharp pleats all folded in the same direction, pressed flat like the blade of a knife, classic on pleated skirts.",
+        "register": {
+          "level": "中性",
+          "explanation": "百褶裙的基本褶型就是它，零售描述常用；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售的 pleated skirt 多数就是 knife pleats，商品页直接写 knife-pleated。",
+          "evidence": [
+            "knife-pleated skirt",
+            "sharp knife pleats"
+          ]
+        },
+        "synonyms": [
+          "side pleats"
+        ],
+        "examples": [
+          "Her knife pleat skirt swishes when she walks.",
+          "Knife pleats need a hot iron to stay crisp."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈnaɪf ˈplit",
+          "fastIpa": "ˈnaɪf ˌplit",
+          "notes": "knife 的 k 不发音，读「奈夫」。"
+        },
+        "usageNotes": "全部褶子朝一个方向倒，像刀刃排队；熨烫定型是关键。",
+        "memoryHook": "褶子薄利如刀刃，一排刀褶整齐倒向一边。"
+      }
+    },
+    {
+      "id": "93",
+      "word": "kick pleat",
+      "ipa": "ˈkɪk ˌplit",
+      "chinese": "脚衩（活动褶衩）",
+      "image": "vocab/clothing-parts/93.webp",
+      "analysis": {
+        "definition": "A short inverted pleat or slit at the bottom of a narrow skirt or coat back that opens when the wearer walks, giving the legs room to move.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "铅笔裙后摆的小衩，迈不开步全靠它；与 vent 概念相近，裙装多叫 kick pleat。中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国职业装（pencil skirt）介绍常提 kick pleat。",
+          "evidence": [
+            "a back kick pleat",
+            "kick pleat skirt"
+          ]
+        },
+        "synonyms": [
+          "kick slit"
+        ],
+        "examples": [
+          "The pencil skirt has a kick pleat in back.",
+          "Without a kick pleat, she'd have to shuffle."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkɪk ˈplit",
+          "fastIpa": "ˈkɪk ˌplit",
+          "notes": "kick 短音 ɪ，别读成「凯克」。"
+        },
+        "usageNotes": "新裙子脚衩上的假线（tack stitch）穿前要拆，和 vent（见 74）同理。",
+        "memoryHook": "kick 是踢腿——让你能迈步踢腿的小褶衩。"
+      }
+    },
+    {
+      "id": "94",
+      "word": "pintuck",
+      "ipa": "ˈpɪnˌtʌk",
+      "chinese": "细塔克褶",
+      "image": "vocab/clothing-parts/94.webp",
+      "analysis": {
+        "definition": "A very narrow stitched fold of fabric, only a few millimeters wide, sewn in rows as decoration on blouses, dresses, and baby clothes.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "细如针脚的装饰褶，礼服衬衫前襟也有（tuxedo shirt 的细褶）；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式正装衬衫（燕尾服衬衫）前襟细褶就叫 pintucks，零售描述会出现。",
+          "evidence": [
+            "pintuck details",
+            "a pintucked bodice"
+          ]
+        },
+        "synonyms": [
+          "pin tuck"
+        ],
+        "examples": [
+          "Pintucks run down the front of the blouse.",
+          "The baby dress has tiny pintucks and lace."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈpɪn·ˌtʌk",
+          "fastIpa": "ˈpɪnˌtʌk",
+          "notes": "pin 的 i 短音；tuck 的 ʌ 别读成「塔克」长音。"
+        },
+        "usageNotes": "是 tuck（见 95）的迷你版：宽褶叫 tuck，针细的叫 pintuck。",
+        "memoryHook": "pin 是别针：细得像别针一样宽的褶。"
+      }
+    },
+    {
+      "id": "95",
+      "word": "tuck",
+      "ipa": "tʌk",
+      "chinese": "塔克褶",
+      "image": "vocab/clothing-parts/95.webp",
+      "analysis": {
+        "definition": "A flat fold of fabric stitched along its length to decorate a garment or take in fullness, wider than a pintuck.",
+        "register": {
+          "level": "中性",
+          "explanation": "名词义是缝好的活褶；但美国人更熟它的动词义「塞进去」。中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "日常美式里 tuck 首先是动词：Tuck in your shirt!（把衬衫塞进裤子）是美国爸妈和老师的口头禅；名词的缝褶义靠 sewing 语境识别。",
+          "evidence": [
+            "Tuck in your shirt.",
+            "decorative tucks"
+          ]
+        },
+        "synonyms": [
+          "stitched fold"
+        ],
+        "examples": [
+          "The blouse has soft tucks at the shoulders.",
+          "He tucked the extra fabric into a neat tuck."
+        ],
+        "pronunciation": {
+          "slowIpa": "tʌk",
+          "fastIpa": "tʌk",
+          "notes": "u 是短 ʌ，一拍收住，别拖成「塔克」两拍。"
+        },
+        "usageNotes": "tuck 作动词的搭配：tuck in（塞进去）、tuck away（收好）；名词义见 pintuck（94）。",
+        "memoryHook": "先记动词 tuck in your shirt，名词的褶就是「塞折好固定住的布」。"
+      }
+    },
+    {
+      "id": "96",
+      "word": "shirring",
+      "ipa": "ˈʃɜrɪŋ",
+      "chinese": "橡筋抽褶",
+      "image": "vocab/clothing-parts/96.webp",
+      "analysis": {
+        "definition": "Rows of stitching sewn with elastic thread that gather fabric into stretchy, ruched bands, used on bodices, cuffs, and waistbands.",
+        "register": {
+          "level": "中性",
+          "explanation": "连衣裙胸围、袖口那段能伸缩的抽褶就是它，美国女装零售高频词（shirred bodice）；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售直接把 shirred 当卖点词写：shirred waist / shirred top。",
+          "evidence": [
+            "a shirred bodice",
+            "shirring at the waist"
+          ]
+        },
+        "synonyms": [
+          "elastic gathering"
+        ],
+        "examples": [
+          "The dress has shirring that stretches to fit.",
+          "Shirring on the sleeves gives them a puff."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈʃɜr·ɪŋ",
+          "fastIpa": "ˈʃɜrɪŋ",
+          "notes": "shir- 的 ɜr 是卷舌中元音，别读成「舍林」。"
+        },
+        "usageNotes": "与 gathering（见 72）区别：shirring 用松紧线多排缝、自带弹性；gathering 是抽线成褶、无弹性。",
+        "memoryHook": "shirring 自带松紧——能拉伸的抽褶认准它。"
+      }
+    },
+    {
+      "id": "97",
+      "word": "ruching",
+      "ipa": "ˈruʃɪŋ",
+      "chinese": "抽皱褶",
+      "image": "vocab/clothing-parts/97.webp",
+      "analysis": {
+        "definition": "Fabric gathered into many small, soft ripples along a seam, used to add texture and a flattering, body-skimming effect on dresses and swimwear.",
+        "register": {
+          "level": "中性",
+          "explanation": "显瘦神器词：泳装、连衣裙侧腰的皱褶都是它，零售高频；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式零售形容词 ruched 极常见（ruched dress / ruched swimsuit），主打修饰身材。",
+          "evidence": [
+            "a ruched dress",
+            "side ruching"
+          ]
+        },
+        "synonyms": [
+          "gathered ripples"
+        ],
+        "examples": [
+          "Ruching at the waist is very flattering.",
+          "The swimsuit has ruching across the tummy."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈru·ʃɪŋ",
+          "fastIpa": "ˈruʃɪŋ",
+          "notes": "ch 读 ʃ（sh 音），别读成「如清」；源自法语 ruche。"
+        },
+        "usageNotes": "与 shirring 区别：ruching 是装饰性皱褶（不靠松紧线），shirring 自带弹性。",
+        "memoryHook": "ruching 是穿在身上的「皱纹」——但皱得好看、还显瘦。"
+      }
+    },
+    {
+      "id": "98",
+      "word": "casing",
+      "ipa": "ˈkeɪsɪŋ",
+      "chinese": "抽绳通道（穿绳筒）",
+      "image": "vocab/clothing-parts/98.webp",
+      "analysis": {
+        "definition": "A fabric tunnel sewn at a waistband, hood, or cuff through which a drawstring or elastic is threaded.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "抽绳和松紧带住的「隧道」，自学缝纫才会频繁接触；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "casing 日常义是外壳/肠衣（sausage casing）；服装义靠 drawstring / elastic 语境识别，手工教程高频。",
+          "evidence": [
+            "a drawstring casing",
+            "thread the elastic through the casing"
+          ]
+        },
+        "synonyms": [
+          "drawstring tunnel"
+        ],
+        "examples": [
+          "Sew the casing, then thread the drawstring through.",
+          "The elastic twisted inside the casing."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈkeɪs·ɪŋ",
+          "fastIpa": "ˈkeɪsɪŋ",
+          "notes": "ca 读 keɪ 长音；重音在第一音节。"
+        },
+        "usageNotes": "drawstring（见 08）和 elastic（见 09）都住在 casing 里；通道口常留小开口 threading gap。",
+        "memoryHook": "case 是壳/套：给绳子做的布套子就是 casing。"
+      }
+    },
+    {
+      "id": "99",
+      "word": "storm flap",
+      "ipa": "ˈstɔrm ˌflæp",
+      "chinese": "防风挡片",
+      "image": "vocab/clothing-parts/99.webp",
+      "analysis": {
+        "definition": "A strip of fabric covering the front zipper or buttons of a raincoat or jacket to keep wind and rain from getting through the closure.",
+        "register": {
+          "level": "中性",
+          "explanation": "雨衣、风衣、滑雪服的功能部件，户外品牌详情页常见；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国户外零售（雨衣、 trench）常写 storm flap over the zipper 作防风雨卖点。",
+          "evidence": [
+            "a zipper storm flap",
+            "snap storm flap"
+          ]
+        },
+        "synonyms": [
+          "wind flap"
+        ],
+        "examples": [
+          "The storm flap keeps rain off the zipper.",
+          "Snap the storm flap for extra warmth."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈstɔrm ˈflæp",
+          "fastIpa": "ˈstɔrm ˌflæp",
+          "notes": "storm 的 or 卷舌；flap 的 æ 张口。"
+        },
+        "usageNotes": "背后的同类部件（风衣后摆挡片）也叫 storm flap / back yoke flap，语境区分。",
+        "memoryHook": "storm 是暴风雨：挡在门襟外防风雨的那片布。"
+      }
+    },
+    {
+      "id": "100",
+      "word": "chin guard",
+      "ipa": "ˈtʃɪn ˌɡɑrd",
+      "chinese": "下巴挡布（护颏片）",
+      "image": "vocab/clothing-parts/100.webp",
+      "analysis": {
+        "definition": "A soft strip of fabric at the top of a jacket's zipper that keeps the metal slider from rubbing or pinching the chin and neck.",
+        "register": {
+          "level": "中性",
+          "explanation": "滑雪服、户外夹克的小贴心设计，产品详情页常见；中文由我拟。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国户外品牌（滑雪、骑行夹克）详情页常列 chin guard 为舒适卖点。",
+          "evidence": [
+            "a fleece chin guard",
+            "zipper chin guard"
+          ]
+        },
+        "synonyms": [
+          "zipper garage (近似)"
+        ],
+        "examples": [
+          "The chin guard stops the zipper from scratching my neck.",
+          "Kids' jackets need a chin guard so the zip won't pinch."
+        ],
+        "pronunciation": {
+          "slowIpa": "ˈtʃɪn ˈɡɑrd",
+          "fastIpa": "ˈtʃɪn ˌɡɑrd",
+          "notes": "chin 的 tʃ 别读成「秦」；guard 的 ar 卷舌。"
+        },
+        "usageNotes": "近义说法 zipper garage 指收纳拉链头的小袋位，位置相近但结构不同。",
+        "memoryHook": "guard 是守卫：守在拉链顶端护着下巴的那片布。"
+      }
+    }
+  ]
+}
