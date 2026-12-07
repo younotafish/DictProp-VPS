@@ -30,6 +30,7 @@ import { collectionStyle } from './realLifeStyle';
 import { filterRealLifeSentences } from './realLifeFilter';
 import { createSpeechSlot } from './speechSlot';
 import { useReadingEscape } from './useReadingEscape';
+import { useEdgeSwipeBack } from './useEdgeSwipeBack';
 import { useRealLifeList } from './useRealLifeList';
 
 const sentenceKey = (_index: number, sentence: RealLifeSentence) => sentence.id;
@@ -177,6 +178,8 @@ export function RealLifeCollectionScreen({
   // the escape stack leaves an Esc that ends a composition in the input method (which Safari reports as keyCode 229) to
   // the input method.
   useReadingEscape(() => (query ? setQuery('') : onClose()));
+  // A left-edge swipe right goes back the same way (useEdgeSwipeBack): with a search typed, it clears that first.
+  const edgeSwipeBack = useEdgeSwipeBack(() => (query ? setQuery('') : onClose()));
 
   const progress = useMemo(
     () => summarizeCatalogProgress(collection.sentences, progressIndex, now),
@@ -258,7 +261,7 @@ export function RealLifeCollectionScreen({
   ].filter(Boolean).join(' ');
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-slate-50">
+    <div className="flex h-full min-h-0 flex-col bg-slate-50" {...edgeSwipeBack}>
       <header className="z-10 shrink-0 border-b border-slate-200 bg-white px-3 pb-3 pt-3 sm:px-4">
         <div className="mx-auto max-w-5xl">
           <div className="flex items-center gap-3">

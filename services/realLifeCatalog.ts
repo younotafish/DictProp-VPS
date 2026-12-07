@@ -1,7 +1,7 @@
 import catalogSource from '../content/real-life-catalog.json';
 import { markItem } from './sentenceMarkers';
 
-export type RealLifeAccent = 'indigo' | 'emerald' | 'amber' | 'rose' | 'sky';
+export type RealLifeAccent = 'indigo' | 'emerald' | 'amber' | 'rose' | 'sky' | 'violet';
 
 interface RealLifeSourceLink {
   label: string;

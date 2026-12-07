@@ -52,6 +52,10 @@ export interface DetailViewProps {
   learnLaterUserId?: string;
   /** Where the run was opened (SentenceRunOptions.studySource), recorded as each study signal's `from`. */
   studySource?: 'sentences' | 'today';
+  /** RedNote Scenes: the catalog ids of the lines favorited into the Sentences tab, for a RedNote lesson's favorite button. */
+  rednoteFavoriteIds?: ReadonlySet<string>;
+  /** Toggles the favorite of the RedNote line a lesson shows, from its progress record's data (services/rednoteFavorites.ts). */
+  onToggleRedNoteFavorite?: (data: SentenceData) => void;
   onCompare?: (words: string[]) => void;
   comparisons?: StoredComparison[];          // saved comparisons (surfaced when they involve this word)
   onOpenComparison?: (words: string[]) => void;

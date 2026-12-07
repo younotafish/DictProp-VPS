@@ -91,6 +91,13 @@ export interface SentenceData {
   catalogCollectionId?: string;
   /** Human-readable catalog title used when returning from sentence review. */
   catalogTitle?: string;
+  /**
+   * The RedNote Scenes line this sentence was favorited from ('<collection id>:<line number>'), when a RedNote
+   * favorite saved it (services/rednoteFavorites.ts). A favorite is the learner's own sentence, not a catalog
+   * progress record: it carries none of the catalog fields above, so the Sentences tab and Today's loop take
+   * it as any saved sentence, and this field alone ties it back to its line.
+   */
+  rednoteFavoriteOf?: string;
   imageUrl?: string; // Attached or prepared image (base64/API URL in memory; IDB/server marker once offloaded)
   analysis?: SentenceAnalysis;
   analysisGeneratedAt?: number;

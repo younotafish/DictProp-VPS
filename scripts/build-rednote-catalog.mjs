@@ -37,6 +37,9 @@ if (files.length === 0) {
 const collections = [];
 const collectionIds = new Set();
 
+/** Each source's collection ids start with its own prefix: 'betty-ep01', 'live-lep001', and so on. */
+const SOURCE_ID_PREFIX = { betty: 'betty-', live: 'live-', yanziyong: 'yanziyong-', kiki: 'kiki-' };
+
 for (const file of files) {
   const where = `content/rednote-source/${file}`;
   let collection;
@@ -51,11 +54,10 @@ for (const file of files) {
   if (file !== `${id}.json`) fail(where, `file name must be ${id}.json`);
   if (collectionIds.has(id)) fail(where, `duplicate collection id ${id}`);
   collectionIds.add(id);
-  if (collection.source !== 'betty' && collection.source !== 'live') {
-    fail(where, `source must be 'betty' or 'live', got ${JSON.stringify(collection.source)}`);
-  }
-  if (!id.startsWith(collection.source === 'betty' ? 'betty-' : 'live-')) {
-    fail(where, `id ${id} must start with ${collection.source === 'betty' ? 'betty-' : 'live-'}`);
+  if (!Object.hasOwn(SOURCE_ID_PREFIX, collection.source)) {
+    fail(where, `source must be one of ${Object.keys(SOURCE_ID_PREFIX).join(', ')}, got ${JSON.stringify(collection.source)}`);
+  } else if (!id.startsWith(SOURCE_ID_PREFIX[collection.source])) {
+    fail(where, `id ${id} must start with ${SOURCE_ID_PREFIX[collection.source]}`);
   }
   for (const field of ['title', 'eyebrow', 'description', 'level', 'accent', 'sourceUrl']) {
     if (typeof collection[field] !== 'string' || collection[field].length === 0) {
@@ -114,8 +116,9 @@ if (problems.length > 0) {
   process.exit(1);
 }
 
-// Betty first, then Live English, each in id order: the index page groups by source in this order.
-const sourceOrder = { betty: 0, live: 1 };
+// Betty first, then Live English, then the newer sources in the order they joined, each in id order: the
+// index page groups by source in this order.
+const sourceOrder = { betty: 0, live: 1, yanziyong: 2, kiki: 3 };
 collections.sort((a, b) =>
   (sourceOrder[a.source] - sourceOrder[b.source]) || a.id.localeCompare(b.id));
 

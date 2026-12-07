@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useCallback, useRef, Suspense } from 'react';
-import type { ViewState } from './types';
+import React, { useState, useEffect, useCallback, useMemo, useRef, Suspense } from 'react';
+import type { SentenceData, ViewState } from './types';
 import { Loader2 } from 'lucide-react';
 import { lazyLoadImage } from './services/libraryImages';
 import { loginRedirect, type AuthUser } from './services/auth';
@@ -34,6 +34,11 @@ import { useLibrarySync } from './hooks/useLibrarySync';
 import { useSpeechBackfill } from './hooks/useSpeechBackfill';
 import { useDuplicateMerge } from './hooks/useDuplicateMerge';
 import { useLibraryActions } from './hooks/useLibraryActions';
+import {
+  createRedNoteFavoriteItem, indexRedNoteFavorites, redNoteFavoriteDraft,
+  redNoteFavoriteDraftFromCatalogData, type RedNoteFavoriteDraft,
+} from './services/rednoteFavorites';
+import type { RedNoteSentence } from './services/rednoteCatalog';
 import { useBatchImport } from './hooks/useBatchImport';
 import { useSenseLookup } from './hooks/useSenseLookup';
 
@@ -176,6 +181,26 @@ function SignedInApp({ user }: { user: AuthUser }) {
     handleSave, handleAttachSentenceImage, handleDelete, handleArchive, handleRemoveVocabFromPhrase, handleUnarchive,
     patchLiveItem, handleSaveSentence, handleRefreshReplace, resetSRS,
   } = actions;
+
+  // RedNote favorites: the learner's own sentences favorited from RedNote lines (services/rednoteFavorites.ts),
+  // indexed by their line out of every sentence item, as the RedNote tab's progress is. Favoriting saves the
+  // favorite as any sentence is saved; taking it away deletes that item (with the delete's undo), and the
+  // line's RedNote progress record is never the item either way.
+  const rednoteFavorites = useMemo(() => indexRedNoteFavorites(allSentenceItems), [allSentenceItems]);
+  const rednoteFavoriteIds = useMemo(() => new Set(rednoteFavorites.keys()), [rednoteFavorites]);
+  const handleToggleRedNoteFavorite = useCallback((draft: RedNoteFavoriteDraft) => {
+    const existing = indexRedNoteFavorites(latestItemsRef.current).get(draft.catalogSentenceId);
+    if (existing) void handleDelete(existing.data.id);
+    else handleSave(createRedNoteFavoriteItem(draft));
+  }, [latestItemsRef, handleDelete, handleSave]);
+  // The episode list's button hands over the catalog line; a RedNote lesson's, the line's progress record data.
+  const handleToggleRedNoteFavoriteSentence = useCallback((sentence: RedNoteSentence) => {
+    handleToggleRedNoteFavorite(redNoteFavoriteDraft(sentence));
+  }, [handleToggleRedNoteFavorite]);
+  const handleToggleRedNoteFavoriteData = useCallback((data: SentenceData) => {
+    const draft = redNoteFavoriteDraftFromCatalogData(data);
+    if (draft) handleToggleRedNoteFavorite(draft);
+  }, [handleToggleRedNoteFavorite]);
   const { batchImportProgress, batchImportRunning, handleBatchImport, stopBatchImport } = useBatchImport(library, jobs, actions, speech);
   // A job result's Retry: a batch import's failed words imported again, or the speech sweep started again.
   const retryJob = useCallback((notice: JobNotice) => {
@@ -338,6 +363,8 @@ function SignedInApp({ user }: { user: AuthUser }) {
               onSaveSentence={handleSaveSentence}
               onOpenExampleSentence={prepareExampleSentence}
               isSentenceSaved={isSentenceSaved}
+              rednoteFavoriteIds={rednoteFavoriteIds}
+              onToggleRedNoteFavorite={handleToggleRedNoteFavoriteData}
               isVocabSaved={isVocabSaved}
               onRemoveVocabFromPhrase={handleRemoveVocabFromPhrase}
               findSaved={findSavedItem}
@@ -459,7 +486,11 @@ function SignedInApp({ user }: { user: AuthUser }) {
 
         <TabScreen shown={currentView === 'rednote'}>
           {/* RedNote's progress index picks its own kind out of every sentence item (indexRedNoteProgress). */}
-          <RedNoteView {...catalogTabProps} progressItems={allSentenceItems} />
+          <RedNoteView
+            {...catalogTabProps}
+            progressItems={allSentenceItems}
+            onToggleRedNoteFavorite={handleToggleRedNoteFavoriteSentence}
+          />
         </TabScreen>
       </main>
 

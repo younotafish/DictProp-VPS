@@ -3,7 +3,7 @@ import type { SentenceAnalysis } from '../types';
 import type { RealLifeAccent } from './realLifeCatalog';
 import { markItem } from './sentenceMarkers';
 
-export type RedNoteSource = 'betty' | 'live';
+export type RedNoteSource = 'betty' | 'live' | 'yanziyong' | 'kiki';
 
 interface RawSentence {
   /** The line's own number in its episode ('01'); see buildCatalog. */
@@ -112,8 +112,10 @@ function buildCatalog(source: RawCatalog): RedNoteCollection[] {
 
 export const REDNOTE_COLLECTIONS = buildCatalog(catalogSource as RawCatalog);
 
-/** The index page's two groups, in display order: Betty first, then Live English. */
+/** The index page's groups, in display order: Betty and Live English first, then the newer sources as they joined. */
 export const REDNOTE_SOURCE_GROUPS: readonly { source: RedNoteSource; label: string }[] = [
   { source: 'betty', label: 'Betty场景英语练口语' },
   { source: 'live', label: 'Live English 身临其境学英语' },
+  { source: 'yanziyong', label: '言子雍 · 每日英语' },
+  { source: 'kiki', label: 'Kiki奇奇酱' },
 ];

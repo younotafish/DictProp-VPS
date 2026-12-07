@@ -1,4 +1,4 @@
-import { BriefcaseBusiness, Crown, Plane, ShoppingBag, UtensilsCrossed } from 'lucide-react';
+import { BriefcaseBusiness, Crown, Plane, ShoppingBag, Sparkles, UtensilsCrossed } from 'lucide-react';
 
 /** Each Real Life collection's accent: its tile gradient, the soft and active colors of its badges and chips, and its icon. */
 export const collectionStyle = {
@@ -31,5 +31,11 @@ export const collectionStyle = {
     soft: 'bg-sky-50 text-sky-700',
     active: 'bg-sky-600 text-white',
     icon: Plane,
+  },
+  violet: {
+    tile: 'from-violet-600 via-purple-600 to-fuchsia-500',
+    soft: 'bg-violet-50 text-violet-700',
+    active: 'bg-violet-600 text-white',
+    icon: Sparkles,
   },
 } as const;

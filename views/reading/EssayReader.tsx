@@ -19,6 +19,7 @@ import {
 import { useLatest } from '../../hooks/useStableValue';
 import { essayStyle } from './essayStyle';
 import { useReadingEscape } from './useReadingEscape';
+import { useEdgeSwipeBack } from './useEdgeSwipeBack';
 
 // A paragraph's review states as one letter per sentence, so it re-renders only when one of its own changes.
 const STATE_LETTER: Record<SentenceReviewState, string> = { unreviewed: 'u', due: 'd', memorized: 'm' };
@@ -235,11 +236,13 @@ export function EssayReader({
   // Esc goes back to the essays, unless a layer above (a lesson, a dialog, the search sheet) takes it first, or a lesson
   // or popup still loading, or crashed, covers the page.
   useReadingEscape(back);
+  // A left-edge swipe right goes back the same way (useEdgeSwipeBack).
+  const edgeSwipeBack = useEdgeSwipeBack(back);
 
   const style = essayStyle[essay.accent];
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3] dark:bg-stone-50">
+    <div className="flex h-full min-h-0 flex-col bg-[#f8f7f3] dark:bg-stone-50" {...edgeSwipeBack}>
       <header className="z-10 shrink-0 border-b border-stone-200 bg-[#fdfcf8] dark:bg-stone-50 px-3 py-3 sm:px-5">
         <div className="mx-auto flex max-w-4xl items-center gap-3">
           <button

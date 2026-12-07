@@ -27,6 +27,10 @@ interface SentenceActionsRowProps {
   learnLater?: boolean;
   /** Stars the sentence Learn later or takes its star away (L); without it the row has no star. */
   onToggleLearnLater?: () => void;
+  /** A RedNote line's favorite, once it has been favorited into the Sentences tab. */
+  rednoteFavorite?: boolean;
+  /** Favorites the RedNote line into the Sentences tab or takes its favorite away; without it the row has no bookmark. */
+  onToggleRedNoteFavorite?: () => void;
 }
 
 // The row holds 28 px with or without buttons (min-h-7, and the buttons' negative margins), so the sentence above never
@@ -35,12 +39,12 @@ const PRIMARY_BUTTON = '-my-1 flex min-h-9 items-center gap-1 rounded-lg px-4 te
 
 /**
  * Sentence review's bottom row: once the sentence has been reviewed, its memory on the left; on the right Reset (once
- * reviewed), Learn later on the learner's own sentences and, outside the catalog lessons, Delete, or Save for an
- * unsaved example.
+ * reviewed), a RedNote line's favorite bookmark in its lesson, Learn later on the learner's own sentences and,
+ * outside the catalog lessons, Delete, or Save for an unsaved example.
  */
 export function SentenceActionsRow({
   srs, mastery, masteryColors, memorizedCount, preview, catalog, onSaveSentence, onReset, onDelete,
-  learnLater = false, onToggleLearnLater,
+  learnLater = false, onToggleLearnLater, rednoteFavorite = false, onToggleRedNoteFavorite,
 }: SentenceActionsRowProps) {
   const { showDelete, primary } = sentenceRowState({ catalog, preview, totalReviews: srs?.totalReviews ?? 0 });
   const memorizedLabel = memorizedCount === null ? null : `${memorizedCount} memorized in this list`;
@@ -59,6 +63,18 @@ export function SentenceActionsRow({
         {onReset && (
           <button onClick={onReset} className="-my-1 flex h-9 w-9 items-center justify-center text-slate-400 hover:text-slate-600 hover:bg-slate-100 rounded-lg transition-colors" title="Reset memory (Shift+R)" aria-label="Reset memory">
             <RotateCcw size={15} />
+          </button>
+        )}
+        {onToggleRedNoteFavorite && (
+          <button
+            type="button"
+            onClick={(event) => { event.stopPropagation(); onToggleRedNoteFavorite(); }}
+            className={`-my-1 flex h-9 w-9 items-center justify-center rounded-lg transition-colors ${rednoteFavorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:text-indigo-600 hover:bg-indigo-50'}`}
+            title={rednoteFavorite ? 'Favorited into Sentences — tap to take it out' : 'Favorite into Sentences'}
+            aria-label={rednoteFavorite ? 'Remove RedNote favorite' : 'Favorite into Sentences'}
+            aria-pressed={rednoteFavorite}
+          >
+            <Bookmark size={15} fill={rednoteFavorite ? 'currentColor' : 'none'} />
           </button>
         )}
         {onToggleLearnLater && (

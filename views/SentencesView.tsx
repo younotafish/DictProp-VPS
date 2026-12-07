@@ -79,7 +79,18 @@ export const SentenceRow = React.memo(function SentenceRow({
         className={`relative rounded-xl border p-3 transition-colors cursor-pointer hover:border-indigo-300 hover:shadow-sm ${toReview ? 'border-orange-200 bg-orange-50/30' : 'border-slate-100 bg-white'}`}
       >
         <div className={`absolute left-0 top-3 bottom-3 w-1 rounded-full ${barColor}`} />
-        <div className="pl-3">
+        <div className="pl-3 flex gap-3">
+          {/* A RedNote favorite carries its line's frame: the row shows it, as the episode's list does. Its
+              imageUrl is the app's own /rednote/ path, never an attached picture's marker, so a plain img. */}
+          {d.rednoteFavoriteOf && d.imageUrl && (
+            <img
+              src={d.imageUrl}
+              alt=""
+              loading="lazy"
+              className="h-24 w-[3.375rem] shrink-0 rounded-lg object-cover"
+            />
+          )}
+          <div className="min-w-0 flex-1">
           <p className="text-sm xl:text-base text-slate-700 leading-relaxed mb-2">
             <HighlightedSentence
               text={d.text}
@@ -96,6 +107,9 @@ export const SentenceRow = React.memo(function SentenceRow({
                 <span className="text-xs text-indigo-500 font-medium">{d.sourceWord}</span>
               ) : (
                 <span className="text-xs text-violet-400 font-medium">Saved sentence</span>
+              )}
+              {d.rednoteFavoriteOf && (
+                <span className="shrink-0 rounded-full bg-rose-50 px-1.5 py-0.5 text-[10px] font-bold text-rose-600">RedNote</span>
               )}
               {d.sourceSense && (
                 <span className="text-xs text-slate-400">{d.sourceSense}</span>
@@ -146,6 +160,7 @@ export const SentenceRow = React.memo(function SentenceRow({
                 </button>
               )}
             </div>
+          </div>
           </div>
         </div>
       </div>

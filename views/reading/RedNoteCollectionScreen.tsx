@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
+  Bookmark,
   BookmarkCheck,
   Check,
   CheckCircle2,
@@ -31,6 +32,7 @@ import { collectionStyle } from './realLifeStyle';
 import { filterRedNoteSentences, type RedNoteListScope } from './rednoteFilter';
 import { createSpeechSlot } from './speechSlot';
 import { useReadingEscape } from './useReadingEscape';
+import { useEdgeSwipeBack } from './useEdgeSwipeBack';
 
 const sentenceKey = (_index: number, sentence: RedNoteSentence) => sentence.id;
 const listComponents = { Footer: () => <div className="h-[calc(6rem+env(safe-area-inset-bottom))]" /> };
@@ -40,12 +42,16 @@ const STATE_PILL = 'flex min-w-[4.5rem] shrink-0 items-center justify-center rou
 interface RedNoteSentenceRowProps {
   sentence: RedNoteSentence;
   saved: boolean;
+  /** Favorited into the Sentences tab: the row's bookmark is filled. */
+  favorite: boolean;
   /** Where the line stands in review, at the list's clock: its pill, and Reviewed until it's memorized. */
   state: SentenceReviewState;
   masteryPercent: number;
   onOpen: (sentence: RedNoteSentence) => void;
   /** Reviewed: records a review of the line. The list guards it, so one press reviews one row. */
   onMarkReviewed: (sentence: RedNoteSentence) => void;
+  /** Favorites the line into the Sentences tab, or takes its favorite away. */
+  onToggleFavorite: (sentence: RedNoteSentence) => void;
   /** Hears each read the row's speaker starts. The list keeps it, since the read goes on when the row scrolls away. */
   onPlaybackStart: (handle: SpeakHandle) => void;
   findSaved?: (term: string) => StoredItem | null;
@@ -60,10 +66,12 @@ interface RedNoteSentenceRowProps {
 export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
   sentence,
   saved,
+  favorite,
   state,
   masteryPercent,
   onOpen,
   onMarkReviewed,
+  onToggleFavorite,
   onPlaybackStart,
   findSaved,
   onOpenCard,
@@ -148,6 +156,20 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
                   stopOnUnmount={false}
                   onPlaybackStart={onPlaybackStart}
                 />
+                <button
+                  type="button"
+                  onClick={event => {
+                    event.stopPropagation();
+                    if (event.detail > 1) return;
+                    onToggleFavorite(sentence);
+                  }}
+                  className={`flex h-8 w-8 items-center justify-center rounded-full transition-colors ${favorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:bg-indigo-50 hover:text-indigo-600'}`}
+                  title={favorite ? 'Favorited — find it in Sentences' : 'Favorite into Sentences'}
+                  aria-label={favorite ? 'Remove from favorites' : 'Favorite this sentence'}
+                  aria-pressed={favorite}
+                >
+                  <Bookmark size={15} fill={favorite ? 'currentColor' : 'none'} />
+                </button>
                 <ArrowRight size={15} className="text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400" />
               </div>
             </div>
@@ -161,10 +183,14 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
 interface RedNoteCollectionScreenProps {
   collection: RedNoteCollection;
   progressIndex: CatalogProgressIndex;
+  /** The learner's favorites, by catalog sentence id (rednoteFavorites.ts), from the same items as the progress. */
+  favorites: ReadonlyMap<string, StoredItem>;
   onClose: () => void;
   onOpenSentence: (ordered: StoredItem[], index: number) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   isSentenceSaved: (text: string) => boolean;
+  /** Favorites a line into the Sentences tab, or takes its favorite away. */
+  onToggleRedNoteFavorite: (sentence: RedNoteSentence) => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -178,10 +204,12 @@ interface RedNoteCollectionScreenProps {
 export function RedNoteCollectionScreen({
   collection,
   progressIndex,
+  favorites,
   onClose,
   onOpenSentence,
   onUpdateSRS,
   isSentenceSaved,
+  onToggleRedNoteFavorite,
   onScroll,
   findSaved,
   onOpenCard,
@@ -192,6 +220,8 @@ export function RedNoteCollectionScreen({
   const { now, noteOpened } = useListClock(scope);
 
   useReadingEscape(() => (query ? setQuery('') : onClose()));
+  // A left-edge swipe right goes back the same way (useEdgeSwipeBack): with a search typed, it clears that first.
+  const edgeSwipeBack = useEdgeSwipeBack(() => (query ? setQuery('') : onClose()));
 
   const progress = useMemo(
     () => summarizeCatalogProgress(collection.sentences, progressIndex, now),
@@ -235,6 +265,9 @@ export function RedNoteCollectionScreen({
   // keeps the read, and stops it when the episode closes or the tab is left.
   const [speech] = useState(createSpeechSlot);
   useEffect(() => () => speech.stop(), [speech]);
+  const toggleFavorite = useCallback((sentence: RedNoteSentence) => {
+    onToggleRedNoteFavorite(sentence);
+  }, [onToggleRedNoteFavorite]);
   const renderSentence = useCallback((_index: number, sentence: RedNoteSentence) => {
     const progressItem = progressIndex.get(sentence.id);
     const state = sentenceReviewState(progressItem?.srs, now);
@@ -242,16 +275,18 @@ export function RedNoteCollectionScreen({
       <RedNoteSentenceRow
         sentence={sentence}
         saved={isSentenceSaved(sentence.text)}
+        favorite={favorites.has(sentence.id)}
         state={state}
         masteryPercent={progressItem?.srs ? Math.round(SRSAlgorithm.getMasteryLevel(progressItem.srs).percentage) : 0}
         onOpen={openFromList}
         onMarkReviewed={markReviewed}
+        onToggleFavorite={toggleFavorite}
         onPlaybackStart={speech.remember}
         findSaved={findSaved}
         onOpenCard={onOpenCard}
       />
     );
-  }, [now, progressIndex, isSentenceSaved, openFromList, markReviewed, speech, findSaved, onOpenCard]);
+  }, [now, progressIndex, favorites, isSentenceSaved, openFromList, markReviewed, toggleFavorite, speech, findSaved, onOpenCard]);
 
   const style = collectionStyle[collection.accent];
   const CollectionIcon = style.icon;
@@ -263,7 +298,7 @@ export function RedNoteCollectionScreen({
   ].filter(Boolean).join(' ');
 
   return (
-    <div className="flex h-full min-h-0 flex-col bg-slate-50">
+    <div className="flex h-full min-h-0 flex-col bg-slate-50" {...edgeSwipeBack}>
       <header className="z-10 shrink-0 border-b border-slate-200 bg-white px-3 pb-3 pt-3 sm:px-4">
         <div className="mx-auto max-w-5xl">
           <div className="flex items-center gap-3">

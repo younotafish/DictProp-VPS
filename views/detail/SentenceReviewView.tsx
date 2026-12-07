@@ -91,6 +91,8 @@ export function SentenceReviewView({
   studyUserId,
   studySource,
   learnLaterUserId,
+  rednoteFavoriteIds,
+  onToggleRedNoteFavorite,
 }: SentenceReviewViewProps) {
   // The page behind goes inert while a card is open; closing it gives focus back to what opened it.
   useOverlay();
@@ -164,7 +166,7 @@ export function SentenceReviewView({
     sentenceItems, sentenceIndex, savedSentenceItemsRef, onPatchItemRef,
   });
   const {
-    currentSentence, catalogSentencePreview, isSentencePreview, examplePreview, sentenceExitLabel,
+    currentSentence, catalogSentencePreview, catalogPreviewKind, isSentencePreview, examplePreview, sentenceExitLabel,
   } = resolveSentenceUnderReview(
     currentSentenceSnapshot,
     currentSentenceSnapshot ? preparedSentenceById[currentSentenceSnapshot.data.id] : undefined,
@@ -173,6 +175,14 @@ export function SentenceReviewView({
     sentencePreviewOnly,
   );
   const currentSentenceText = currentSentence ? (currentSentence.data as SentenceData).text : '';
+  // A RedNote line's lesson offers its favorite bookmark (SentenceActionsRow): the line is favorited when its
+  // catalog id is among the favorites App read from the library. The favorite acts on the record's data, from
+  // which App builds the favorite's draft (rednoteFavorites.ts).
+  const rednoteSentenceData = catalogPreviewKind === 'rednote'
+    ? (currentSentence?.data as SentenceData | undefined)
+    : undefined;
+  const rednoteFavorite = !!rednoteSentenceData?.catalogSentenceId &&
+    !!rednoteFavoriteIds?.has(rednoteSentenceData.catalogSentenceId);
   // A term looked up from the sentence, or from its analysis, carries the sentence, so the search shows it above the
   // term's meanings.
   const searchWithContext = useCallback(
@@ -650,6 +660,10 @@ export function SentenceReviewView({
               onDelete={handleDeleteItem}
               learnLater={learnLater}
               onToggleLearnLater={ownSentence && learnLaterUserId ? handleToggleLearnLater : undefined}
+              rednoteFavorite={rednoteFavorite}
+              onToggleRedNoteFavorite={rednoteSentenceData && onToggleRedNoteFavorite
+                ? () => onToggleRedNoteFavorite(rednoteSentenceData)
+                : undefined}
             />
           </div>
         </div>
