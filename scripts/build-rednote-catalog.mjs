@@ -38,7 +38,7 @@ const collections = [];
 const collectionIds = new Set();
 
 /** Each source's collection ids start with its own prefix: 'betty-ep01', 'live-lep001', and so on. */
-const SOURCE_ID_PREFIX = { betty: 'betty-', live: 'live-', yanziyong: 'yanziyong-', kiki: 'kiki-' };
+const SOURCE_ID_PREFIX = { betty: 'betty-', live: 'live-', yanziyong: 'yanziyong-', kiki: 'kiki-', ning: 'ning-' };
 
 for (const file of files) {
   const where = `content/rednote-source/${file}`;
@@ -118,7 +118,7 @@ if (problems.length > 0) {
 
 // Betty first, then Live English, then the newer sources in the order they joined, each in id order: the
 // index page groups by source in this order.
-const sourceOrder = { betty: 0, live: 1, yanziyong: 2, kiki: 3 };
+const sourceOrder = { betty: 0, live: 1, yanziyong: 2, kiki: 3, ning: 4 };
 collections.sort((a, b) =>
   (sourceOrder[a.source] - sourceOrder[b.source]) || a.id.localeCompare(b.id));
 

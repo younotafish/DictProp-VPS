@@ -3,7 +3,7 @@ import type { SentenceAnalysis } from '../types';
 import type { RealLifeAccent } from './realLifeCatalog';
 import { markItem } from './sentenceMarkers';
 
-export type RedNoteSource = 'betty' | 'live' | 'yanziyong' | 'kiki';
+export type RedNoteSource = 'betty' | 'live' | 'yanziyong' | 'kiki' | 'ning';
 
 interface RawSentence {
   /** The line's own number in its episode ('01'); see buildCatalog. */
@@ -118,4 +118,5 @@ export const REDNOTE_SOURCE_GROUPS: readonly { source: RedNoteSource; label: str
   { source: 'live', label: 'Live English 身临其境学英语' },
   { source: 'yanziyong', label: '言子雍 · 每日英语' },
   { source: 'kiki', label: 'Kiki奇奇酱' },
+  { source: 'ning', label: 'NING的双语剧场' },
 ];
