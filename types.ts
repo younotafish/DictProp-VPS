@@ -48,6 +48,20 @@ export interface VocabCard {
   mnemonic: string;
   imagePrompt?: string; // To generate specific imagery
   imageUrl?: string; // A picture marker ('idb:stored', 'server:has_image:<version>'), or a data URI until it is stored
+  /**
+   * The themed-vocabulary catalog word this card was favorited from ('<theme id>:<word number>'), when a
+   * vocab favorite saved it (services/vocabFavorites.ts). A favorite is the learner's own notebook card,
+   * not a catalog progress record: the word's theme record (a sentence item under vocab-word:) is never the
+   * card either way, and this field alone ties the card back to its catalog word.
+   */
+  vocabFavoriteOf?: string;
+  /** Where a vocab favorite came from, as its sense label also says it ('主题词汇 · 衣服部件'). */
+  vocabFavoriteSource?: string;
+  /**
+   * A themed-vocabulary word's detailed analysis, carried by a vocab favorite so its card opens on the same
+   * sections the word card's back shows (components/WordAnalysisView). AI-searched cards never carry one.
+   */
+  wordAnalysis?: WordAnalysis;
   usageAudit?: UsageAudit;
   advancedEnrichment?: AdvancedEnrichmentMarker;
   localImageEnrichment?: LocalImageEnrichmentMarker;
@@ -116,6 +130,16 @@ export interface SentenceData {
    * it as any saved sentence, and this field alone ties it back to its line.
    */
   rednoteFavoriteOf?: string;
+  /**
+   * The Real Life line or essay sentence this sentence was favorited from (its catalog sentence id), when a
+   * catalog favorite saved it (services/catalogFavorites.ts). The RedNote favorite above predates the
+   * general mechanism and keeps its own field and item id; these two fields are its shape for the other
+   * catalogs. Like it, a favorite carries none of the catalog fields above, so the Sentences tab and
+   * Today's loop take it as any saved sentence.
+   */
+  catalogFavoriteOf?: string;
+  /** Which catalog a catalogFavoriteOf names: 'real-life' or 'essay' (RedNote favorites use their own field). */
+  catalogFavoriteKind?: 'real-life' | 'essay';
   imageUrl?: string; // Attached or prepared image (base64/API URL in memory; IDB/server marker once offloaded)
   analysis?: SentenceAnalysis;
   /**

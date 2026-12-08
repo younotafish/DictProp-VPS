@@ -35,10 +35,13 @@ import { useSpeechBackfill } from './hooks/useSpeechBackfill';
 import { useDuplicateMerge } from './hooks/useDuplicateMerge';
 import { useLibraryActions } from './hooks/useLibraryActions';
 import {
-  createRedNoteFavoriteItem, indexRedNoteFavorites, redNoteFavoriteDraft,
-  redNoteFavoriteDraftFromCatalogData, type RedNoteFavoriteDraft,
-} from './services/rednoteFavorites';
+  catalogFavoriteDraftFromCatalogData, catalogFavoriteKey, createCatalogFavoriteItem, indexCatalogFavorites,
+  realLifeFavoriteDraft, redNoteCatalogFavoriteDraft, type CatalogFavoriteDraft,
+} from './services/catalogFavorites';
+import { createVocabFavoriteItem, indexVocabFavorites } from './services/vocabFavorites';
 import type { RedNoteSentence } from './services/rednoteCatalog';
+import type { RealLifeSentence } from './services/realLifeCatalog';
+import type { VocabTheme, VocabWord } from './services/vocabCatalog';
 import { useBatchImport } from './hooks/useBatchImport';
 import { useSenseLookup } from './hooks/useSenseLookup';
 
@@ -182,25 +185,41 @@ function SignedInApp({ user }: { user: AuthUser }) {
     patchLiveItem, handleSaveSentence, handleRefreshReplace, resetSRS,
   } = actions;
 
-  // RedNote favorites: the learner's own sentences favorited from RedNote lines (services/rednoteFavorites.ts),
-  // indexed by their line out of every sentence item, as the RedNote tab's progress is. Favoriting saves the
+  // Catalog favorites: the learner's own sentences favorited from a catalog line (services/catalogFavorites.ts),
+  // indexed by their line out of every sentence item, as the catalog tabs' progress is. Favoriting saves the
   // favorite as any sentence is saved; taking it away deletes that item (with the delete's undo), and the
-  // line's RedNote progress record is never the item either way.
-  const rednoteFavorites = useMemo(() => indexRedNoteFavorites(allSentenceItems), [allSentenceItems]);
-  const rednoteFavoriteIds = useMemo(() => new Set(rednoteFavorites.keys()), [rednoteFavorites]);
-  const handleToggleRedNoteFavorite = useCallback((draft: RedNoteFavoriteDraft) => {
-    const existing = indexRedNoteFavorites(latestItemsRef.current).get(draft.catalogSentenceId);
+  // line's catalog progress record is never the item either way. RedNote favorites saved before the general
+  // mechanism keep their shipped shape and are indexed with the rest.
+  const catalogFavorites = useMemo(() => indexCatalogFavorites(allSentenceItems), [allSentenceItems]);
+  const catalogFavoriteIds = useMemo(
+    () => new Set(catalogFavorites.keys()),
+    [catalogFavorites],
+  );
+  const handleToggleCatalogFavorite = useCallback((draft: CatalogFavoriteDraft) => {
+    const existing = indexCatalogFavorites(latestItemsRef.current)
+      .get(catalogFavoriteKey(draft.kind, draft.catalogSentenceId));
     if (existing) void handleDelete(existing.data.id);
-    else handleSave(createRedNoteFavoriteItem(draft));
+    else handleSave(createCatalogFavoriteItem(draft));
   }, [latestItemsRef, handleDelete, handleSave]);
-  // The episode list's button hands over the catalog line; a RedNote lesson's, the line's progress record data.
+  // A catalog list's button hands over the catalog line; a lesson's, the line's progress record data.
+  const handleToggleRealLifeFavorite = useCallback((sentence: RealLifeSentence) => {
+    handleToggleCatalogFavorite(realLifeFavoriteDraft(sentence));
+  }, [handleToggleCatalogFavorite]);
   const handleToggleRedNoteFavoriteSentence = useCallback((sentence: RedNoteSentence) => {
-    handleToggleRedNoteFavorite(redNoteFavoriteDraft(sentence));
-  }, [handleToggleRedNoteFavorite]);
-  const handleToggleRedNoteFavoriteData = useCallback((data: SentenceData) => {
-    const draft = redNoteFavoriteDraftFromCatalogData(data);
-    if (draft) handleToggleRedNoteFavorite(draft);
-  }, [handleToggleRedNoteFavorite]);
+    handleToggleCatalogFavorite(redNoteCatalogFavoriteDraft(sentence));
+  }, [handleToggleCatalogFavorite]);
+  const handleToggleCatalogFavoriteData = useCallback((data: SentenceData) => {
+    const draft = catalogFavoriteDraftFromCatalogData(data);
+    if (draft) handleToggleCatalogFavorite(draft);
+  }, [handleToggleCatalogFavorite]);
+  // Vocab favorites: the learner's own notebook cards favorited from themed-vocabulary words
+  // (services/vocabFavorites.ts), toggled the same way — the delete's undo covers taking one away, and the
+  // word's theme progress record is never the card either way.
+  const handleToggleVocabFavorite = useCallback((theme: VocabTheme, word: VocabWord) => {
+    const existing = indexVocabFavorites(latestItemsRef.current).get(word.id);
+    if (existing) void handleDelete(existing.data.id);
+    else handleSave(createVocabFavoriteItem(theme, word));
+  }, [latestItemsRef, handleDelete, handleSave]);
   const { batchImportProgress, batchImportRunning, handleBatchImport, stopBatchImport } = useBatchImport(library, jobs, actions, speech);
   // A job result's Retry: a batch import's failed words imported again, or the speech sweep started again.
   const retryJob = useCallback((notice: JobNotice) => {
@@ -363,8 +382,8 @@ function SignedInApp({ user }: { user: AuthUser }) {
               onSaveSentence={handleSaveSentence}
               onOpenExampleSentence={prepareExampleSentence}
               isSentenceSaved={isSentenceSaved}
-              rednoteFavoriteIds={rednoteFavoriteIds}
-              onToggleRedNoteFavorite={handleToggleRedNoteFavoriteData}
+              catalogFavoriteIds={catalogFavoriteIds}
+              onToggleCatalogFavorite={handleToggleCatalogFavoriteData}
               isVocabSaved={isVocabSaved}
               onRemoveVocabFromPhrase={handleRemoveVocabFromPhrase}
               findSaved={findSavedItem}
@@ -472,7 +491,12 @@ function SignedInApp({ user }: { user: AuthUser }) {
         </TabScreen>
 
         <TabScreen shown={currentView === 'real-life'}>
-          <RealLifeView {...catalogTabProps} progressItems={shownRealLifeProgress} />
+          <RealLifeView
+            {...catalogTabProps}
+            progressItems={shownRealLifeProgress}
+            favoriteItems={allSentenceItems}
+            onToggleCatalogFavorite={handleToggleRealLifeFavorite}
+          />
         </TabScreen>
 
         <TabScreen shown={currentView === 'essays'}>
@@ -489,7 +513,9 @@ function SignedInApp({ user }: { user: AuthUser }) {
           <RedNoteView
             {...catalogTabProps}
             progressItems={allSentenceItems}
-            onToggleRedNoteFavorite={handleToggleRedNoteFavoriteSentence}
+            onToggleCatalogFavorite={handleToggleRedNoteFavoriteSentence}
+            vocabFavoriteItems={libraryWords}
+            onToggleVocabFavorite={handleToggleVocabFavorite}
           />
         </TabScreen>
       </main>

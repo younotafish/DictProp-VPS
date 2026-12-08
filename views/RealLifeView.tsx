@@ -1,7 +1,8 @@
 import React, { useMemo, useRef, useState } from 'react';
 import type { ReviewRating, StoredItem } from '../types';
-import { REAL_LIFE_COLLECTIONS } from '../services/realLifeCatalog';
+import { REAL_LIFE_COLLECTIONS, type RealLifeSentence } from '../services/realLifeCatalog';
 import { indexRealLifeProgress } from '../services/realLifeProgress';
+import { indexCatalogFavoritesOfKind } from '../services/catalogFavorites';
 import { useNow } from '../hooks/useNow';
 import { RealLifeIndex } from './reading/RealLifeIndex';
 import { RealLifeCollectionScreen } from './reading/RealLifeCollectionScreen';
@@ -9,6 +10,10 @@ import { RealLifeCollectionScreen } from './reading/RealLifeCollectionScreen';
 interface RealLifeViewProps {
   onOpenSentence: (ordered: StoredItem[], index: number) => void;
   progressItems: StoredItem[];
+  /** Every sentence item of the library; the favorites index picks the learner's favorites out of them. */
+  favoriteItems: StoredItem[];
+  /** Favorites a line into the Sentences tab, or takes its favorite away (App's handler). */
+  onToggleCatalogFavorite: (sentence: RealLifeSentence) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   isSentenceSaved: (text: string) => boolean;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
@@ -20,6 +25,8 @@ interface RealLifeViewProps {
 export const RealLifeView: React.FC<RealLifeViewProps> = ({
   onOpenSentence,
   progressItems,
+  favoriteItems,
+  onToggleCatalogFavorite,
   onUpdateSRS,
   isSentenceSaved,
   onScroll,
@@ -33,6 +40,8 @@ export const RealLifeView: React.FC<RealLifeViewProps> = ({
   // progress arrives from a sync. An open collection keeps a clock of its own (useRealLifeList).
   const now = useNow(selectedCollectionId);
   const progressIndex = useMemo(() => indexRealLifeProgress(progressItems), [progressItems]);
+  // The favorites live among the library's sentences (they are ordinary saved sentences), indexed by their line.
+  const favorites = useMemo(() => indexCatalogFavoritesOfKind(favoriteItems, 'real-life'), [favoriteItems]);
   // Back from a collection finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
 
@@ -53,10 +62,12 @@ export const RealLifeView: React.FC<RealLifeViewProps> = ({
       key={selectedCollection.id}
       collection={selectedCollection}
       progressIndex={progressIndex}
+      favorites={favorites}
       onClose={() => setSelectedCollectionId(null)}
       onOpenSentence={onOpenSentence}
       onUpdateSRS={onUpdateSRS}
       isSentenceSaved={isSentenceSaved}
+      onToggleCatalogFavorite={onToggleCatalogFavorite}
       onScroll={onScroll}
       findSaved={findSaved}
       onOpenCard={onOpenCard}

@@ -57,6 +57,9 @@ interface WordAnalysisViewProps {
   onBack: () => void;
   /** Rates the word (its catalog progress record, seeded by the caller when it has none yet). */
   onRate: (rating: ReviewRating) => void;
+  /** The caller's touch handlers: a sideways swipe on the analysis returns to the word's front. */
+  onTouchStart?: React.TouchEventHandler<HTMLDivElement>;
+  onTouchEnd?: React.TouchEventHandler<HTMLDivElement>;
 }
 
 /**
@@ -66,7 +69,7 @@ interface WordAnalysisViewProps {
  * (a Good) in the header, as a sentence's back has.
  */
 export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
-  word, position, total, visible, onBack, onRate,
+  word, position, total, visible, onBack, onRate, onTouchStart, onTouchEnd,
 }) => {
   const { analysis } = word;
   const status = STATUS_PRESENTATION[analysis.americanEnglish.status];
@@ -86,6 +89,8 @@ export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
     <div
       className={visible ? 'fixed inset-0 z-[70] flex flex-col bg-white' : 'hidden'}
       aria-hidden={!visible}
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
     >
       <header className="shrink-0 border-b border-slate-200 bg-white px-3 pb-2 pt-[calc(0.5rem+env(safe-area-inset-top))]">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">

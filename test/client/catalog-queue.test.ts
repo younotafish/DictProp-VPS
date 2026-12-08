@@ -118,8 +118,8 @@ const studyButton = (markup: string) => markup.match(/<button type="button"( dis
 const renderCollection = (collection: RealLifeCollection, progressIndex: CatalogProgressIndex) => renderToStaticMarkup(createElement(
   RealLifeCollectionScreen,
   {
-    collection, progressIndex, onClose: noop, onOpenSentence: noop, onUpdateSRS: async () => true,
-    isSentenceSaved: () => false, onScroll: noop,
+    collection, progressIndex, favorites: new Map(), onClose: noop, onOpenSentence: noop, onUpdateSRS: async () => true,
+    isSentenceSaved: () => false, onToggleCatalogFavorite: noop, onScroll: noop,
   },
 ));
 

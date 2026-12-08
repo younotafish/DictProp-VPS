@@ -500,6 +500,55 @@ export const VocabCardDisplay = memo(function VocabCardDisplay({
           </div>
         </div>
 
+        {/* A vocab favorite's detailed analysis (its catalog word's WordAnalysis): the parts the card's own
+            fields don't already carry — the American-English evidence, the pronunciation notes and the usage
+            notes. Its definition, examples, synonyms, register and memory hook ride in the fields above. */}
+        {data.wordAnalysis && (
+          <div className="rounded-xl border border-teal-100 bg-teal-50/60 p-3">
+            <div className="mb-2 flex items-center gap-2 text-xs font-bold uppercase text-teal-500">
+              <BookOpen size={12} /> Word analysis
+              {data.vocabFavoriteSource && (
+                <span lang="zh-CN" className="rounded-full bg-white px-2 py-0.5 text-[10px] font-bold normal-case text-teal-600">
+                  {data.vocabFavoriteSource}
+                </span>
+              )}
+            </div>
+            <p className="text-xs font-bold text-slate-600">
+              {data.wordAnalysis.americanEnglish.status === 'american'
+                ? 'Distinctly American'
+                : data.wordAnalysis.americanEnglish.status === 'british-leaning'
+                  ? 'Leans British'
+                  : 'Natural shared English'}
+            </p>
+            <ul className="mt-1.5 space-y-1">
+              {data.wordAnalysis.americanEnglish.evidence.map((line, index) => (
+                <li key={index} className="flex gap-2 text-xs leading-relaxed text-slate-600 xl:text-sm">
+                  <span className="mt-[0.5rem] h-1 w-1 shrink-0 rounded-full bg-teal-300" />
+                  <span className="min-w-0 break-words">{line}</span>
+                </li>
+              ))}
+            </ul>
+            <dl className="mt-3 space-y-1.5 border-t border-teal-100 pt-3">
+              <div className="flex flex-wrap gap-x-3">
+                <dt className="text-xs font-semibold text-slate-500">Careful</dt>
+                <dd className="break-words font-mono text-xs text-slate-800 xl:text-sm">{data.wordAnalysis.pronunciation.slowIpa}</dd>
+              </div>
+              <div className="flex flex-wrap gap-x-3">
+                <dt className="text-xs font-semibold text-slate-500">Natural</dt>
+                <dd className="break-words font-mono text-xs text-slate-800 xl:text-sm">{data.wordAnalysis.pronunciation.fastIpa}</dd>
+              </div>
+              <div>
+                <dt className="text-xs font-semibold text-slate-500">Pronunciation notes</dt>
+                <dd className="mt-0.5 text-xs leading-relaxed text-slate-700 xl:text-sm">{data.wordAnalysis.pronunciation.notes}</dd>
+              </div>
+              <div>
+                <dt className="text-xs font-semibold text-slate-500">Usage notes</dt>
+                <dd className="mt-0.5 text-xs leading-relaxed text-slate-700 xl:text-sm">{data.wordAnalysis.usageNotes}</dd>
+              </div>
+            </dl>
+          </div>
+        )}
+
         {/* Synonyms/Antonyms/Confusables */}
         <div className="text-sm">
            {/* Synonyms */}

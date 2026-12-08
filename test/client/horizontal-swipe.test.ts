@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { swipeDirection } from '../../components/swipeDirection.ts';
+import { isDoubleTap, swipeDirection, vocabWordTouchAction } from '../../components/swipeDirection.ts';
 import { touchFacts } from '../../views/detail/touchGestures.ts';
 
 test('a swipe is more than 50 px sideways and half again as far sideways as up or down', () => {
@@ -13,6 +13,44 @@ test('a swipe is more than 50 px sideways and half again as far sideways as up o
   assert.equal(swipeDirection(90, 60), null);
   assert.equal(swipeDirection(0, 200), null);
   assert.equal(swipeDirection(0, 0), null);
+});
+
+test('on a vocab word card\'s front a sideways swipe leaves or opens the analysis, and a vertical drag moves through the run', () => {
+  assert.equal(vocabWordTouchAction(80, 0, false), 'close');
+  assert.equal(vocabWordTouchAction(-80, 0, false), 'show-analysis');
+  assert.equal(vocabWordTouchAction(0, -80, false), 'next');
+  assert.equal(vocabWordTouchAction(0, 80, false), 'previous');
+  assert.equal(vocabWordTouchAction(55, 0, false), null, 'sideways needs past 60 px');
+  assert.equal(vocabWordTouchAction(0, -60, false), null, 'a vertical drag needs past 60 px');
+  assert.equal(vocabWordTouchAction(40, 60, false), null, 'not mostly vertical, and not past it either');
+  assert.equal(vocabWordTouchAction(90, 61, false), null, 'not mostly sideways');
+});
+
+test('on a vocab word card\'s front a finger that barely moved is a tap, the first half of a double tap', () => {
+  assert.equal(vocabWordTouchAction(10, -10, false), 'tap');
+  assert.equal(vocabWordTouchAction(-3, 2, false), 'tap');
+  assert.equal(vocabWordTouchAction(11, 0, false), null);
+  assert.equal(vocabWordTouchAction(0, 11, false), null);
+});
+
+test('two taps within 320 ms and 40 px pair into a double tap; later or farther ones do not', () => {
+  const first = { at: 1_000, x: 200, y: 400 };
+  assert.equal(isDoubleTap(first, 1_319, 210, 390), true);
+  assert.equal(isDoubleTap(first, 1_320, 200, 400), false, 'the window has closed');
+  assert.equal(isDoubleTap(first, 1_100, 241, 400), false, 'too far sideways');
+  assert.equal(isDoubleTap(first, 1_100, 200, 359), false, 'too far up or down');
+  assert.equal(isDoubleTap(null, 1_100, 200, 400), false, 'no first tap');
+});
+
+test('on a vocab word card\'s back a sideways swipe either way returns to the front, and a vertical drag only scrolls', () => {
+  assert.equal(vocabWordTouchAction(80, 0, true), 'show-front');
+  assert.equal(vocabWordTouchAction(-80, 0, true), 'show-front');
+  assert.equal(vocabWordTouchAction(-61, 40, true), 'show-front');
+  assert.equal(vocabWordTouchAction(0, -200, true), null, 'a long vertical drag is the analysis\'s own scroll');
+  assert.equal(vocabWordTouchAction(0, 200, true), null);
+  assert.equal(vocabWordTouchAction(90, 61, true), null, 'not mostly sideways');
+  assert.equal(vocabWordTouchAction(55, 0, true), null, 'sideways needs past 60 px');
+  assert.equal(vocabWordTouchAction(3, -2, true), null, 'a tap on the back does nothing');
 });
 
 test('the review popup and the card view ask for 60 px, with the same slope', () => {

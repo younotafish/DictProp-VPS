@@ -2,6 +2,7 @@ import React, { useCallback, useMemo, useRef, useState } from 'react';
 import type { ReviewRating, StoredItem } from '../types';
 import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
 import { createVocabProgressItem, indexVocabProgress } from '../services/vocabProgress';
+import { indexVocabFavorites } from '../services/vocabFavorites';
 import { catalogProgressItemId } from '../services/catalogProgressIdentity';
 import { useNow } from '../hooks/useNow';
 import { VocabIndex } from './reading/VocabIndex';
@@ -11,6 +12,10 @@ import { VocabWordReviewView } from './reading/VocabWordReviewView';
 interface VocabViewProps {
   /** Every sentence item of the library; the vocab index picks its own kind out of them, as the catalog tabs do. */
   progressItems: StoredItem[];
+  /** Every word and phrase item of the library; the favorites index picks the learner's vocab favorites out of them. */
+  favoriteItems: StoredItem[];
+  /** Favorites a word into the Notebook, or takes its favorite away (App's handler). */
+  onToggleVocabFavorite: (theme: VocabTheme, word: VocabWord) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   /** Back to the RedNote index, whose entry card opened this section. */
@@ -29,19 +34,28 @@ interface VocabReview {
  * six tabs already fill a phone's width (see RedNoteIndex) — and it is lazy-loaded with the first tap on that
  * card, catalog and all.
  */
-export const VocabView: React.FC<VocabViewProps> = ({ progressItems, onUpdateSRS, onScroll, onClose }) => {
+export const VocabView: React.FC<VocabViewProps> = ({
+  progressItems, favoriteItems, onToggleVocabFavorite, onUpdateSRS, onScroll, onClose,
+}) => {
   const [selectedThemeId, setSelectedThemeId] = useState<string | null>(null);
   const [review, setReview] = useState<VocabReview | null>(null);
 
   const selectedTheme = VOCAB_THEMES.find(theme => theme.id === selectedThemeId) ?? null;
   const now = useNow(selectedThemeId);
   const progressIndex = useMemo(() => indexVocabProgress(progressItems), [progressItems]);
+  // The favorites live in the Notebook (they are ordinary vocab cards), indexed by their catalog word.
+  const favorites = useMemo(() => indexVocabFavorites(favoriteItems), [favoriteItems]);
+  const favoriteIds = useMemo(() => new Set(favorites.keys()), [favorites]);
   // Back from a theme finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
 
   const rateWord = useCallback((word: VocabWord, rating: ReviewRating) => {
     void onUpdateSRS(catalogProgressItemId('vocab', word.id), rating, { seedItem: createVocabProgressItem(word) });
   }, [onUpdateSRS]);
+
+  const toggleThemeFavorite = useCallback((word: VocabWord) => {
+    if (selectedTheme) onToggleVocabFavorite(selectedTheme, word);
+  }, [onToggleVocabFavorite, selectedTheme]);
 
   return (
     <>
@@ -59,8 +73,10 @@ export const VocabView: React.FC<VocabViewProps> = ({ progressItems, onUpdateSRS
           key={selectedTheme.id}
           theme={selectedTheme}
           progressIndex={progressIndex}
+          favorites={favorites}
           onClose={() => setSelectedThemeId(null)}
           onOpenReview={(words, index) => setReview({ theme: selectedTheme, words, index })}
+          onToggleVocabFavorite={toggleThemeFavorite}
           onUpdateSRS={onUpdateSRS}
           onScroll={onScroll}
         />
@@ -71,6 +87,8 @@ export const VocabView: React.FC<VocabViewProps> = ({ progressItems, onUpdateSRS
           words={review.words}
           initialIndex={review.index}
           progressIndex={progressIndex}
+          favoriteIds={favoriteIds}
+          onToggleFavorite={word => onToggleVocabFavorite(review.theme, word)}
           onRate={rateWord}
           onClose={() => setReview(null)}
         />

@@ -80,9 +80,10 @@ export const SentenceRow = React.memo(function SentenceRow({
       >
         <div className={`absolute left-0 top-3 bottom-3 w-1 rounded-full ${barColor}`} />
         <div className="pl-3 flex gap-3">
-          {/* A RedNote favorite carries its line's frame: the row shows it, as the episode's list does. Its
-              imageUrl is the app's own /rednote/ path, never an attached picture's marker, so a plain img. */}
-          {d.rednoteFavoriteOf && d.imageUrl && (
+          {/* A catalog favorite carries its line's picture where its catalog has one (a RedNote frame): the
+              row shows it, as the catalog's list does. Its imageUrl is the app's own path, never an attached
+              picture's marker, so a plain img. */}
+          {(d.rednoteFavoriteOf || d.catalogFavoriteOf) && d.imageUrl && (
             <img
               src={d.imageUrl}
               alt=""
@@ -110,6 +111,12 @@ export const SentenceRow = React.memo(function SentenceRow({
               )}
               {d.rednoteFavoriteOf && (
                 <span className="shrink-0 rounded-full bg-rose-50 px-1.5 py-0.5 text-[10px] font-bold text-rose-600">RedNote</span>
+              )}
+              {d.catalogFavoriteKind === 'real-life' && (
+                <span className="shrink-0 rounded-full bg-sky-50 px-1.5 py-0.5 text-[10px] font-bold text-sky-600">Real Life</span>
+              )}
+              {d.catalogFavoriteKind === 'essay' && (
+                <span className="shrink-0 rounded-full bg-violet-50 px-1.5 py-0.5 text-[10px] font-bold text-violet-600">Essay</span>
               )}
               {d.sourceSense && (
                 <span className="text-xs text-slate-400">{d.sourceSense}</span>

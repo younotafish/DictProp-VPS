@@ -19,6 +19,7 @@ import { getTtsStyle, setTtsStyle, type TtsStyle } from '../../services/ttsSetti
 import { stripSentenceMarkers } from '../../services/sentenceMarkers';
 import { normalizeSentenceIdentity } from '../../services/sentenceIdentity';
 import { endLesson, noteLessonSentence } from '../../services/lessonTrail';
+import { catalogFavoriteKey } from '../../services/catalogFavorites';
 import { preloadCards } from './cardReading';
 import { useAutoplayPreloadPlan } from './useAutoplayPreloadPlan';
 import { resolveSentenceUnderReview } from './sentenceUnderReview';
@@ -91,8 +92,8 @@ export function SentenceReviewView({
   studyUserId,
   studySource,
   learnLaterUserId,
-  rednoteFavoriteIds,
-  onToggleRedNoteFavorite,
+  catalogFavoriteIds,
+  onToggleCatalogFavorite,
 }: SentenceReviewViewProps) {
   // The page behind goes inert while a card is open; closing it gives focus back to what opened it.
   useOverlay();
@@ -175,14 +176,18 @@ export function SentenceReviewView({
     sentencePreviewOnly,
   );
   const currentSentenceText = currentSentence ? (currentSentence.data as SentenceData).text : '';
-  // A RedNote line's lesson offers its favorite bookmark (SentenceActionsRow): the line is favorited when its
-  // catalog id is among the favorites App read from the library. The favorite acts on the record's data, from
-  // which App builds the favorite's draft (rednoteFavorites.ts).
-  const rednoteSentenceData = catalogPreviewKind === 'rednote'
+  // A catalog line's lesson offers its favorite bookmark (SentenceActionsRow), whichever sentence catalog
+  // the line is from: the line is favorited when its catalog key is among the favorites App read from the
+  // library. The favorite acts on the record's data, from which App builds the favorite's draft
+  // (catalogFavorites.ts). A vocab word's record is no sentence's lesson — its card has its own bookmark.
+  const catalogFavoriteKind = catalogPreviewKind === 'real-life' || catalogPreviewKind === 'essay' || catalogPreviewKind === 'rednote'
+    ? catalogPreviewKind
+    : undefined;
+  const catalogSentenceData = catalogFavoriteKind
     ? (currentSentence?.data as SentenceData | undefined)
     : undefined;
-  const rednoteFavorite = !!rednoteSentenceData?.catalogSentenceId &&
-    !!rednoteFavoriteIds?.has(rednoteSentenceData.catalogSentenceId);
+  const catalogFavorite = !!catalogSentenceData?.catalogSentenceId && !!catalogFavoriteKind &&
+    !!catalogFavoriteIds?.has(catalogFavoriteKey(catalogFavoriteKind, catalogSentenceData.catalogSentenceId));
   // A term looked up from the sentence, or from its analysis, carries the sentence, so the search shows it above the
   // term's meanings.
   const searchWithContext = useCallback(
@@ -660,9 +665,9 @@ export function SentenceReviewView({
               onDelete={handleDeleteItem}
               learnLater={learnLater}
               onToggleLearnLater={ownSentence && learnLaterUserId ? handleToggleLearnLater : undefined}
-              rednoteFavorite={rednoteFavorite}
-              onToggleRedNoteFavorite={rednoteSentenceData && onToggleRedNoteFavorite
-                ? () => onToggleRedNoteFavorite(rednoteSentenceData)
+              catalogFavorite={catalogFavorite}
+              onToggleCatalogFavorite={catalogSentenceData && onToggleCatalogFavorite
+                ? () => onToggleCatalogFavorite(catalogSentenceData)
                 : undefined}
             />
           </div>

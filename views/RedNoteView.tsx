@@ -2,7 +2,7 @@ import React, { Suspense, useMemo, useRef, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import type { ReviewRating, StoredItem } from '../types';
 import { REDNOTE_COLLECTIONS, type RedNoteSentence } from '../services/rednoteCatalog';
-import { VOCAB_THEMES } from '../services/vocabCatalog';
+import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
 import { indexRedNoteProgress } from '../services/rednoteProgress';
 import { indexVocabProgress } from '../services/vocabProgress';
 import { summarizeCatalogProgress } from '../services/catalogProgress';
@@ -20,7 +20,11 @@ interface RedNoteViewProps {
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   isSentenceSaved: (text: string) => boolean;
   /** Favorites a line into the Sentences tab, or takes its favorite away (App's handler). */
-  onToggleRedNoteFavorite: (sentence: RedNoteSentence) => void;
+  onToggleCatalogFavorite: (sentence: RedNoteSentence) => void;
+  /** Every word and phrase item of the library; the vocab section's favorites index picks its cards out of them. */
+  vocabFavoriteItems: StoredItem[];
+  /** Favorites a themed-vocabulary word into the Notebook, or takes its favorite away (App's handler). */
+  onToggleVocabFavorite: (theme: VocabTheme, word: VocabWord) => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -32,7 +36,9 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   progressItems,
   onUpdateSRS,
   isSentenceSaved,
-  onToggleRedNoteFavorite,
+  onToggleCatalogFavorite,
+  vocabFavoriteItems,
+  onToggleVocabFavorite,
   onScroll,
   findSaved,
   onOpenCard,
@@ -62,6 +68,8 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
       <Suspense fallback={<div className="grid h-full place-items-center bg-slate-50"><Loader2 className="animate-spin text-teal-600" /></div>}>
         <VocabView
           progressItems={progressItems}
+          favoriteItems={vocabFavoriteItems}
+          onToggleVocabFavorite={onToggleVocabFavorite}
           onUpdateSRS={onUpdateSRS}
           onScroll={onScroll}
           onClose={() => setVocabOpen(false)}
@@ -94,7 +102,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
       onOpenSentence={onOpenSentence}
       onUpdateSRS={onUpdateSRS}
       isSentenceSaved={isSentenceSaved}
-      onToggleRedNoteFavorite={onToggleRedNoteFavorite}
+      onToggleRedNoteFavorite={onToggleCatalogFavorite}
       onScroll={onScroll}
       findSaved={findSaved}
       onOpenCard={onOpenCard}

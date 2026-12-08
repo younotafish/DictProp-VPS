@@ -83,8 +83,8 @@ test('study items overlay only their exact stored catalog progress', () => {
 test('a row\'s pill says where its line stands, Due in orange when it is due, New before its first review, at one width for every state', () => {
   const sentence = REAL_LIFE_COLLECTIONS[0].sentences[0];
   const row = (state: SentenceReviewState) => renderToStaticMarkup(createElement(RealLifeSentenceRow, {
-    sentence, softClass: 'bg-indigo-50 text-indigo-700', saved: false, state, masteryPercent: 64, onOpen: () => {}, onMarkReviewed: () => {},
-    onPlaybackStart: () => {},
+    sentence, softClass: 'bg-indigo-50 text-indigo-700', saved: false, favorite: false, state, masteryPercent: 64, onOpen: () => {}, onMarkReviewed: () => {},
+    onToggleFavorite: () => {}, onPlaybackStart: () => {},
   }));
   const pill = 'flex min-w-[4.5rem] shrink-0 items-center justify-center rounded-full px-2 py-0.5 text-[10px]';
   const reviewed = '<button type="button" class="flex min-h-8 items-center gap-1 rounded-lg bg-emerald-50 px-2.5 text-xs font-bold text-emerald-700 transition-colors hover:bg-emerald-100" title="Mark as reviewed">';
@@ -120,8 +120,8 @@ function rowElements(props: ComponentProps<typeof RealLifeSentenceRow>): ReactEl
 test('a row\'s speaker hands each read to the list and leaves it playing when the row goes', () => {
   const keepRead = () => {};
   const speaker = rowElements({
-    sentence: REAL_LIFE_COLLECTIONS[0].sentences[0], softClass: 'bg-indigo-50 text-indigo-700', saved: false, state: 'due',
-    masteryPercent: 0, onOpen: () => {}, onMarkReviewed: () => {}, onPlaybackStart: keepRead,
+    sentence: REAL_LIFE_COLLECTIONS[0].sentences[0], softClass: 'bg-indigo-50 text-indigo-700', saved: false, favorite: false, state: 'due',
+    masteryPercent: 0, onOpen: () => {}, onMarkReviewed: () => {}, onToggleFavorite: () => {}, onPlaybackStart: keepRead,
   }).find(element => element.type === SentenceSpeakerButton);
   assert.ok(speaker, 'the row has its speaker');
   assert.equal(speaker.props.stopOnUnmount, false, 'a row that scrolls out of the list leaves its read playing');

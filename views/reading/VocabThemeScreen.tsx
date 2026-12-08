@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check, CheckCircle2, ExternalLink, Play } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Bookmark, Check, CheckCircle2, ExternalLink, Play } from 'lucide-react';
 import { Virtuoso } from 'react-virtuoso';
 import type { ReviewRating, StoredItem } from '../../types';
 import { activateOnEnterOrSpace } from '../../components/activateOnKey';
@@ -28,12 +28,16 @@ const STATE_PILL = 'flex min-w-[4.5rem] shrink-0 items-center justify-center rou
 
 interface VocabWordRowProps {
   word: VocabWord;
+  /** Favorited into the Notebook: the row's bookmark is filled. */
+  favorite: boolean;
   /** Where the word stands in review, at the list's clock: its pill, and Reviewed until it's memorized. */
   state: SentenceReviewState;
   masteryPercent: number;
   onOpen: (word: VocabWord) => void;
   /** Reviewed: records a review of the word. The list guards it, so one press reviews one row. */
   onMarkReviewed: (word: VocabWord) => void;
+  /** Favorites the word into the Notebook, or takes its favorite away. */
+  onToggleFavorite: (word: VocabWord) => void;
   /** Hears each read the row's speaker starts. The list keeps it, since the read goes on when the row scrolls away. */
   onPlaybackStart: (handle: SpeakHandle) => void;
 }
@@ -43,7 +47,7 @@ interface VocabWordRowProps {
  * and its register on the right. Opening it opens the word card, whose back is its WordAnalysisView.
  */
 export const VocabWordRow = React.memo(function VocabWordRow({
-  word, state, masteryPercent, onOpen, onMarkReviewed, onPlaybackStart,
+  word, favorite, state, masteryPercent, onOpen, onMarkReviewed, onToggleFavorite, onPlaybackStart,
 }: VocabWordRowProps) {
   return (
     <div className="mx-auto w-full max-w-5xl px-3 pt-2 sm:px-4">
@@ -108,6 +112,20 @@ export const VocabWordRow = React.memo(function VocabWordRow({
                   stopOnUnmount={false}
                   onPlaybackStart={onPlaybackStart}
                 />
+                <button
+                  type="button"
+                  onClick={event => {
+                    event.stopPropagation();
+                    if (event.detail > 1) return;
+                    onToggleFavorite(word);
+                  }}
+                  className={`flex h-8 w-8 items-center justify-center rounded-full transition-colors ${favorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:bg-indigo-50 hover:text-indigo-600'}`}
+                  title={favorite ? 'Favorited — find it in Notebook' : 'Favorite into Notebook'}
+                  aria-label={favorite ? 'Remove from favorites' : 'Favorite this word'}
+                  aria-pressed={favorite}
+                >
+                  <Bookmark size={15} fill={favorite ? 'currentColor' : 'none'} />
+                </button>
                 <ArrowRight size={15} className="text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400" />
               </div>
             </div>
@@ -121,9 +139,13 @@ export const VocabWordRow = React.memo(function VocabWordRow({
 interface VocabThemeScreenProps {
   theme: VocabTheme;
   progressIndex: CatalogProgressIndex;
+  /** The learner's vocab favorites, by catalog word id (vocabFavorites.ts), from the Notebook's items. */
+  favorites: ReadonlyMap<string, StoredItem>;
   onClose: () => void;
   /** Opens the word card over the theme: the run's words and where it starts. */
   onOpenReview: (words: readonly VocabWord[], index: number) => void;
+  /** Favorites a word into the Notebook, or takes its favorite away. */
+  onToggleVocabFavorite: (word: VocabWord) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
 }
@@ -133,7 +155,7 @@ interface VocabThemeScreenProps {
  * opened, counting what's due from the time it opened (useListClock, as the catalog lists do).
  */
 export function VocabThemeScreen({
-  theme, progressIndex, onClose, onOpenReview, onUpdateSRS, onScroll,
+  theme, progressIndex, favorites, onClose, onOpenReview, onToggleVocabFavorite, onUpdateSRS, onScroll,
 }: VocabThemeScreenProps) {
   const { now, noteOpened } = useListClock(theme.id);
 
@@ -173,20 +195,25 @@ export function VocabThemeScreen({
   // keeps the read, and stops it when the theme closes or the tab is left.
   const [speech] = useState(createSpeechSlot);
   useEffect(() => () => speech.stop(), [speech]);
+  const toggleFavorite = useCallback((word: VocabWord) => {
+    onToggleVocabFavorite(word);
+  }, [onToggleVocabFavorite]);
   const renderWord = useCallback((_index: number, word: VocabWord) => {
     const progressItem = progressIndex.get(word.id);
     const state = sentenceReviewState(progressItem?.srs, now);
     return (
       <VocabWordRow
         word={word}
+        favorite={favorites.has(word.id)}
         state={state}
         masteryPercent={progressItem?.srs ? Math.round(SRSAlgorithm.getMasteryLevel(progressItem.srs).percentage) : 0}
         onOpen={openFromList}
         onMarkReviewed={markReviewed}
+        onToggleFavorite={toggleFavorite}
         onPlaybackStart={speech.remember}
       />
     );
-  }, [now, progressIndex, openFromList, markReviewed, speech]);
+  }, [now, progressIndex, favorites, openFromList, markReviewed, toggleFavorite, speech]);
 
   const style = collectionStyle[theme.accent];
   const ThemeIcon = style.icon;

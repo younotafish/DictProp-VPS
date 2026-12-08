@@ -196,7 +196,8 @@ test('the reading tabs render to markup, counting what is due from the clock', (
   const career = REAL_LIFE_COLLECTIONS[0];
   const due = createRealLifeProgressItem(career.sentences[0], 1);
   const realLife = renderToStaticMarkup(createElement(RealLifeView, {
-    onOpenSentence: noop, progressItems: [{ ...due, srs: { ...due.srs, totalReviews: 1, nextReview: NOW } }], onUpdateSRS: async () => true,
+    onOpenSentence: noop, progressItems: [{ ...due, srs: { ...due.srs, totalReviews: 1, nextReview: NOW } }], favoriteItems: [], onToggleCatalogFavorite: noop,
+    onUpdateSRS: async () => true,
     isSentenceSaved: () => false, onScroll: noop,
   }));
   assert.ok(realLife.includes(`1 due</span> · ${career.sentences.length - 1} new`));

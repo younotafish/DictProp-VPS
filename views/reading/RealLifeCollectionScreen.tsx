@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   ArrowLeft,
   ArrowRight,
+  Bookmark,
   BookmarkCheck,
   Check,
   CheckCircle2,
@@ -43,12 +44,16 @@ interface RealLifeSentenceRowProps {
   /** The collection's accent, for the position badge. */
   softClass: string;
   saved: boolean;
+  /** Favorited into the Sentences tab: the row's bookmark is filled. */
+  favorite: boolean;
   /** Where the line stands in review, at the list's clock: its pill, and Reviewed until it's memorized. */
   state: SentenceReviewState;
   masteryPercent: number;
   onOpen: (sentence: RealLifeSentence) => void;
   /** Reviewed: records a review of the line. The list guards it, so one press reviews one row. */
   onMarkReviewed: (sentence: RealLifeSentence) => void;
+  /** Favorites the line into the Sentences tab, or takes its favorite away. */
+  onToggleFavorite: (sentence: RealLifeSentence) => void;
   /** Hears each read the row's speaker starts. The list keeps it, since the read goes on when the row scrolls away. */
   onPlaybackStart: (handle: SpeakHandle) => void;
   findSaved?: (term: string) => StoredItem | null;
@@ -61,10 +66,12 @@ export const RealLifeSentenceRow = React.memo(function RealLifeSentenceRow({
   sentence,
   softClass,
   saved,
+  favorite,
   state,
   masteryPercent,
   onOpen,
   onMarkReviewed,
+  onToggleFavorite,
   onPlaybackStart,
   findSaved,
   onOpenCard,
@@ -132,6 +139,20 @@ export const RealLifeSentenceRow = React.memo(function RealLifeSentenceRow({
                   stopOnUnmount={false}
                   onPlaybackStart={onPlaybackStart}
                 />
+                <button
+                  type="button"
+                  onClick={event => {
+                    event.stopPropagation();
+                    if (event.detail > 1) return;
+                    onToggleFavorite(sentence);
+                  }}
+                  className={`flex h-8 w-8 items-center justify-center rounded-full transition-colors ${favorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:bg-indigo-50 hover:text-indigo-600'}`}
+                  title={favorite ? 'Favorited — find it in Sentences' : 'Favorite into Sentences'}
+                  aria-label={favorite ? 'Remove from favorites' : 'Favorite this sentence'}
+                  aria-pressed={favorite}
+                >
+                  <Bookmark size={15} fill={favorite ? 'currentColor' : 'none'} />
+                </button>
                 <ArrowRight size={15} className="text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400" />
               </div>
             </div>
@@ -145,10 +166,14 @@ export const RealLifeSentenceRow = React.memo(function RealLifeSentenceRow({
 interface RealLifeCollectionScreenProps {
   collection: RealLifeCollection;
   progressIndex: CatalogProgressIndex;
+  /** The learner's favorites of this catalog's lines, by catalog sentence id (catalogFavorites.ts). */
+  favorites: ReadonlyMap<string, StoredItem>;
   onClose: () => void;
   onOpenSentence: (ordered: StoredItem[], index: number) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   isSentenceSaved: (text: string) => boolean;
+  /** Favorites a line into the Sentences tab, or takes its favorite away. */
+  onToggleCatalogFavorite: (sentence: RealLifeSentence) => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -162,10 +187,12 @@ interface RealLifeCollectionScreenProps {
 export function RealLifeCollectionScreen({
   collection,
   progressIndex,
+  favorites,
   onClose,
   onOpenSentence,
   onUpdateSRS,
   isSentenceSaved,
+  onToggleCatalogFavorite,
   onScroll,
   findSaved,
   onOpenCard,
@@ -222,6 +249,9 @@ export function RealLifeCollectionScreen({
     if (!acceptListReview(lastListReviewAt, Date.now())) return;
     void onUpdateSRS(catalogProgressItemId('real-life', sentence.id), 'good', { seedItem: createRealLifeProgressItem(sentence) });
   }, [onUpdateSRS]);
+  const toggleFavorite = useCallback((sentence: RealLifeSentence) => {
+    onToggleCatalogFavorite(sentence);
+  }, [onToggleCatalogFavorite]);
   // A sentence read from a row's speaker plays on when its row goes: Virtuoso unmounts a row that scrolls out of view,
   // and a filter or a review can take one out of the list. So the list keeps the read rather than the row, and stops it
   // when the collection closes or the tab is left (a hidden tab's effects are cleaned up).
@@ -236,16 +266,18 @@ export function RealLifeCollectionScreen({
         sentence={sentence}
         softClass={softClass}
         saved={isSentenceSaved(sentence.text)}
+        favorite={favorites.has(sentence.id)}
         state={state}
         masteryPercent={progressItem?.srs ? Math.round(SRSAlgorithm.getMasteryLevel(progressItem.srs).percentage) : 0}
         onOpen={openFromList}
         onMarkReviewed={markReviewed}
+        onToggleFavorite={toggleFavorite}
         onPlaybackStart={speech.remember}
         findSaved={findSaved}
         onOpenCard={onOpenCard}
       />
     );
-  }, [now, progressIndex, softClass, isSentenceSaved, openFromList, markReviewed, speech, findSaved, onOpenCard]);
+  }, [now, progressIndex, favorites, softClass, isSentenceSaved, openFromList, markReviewed, toggleFavorite, speech, findSaved, onOpenCard]);
 
   const style = collectionStyle[collection.accent];
   const CollectionIcon = style.icon;
