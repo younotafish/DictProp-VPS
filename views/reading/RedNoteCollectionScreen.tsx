@@ -9,6 +9,7 @@ import {
   ExternalLink,
   Play,
   Search,
+  Trash2,
   X,
 } from 'lucide-react';
 import { Virtuoso } from 'react-virtuoso';
@@ -30,6 +31,7 @@ import { useLatest } from '../../hooks/useStableValue';
 import { useListClock } from '../../hooks/useNow';
 import { collectionStyle } from './realLifeStyle';
 import { filterRedNoteSentences, type RedNoteListScope } from './rednoteFilter';
+import { useRedNoteLineDelete } from './useRedNoteLineDelete';
 import { createSpeechSlot } from './speechSlot';
 import { useReadingEscape } from './useReadingEscape';
 import { useEdgeSwipeBack } from './useEdgeSwipeBack';
@@ -52,6 +54,8 @@ interface RedNoteSentenceRowProps {
   onMarkReviewed: (sentence: RedNoteSentence) => void;
   /** Favorites the line into the Sentences tab, or takes its favorite away. */
   onToggleFavorite: (sentence: RedNoteSentence) => void;
+  /** Deletes the line from the learner's scenes; without it the row offers no Delete. */
+  onDelete?: (sentence: RedNoteSentence) => void;
   /** Hears each read the row's speaker starts. The list keeps it, since the read goes on when the row scrolls away. */
   onPlaybackStart: (handle: SpeakHandle) => void;
   findSaved?: (term: string) => StoredItem | null;
@@ -72,6 +76,7 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
   onOpen,
   onMarkReviewed,
   onToggleFavorite,
+  onDelete,
   onPlaybackStart,
   findSaved,
   onOpenCard,
@@ -170,6 +175,21 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
                 >
                   <Bookmark size={15} fill={favorite ? 'currentColor' : 'none'} />
                 </button>
+                {onDelete && (
+                  <button
+                    type="button"
+                    onClick={event => {
+                      event.stopPropagation();
+                      if (event.detail > 1) return;
+                      onDelete(sentence);
+                    }}
+                    className="flex h-8 w-8 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
+                    title="Delete this line — the undo pill brings it back"
+                    aria-label="Delete this sentence"
+                  >
+                    <Trash2 size={15} />
+                  </button>
+                )}
                 <ArrowRight size={15} className="text-slate-300 transition-transform group-hover:translate-x-0.5 group-hover:text-indigo-400" />
               </div>
             </div>
@@ -191,6 +211,10 @@ interface RedNoteCollectionScreenProps {
   isSentenceSaved: (text: string) => boolean;
   /** Favorites a line into the Sentences tab, or takes its favorite away. */
   onToggleRedNoteFavorite: (sentence: RedNoteSentence) => void;
+  /** Deletes a line from the learner's scenes (its favorite goes with it); the undo pill offers it back. */
+  onDeleteSentence: (sentence: RedNoteSentence) => void;
+  /** Deletes the whole episode from the learner's scenes (its lines' favorites go with it). */
+  onDeleteCollection: () => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -210,6 +234,8 @@ export function RedNoteCollectionScreen({
   onUpdateSRS,
   isSentenceSaved,
   onToggleRedNoteFavorite,
+  onDeleteSentence,
+  onDeleteCollection,
   onScroll,
   findSaved,
   onOpenCard,
@@ -268,6 +294,8 @@ export function RedNoteCollectionScreen({
   const toggleFavorite = useCallback((sentence: RedNoteSentence) => {
     onToggleRedNoteFavorite(sentence);
   }, [onToggleRedNoteFavorite]);
+  // The list's line Delete, guarded like the line's lesson (useRedNoteLineDelete): one deletion per press.
+  const deleteSentence = useRedNoteLineDelete(onDeleteSentence);
   const renderSentence = useCallback((_index: number, sentence: RedNoteSentence) => {
     const progressItem = progressIndex.get(sentence.id);
     const state = sentenceReviewState(progressItem?.srs, now);
@@ -281,12 +309,13 @@ export function RedNoteCollectionScreen({
         onOpen={openFromList}
         onMarkReviewed={markReviewed}
         onToggleFavorite={toggleFavorite}
+        onDelete={deleteSentence}
         onPlaybackStart={speech.remember}
         findSaved={findSaved}
         onOpenCard={onOpenCard}
       />
     );
-  }, [now, progressIndex, favorites, isSentenceSaved, openFromList, markReviewed, toggleFavorite, speech, findSaved, onOpenCard]);
+  }, [now, progressIndex, favorites, isSentenceSaved, openFromList, markReviewed, toggleFavorite, deleteSentence, speech, findSaved, onOpenCard]);
 
   const style = collectionStyle[collection.accent];
   const CollectionIcon = style.icon;
@@ -327,6 +356,15 @@ export function RedNoteCollectionScreen({
             <span className={`hidden rounded-full px-2.5 py-1 text-xs font-bold sm:inline-flex ${style.soft}`}>
               {collection.level}
             </span>
+            <button
+              type="button"
+              onClick={onDeleteCollection}
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-slate-400 transition-colors hover:bg-rose-50 hover:text-rose-600"
+              title="Delete this episode — the undo pill brings it back"
+              aria-label="Delete this episode"
+            >
+              <Trash2 size={17} />
+            </button>
             <button
               type="button"
               onClick={startStudy}

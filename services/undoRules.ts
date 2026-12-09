@@ -61,3 +61,20 @@ type NavigatorFacts = Pick<Navigator, 'platform'> & { userAgentData?: { platform
  */
 export const isMacKeyboard = (nav: NavigatorFacts | undefined = typeof navigator === 'undefined' ? undefined : navigator): boolean =>
   !!nav && (nav.userAgentData?.platform === 'macOS' || !!nav.platform?.includes('Mac'));
+
+/**
+ * Takes one item of a committed change back, from the before-image the change captured: an item that existed
+ * gets its data and deletion state back exactly as they were (its schedule and save time are the live item's
+ * own — a change of this kind never touches them); one the change created is marked deleted instead of
+ * dropped, so the removal itself syncs (a locally dropped item would leave the server's copy to resurrect it
+ * on the next pull). This is the undo half of the shell's generic item-change commit, kept here so a test can
+ * pin it without the hooks.
+ */
+export function restoreItemBefore(
+  item: StoredItem,
+  before: StoredItem | undefined,
+  now: number = Date.now(),
+): StoredItem {
+  if (!before) return { ...item, isDeleted: true, updatedAt: now };
+  return { ...item, data: before.data, isDeleted: before.isDeleted, updatedAt: before.updatedAt };
+}

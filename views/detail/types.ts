@@ -1,4 +1,4 @@
-import type { ItemGroup, ReviewRating, SentenceData, StoredComparison, StoredItem, VocabCard } from '../../types';
+import type { ItemChangeRequest, ItemGroup, ReviewRating, SentenceData, StoredComparison, StoredItem, VocabCard } from '../../types';
 
 export interface DetailViewProps {
   groups?: ItemGroup[];
@@ -56,6 +56,8 @@ export interface DetailViewProps {
   catalogFavoriteIds?: ReadonlySet<string>;
   /** Toggles the favorite of the catalog line a lesson shows, from its progress record's data (services/catalogFavorites.ts). */
   onToggleCatalogFavorite?: (data: SentenceData) => void;
+  /** Commits a set of item changes as one undoable act (App's generic committer); a RedNote line's lesson plans its own deletion into one. */
+  onCommitItemChanges?: (request: ItemChangeRequest) => void;
   onCompare?: (words: string[]) => void;
   comparisons?: StoredComparison[];          // saved comparisons (surfaced when they involve this word)
   onOpenComparison?: (words: string[]) => void;

@@ -20,6 +20,7 @@ import { stripSentenceMarkers } from '../../services/sentenceMarkers';
 import { normalizeSentenceIdentity } from '../../services/sentenceIdentity';
 import { endLesson, noteLessonSentence } from '../../services/lessonTrail';
 import { catalogFavoriteKey } from '../../services/catalogFavorites';
+import { redNoteFavoriteItemId } from '../../services/rednoteFavorites';
 import { preloadCards } from './cardReading';
 import { useAutoplayPreloadPlan } from './useAutoplayPreloadPlan';
 import { resolveSentenceUnderReview } from './sentenceUnderReview';
@@ -56,6 +57,7 @@ import { useSelectionLookup } from './useSelectionLookup';
 import { useSentenceShortcuts } from './useSentenceShortcuts';
 import { useStudySignals } from './useStudySignals';
 import { isOwnSentence } from '../../services/learningLoop/standing';
+import { acceptDestructive } from '../../services/actionGuards';
 import type { SentenceReviewViewProps } from './types';
 
 /**
@@ -94,6 +96,7 @@ export function SentenceReviewView({
   learnLaterUserId,
   catalogFavoriteIds,
   onToggleCatalogFavorite,
+  onCommitItemChanges,
 }: SentenceReviewViewProps) {
   // The page behind goes inert while a card is open; closing it gives focus back to what opened it.
   useOverlay();
@@ -188,6 +191,28 @@ export function SentenceReviewView({
     : undefined;
   const catalogFavorite = !!catalogSentenceData?.catalogSentenceId && !!catalogFavoriteKind &&
     !!catalogFavoriteIds?.has(catalogFavoriteKey(catalogFavoriteKind, catalogSentenceData.catalogSentenceId));
+  // A RedNote line's lesson also offers its Delete (SentenceActionsRow): the line goes out of the learner's
+  // scenes, its favorite with it, under the library's undo offer. The plan is the line's own record flagged
+  // (services/rednoteDeletions.ts's model, built here from the item under review) plus the favorite's id —
+  // the commit ignores the id when no favorite is live. The destructive guard is the delete's own
+  // (useSentenceActions guards the library delete the same way), so a double tap deletes once.
+  const lastCatalogDeleteAtRef = useRef(-Infinity);
+  const handleDeleteCatalogLine = () => {
+    if (catalogFavoriteKind !== 'rednote' || !catalogSentenceData?.catalogSentenceId || !onCommitItemChanges) return;
+    if (!acceptDestructive(lastCatalogDeleteAtRef, performance.now())) return;
+    const sentenceId = catalogSentenceData.catalogSentenceId;
+    onCommitItemChanges({
+      upserts: [{
+        ...currentItem,
+        isDeleted: false,
+        updatedAt: Date.now(),
+        data: { ...catalogSentenceData, catalogDeleted: true },
+      }],
+      deleteIds: [redNoteFavoriteItemId(sentenceId)],
+      message: `Deleted “${catalogSentenceData.text}”`,
+      detailRecordId: currentItem.data.id,
+    });
+  };
   // A term looked up from the sentence, or from its analysis, carries the sentence, so the search shows it above the
   // term's meanings.
   const searchWithContext = useCallback(
@@ -668,6 +693,9 @@ export function SentenceReviewView({
               catalogFavorite={catalogFavorite}
               onToggleCatalogFavorite={catalogSentenceData && onToggleCatalogFavorite
                 ? () => onToggleCatalogFavorite(catalogSentenceData)
+                : undefined}
+              onDeleteCatalogLine={catalogFavoriteKind === 'rednote' && catalogSentenceData && onCommitItemChanges
+                ? handleDeleteCatalogLine
                 : undefined}
             />
           </div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  ArrowLeft, BookOpenText, Brain, Check, CheckCircle2, Compass, MessagesSquare,
+  ArrowLeft, Blocks, BookOpenText, Brain, Check, CheckCircle2, Compass, Hourglass, ListTree, MessagesSquare,
   Sparkles, TriangleAlert, type LucideIcon,
 } from 'lucide-react';
 import type { ReviewRating, WordAmericanStatus, WordRegisterLevel } from '../types';
@@ -63,10 +63,11 @@ interface WordAnalysisViewProps {
 }
 
 /**
- * The back of a themed-vocabulary word card: the word's detailed analysis in the sentence analysis's
- * sections — definition, register, the American-English call with its evidence, synonyms, the two examples,
- * pronunciation, usage notes and the memory hook — with the four ratings along the bottom and a Got it
- * (a Good) in the header, as a sentence's back has.
+ * The back of a themed-vocabulary word card: the word's detailed analysis at the native word card's full
+ * standard — the picture and the sense, the definition, its forms and word family, the two examples, its
+ * origins and mnemonic, the register and American-English calls, its synonyms, antonyms and confusables,
+ * the pronunciation and the usage notes — with the four ratings along the bottom and a Got it (a Good) in
+ * the header, as a sentence's back has.
  */
 export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
   word, position, total, visible, onBack, onRate, onTouchStart, onTouchEnd,
@@ -133,10 +134,42 @@ export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
             </div>
             <p className="mt-2 break-words font-mono text-sm text-indigo-700 sm:text-base">{word.ipa}</p>
             <p lang="zh-CN" className="mt-1 text-base text-slate-700">{word.chinese}</p>
+            <span className="mt-2 inline-block rounded-full bg-violet-100 px-2 py-0.5 text-xs font-medium text-violet-700">
+              {analysis.sense}
+            </span>
+            <img
+              src={`/${word.image}`}
+              alt=""
+              className="mt-4 max-h-56 w-auto max-w-full rounded-2xl object-contain shadow-sm ring-1 ring-slate-200"
+            />
 
             <Section icon={BookOpenText} title="Definition">
               <p className={PROSE_VALUE}>{analysis.definition}</p>
             </Section>
+
+            {analysis.forms.length > 0 && (
+              <Section icon={Blocks} title="Word forms">
+                <div className="flex flex-wrap gap-1.5">
+                  {analysis.forms.map((form, index) => (
+                    <span key={`${form}:${index}`} className="rounded-lg border border-indigo-100 bg-indigo-50 px-2.5 py-1 text-sm font-medium text-indigo-700">{form}</span>
+                  ))}
+                </div>
+              </Section>
+            )}
+
+            {analysis.wordFamily.length > 0 && (
+              <Section icon={ListTree} title="Word family">
+                <div className="flex flex-wrap gap-1.5">
+                  {analysis.wordFamily.map((entry, index) => (
+                    <span key={`${entry.word}:${index}`} className="inline-flex items-center gap-1.5 rounded-lg border border-purple-100 bg-purple-50 px-2.5 py-1 text-sm text-purple-700">
+                      <span className="font-medium">{entry.word}</span>
+                      <span className="text-xs text-purple-400">({entry.pos})</span>
+                      <span lang="zh-CN" className="text-xs text-purple-500">{entry.chinese}</span>
+                    </span>
+                  ))}
+                </div>
+              </Section>
+            )}
 
             <Section icon={MessagesSquare} title="Register">
               <p className={PROSE_VALUE}>{analysis.register.explanation}</p>
@@ -168,6 +201,26 @@ export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
                 <p className="text-sm text-slate-400">No honest near-synonym</p>
               )}
             </Section>
+
+            {analysis.antonyms.length > 0 && (
+              <Section icon={BookOpenText} title="Antonyms">
+                <div className="flex flex-wrap gap-1.5">
+                  {analysis.antonyms.map((value, index) => (
+                    <span key={`${value}:${index}`} className="rounded-md bg-rose-50 px-2 py-1 text-xs font-medium text-rose-700">{value}</span>
+                  ))}
+                </div>
+              </Section>
+            )}
+
+            {analysis.confusables.length > 0 && (
+              <Section icon={TriangleAlert} title="Confusables">
+                <div className="flex flex-wrap gap-1.5">
+                  {analysis.confusables.map((value, index) => (
+                    <span key={`${value}:${index}`} className="rounded-md bg-amber-50 px-2 py-1 text-xs font-medium text-amber-700">{value}</span>
+                  ))}
+                </div>
+              </Section>
+            )}
 
             <Section icon={BookOpenText} title="Examples">
               <div className="space-y-2">
@@ -206,11 +259,15 @@ export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
               <p className={PROSE_VALUE}>{analysis.usageNotes}</p>
             </Section>
 
+            <Section icon={Hourglass} title="Origins">
+              <p className={PROSE_VALUE}>{analysis.history}</p>
+            </Section>
+
             <section className="mt-8 rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:p-5">
               <h2 className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-amber-600">
-                <Sparkles size={14} /> Memory hook
+                <Sparkles size={14} /> Mnemonic
               </h2>
-              <p className="mt-2 text-sm leading-relaxed text-amber-900 sm:text-base">{analysis.memoryHook}</p>
+              <p className="mt-2 text-sm leading-relaxed text-amber-900 sm:text-base">{analysis.mnemonic}</p>
             </section>
           </main>
         </div>

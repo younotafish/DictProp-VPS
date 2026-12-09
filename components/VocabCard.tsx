@@ -501,8 +501,10 @@ export const VocabCardDisplay = memo(function VocabCardDisplay({
         </div>
 
         {/* A vocab favorite's detailed analysis (its catalog word's WordAnalysis): the parts the card's own
-            fields don't already carry — the American-English evidence, the pronunciation notes and the usage
-            notes. Its definition, examples, synonyms, register and memory hook ride in the fields above. */}
+            fields don't already carry — the sense the entry teaches (the card's own sense label names its
+            source instead), the American-English evidence, the pronunciation notes and the usage notes. Its
+            definition, forms, word family, synonyms, antonyms, confusables, examples, history, register and
+            mnemonic ride in the fields above. */}
         {data.wordAnalysis && (
           <div className="rounded-xl border border-teal-100 bg-teal-50/60 p-3">
             <div className="mb-2 flex items-center gap-2 text-xs font-bold uppercase text-teal-500">
@@ -513,7 +515,8 @@ export const VocabCardDisplay = memo(function VocabCardDisplay({
                 </span>
               )}
             </div>
-            <p className="text-xs font-bold text-slate-600">
+            <p className="text-xs leading-relaxed text-slate-600 xl:text-sm">{data.wordAnalysis.sense}</p>
+            <p className="mt-2 text-xs font-bold text-slate-600">
               {data.wordAnalysis.americanEnglish.status === 'american'
                 ? 'Distinctly American'
                 : data.wordAnalysis.americanEnglish.status === 'british-leaning'

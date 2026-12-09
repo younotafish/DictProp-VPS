@@ -16,14 +16,21 @@ import {
 import type { SentenceData, StoredItem, WordAnalysis } from '../../types.ts';
 
 const analysis: WordAnalysis = {
+  sense: 'noun: the sticky stuff in the corners of the eyes',
   definition: 'The yellowish substance that collects in the corners of the eyes during sleep.',
+  forms: [],
+  wordFamily: [{ word: 'gunky', pos: 'adj', chinese: '黏糊糊的' }],
+  antonyms: [],
+  confusables: ['crud', 'goop'],
   register: { level: '日常口语', explanation: 'The everyday word; doctors say rheum.' },
   americanEnglish: { status: 'american', explanation: 'The usual American word.', evidence: ['Listed as informal American.'] },
   synonyms: ['sleep'],
   examples: ['I woke up with eye gunk.', 'Wipe the eye gunk away.'],
   pronunciation: { slowIpa: '/ˈaɪ ˈɡʌŋk/', fastIpa: '/aɪ ˈɡʌŋk/', notes: 'Runs together.' },
   usageNotes: 'Informal.',
-  memoryHook: 'Gunk is any sticky mess.',
+  history: 'Gunk is American slang from the 1920s, probably from a trade name for a cleaning compound.',
+  mnemonic: 'Gunk is any sticky mess — this is the eye kind.',
+  imagePrompt: 'A close-up cartoon of a sleepy eye with a small crusty yellow blob in its inner corner, soft morning light.',
 };
 
 const word = (id: string, text = 'eye gunk'): VocabWord => ({

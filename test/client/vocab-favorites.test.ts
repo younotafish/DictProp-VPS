@@ -16,14 +16,21 @@ import { isVocabItem, type StoredItem, type VocabCard, type WordAnalysis } from 
 const SAVED_AT = 1_700_000_000_000;
 
 const analysis: WordAnalysis = {
+  sense: 'noun: the fastening on a belt or strap',
   definition: 'A ring-shaped metal fastening at the end of a belt strap.',
+  forms: ['buckles'],
+  wordFamily: [{ word: 'buckle', pos: 'verb', chinese: '扣住' }],
+  antonyms: [],
+  confusables: ['clasp'],
   register: { level: '中性', explanation: 'The everyday word for the fastening.' },
   americanEnglish: { status: 'shared', explanation: 'The same word on both sides of the Atlantic.', evidence: ['Listed in American and British dictionaries alike.'] },
   synonyms: ['clasp'],
   examples: ['The buckle snapped shut.', 'He loosened the buckle a notch.'],
   pronunciation: { slowIpa: '/ˈbʌk.əl/', fastIpa: '/ˈbʌk.əl/', notes: 'The ck is a plain /k/.' },
   usageNotes: 'Both the noun and the verb are common.',
-  memoryHook: 'A buckle buckles under pressure.',
+  history: 'From Old French bocle, the boss of a shield, through Latin buccula, a little cheek strap.',
+  mnemonic: 'A buckle buckles under pressure — picture the belt loop bending shut.',
+  imagePrompt: 'A close-up photograph of a brass belt buckle fastening a brown leather strap, plain background, bright light.',
 };
 
 const theme: VocabTheme = {
@@ -68,7 +75,13 @@ test('a vocab favorite is an ordinary notebook card carrying the word\'s analysi
   assert.deepEqual(data.examples, analysis.examples);
   assert.deepEqual(data.synonyms, analysis.synonyms);
   assert.equal(data.register, `中性 — ${analysis.register.explanation}`);
-  assert.equal(data.mnemonic, analysis.memoryHook);
+  assert.equal(data.mnemonic, analysis.mnemonic);
+  assert.equal(data.history, analysis.history);
+  assert.deepEqual(data.forms, analysis.forms);
+  assert.deepEqual(data.wordFamily, analysis.wordFamily);
+  assert.deepEqual(data.antonyms, analysis.antonyms);
+  assert.deepEqual(data.confusables, analysis.confusables);
+  assert.equal(data.imagePrompt, analysis.imagePrompt);
   assert.equal(data.imageUrl, '/vocab/clothing-parts/buckle.webp');
   assert.deepEqual(data.wordAnalysis, analysis);
   assert.equal(item.srs.id, data.id);

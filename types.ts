@@ -96,18 +96,46 @@ export type WordRegisterLevel = '日常口语' | '中性' | '正式' | '医学/�
 export type WordAmericanStatus = 'american' | 'shared' | 'british-leaning';
 
 export interface WordAnalysis {
+  /** The sense this entry teaches, as a native card's label ('noun: the sticky stuff in your eye'). */
+  sense: string;
   definition: string;
-  register: { level: WordRegisterLevel; explanation: string };
-  americanEnglish: { status: WordAmericanStatus; explanation: string; evidence: string[] };
+  /** The word's own forms (plurals, inflections); empty when it has none worth listing. */
+  forms: string[];
+  wordFamily: WordFamilyEntry[];
   synonyms: string[];
+  antonyms: string[];
+  /** Words a learner could mix this one up with, by sound, spelling or meaning. */
+  confusables: string[];
   /** Exactly two example sentences, each a real line the word lives in. */
   examples: string[];
+  /** Where the word comes from: its etymology and how it reached its present meaning. */
+  history: string;
+  register: { level: WordRegisterLevel; explanation: string };
+  americanEnglish: { status: WordAmericanStatus; explanation: string; evidence: string[] };
   pronunciation: { slowIpa: string; fastIpa: string; notes: string };
   usageNotes: string;
-  memoryHook: string;
+  /** A real memory trick for the word, as a native card's mnemonic. */
+  mnemonic: string;
+  /** What the word's picture should show, at the native card's prompt standard. */
+  imagePrompt: string;
 }
 
 // Sentence — saved example sentence from a vocabulary card
+/**
+ * A set of item changes a screen asks the shell to commit as one undoable act: the items to write as they
+ * should read afterwards, and the ids of items to delete alongside (a companion the change takes with it —
+ * a deleted line's favorite). The shell captures the before-images itself, so the undo needs nothing from
+ * the caller; an id that names no live item is simply not affected.
+ */
+export interface ItemChangeRequest {
+  upserts: StoredItem[];
+  deleteIds: string[];
+  /** The line the undo pill shows. */
+  message: string;
+  /** The progress record of an open lesson to take out of that lesson, when the change removes its line. */
+  detailRecordId?: string;
+}
+
 export interface SentenceData {
   id: string;
   text: string; // The sentence text. Markup: {{studied item}} (emphasis) and [[uncommon term]] (clickable lookup)
@@ -123,6 +151,13 @@ export interface SentenceData {
   catalogCollectionId?: string;
   /** Human-readable catalog title used when returning from sentence review. */
   catalogTitle?: string;
+  /**
+   * The learner deleted this RedNote line — or, on a collection tombstone record (catalogSentenceId ===
+   * catalogCollectionId, services/rednoteDeletions.ts), the whole episode — from their RedNote Scenes. A
+   * user-side deletion only: the catalog keeps the line, the record keeps the flag, and it syncs like any
+   * progress, so every device hides the same lines. Absent on every other catalog's records.
+   */
+  catalogDeleted?: boolean;
   /**
    * The RedNote Scenes line this sentence was favorited from ('<collection id>:<line number>'), when a RedNote
    * favorite saved it (services/rednoteFavorites.ts). A favorite is the learner's own sentence, not a catalog

@@ -182,7 +182,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
   const actions = useLibraryActions(library, detail, undo);
   const {
     handleSave, handleAttachSentenceImage, handleDelete, handleArchive, handleRemoveVocabFromPhrase, handleUnarchive,
-    patchLiveItem, handleSaveSentence, handleRefreshReplace, resetSRS,
+    patchLiveItem, handleSaveSentence, handleRefreshReplace, resetSRS, commitItemChanges,
   } = actions;
 
   // Catalog favorites: the learner's own sentences favorited from a catalog line (services/catalogFavorites.ts),
@@ -384,6 +384,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
               isSentenceSaved={isSentenceSaved}
               catalogFavoriteIds={catalogFavoriteIds}
               onToggleCatalogFavorite={handleToggleCatalogFavoriteData}
+              onCommitItemChanges={commitItemChanges}
               isVocabSaved={isVocabSaved}
               onRemoveVocabFromPhrase={handleRemoveVocabFromPhrase}
               findSaved={findSavedItem}
@@ -514,6 +515,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
             {...catalogTabProps}
             progressItems={allSentenceItems}
             onToggleCatalogFavorite={handleToggleRedNoteFavoriteSentence}
+            onCommitItemChanges={commitItemChanges}
             vocabFavoriteItems={libraryWords}
             onToggleVocabFavorite={handleToggleVocabFavorite}
           />

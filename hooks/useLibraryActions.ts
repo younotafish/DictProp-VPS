@@ -1,9 +1,9 @@
 import { useCallback } from 'react';
-import { getItemTitle, isPhraseItem, type SearchResult, type SentenceData, type StoredItem, type VocabCard } from '../types';
+import { getItemTitle, isPhraseItem, type ItemChangeRequest, type SearchResult, type SentenceData, type StoredItem, type VocabCard } from '../types';
 import { IMAGE_IDB_MARKER, attachImage, extractInlineImages, offloadImages, restoreInlineImages, unsavedImages } from '../services/libraryImages';
 import { findSavedCopyIndex, makeSentenceStoredItem, patchLiveCopy, saveOverExisting } from '../services/items';
 import { SRSAlgorithm } from '../services/srsAlgorithm';
-import { planReset, unarchiveUndo } from '../services/undoRules';
+import { planReset, restoreItemBefore, unarchiveUndo } from '../services/undoRules';
 import { log, logError, warn } from '../services/logger';
 import type { DetailViewState } from './useDetailView';
 import type { Library } from './useLibrary';
@@ -141,6 +141,59 @@ export function useLibraryActions(
     await persistChangedItems([archived], 'Archive');
   }, [latestItemsRef, replaceItem, removeFromDetailView, removeItemFromDetailContext, persistChangedItems, offerUndo]);
 
+  /**
+   * Commits a screen's item changes as one undoable act (types.ts's ItemChangeRequest): the upserts land,
+   * the named items are deleted alongside, one undo offer covers every affected item — each one's undo
+   * restores its before-image, or marks a created one deleted so the removal syncs — and the changes are
+   * stored at once, as a delete's are. The caller plans the change in its own chunk (a catalog tab's
+   * deletion plans, say); the shell needs only the items, never the planner, which keeps the planner's code
+   * out of the shell's chunk.
+   */
+  const commitItemChanges = useCallback(async (request: ItemChangeRequest) => {
+    const { upserts, deleteIds, message } = request;
+    if (upserts.length === 0 && deleteIds.length === 0) return;
+    const current = latestItemsRef.current;
+    const now = Date.now();
+    const upsertById = new Map(upserts.map(item => [item.data.id, item]));
+    const deleteSet = new Set(deleteIds);
+    const befores = new Map<string, StoredItem | undefined>();
+    const changed: StoredItem[] = [];
+    const next = current.map(item => {
+      const upsert = upsertById.get(item.data.id);
+      if (upsert) {
+        befores.set(item.data.id, item);
+        changed.push(upsert);
+        return upsert;
+      }
+      if (deleteSet.has(item.data.id) && !item.isDeleted) {
+        befores.set(item.data.id, item);
+        const deleted = { ...item, isDeleted: true, updatedAt: now };
+        changed.push(deleted);
+        return deleted;
+      }
+      return item;
+    });
+    for (const upsert of upserts) {
+      if (befores.has(upsert.data.id) || current.some(item => item.data.id === upsert.data.id)) continue;
+      befores.set(upsert.data.id, undefined);
+      changed.push(upsert);
+      next.unshift(upsert);
+    }
+    if (changed.length === 0) return;
+    const view = request.detailRecordId
+      ? removeFromDetailView(() => removeSentenceFromDetailContext(request.detailRecordId as string))
+      : undefined;
+    updateItems(() => next);
+    // The offer first, so the changed items are held on this device when the push below runs.
+    offerUndoChange({
+      ids: changed.map(item => item.data.id),
+      message,
+      view,
+      undo: item => restoreItemBefore(item, befores.get(item.data.id)),
+    });
+    await persistChangedItems(changed, 'Item change');
+  }, [latestItemsRef, updateItems, offerUndoChange, persistChangedItems, removeFromDetailView, removeSentenceFromDetailContext]);
+
   // The server keeps no earlier versions of a phrase, so a removed vocab can't be had back from it. Like a delete, the
   // removal can be taken back for a few seconds instead, and stays on this device meanwhile.
   const handleRemoveVocabFromPhrase = useCallback(async (phraseId: string, vocabId: string) => {
@@ -253,6 +306,7 @@ export function useLibraryActions(
   return {
     handleSave, handleAttachSentenceImage, handleDelete, handleArchive, handleRemoveVocabFromPhrase, handleUnarchive,
     patchLiveItem, handleSaveSentence, handleRefreshReplace, resetSRS,
+    commitItemChanges,
   };
 }
 

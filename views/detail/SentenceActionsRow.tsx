@@ -31,6 +31,12 @@ interface SentenceActionsRowProps {
   catalogFavorite?: boolean;
   /** Favorites the catalog line into the Sentences tab or takes its favorite away; without it the row has no bookmark. */
   onToggleCatalogFavorite?: () => void;
+  /**
+   * Deletes the catalog line from the learner's scenes (a RedNote line, in its lesson); without it a catalog
+   * lesson offers no Delete, as it always has. The one catalog delete there is: it hides the line everywhere
+   * in its catalog, and the undo pill offers it back.
+   */
+  onDeleteCatalogLine?: () => void;
 }
 
 // The row holds 28 px with or without buttons (min-h-7, and the buttons' negative margins), so the sentence above never
@@ -44,7 +50,7 @@ const PRIMARY_BUTTON = '-my-1 flex min-h-9 items-center gap-1 rounded-lg px-4 te
  */
 export function SentenceActionsRow({
   srs, mastery, masteryColors, memorizedCount, preview, catalog, onSaveSentence, onReset, onDelete,
-  learnLater = false, onToggleLearnLater, catalogFavorite = false, onToggleCatalogFavorite,
+  learnLater = false, onToggleLearnLater, catalogFavorite = false, onToggleCatalogFavorite, onDeleteCatalogLine,
 }: SentenceActionsRowProps) {
   const { showDelete, primary } = sentenceRowState({ catalog, preview, totalReviews: srs?.totalReviews ?? 0 });
   const memorizedLabel = memorizedCount === null ? null : `${memorizedCount} memorized in this list`;
@@ -91,6 +97,17 @@ export function SentenceActionsRow({
         )}
         {showDelete && (
           <button onClick={onDelete} className="-my-1 flex h-9 w-9 items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors" title="Delete sentence (D)" aria-label="Delete sentence">
+            <Trash2 size={15} />
+          </button>
+        )}
+        {onDeleteCatalogLine && (
+          <button
+            type="button"
+            onClick={(event) => { event.stopPropagation(); onDeleteCatalogLine(); }}
+            className="-my-1 flex h-9 w-9 items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors"
+            title="Delete this line from the episode — the undo pill brings it back"
+            aria-label="Delete this line"
+          >
             <Trash2 size={15} />
           </button>
         )}

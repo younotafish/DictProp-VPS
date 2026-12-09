@@ -1,9 +1,14 @@
 import React, { Suspense, useMemo, useRef, useState } from 'react';
 import { Loader2 } from 'lucide-react';
-import type { ReviewRating, StoredItem } from '../types';
-import { REDNOTE_COLLECTIONS, type RedNoteSentence } from '../services/rednoteCatalog';
+import type { ItemChangeRequest, ReviewRating, StoredItem } from '../types';
+import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence } from '../services/rednoteCatalog';
 import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
 import { indexRedNoteProgress } from '../services/rednoteProgress';
+import {
+  indexRedNoteDeletions, planRedNoteCollectionDeletion, planRedNoteSentenceDeletion,
+  visibleRedNoteCollections,
+} from '../services/rednoteDeletions';
+import { catalogProgressItemId } from '../services/catalogProgressIdentity';
 import { indexVocabProgress } from '../services/vocabProgress';
 import { summarizeCatalogProgress } from '../services/catalogProgress';
 import { indexRedNoteFavorites } from '../services/rednoteFavorites';
@@ -21,6 +26,8 @@ interface RedNoteViewProps {
   isSentenceSaved: (text: string) => boolean;
   /** Favorites a line into the Sentences tab, or takes its favorite away (App's handler). */
   onToggleCatalogFavorite: (sentence: RedNoteSentence) => void;
+  /** Commits a set of item changes as one undoable act (App's generic committer). */
+  onCommitItemChanges: (request: ItemChangeRequest) => void;
   /** Every word and phrase item of the library; the vocab section's favorites index picks its cards out of them. */
   vocabFavoriteItems: StoredItem[];
   /** Favorites a themed-vocabulary word into the Notebook, or takes its favorite away (App's handler). */
@@ -37,6 +44,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   onUpdateSRS,
   isSentenceSaved,
   onToggleCatalogFavorite,
+  onCommitItemChanges,
   vocabFavoriteItems,
   onToggleVocabFavorite,
   onScroll,
@@ -46,7 +54,15 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   const [selectedCollectionId, setSelectedCollectionId] = useState<string | null>(null);
   const [vocabOpen, setVocabOpen] = useState(false);
 
-  const selectedCollection = REDNOTE_COLLECTIONS.find(collection => collection.id === selectedCollectionId) ?? null;
+  // The learner's own deletions (rednoteDeletions.ts), read from the same items as the progress: the index
+  // and the episode screen both open on the catalog with them taken out, so a deleted episode is gone from
+  // its fold and a deleted line from its episode, its Study queue included.
+  const deletions = useMemo(() => indexRedNoteDeletions(progressItems), [progressItems]);
+  const visibleCollections = useMemo(
+    () => visibleRedNoteCollections(REDNOTE_COLLECTIONS, deletions),
+    [deletions],
+  );
+  const selectedCollection = visibleCollections.find(collection => collection.id === selectedCollectionId) ?? null;
   const now = useNow(selectedCollectionId);
   const progressIndex = useMemo(() => indexRedNoteProgress(progressItems), [progressItems]);
   // The favorites live among the same items (they are ordinary saved sentences), indexed by their line.
@@ -62,6 +78,22 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   }, [vocabProgressIndex, now]);
   // Back from an episode finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
+
+  // The learner's deletions, planned here where the catalog and the items both are, and committed by the
+  // shell as one undoable act each (the undo pill offers the episode or the line back).
+  const handleDeleteSentence = (sentence: RedNoteSentence) => {
+    const plan = planRedNoteSentenceDeletion(progressItems, sentence);
+    onCommitItemChanges({
+      ...plan,
+      message: `Deleted “${sentence.text}”`,
+      detailRecordId: catalogProgressItemId('rednote', sentence.id),
+    });
+  };
+  const handleDeleteCollection = (collection: RedNoteCollection) => {
+    const plan = planRedNoteCollectionDeletion(progressItems, collection);
+    onCommitItemChanges({ ...plan, message: `Deleted “${collection.title}”` });
+    setSelectedCollectionId(null);
+  };
 
   if (vocabOpen) {
     return (
@@ -81,6 +113,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   if (!selectedCollection) {
     return (
       <RedNoteIndex
+        collections={visibleCollections}
         progressIndex={progressIndex}
         now={now}
         onOpenCollection={setSelectedCollectionId}
@@ -103,6 +136,8 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
       onUpdateSRS={onUpdateSRS}
       isSentenceSaved={isSentenceSaved}
       onToggleRedNoteFavorite={onToggleCatalogFavorite}
+      onDeleteSentence={handleDeleteSentence}
+      onDeleteCollection={() => handleDeleteCollection(selectedCollection)}
       onScroll={onScroll}
       findSaved={findSaved}
       onOpenCard={onOpenCard}

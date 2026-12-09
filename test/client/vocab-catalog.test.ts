@@ -13,7 +13,12 @@ const repoRoot = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 function analysis(overrides: Partial<WordAnalysis> = {}): WordAnalysis {
   return {
+    sense: 'noun: the stuff that collects in the corners of the eyes',
     definition: 'The yellowish substance that collects in the corners of the eyes during sleep.',
+    forms: [],
+    wordFamily: [{ word: 'gunky', pos: 'adj', chinese: '黏糊糊的' }],
+    antonyms: [],
+    confusables: ['crud', 'goop'],
     register: { level: '日常口语', explanation: 'The everyday word; doctors say rheum.' },
     americanEnglish: {
       status: 'american',
@@ -22,17 +27,19 @@ function analysis(overrides: Partial<WordAnalysis> = {}): WordAnalysis {
     },
     synonyms: ['sleep', 'rheum'],
     examples: ['I woke up with eye gunk in the corners of my eyes.', 'Wipe the eye gunk away with a warm cloth.'],
+    history: 'Gunk is American slang from the 1920s, probably from a trade name for a cleaning compound.',
+    mnemonic: 'Gunk is any sticky mess — this is the eye kind, stuck in the corner.',
+    imagePrompt: 'A close-up cartoon of a sleepy eye with a small crusty yellow blob in its inner corner, soft morning light.',
     pronunciation: { slowIpa: '/ˈaɪ ˈɡʌŋk/', fastIpa: '/aɪ ˈɡʌŋk/', notes: 'The two words run together.' },
     usageNotes: 'Informal; fine with family, odd in a clinic.',
-    memoryHook: 'Gunk is any sticky mess — this is the eye kind.',
     ...overrides,
   };
 }
 
 test('a complete word analysis passes the contract', () => {
   assert.equal(isDetailedWordAnalysis(analysis()), true);
-  // Synonyms may honestly be empty.
-  assert.equal(isDetailedWordAnalysis(analysis({ synonyms: [] })), true);
+  // Synonyms may honestly be empty, and so may the other lists.
+  assert.equal(isDetailedWordAnalysis(analysis({ synonyms: [], forms: [], wordFamily: [], antonyms: [], confusables: [] })), true);
 });
 
 test('the contract refuses an analysis with any piece missing or off-contract', () => {
@@ -44,6 +51,8 @@ test('the contract refuses an analysis with any piece missing or off-contract', 
   const broken: [string, unknown][] = [
     ['no analysis', null],
     ['empty definition', analysis({ definition: '  ' })],
+    ['a short definition', analysis({ definition: 'Eye goo.' })],
+    ['a short sense', analysis({ sense: 'n.' })],
     ['a register level off the list', offLevel],
     ['an empty register explanation', analysis({ register: { level: '中性', explanation: '' } })],
     ['an american status off the list', offStatus],
@@ -52,7 +61,13 @@ test('the contract refuses an analysis with any piece missing or off-contract', 
     ['three examples', analysis({ examples: ['One.', 'Two.', 'Three.'] })],
     ['an empty pronunciation note', analysis({ pronunciation: { slowIpa: '/a/', fastIpa: '/a/', notes: '' } })],
     ['empty usage notes', analysis({ usageNotes: '' })],
-    ['empty memory hook', analysis({ memoryHook: '' })],
+    ['a short history', analysis({ history: 'From Latin.' })],
+    ['a short mnemonic', analysis({ mnemonic: 'Sticky.' })],
+    ['a short image prompt', analysis({ imagePrompt: 'An eye with gunk.' })],
+    ['a word family entry without Chinese', analysis({ wordFamily: [{ word: 'gunky', pos: 'adj', chinese: 'sticky' }] })],
+    ['an empty string in the forms', analysis({ forms: [''] })],
+    // The retired shallow field: an analysis still carrying it was never migrated to the full standard.
+    ['a leftover memoryHook', { ...analysis(), memoryHook: 'Gunk is any sticky mess.' }],
   ];
   for (const [name, value] of broken) assert.equal(isDetailedWordAnalysis(value), false, name);
 });

@@ -1,6 +1,6 @@
-import React, { useLayoutEffect, useMemo, useRef } from 'react';
-import { ArrowRight, BookOpenText, Clapperboard, Sparkles } from 'lucide-react';
-import { REDNOTE_COLLECTIONS, REDNOTE_SOURCE_GROUPS, type RedNoteCollection } from '../../services/rednoteCatalog';
+import React, { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { ArrowRight, BookOpenText, ChevronDown, Clapperboard, Sparkles } from 'lucide-react';
+import { REDNOTE_COLLECTIONS, REDNOTE_SOURCE_GROUPS, type RedNoteCollection, type RedNoteSource } from '../../services/rednoteCatalog';
 import { summarizeCatalogProgress, type CatalogProgressIndex } from '../../services/catalogProgress';
 import { dueNewLine } from '../../services/catalogQueue';
 import type { ReviewSummary } from '../../services/sentenceReviewState';
@@ -78,6 +78,11 @@ export interface VocabEntrySummary {
 }
 
 interface RedNoteIndexProps {
+  /**
+   * The episodes to show, with the learner's deletions already taken out (RedNoteView filters the
+   * catalog); defaults to the whole catalog, for a caller with no deletions to apply.
+   */
+  collections?: readonly RedNoteCollection[];
   progressIndex: CatalogProgressIndex;
   now: number;
   onOpenCollection: (collectionId: string) => void;
@@ -94,8 +99,12 @@ interface RedNoteIndexProps {
   onOpenVocab?: () => void;
 }
 
-/** The RedNote Scenes landing page: an episode tile for each collection, grouped by its RedNote source. */
-export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, scrollMemory, vocabEntry, onOpenVocab }: RedNoteIndexProps) {
+/**
+ * The RedNote Scenes landing page: the themed-vocabulary entry card, then one fold per RedNote source —
+ * an account header (its name, episode and sentence counts) that opens to that account's episode tiles
+ * and folds away again on a second tap. Every fold starts shut.
+ */
+export function RedNoteIndex({ collections = REDNOTE_COLLECTIONS, progressIndex, now, onOpenCollection, onScroll, scrollMemory, vocabEntry, onOpenVocab }: RedNoteIndexProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     if (scrollMemory && scrollerRef.current) scrollerRef.current.scrollTop = scrollMemory.current;
@@ -105,12 +114,25 @@ export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, s
     onScroll(event);
   };
   const collectionProgress = useMemo(
-    () => new Map(REDNOTE_COLLECTIONS.map(collection => [
+    () => new Map(collections.map(collection => [
       collection.id,
       summarizeCatalogProgress(collection.sentences, progressIndex, now),
     ])),
-    [now, progressIndex],
+    [collections, now, progressIndex],
   );
+
+  // The source groups are an accordion, collapsed until the reader opens one: with six accounts and two
+  // hundred episodes the landing page is a directory of accounts first, not a wall of tiles. The state is
+  // this page's own — leaving for an episode and coming back starts folded again, which is the point.
+  const [expandedSources, setExpandedSources] = useState<ReadonlySet<RedNoteSource>>(() => new Set());
+  const toggleSource = (source: RedNoteSource) => {
+    setExpandedSources(current => {
+      const next = new Set(current);
+      if (next.has(source)) next.delete(source);
+      else next.add(source);
+      return next;
+    });
+  };
 
   return (
     <div ref={scrollerRef} className="h-full min-h-0 overflow-y-auto bg-slate-50" onScroll={handleScroll}>
@@ -153,32 +175,51 @@ export function RedNoteIndex({ progressIndex, now, onOpenCollection, onScroll, s
         )}
 
         {REDNOTE_SOURCE_GROUPS.map(group => {
-          const collections = REDNOTE_COLLECTIONS.filter(collection => collection.source === group.source);
-          if (collections.length === 0) return null;
+          const groupCollections = collections.filter(collection => collection.source === group.source);
+          if (groupCollections.length === 0) return null;
+          const expanded = expandedSources.has(group.source);
+          const sentenceCount = groupCollections.reduce((total, collection) => total + collection.sentences.length, 0);
           return (
             <section key={group.source} className="mb-8">
-              <div className="mb-3 flex items-center justify-between">
-                <div className="flex items-center gap-2">
+              {/* The account header is the fold's only trigger: a plain tap target, so it never intercepts
+                  the page's horizontal gestures — a sideways swipe starting on it is not a click. */}
+              <button
+                type="button"
+                onClick={() => toggleSource(group.source)}
+                aria-expanded={expanded}
+                className="mb-3 flex w-full items-center justify-between rounded-2xl px-2 py-1.5 text-left transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+              >
+                <span className="flex items-center gap-2">
                   <Sparkles size={16} className="text-amber-500" />
-                  <h2 lang="zh-CN" className="text-sm font-bold text-slate-800">{group.label}</h2>
-                </div>
-                <span className="text-xs font-medium text-slate-400">{collections.length} episodes</span>
-              </div>
-              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
-                {collections.map(collection => (
-                  <CollectionTile
-                    key={collection.id}
-                    collection={collection}
-                    progress={collectionProgress.get(collection.id)!}
-                    onOpen={() => onOpenCollection(collection.id)}
+                  <span lang="zh-CN" className="text-sm font-bold text-slate-800">{group.label}</span>
+                </span>
+                <span className="flex items-center gap-2">
+                  <span className="text-xs font-medium text-slate-400">
+                    {groupCollections.length} episodes · {sentenceCount} sentences
+                  </span>
+                  <ChevronDown
+                    size={16}
+                    className={`shrink-0 text-slate-400 transition-transform ${expanded ? 'rotate-180' : ''}`}
                   />
-                ))}
-              </div>
+                </span>
+              </button>
+              {expanded && (
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+                  {groupCollections.map(collection => (
+                    <CollectionTile
+                      key={collection.id}
+                      collection={collection}
+                      progress={collectionProgress.get(collection.id)!}
+                      onOpen={() => onOpenCollection(collection.id)}
+                    />
+                  ))}
+                </div>
+              )}
             </section>
           );
         })}
 
-        {REDNOTE_COLLECTIONS.length === 0 && (
+        {collections.length === 0 && (
           <p className="rounded-2xl border border-slate-200 bg-white px-4 py-8 text-center text-sm text-slate-500">
             No episodes yet — they land here as their catalog fragments are merged.
           </p>
