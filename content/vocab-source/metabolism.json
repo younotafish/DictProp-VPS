@@ -1,0 +1,1154 @@
+{
+  "id": "metabolism",
+  "accent": "indigo",
+  "theme": "人体代谢",
+  "themeEn": "Metabolism",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af3cae10000000026027d88?type=video&xsec_token=ABreviZr3Ul4v7fWre8RjrNmBAiXOZSps3gNKNyaGx26k=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|人体代谢的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "digestion",
+      "chinese": "消化",
+      "ipa": "daɪˈdʒɛstʃən",
+      "image": "vocab/metabolism/01.webp",
+      "analysis": {
+        "sense": "The process by which your body breaks down food into substances it can absorb and use for energy.",
+        "definition": "The body's process of breaking food down in the stomach and intestines so nutrients can be absorbed into the blood; also, figuratively, absorbing information or ideas.",
+        "examples": [
+          "Eating too fast can make digestion harder and leave you bloated.",
+          "A short walk after dinner helps with digestion."
+        ],
+        "forms": [
+          "digestions"
+        ],
+        "wordFamily": [
+          {
+            "word": "digest",
+            "pos": "verb",
+            "chinese": "消化；领会"
+          },
+          {
+            "word": "digestive",
+            "pos": "adjective",
+            "chinese": "消化的"
+          },
+          {
+            "word": "indigestion",
+            "pos": "noun",
+            "chinese": "消化不良"
+          }
+        ],
+        "synonyms": [
+          "absorption",
+          "breakdown of food"
+        ],
+        "antonyms": [
+          "indigestion"
+        ],
+        "confusables": [
+          "congestion"
+        ],
+        "history": "源自拉丁语 digestio（分开、消化），由 dis-（分开）加 gerere（携带）构成，本义是『把食物分开带走』；中世纪医学沿用至今，指食物在体内被分解吸收的全过程。",
+        "mnemonic": "digest 是『消化』动词，加 -ion 变名词：食物被一点点拆开带走的过程，就是 digestion。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Digestion' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，健康话题里的基础词；日常还会说 my stomach is upset 来代替正式的 digestion problems。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式发音为 daɪˈdʒɛstʃən，gest 读 /dʒɛst/，不要读成英式偏弱的变体。",
+          "evidence": [
+            "美国健康内容里高频的 improve your digestion",
+            "digestive system 是美国学校生物课的标准术语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "daɪ ˈdʒɛs tʃən",
+          "fastIpa": "daɪˈdʒɛstʃən",
+          "notes": "重音在第二音节；开头的 di 读 /daɪ/，别读成『的』；-tion 读 /tʃən/。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 为自创简标（近似 [daɪ'dʒestʃən] 但字符失真），本卡已按标准美式重标。digestive system = 消化系统；反义词 indigestion（消化不良）是日常高频词，值得一起记。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "metabolism",
+      "chinese": "新陈代谢",
+      "ipa": "məˈtæbəˌlɪzəm",
+      "image": "vocab/metabolism/02.webp",
+      "analysis": {
+        "sense": "All the chemical processes in the body that keep it alive — turning food into energy and building or breaking down substances.",
+        "definition": "The set of life-sustaining chemical reactions in the body, including converting food into energy; in everyday speech, how fast your body burns calories.",
+        "examples": [
+          "Exercise can speed up your metabolism.",
+          "His metabolism slowed down as he got older."
+        ],
+        "forms": [
+          "metabolisms"
+        ],
+        "wordFamily": [
+          {
+            "word": "metabolic",
+            "pos": "adjective",
+            "chinese": "代谢的"
+          },
+          {
+            "word": "metabolize",
+            "pos": "verb",
+            "chinese": "代谢；使新陈代谢"
+          },
+          {
+            "word": "metabolite",
+            "pos": "noun",
+            "chinese": "代谢物"
+          }
+        ],
+        "synonyms": [
+          "metabolic process",
+          "body chemistry"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "metabolite"
+        ],
+        "history": "源自希腊语 metabole（变化），由 meta-（改变）加 ballein（投掷）构成，19 世纪经德语 Stoffwechsel 的翻译进入英语生理学，指体内物质不断『变化转换』的总过程。",
+        "mnemonic": "meta- 是『变』：身体里的物质天天在变来变去、互相转换，这就是 metabolism（新陈代谢）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Metabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；健身减脂语境里 fast/slow metabolism（代谢快/慢）是美国人日常说法，医学语境里则指全部生化反应。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法第二音节 /tæb/ 清晰带 æ，词尾 -ism 读 /ɪzəm/。",
+          "evidence": [
+            "美国健身内容高频句 boost your metabolism",
+            "医学术语 metabolic syndrome（代谢综合征）在美国临床广泛使用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mə ˈtæ bə ˌlɪ zəm",
+          "fastIpa": "məˈtæbəˌlɪzəm",
+          "notes": "重音在第二音节；开头 me 弱读 /mə/，别读成『梅』；tab 读 /tæb/ 嘴巴张开。"
+        },
+        "usageNotes": "本主题的总称词：metabolism 包含 anabolism（合成代谢）与 catabolism（分解代谢）两面，产物叫 metabolite（代谢物），三词见本主题其他卡片。日常口语里单说 metabolism 多指『代谢速度』。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "calorie",
+      "chinese": "卡路里",
+      "ipa": "ˈkæləri",
+      "image": "vocab/metabolism/03.webp",
+      "analysis": {
+        "sense": "A unit for measuring the energy in food and drink, and the energy your body uses.",
+        "definition": "A unit of energy; on US food labels, one Calorie (kilocalorie) is the energy needed to raise one kilogram of water by one degree Celsius — the number you count when dieting.",
+        "examples": [
+          "This salad has about 350 calories.",
+          "He tries to burn more calories than he eats."
+        ],
+        "forms": [
+          "calories"
+        ],
+        "wordFamily": [
+          {
+            "word": "caloric",
+            "pos": "adjective",
+            "chinese": "热量的；卡路里的"
+          },
+          {
+            "word": "calorimeter",
+            "pos": "noun",
+            "chinese": "热量计"
+          }
+        ],
+        "synonyms": [
+          "kilocalorie",
+          "energy unit"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "calcium"
+        ],
+        "history": "源自拉丁语 calor（热），19 世纪法国物理学家以此命名热量单位；食品标签上的 calorie 实际是大卡（kilocalorie），这个『名不副实』的用法在美国沿用至今。",
+        "mnemonic": "calorie 里有 calor（热）：吃下去的食物最后都变成热量，数热量就是数 calorie。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Calorie' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，食品包装、健身和减肥话题必备；count calories（计算卡路里）是最常用搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国食品标签上的 Calories 指千卡（大卡），首字母大写的 Calorie 在营养学里专指大卡。",
+          "evidence": [
+            "美国 FDA 食品标签的 Calories 一栏",
+            "日常说法 a low-calorie diet（低热量饮食）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæ lə ri",
+          "fastIpa": "ˈkæləri",
+          "notes": "重音在第一音节；ca 读 /kæ/，别读成『开』；三音节连读成 KAH-luh-ree 的美式节奏。"
+        },
+        "usageNotes": "注意区分：物理学小卡是 calorie（小写），食品标签的大卡也是 calorie——美国日常语境里说 calorie 默认指大卡，不必纠结。calorie 与 metabolism 连用：burn calories（消耗卡路里）。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "electrolyte",
+      "chinese": "电解质",
+      "ipa": "ɪˈlɛktrəˌlaɪt",
+      "image": "vocab/metabolism/04.webp",
+      "analysis": {
+        "sense": "A mineral in your body fluids, such as sodium or potassium, that carries an electric charge and keeps nerves, muscles, and hydration working.",
+        "definition": "A substance that produces an electrically conducting solution when dissolved; in the body, minerals like sodium, potassium, and calcium that regulate fluids, nerve signals, and muscle function.",
+        "examples": [
+          "After the marathon, she drank a sports drink to replace lost electrolytes.",
+          "Vomiting and diarrhea can throw off your electrolytes."
+        ],
+        "forms": [
+          "electrolytes"
+        ],
+        "wordFamily": [
+          {
+            "word": "electrolytic",
+            "pos": "adjective",
+            "chinese": "电解的"
+          },
+          {
+            "word": "electrolysis",
+            "pos": "noun",
+            "chinese": "电解"
+          }
+        ],
+        "synonyms": [
+          "mineral salts",
+          "ions"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "electricity"
+        ],
+        "history": "由 electro-（电）加希腊语 lytos（可溶解的）构成，19 世纪法拉第造词体系中的一员；本义是『能被电流分解的物质』，后在医学里专指体液中的带电矿物质。",
+        "mnemonic": "electro（电）+ lyte（溶解）：溶在水里能带电跑的矿物质，就是 electrolyte。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Electrolyte' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与运动营养术语，但美国日常也能听到（运动饮料广告高频）；口语里常直接说复数 electrolytes。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国运动饮料文化让这个词高度日常化，electrolyte drink 是超市常见品名。",
+          "evidence": [
+            "美国运动饮料广告语 replaces electrolytes",
+            "急诊常用语 electrolyte imbalance（电解质紊乱）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪ ˈlɛk trə ˌlaɪt",
+          "fastIpa": "ɪˈlɛktrəˌlaɪt",
+          "notes": "重音在第二音节；词尾 -lyte 读 /laɪt/，和 light 同音，别读成『莱特』的平调。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把首音节标成 [ɪ] 起始的自创简标且漏标次重音，本卡已按标准美式重标。常见搭配：electrolyte imbalance（电解质紊乱）、replace electrolytes（补充电解质）。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "carbohydrate",
+      "chinese": "碳水化合物",
+      "ipa": "ˌkɑrboʊˈhaɪdreɪt",
+      "image": "vocab/metabolism/05.webp",
+      "analysis": {
+        "sense": "A nutrient in foods like bread, rice, and sugar that the body breaks down into glucose for energy; one of the three macronutrients.",
+        "definition": "Any of a class of energy-giving compounds made of carbon, hydrogen, and oxygen — sugars, starches, and fibers — found in grains, potatoes, and sweets.",
+        "examples": [
+          "Runners load up on carbohydrates before a big race.",
+          "She cut back on refined carbohydrates to manage her blood sugar."
+        ],
+        "forms": [
+          "carbohydrates"
+        ],
+        "wordFamily": [
+          {
+            "word": "carb",
+            "pos": "noun",
+            "chinese": "碳水（口语简称）"
+          },
+          {
+            "word": "carbohydrate",
+            "pos": "adjective",
+            "chinese": "碳水化合物的（少见）"
+          }
+        ],
+        "synonyms": [
+          "carbs",
+          "starches and sugars"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "carbon dioxide"
+        ],
+        "history": "由 carbo-（碳）加 hydrate（含水的化合物）构成，19 世纪化学家发现糖类可写成『碳的水合物』通式而得名；中文译名『碳水化合物』即由此直译。",
+        "mnemonic": "carbo（碳）+ hydrate（水合物）：碳穿着水的外衣，就是 carbohydrate（碳水化合物）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Carbohydrate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "完整形式偏书面/营养学；美国日常口语几乎都用简称 carbs（low-carb 低碳水、carb counting 计算碳水）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 car- 带 r 音 /kɑr/，hy- 读 /haɪ/；美国饮食文化里 carbs 是国民级日常词。",
+          "evidence": [
+            "美国流行说法 low-carb diet（低碳水饮食）",
+            "糖尿病管理术语 carb counting"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌkɑr boʊ ˈhaɪ dreɪt",
+          "fastIpa": "ˌkɑrboʊˈhaɪdreɪt",
+          "notes": "主重音在第三音节 hy-；car 读 /kɑr/ 带 r 音，别按英式读成 /kɑː/。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 中段把 /oʊ/ 写成 oo 一类失真字符，本卡已重标。三大宏量营养素：carbohydrate（碳水）、protein（蛋白质）、fat（脂肪），本主题三词齐全；口语优先用 carbs。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "urea",
+      "chinese": "尿素",
+      "ipa": "jʊˈriə",
+      "image": "vocab/metabolism/06.webp",
+      "analysis": {
+        "sense": "The main nitrogen waste product made when the body breaks down protein, carried by the blood to the kidneys and removed in urine.",
+        "definition": "A colorless compound formed in the liver from ammonia during protein breakdown, excreted in urine; also widely used in fertilizers and skin creams.",
+        "examples": [
+          "High urea levels in the blood can signal kidney problems.",
+          "Urea cream helps soften very dry skin."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "uremic",
+            "pos": "adjective",
+            "chinese": "尿毒症的"
+          },
+          {
+            "word": "urine",
+            "pos": "noun",
+            "chinese": "尿液"
+          }
+        ],
+        "synonyms": [
+          "carbamide"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "urine"
+        ],
+        "history": "源自希腊语 ouron（尿）加法语化学后缀 -ea，19 世纪初命名；1828 年维勒人工合成尿素，是有机化学史上第一个由无机物合成的有机物，意义重大。",
+        "mnemonic": "urea 和 urine 同根（尿）：蛋白质代谢剩下的氮，最后变成 urea 随尿排出。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Urea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与化工术语，日常对话少见；体检报告里的 BUN（blood urea nitrogen，尿素氮）就是它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 jʊˈriə，两音节，重音在后。",
+          "evidence": [
+            "美国体检指标 BUN (blood urea nitrogen)",
+            "护肤品成分表上的 urea（尿素）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "jʊ ˈri ə",
+          "fastIpa": "jʊˈriə",
+          "notes": "两音节，重音在第二音节；开头读 /jʊ/ 近似『尤』的轻音，别读成三音节。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA [jʊ'ri:ə] 把第二音节元音拉长失真，本卡按美式 jʊˈriə 重标。注意区分 urea（尿素，代谢废物）与 urine（尿液本身），一字之差、所指不同。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "protein",
+      "chinese": "蛋白质",
+      "ipa": "ˈproʊˌtin",
+      "image": "vocab/metabolism/07.webp",
+      "analysis": {
+        "sense": "A nutrient made of amino acids that builds and repairs muscles and tissues; one of the three macronutrients, found in meat, eggs, beans, and dairy.",
+        "definition": "Large molecules made of amino acid chains that build body tissue, enzymes, and hormones; also the food nutrient class supplying them.",
+        "examples": [
+          "Chicken and Greek yogurt are great sources of protein.",
+          "He drinks a protein shake after every workout."
+        ],
+        "forms": [
+          "proteins"
+        ],
+        "wordFamily": [
+          {
+            "word": "protein-rich",
+            "pos": "adjective",
+            "chinese": "富含蛋白质的"
+          },
+          {
+            "word": "protease",
+            "pos": "noun",
+            "chinese": "蛋白酶"
+          }
+        ],
+        "synonyms": [
+          "macronutrient",
+          "building blocks"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "protean"
+        ],
+        "history": "源自希腊语 proteios（首要的），由 protos（第一）构成，1838 年命名时认为它是生命物质中『第一重要』的成分；中文『蛋白质』为后起译名。",
+        "mnemonic": "protein 的词根是『第一』：它是身体的第一建筑材料，肌肉、酶、激素都靠它搭。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Protein' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语高频词，健身与饮食话题核心词；protein shake（蛋白奶昔）、high-protein（高蛋白）是美国超市级日常表达。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 pro- 读 /proʊ/ 双元音，-tein 读 /tin/。",
+          "evidence": [
+            "美国健身说法 protein shake / protein powder",
+            "食品标签上的 Protein 一栏"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈproʊ ˌtin",
+          "fastIpa": "ˈproʊˌtin",
+          "notes": "重音在第一音节；tein 读 /tin/ 不是 /teɪn/，别读成『普柔테인』式的拖音。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把 /oʊ/ 写成 oo 失真，本卡已重标。protein 由 amino acid（氨基酸，本主题第 10 词）构成；代谢后氮废物以 urea（尿素）形式排出——本主题三词正好串成一条代谢链。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "ketone",
+      "chinese": "酮；酮体",
+      "ipa": "ˈkiˌtoʊn",
+      "image": "vocab/metabolism/08.webp",
+      "analysis": {
+        "sense": "A chemical the body makes from fat for fuel when glucose is scarce, as in fasting or a very low-carb diet.",
+        "definition": "An organic compound with a carbonyl group bonded to two carbons; in metabolism, ketone bodies (acetoacetate, beta-hydroxybutyrate, acetone) produced by the liver from fatty acids during fasting or carbohydrate restriction.",
+        "examples": [
+          "On a keto diet, the body burns fat and produces ketones for energy.",
+          "The doctor checked his urine for ketones."
+        ],
+        "forms": [
+          "ketones"
+        ],
+        "wordFamily": [
+          {
+            "word": "ketogenic",
+            "pos": "adjective",
+            "chinese": "生酮的"
+          },
+          {
+            "word": "ketosis",
+            "pos": "noun",
+            "chinese": "酮症"
+          },
+          {
+            "word": "acetone",
+            "pos": "noun",
+            "chinese": "丙酮"
+          }
+        ],
+        "synonyms": [
+          "ketone body"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "keto diet（生酮饮食，相关概念）"
+        ],
+        "history": "源自德语 Keton（19 世纪化学造词，仿 acetone 丙酮而来），由 acetone 的词干加化学后缀构成；20 世纪医学发现禁食时肝脏大量产生酮体，其代谢义由此确立。",
+        "mnemonic": "keto 是美国流行的『生酮饮食』：不吃碳水、逼身体烧脂肪产 ketone 供能——ketone 就是脂肪烧出来的备用燃料。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Ketone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "化学与医学术语；因生酮饮食流行，ketones 在美国健康内容里出现频率大涨，但日常口语仍多说 keto。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 keto 饮食文化让 ketone bodies（酮体）成为大众健康词汇。",
+          "evidence": [
+            "美国流行说法 keto diet（生酮饮食）",
+            "糖尿病管理中的 check for ketones（查酮体）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈki ˌtoʊn",
+          "fastIpa": "ˈkiˌtoʊn",
+          "notes": "重音在第一音节；ke 读 /ki/ 长音，tone 部分与 tone 同音 /toʊn/。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss 只写『酮』，本卡订正补为『酮；酮体』：代谢语境里说的多是 ketone bodies（酮体）。另注意酮体过高可致 ketoacidosis（酮症酸中毒），是糖尿病急症，与营养性 ketosis（酮症）不同。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "fat",
+      "chinese": "脂肪",
+      "ipa": "fæt",
+      "image": "vocab/metabolism/09.webp",
+      "analysis": {
+        "sense": "The oily substance stored under the skin and around organs that stores energy; also the nutrient in foods like butter and oil, one of the three macronutrients.",
+        "definition": "A natural oily substance in animal and human bodies, stored as an energy reserve and insulation; as a nutrient, the most calorie-dense macronutrient at nine calories per gram.",
+        "examples": [
+          "The body stores extra energy as fat.",
+          "This yogurt is low in fat but high in protein."
+        ],
+        "forms": [
+          "fats",
+          "fatter",
+          "fattest"
+        ],
+        "wordFamily": [
+          {
+            "word": "fatty",
+            "pos": "adjective",
+            "chinese": "脂肪的；油腻的"
+          },
+          {
+            "word": "fatten",
+            "pos": "verb",
+            "chinese": "使长胖；育肥"
+          }
+        ],
+        "synonyms": [
+          "adipose tissue",
+          "lipid"
+        ],
+        "antonyms": [
+          "muscle",
+          "lean tissue"
+        ],
+        "confusables": [
+          "lipid"
+        ],
+        "history": "源自古英语 fætt（肥的、涂油的），是英语本土老词；本义与『油脂丰足』相关，后在营养学中固定为三大宏量营养素之一，与专业词 lipid 并行使用。",
+        "mnemonic": "fat 是最日常的『脂肪』：超市标签上 Total Fat 一栏，人人天天见。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Fat' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常口语词，食品标签与减肥话题高频；形容人『胖』时 fat 带贬义、较冒犯，日常更委婉说 overweight。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 /fæt/，æ 张口音。美国食品标签的 Total Fat / Saturated Fat 是标准栏目。",
+          "evidence": [
+            "美国食品标签 Total Fat（总脂肪）",
+            "日常说法 low-fat（低脂）、fat-free（脱脂）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fæt",
+          "fastIpa": "fæt",
+          "notes": "单音节；a 读 /æ/，嘴巴张大，别读成 /fʌt/ 或『费特』。"
+        },
+        "usageNotes": "fat 是日常词，lipid（本主题第 12 词）是同指的专业词：标签和聊天用 fat，论文和化验单用 lipid。fat 作形容词说人时不礼貌，描述食物和身体成分则中性。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "amino acid",
+      "chinese": "氨基酸",
+      "ipa": "əˈmiˌnoʊ ˈæsɪd",
+      "image": "vocab/metabolism/10.webp",
+      "analysis": {
+        "sense": "One of the small molecules that link together to build proteins; the body can make some, and the rest — the essential ones — must come from food.",
+        "definition": "An organic compound containing an amino group and a carboxyl group; the building blocks of proteins, twenty of which are used by the human body, nine being essential in the diet.",
+        "examples": [
+          "Eggs contain all nine essential amino acids.",
+          "Your body breaks protein down into amino acids during digestion."
+        ],
+        "forms": [
+          "amino acids"
+        ],
+        "wordFamily": [
+          {
+            "word": "amino",
+            "pos": "adjective",
+            "chinese": "氨基的"
+          },
+          {
+            "word": "amine",
+            "pos": "noun",
+            "chinese": "胺"
+          }
+        ],
+        "synonyms": [
+          "protein building blocks"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "fatty acid"
+        ],
+        "history": "由 amino（氨基，源自 ammonia 氨）加 acid（酸）构成的复合化学名，19 世纪末随蛋白质化学成形；因分子同时带氨基与羧基（酸）而得名，是少见的『名字即结构』术语。",
+        "mnemonic": "amino（氨基）+ acid（酸）：一头是氨基、一头是酸的积木块，串起来就是 protein（蛋白质）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Amino Acid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生物化学术语；因健身补剂（BCAA 支链氨基酸）流行，美国运动人群对 amino acids 并不陌生。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 amino 的 mi 读 /mi/，acid 读 /ˈæsɪd/。",
+          "evidence": [
+            "美国补剂标签上的 amino acids / BCAAs",
+            "营养学说法 essential amino acids（必需氨基酸）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈmi ˌnoʊ ˈæ sɪd",
+          "fastIpa": "əˈmiˌnoʊ ˈæsɪd",
+          "notes": "重音在 mi 和 a- 上；开头 a 弱读 /ə/，别读成『阿米诺』的一字一顿。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把 /oʊ/ 写成失真的字符，本卡已重标。amino acid 是 protein（本主题第 07 词）的构成单位；九种 essential amino acids（必需氨基酸）人体不能合成，必须靠吃。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "glucose",
+      "chinese": "葡萄糖",
+      "ipa": "ˈɡluˌkoʊs",
+      "image": "vocab/metabolism/11.webp",
+      "analysis": {
+        "sense": "The main sugar in your blood and the body's primary quick fuel, made by breaking down carbohydrates.",
+        "definition": "A simple sugar (monosaccharide) that is the chief source of energy for cells; blood glucose levels are regulated by insulin and glucagon and monitored closely in diabetes.",
+        "examples": [
+          "The nurse checked his blood glucose before breakfast.",
+          "Carbohydrates are broken down into glucose during digestion."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "glycogen",
+            "pos": "noun",
+            "chinese": "糖原"
+          },
+          {
+            "word": "glucagon",
+            "pos": "noun",
+            "chinese": "胰高血糖素"
+          },
+          {
+            "word": "glycolysis",
+            "pos": "noun",
+            "chinese": "糖酵解"
+          }
+        ],
+        "synonyms": [
+          "blood sugar",
+          "dextrose"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "glycogen"
+        ],
+        "history": "源自希腊语 gleukos（甜酒、葡萄汁），19 世纪初由法语化学家命名；因最初从葡萄汁中分离得到而得名，中文『葡萄糖』即意译其来源。",
+        "mnemonic": "glucose 出自『葡萄』：从葡萄汁里分离出的甜糖，就是血液里跑的燃料葡萄糖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Glucose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学术语；美国日常口语更常说 blood sugar（血糖），化验单和医生口中则用 glucose。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 glu- 读 /ɡlu/，-cose 读 /koʊs/。美国糖尿病管理里 glucose monitor（血糖仪）是日常用品。",
+          "evidence": [
+            "美国药房常见品 glucose monitor / glucose tablets",
+            "体检项目 fasting glucose（空腹血糖）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡlu ˌkoʊs",
+          "fastIpa": "ˈɡluˌkoʊs",
+          "notes": "重音在第一音节；cose 读 /koʊs/ 带双元音滑音，别读成短促的『库斯』。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把 /u/ 拉长写成 u: 且漏标次重音，本卡已重标。glucose 是流通形式，glycogen（本主题第 15 词）是它的仓储形式：血糖低时糖原分解放回 glucose，两词不要混用。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "lipid",
+      "chinese": "脂质",
+      "ipa": "ˈlɪpɪd",
+      "image": "vocab/metabolism/12.webp",
+      "analysis": {
+        "sense": "The scientific name for fats and fat-like substances — oils, waxes, cholesterol, and triglycerides — that store energy and build cell membranes.",
+        "definition": "Any of a group of organic compounds that are fatty acids or their derivatives, insoluble in water; includes triglycerides, phospholipids, and sterols such as cholesterol.",
+        "examples": [
+          "The lab measured her lipid levels, including cholesterol and triglycerides.",
+          "Cell membranes are made of a double layer of lipids."
+        ],
+        "forms": [
+          "lipids"
+        ],
+        "wordFamily": [
+          {
+            "word": "lipid",
+            "pos": "adjective",
+            "chinese": "脂质的"
+          },
+          {
+            "word": "lipase",
+            "pos": "noun",
+            "chinese": "脂肪酶"
+          },
+          {
+            "word": "lipoprotein",
+            "pos": "noun",
+            "chinese": "脂蛋白"
+          }
+        ],
+        "synonyms": [
+          "fats (scientific)",
+          "fatty substances"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "fat"
+        ],
+        "history": "源自希腊语 lipos（脂肪）加化学后缀 -id，20 世纪初由国际化学命名体系确立；为涵盖油、蜡、固醇等一大类疏水分子而设的科学总称。",
+        "mnemonic": "lipid 的 lip- 就是『油脂』：实验室里把所有油性物质打包，就叫 lipid（脂质）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Lipid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "专业术语，化验单（lipid panel 血脂全套）与论文用语；日常聊天说脂肪用 fat，不用 lipid。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国体检必查项 lipid panel 让这个词对普通人也不陌生。",
+          "evidence": [
+            "美国体检项目 lipid panel（血脂全套）",
+            "医学说法 lipid profile（血脂谱）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪ pɪd",
+          "fastIpa": "ˈlɪpɪd",
+          "notes": "两音节，重音在第一音节；两个 i 都读短音 /ɪ/，别读成『来皮德』。"
+        },
+        "usageNotes": "lipid 与 fat（本主题第 09 词）同指而不同场：lipid 是脂质的专业总称（包括胆固醇、甘油三酯等），fat 是日常说法与营养标签用词；化验单上认 lipid，生活里说 fat。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "insulin",
+      "chinese": "胰岛素",
+      "ipa": "ˈɪnsəlɪn",
+      "image": "vocab/metabolism/13.webp",
+      "analysis": {
+        "sense": "The hormone made by the pancreas that lets cells take in glucose and keeps blood sugar from going too high.",
+        "definition": "A hormone secreted by the beta cells of the pancreas that lowers blood glucose by enabling cells to absorb it; also the manufactured drug injected to treat diabetes.",
+        "examples": [
+          "People with type 1 diabetes need insulin every day.",
+          "Eating sugar triggers the release of insulin."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "insulin resistance",
+            "pos": "noun",
+            "chinese": "胰岛素抵抗"
+          },
+          {
+            "word": "insular",
+            "pos": "adjective",
+            "chinese": "岛屿的；孤立的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "glucagon"
+        ],
+        "history": "源自拉丁语 insula（岛），因该激素由胰腺中的『胰岛』细胞分泌而得名，1921 年被分离提取；中文『胰岛素』即按其来源直译。",
+        "mnemonic": "insulin 里藏着 insula（岛）：它来自胰腺里一座座『小岛』（胰岛），负责把血糖降下来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Insulin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学术语，但因糖尿病普遍，美国日常对话里出现频率很高（insulin shot 注射胰岛素、insulin prices 胰岛素价格）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 /ˈɪnsəlɪn/，中间 su 读 /sə/ 不读 /ʃu/。美国语境里 insulin 还常出现在药价新闻中。",
+          "evidence": [
+            "美国新闻高频话题 insulin prices（胰岛素价格）",
+            "日常说法 insulin shot / insulin pump（胰岛素泵）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪn sə lɪn",
+          "fastIpa": "ˈɪnsəlɪn",
+          "notes": "重音在第一音节；三音节中间弱化，别吞掉第二音节。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 中间音节为失真简标，本卡已重标。insulin 降血糖，与之拮抗的 glucagon（胰高血糖素）升血糖，两者共同调节 glucose（葡萄糖，本主题第 11 词）水平。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "hormone",
+      "chinese": "激素",
+      "ipa": "ˈhɔrˌmoʊn",
+      "image": "vocab/metabolism/14.webp",
+      "analysis": {
+        "sense": "A chemical messenger made by glands, carried by the blood to organs and tissues, telling them how to work — insulin and thyroid hormone are examples.",
+        "definition": "A regulatory substance produced in the body and transported in tissue fluids such as blood to stimulate specific cells or tissues into action, controlling growth, metabolism, mood, and reproduction.",
+        "examples": [
+          "Insulin is the hormone that controls blood sugar.",
+          "Stress hormones like cortisol can affect your sleep."
+        ],
+        "forms": [
+          "hormones"
+        ],
+        "wordFamily": [
+          {
+            "word": "hormonal",
+            "pos": "adjective",
+            "chinese": "激素的；荷尔蒙的"
+          }
+        ],
+        "synonyms": [
+          "chemical messenger"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "pheromone"
+        ],
+        "history": "源自希腊语 hormon（激发、推动），由 horman（启动）构成，1905 年由生理学家斯塔林正式提出；本义是『唤醒行动的信使』，中文译作激素（激发之素）恰好对应。",
+        "mnemonic": "hormone 的希腊本义是『唤醒』：激素就是在血液里跑来跑去、把器官一个个唤醒干活的信使。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Hormone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；日常也借指情绪波动（hormones 指青春期/经期情绪），医学语境则为内分泌信使总称。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 hor- 带 r 音 /hɔr/，英式无 r 音，本卡按美式收录。",
+          "evidence": [
+            "美国日常说法 stress hormone（压力激素，指皮质醇）",
+            "医学说法 hormone levels（激素水平）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhɔr ˌmoʊn",
+          "fastIpa": "ˈhɔrˌmoʊn",
+          "notes": "重音在第一音节；hor 带 r 音 /hɔr/，mone 读 /moʊn/ 与 moan 近同音。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 为自创简标（把 /ɔr/ 写成 a: 一类），本卡已按美式重标。本主题的 insulin（胰岛素）就是 hormone 的一种；台湾与日常口语也常音译作『荷尔蒙』。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "glycogen",
+      "chinese": "糖原",
+      "ipa": "ˈɡlaɪkədʒən",
+      "image": "vocab/metabolism/15.webp",
+      "analysis": {
+        "sense": "The stored form of glucose, kept in the liver and muscles and broken back down into glucose whenever the body needs quick energy.",
+        "definition": "A multibranched polysaccharide of glucose that serves as the main short-term energy storage in animals, held chiefly in the liver and skeletal muscle.",
+        "examples": [
+          "After a long run, your glycogen stores are nearly empty.",
+          "The liver releases glucose from glycogen between meals."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "glycogenolysis",
+            "pos": "noun",
+            "chinese": "糖原分解"
+          },
+          {
+            "word": "glycogenesis",
+            "pos": "noun",
+            "chinese": "糖原合成"
+          },
+          {
+            "word": "glucose",
+            "pos": "noun",
+            "chinese": "葡萄糖"
+          }
+        ],
+        "synonyms": [
+          "stored glucose",
+          "animal starch"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "glucose"
+        ],
+        "history": "由 glyco-（糖，源自希腊语 glykys 甜）加 -gen（产生者）构成，19 世纪中叶克洛德·贝尔纳在肝脏中发现它并命名；因它能『生成糖』而得名，中文译作糖原。",
+        "mnemonic": "glyco（糖）+ gen（生成）：能随时变回糖的库存，就是 glycogen（糖原）——身体的糖仓库。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Glycogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生理学术语；耐力运动圈也常用（glycogen stores 糖原储备、carb loading 补糖原）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 gly- 读 /ɡlaɪ/，-gen 读 /dʒən/。",
+          "evidence": [
+            "美国耐力运动说法 deplete your glycogen stores",
+            "生理学教材术语 glycogen storage（糖原贮存）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡlaɪ kə dʒən",
+          "fastIpa": "ˈɡlaɪkədʒən",
+          "notes": "重音在第一音节；gen 读 /dʒən/ 带 /dʒ/ 音，别读成 /ɡən/。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把 /aɪ/ 写成 aɪ 的失真变体且 gen 部分误写，本卡已重标。与 glucose（本主题第 11 词）的关系：glucose 是单糖流通形式，glycogen 是它在肝和肌肉里的仓储形式，需要时分解放回。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "enzyme",
+      "chinese": "酶",
+      "ipa": "ˈɛnˌzaɪm",
+      "image": "vocab/metabolism/16.webp",
+      "analysis": {
+        "sense": "A protein made by the body that speeds up a specific chemical reaction — like the ones that digest food — without being used up itself.",
+        "definition": "A biological catalyst, almost always a protein, that accelerates a specific biochemical reaction; digestive enzymes break food down, and metabolic enzymes run the body's chemistry.",
+        "examples": [
+          "Saliva contains an enzyme that starts breaking down starch.",
+          "People who are lactose intolerant lack the enzyme needed to digest milk sugar."
+        ],
+        "forms": [
+          "enzymes"
+        ],
+        "wordFamily": [
+          {
+            "word": "enzymatic",
+            "pos": "adjective",
+            "chinese": "酶的；酶促的"
+          },
+          {
+            "word": "coenzyme",
+            "pos": "noun",
+            "chinese": "辅酶"
+          }
+        ],
+        "synonyms": [
+          "biocatalyst"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "hormone"
+        ],
+        "history": "源自希腊语 enzymos（在酵母中），由 en-（在…中）加 zyme（酵母、发酵）构成，1878 年正式命名；最初指酵母里的发酵因子，后扩展为一切生物催化剂。",
+        "mnemonic": "enzyme 出生在酵母里：让发酵跑起来的幕后推手，就是酶——它催反应、自己不消耗。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Enzyme' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生物学术语；日常也能在保健品广告里见到（digestive enzyme supplements 消化酶补充剂）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 zyme 读 /zaɪm/，与 rhyme 押韵。",
+          "evidence": [
+            "美国保健品品名 digestive enzymes（消化酶）",
+            "医学说法 enzyme levels（酶水平，肝功能指标）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɛn ˌzaɪm",
+          "fastIpa": "ˈɛnˌzaɪm",
+          "notes": "重音在第一音节；en 读 /ɛn/ 短音，zyme 读 /zaɪm/ 别读成『宰姆』的平调。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA [ˈenzam] 把 /aɪ/ 误写成 a，本卡已订正为 ˈɛnˌzaɪm。enzyme 本质多为 protein（蛋白质）；与 hormone（激素）区别：酶是催化剂，激素是信使，两者在代谢里分工不同。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "metabolite",
+      "chinese": "代谢物",
+      "ipa": "məˈtæbəˌlaɪt",
+      "image": "vocab/metabolism/17.webp",
+      "analysis": {
+        "sense": "Any substance made or changed during metabolism — what a food, drug, or body chemical turns into as the body processes it.",
+        "definition": "A substance produced by or participating in metabolism; often the breakdown product of a drug or nutrient, which labs measure to see how the body processed the original substance.",
+        "examples": [
+          "The drug test looks for metabolites of the substance in urine.",
+          "Caffeine is broken down into several metabolites in the liver."
+        ],
+        "forms": [
+          "metabolites"
+        ],
+        "wordFamily": [
+          {
+            "word": "metabolism",
+            "pos": "noun",
+            "chinese": "新陈代谢"
+          },
+          {
+            "word": "metabolize",
+            "pos": "verb",
+            "chinese": "代谢"
+          },
+          {
+            "word": "metabolic",
+            "pos": "adjective",
+            "chinese": "代谢的"
+          }
+        ],
+        "synonyms": [
+          "breakdown product",
+          "metabolic product"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "metabolism"
+        ],
+        "history": "由 metabolism（代谢）派生，metabol- 词干加化学后缀 -ite（产物），20 世纪随生物化学与药理学发展而普及；字面即『代谢过程的产物』。",
+        "mnemonic": "metabolism 是过程，metabolite 是过程里生出来的东西：词尾 -ite 就像一张『产物标签』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Metabolite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与药理术语，药检、毒理和临床化验语境高频；日常对话几乎不用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药检（drug test）报告的标准用词就是 metabolites。",
+          "evidence": [
+            "美国药检报告用语 drug metabolites",
+            "临床说法 active metabolite（活性代谢物）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mə ˈtæ bə ˌlaɪt",
+          "fastIpa": "məˈtæbəˌlaɪt",
+          "notes": "重音在第二音节，与 metabolism 同位置；词尾 -lite 读 /laɪt/ 与 light 同音。"
+        },
+        "usageNotes": "与 metabolism（本主题第 02 词）同根而不同义：metabolism 是『过程』，metabolite 是过程产生的『物质』。药检查的通常不是原药，而是它在尿里的 metabolites。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "anabolism",
+      "chinese": "合成代谢",
+      "ipa": "əˈnæbəˌlɪzəm",
+      "image": "vocab/metabolism/18.webp",
+      "analysis": {
+        "sense": "The building-up half of metabolism: the body uses energy to assemble small molecules into bigger ones, like turning amino acids into muscle protein.",
+        "definition": "The set of metabolic pathways that construct molecules from smaller units, requiring energy (ATP); it builds proteins, glycogen, and tissue, and is promoted by growth and anabolic hormones.",
+        "examples": [
+          "Muscle growth is anabolism in action — the body building new tissue.",
+          "During sleep, anabolism repairs and rebuilds the body."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "anabolic",
+            "pos": "adjective",
+            "chinese": "合成代谢的；促合成的"
+          },
+          {
+            "word": "anabolic steroid",
+            "pos": "noun",
+            "chinese": "合成代谢类固醇"
+          }
+        ],
+        "synonyms": [
+          "constructive metabolism",
+          "biosynthesis"
+        ],
+        "antonyms": [
+          "catabolism"
+        ],
+        "confusables": [
+          "catabolism"
+        ],
+        "history": "由希腊语 ana-（向上）加 ballein（投掷）构成，与 metabolism 同根；19 世纪末生理学家把代谢拆为『向上堆建』的 anabolism 与『向下拆解』的 catabolism 两面。",
+        "mnemonic": "ana- 是『向上』：像盖楼一样把小分子往上垒，就是 anabolism（合成代谢）；健身圈说的 anabolic（促合成）正是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Anabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生理学术语；形容词 anabolic 在美国健身与体育新闻里更常见（anabolic steroids 合成类固醇是兴奋剂话题高频词）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法第二音节 /næb/ 带 æ。美国体育语境里 anabolic steroids 是理解兴奋剂新闻的关键词。",
+          "evidence": [
+            "美国体育新闻术语 anabolic steroids（合成代谢类固醇）",
+            "健身说法 anabolic window（合成窗口）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈnæ bə ˌlɪ zəm",
+          "fastIpa": "əˈnæbəˌlɪzəm",
+          "notes": "重音在第二音节；开头 a 弱读 /ə/；nab 读 /næb/ 嘴巴张开。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss『合成代谢』正确，IPA 为简标，本卡已重标。与 catabolism（本主题第 19 词）是一对反义词：anabolism 负责『建』（耗能），catabolism 负责『拆』（放能），两者合起来才是 metabolism。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "catabolism",
+      "chinese": "分解代谢",
+      "ipa": "kəˈtæbəˌlɪzəm",
+      "image": "vocab/metabolism/19.webp",
+      "analysis": {
+        "sense": "The breaking-down half of metabolism: the body splits big molecules like glycogen and fat into smaller ones and releases energy.",
+        "definition": "The set of metabolic pathways that break down molecules — carbohydrates, lipids, and proteins — into smaller units, releasing energy (ATP) that the body can use.",
+        "examples": [
+          "During intense exercise, catabolism breaks down glycogen for quick energy.",
+          "Prolonged fasting increases catabolism of muscle protein."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "catabolic",
+            "pos": "adjective",
+            "chinese": "分解代谢的"
+          },
+          {
+            "word": "catabolize",
+            "pos": "verb",
+            "chinese": "分解代谢"
+          }
+        ],
+        "synonyms": [
+          "destructive metabolism",
+          "breakdown"
+        ],
+        "antonyms": [
+          "anabolism"
+        ],
+        "confusables": [
+          "anabolism"
+        ],
+        "history": "由希腊语 kata-（向下）加 ballein（投掷）构成，19 世纪末与 anabolism 成对提出；『向下拆』的画面与合成代谢的『向上建』正好成镜像。",
+        "mnemonic": "kata- 是『向下』：把大分子往下拆成小分子、顺便放出能量，就是 catabolism（分解代谢）；健身人群最怕的『掉肌肉』就和它过旺有关。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about human metabolism showing the English word 'Catabolism' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生理学术语；形容词 catabolic 在美国健身内容里能见到（怕训练过度进入 catabolic state 分解状态）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法与 anabolism 仅首音节与重音模式不同，注意区分。",
+          "evidence": [
+            "美国健身说法 catabolic state（分解状态）",
+            "生理学教材的 catabolic pathways（分解途径）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kə ˈtæ bə ˌlɪ zəm",
+          "fastIpa": "kəˈtæbəˌlɪzəm",
+          "notes": "重音在第二音节；开头 ca 弱读 /kə/，别读成『凯』；与 anabolism 的差别只在第一个音节。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss『分解代谢』正确，IPA 为简标，本卡已重标。与 anabolism（本主题第 18 词）互为反义：catabolism 管『拆』（糖原、脂肪、蛋白质分解放能），anabolism 管『建』，拼写只差首字母一带，最易混，靠 ana-=向上建、kata-=向下拆 区分。"
+      }
+    }
+  ]
+}

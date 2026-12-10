@@ -1,0 +1,1205 @@
+{
+  "id": "bacteria-viruses",
+  "accent": "amber",
+  "theme": "细菌病毒",
+  "themeEn": "Bacteria & Viruses",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b039462000000001b01c12a?type=video&xsec_token=ABSdXfNtFbr-E_CQ1cECZFlU1MqCRCOUC2XCXU2C7AWqg=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|细菌病毒的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "vector",
+      "chinese": "传播媒介；载体",
+      "ipa": "ˈvɛktɚ",
+      "image": "vocab/bacteria-viruses/01.webp",
+      "analysis": {
+        "sense": "An organism such as a mosquito or tick that carries a pathogen from one host to another; also anything that delivers something into a system, such as a gene-carrying virus.",
+        "definition": "In disease biology, a living carrier — usually a biting insect — that transmits a pathogen between hosts; in labs, a vehicle used to deliver DNA into cells.",
+        "examples": [
+          "Mosquitoes are the main vector for malaria in the region.",
+          "Scientists used a harmless virus as a vector to deliver the gene into the cells."
+        ],
+        "forms": [
+          "vectors"
+        ],
+        "wordFamily": [
+          {
+            "word": "vector-borne",
+            "pos": "adjective",
+            "chinese": "病媒传播的"
+          },
+          {
+            "word": "vector",
+            "pos": "verb",
+            "chinese": "引导；定向"
+          }
+        ],
+        "synonyms": [
+          "carrier",
+          "transmitter"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "carrier"
+        ],
+        "history": "源自拉丁语 vector（搬运者、携带者），来自 vehere（运送、携带）；本义就是『运东西的人』——蚊子把病原体『运』到下一个人身上，它就是 vector。",
+        "mnemonic": "vector 里有『运』的心：蚊子像一辆小货车，把病原体运来运去，它就是传播媒介。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Vector' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与生物学专业词，日常新闻报道传染病时也常出现；日常口语里普通人更常直接说 mosquitoes spread it。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国疾控中心（CDC）谈虫媒传染病时 vector 是标准术语。",
+          "evidence": [
+            "美国 CDC 官网高频说法 vector-borne diseases（病媒传播疾病）",
+            "美国疫情新闻里常说 mosquitoes are the vector"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvɛk tɚ",
+          "fastIpa": "ˈvɛktɚ",
+          "notes": "重音在第一音节；词尾 -tor 美式读儿化 /tɚ/，别读成『塔』。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss 只写『载体』，在传染病语境里 vector 首先指蚊子、蜱虫这类『传播媒介』，本卡已订正为『传播媒介；载体』。基因工程里它才是实验室用的『载体』。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "bacteria",
+      "chinese": "细菌（复数）",
+      "ipa": "bækˈtɪriə",
+      "image": "vocab/bacteria-viruses/02.webp",
+      "analysis": {
+        "sense": "Tiny single-celled living organisms, found almost everywhere; some are harmless or helpful, and some cause disease. This is the plural form.",
+        "definition": "Microscopic single-celled organisms that can live in soil, water, and the human body; a few kinds cause infections, while most are harmless or even helpful.",
+        "examples": [
+          "Good bacteria in your gut help you digest food.",
+          "The doctor said bacteria were growing in the wound, so she prescribed antibiotics."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "bacterium",
+            "pos": "noun",
+            "chinese": "细菌（单数）"
+          },
+          {
+            "word": "bacterial",
+            "pos": "adjective",
+            "chinese": "细菌的；细菌性的"
+          }
+        ],
+        "synonyms": [
+          "microbes",
+          "germs"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bacterium"
+        ],
+        "history": "源自希腊语 bakterion（小棍子），因为最早在显微镜下看到的细菌多呈杆状；bacteria 本是复数形式，单数是 bacterium，19 世纪才随微生物学进入日常英语。",
+        "mnemonic": "bacteria 是一群『小棍子』（杆菌的杆）：记住它是复数，一群细菌才叫 bacteria。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Bacteria' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用，健康科普里最高频的微生物词之一；口语里美国人也常笼统说 germs。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英完全通用；美国健康科普与新闻里 bacteria 是标准说法。",
+          "evidence": [
+            "美国媒体健康报道的常词 harmful bacteria",
+            "美式发音中 -teria 读 /ˈtɪriə/，带清晰的 r 音"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bæk ˈtɪ ri ə",
+          "fastIpa": "bækˈtɪriə",
+          "notes": "重音在第二音节；开头的 bac 读 /bæk/，别读成『巴克特』一字一顿。"
+        },
+        "usageNotes": "⚠️ bacteria 是复数：一个细菌是 a bacterium（本主题第 09 条），一群才是 bacteria。口语里说『一种细菌』要用 a type of bacteria，别说 a bacteria。来源帖与第 09 条 gloss 同为『细菌』，靠单复数区分。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "virus",
+      "chinese": "病毒",
+      "ipa": "ˈvaɪrəs",
+      "image": "vocab/bacteria-viruses/03.webp",
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "美国新闻里的 respiratory virus",
+            "网络说法 go viral（爆火）源自病毒传播的比喻"
+          ],
+          "explanation": "美英通用；形容词 viral 在美国网络语境里还有『爆火』义（go viral），与医学义靠语境区分。",
+          "status": "shared"
+        },
+        "antonyms": [
+          "bacteria (different kind of germ)"
+        ],
+        "confusables": [
+          "bacteria"
+        ],
+        "definition": "A microscopic particle of genetic material in a protein coat that infects living cells and copies itself, causing disease; by extension, a harmful computer program that spreads the same way.",
+        "examples": [
+          "Colds are caused by viruses, so antibiotics won't help.",
+          "The virus spread quickly through the whole office."
+        ],
+        "forms": [
+          "viruses"
+        ],
+        "history": "直接来自拉丁语 virus，本义是『毒液、黏液』；19 世纪末科学家发现比细菌还小的致病因子时借用了这个老词——先有『毒』的画面，后有显微镜下的实体。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Virus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "mnemonic": "virus 在拉丁语里就是『毒液』：一滴看不见的毒，钻进细胞里复制自己。",
+        "pronunciation": {
+          "fastIpa": "ˈvaɪrəs",
+          "notes": "重音在第一音节；末尾 -rus 读 /rəs/ 弱化，别按来源帖的 ['vaɪras] 读成 a。",
+          "slowIpa": "ˈvaɪ rəs"
+        },
+        "register": {
+          "explanation": "口语与科普都通用；日常说『染上病毒』美国人还会说 pick up a virus / a stomach virus。",
+          "level": "中性"
+        },
+        "sense": "A tiny infectious agent that can only multiply inside living cells and causes illnesses from the common cold to the flu; also, malicious computer software.",
+        "synonyms": [
+          "pathogen (broader term)",
+          "bug (informal)"
+        ],
+        "usageNotes": "virus 不是活细胞，不能用抗生素治：抗生素对付的是 bacteria（细菌），病毒感染靠免疫系统和抗病毒药——这是美国医生最常向病人解释的一句。",
+        "wordFamily": [
+          {
+            "chinese": "病毒的；病毒性的；（网络）爆火的",
+            "pos": "adjective",
+            "word": "viral"
+          },
+          {
+            "chinese": "抗病毒药",
+            "pos": "noun",
+            "word": "antiviral"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "word": "microbe",
+      "chinese": "微生物",
+      "ipa": "ˈmaɪkroʊb",
+      "image": "vocab/bacteria-viruses/04.webp",
+      "analysis": {
+        "sense": "A microscopic living thing — a bacterium, virus, fungus, or similar organism too small to see without a microscope.",
+        "definition": "A general word for any tiny organism you need a microscope to see, including bacteria and many fungi; microbes live everywhere, including inside the human body.",
+        "examples": [
+          "Most microbes in your body are harmless or even helpful.",
+          "Scientists found microbes living deep under the ocean floor."
+        ],
+        "forms": [
+          "microbes"
+        ],
+        "wordFamily": [
+          {
+            "word": "microbial",
+            "pos": "adjective",
+            "chinese": "微生物的"
+          },
+          {
+            "word": "microorganism",
+            "pos": "noun",
+            "chinese": "微生物（正式说法）"
+          }
+        ],
+        "synonyms": [
+          "microorganism",
+          "germ"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bacteria"
+        ],
+        "history": "由希腊语 mikros（小的）加 bios（生命）构成，字面是『微小的生命』；19 世纪微生物学兴起时造出这个词，统称显微镜下才看得见的生物。",
+        "mnemonic": "microbe = micro（微小）+ be（生命）：显微镜下才看得见的小生命，就是微生物。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Microbe' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "科普与新闻里常用，语气比 germ 中性、比 microorganism 口语化；日常聊天里美国人更常说 germs。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国科普写作里 gut microbes（肠道微生物）是高频搭配。",
+          "evidence": [
+            "美国健康科普常写 gut microbes",
+            "microbe 是美国中学科学课的标准词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "maɪ kroʊb",
+          "fastIpa": "ˈmaɪkroʊb",
+          "notes": "两音节，重音在第一音节；micro- 读 /maɪkroʊ/，和 microscope 的开头一样。"
+        },
+        "usageNotes": "microbe 是总称：bacteria（细菌）是 microbe 的一种。来源帖标音把 -crobe 写成带 /aʊ/ 的音，本卡按美式 ˈmaɪkroʊb 重标。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "pathogen",
+      "chinese": "病原体",
+      "ipa": "ˈpæθədʒən",
+      "image": "vocab/bacteria-viruses/05.webp",
+      "analysis": {
+        "sense": "Any microorganism — a bacterium, virus, or fungus — that can cause disease in a person, animal, or plant.",
+        "definition": "A disease-causing agent: the bacteria, viruses, and fungi that make hosts sick, as opposed to the many microbes that are harmless.",
+        "examples": [
+          "Hand washing removes pathogens from your skin.",
+          "The lab tests water samples for dangerous pathogens."
+        ],
+        "forms": [
+          "pathogens"
+        ],
+        "wordFamily": [
+          {
+            "word": "pathogenic",
+            "pos": "adjective",
+            "chinese": "致病的"
+          },
+          {
+            "word": "pathology",
+            "pos": "noun",
+            "chinese": "病理学"
+          }
+        ],
+        "synonyms": [
+          "germ",
+          "disease-causing agent"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "pathogenic"
+        ],
+        "history": "由希腊语 pathos（痛苦、疾病）加 -gen（产生）构成，字面是『产生疾病的东西』；与 pathology（病理学）、sympathy 里的 path- 同源。",
+        "mnemonic": "pathogen = patho（病）+ gen（产生）：专门『制造疾病』的微生物，就是病原体。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Pathogen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与公共卫生专业词，新闻报道疫情时也高频；日常口语里普通人多说 germs。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 CDC 与医院感染控制文件里 pathogen 是标准术语。",
+          "evidence": [
+            "美国 CDC 文件高频词 bloodborne pathogens（血源性病原体）",
+            "美国医院标识里常写 pathogen testing"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpæ θə dʒən",
+          "fastIpa": "ˈpæθədʒən",
+          "notes": "重音在第一音节；path- 读 /pæθ/，舌尖轻触上齿发出 /θ/。"
+        },
+        "usageNotes": "pathogen 是『能致病的微生物』的总称，不等于所有 microbe：绝大多数微生物无害，只有能让你生病的才配叫 pathogen。来源帖标音元音混乱，本卡按美式 ˈpæθədʒən 重标。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "antibiotic",
+      "chinese": "抗生素",
+      "ipa": "ˌæntaɪbaɪˈɑtɪk",
+      "image": "vocab/bacteria-viruses/06.webp",
+      "analysis": {
+        "sense": "A medicine that kills bacteria or stops them from growing, used to treat bacterial infections; it does not work on viruses.",
+        "definition": "A drug made to fight bacteria — it can kill them or stop them multiplying — prescribed for infections like strep throat or pneumonia, but useless against colds and flu.",
+        "examples": [
+          "The doctor prescribed an antibiotic for her ear infection.",
+          "Don't stop taking the antibiotic early, even if you feel better."
+        ],
+        "forms": [
+          "antibiotics"
+        ],
+        "wordFamily": [
+          {
+            "word": "antibacterial",
+            "pos": "adjective",
+            "chinese": "抗菌的"
+          },
+          {
+            "word": "antibiotic resistance",
+            "pos": "noun",
+            "chinese": "抗生素耐药性"
+          }
+        ],
+        "synonyms": [
+          "antibacterial drug"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antiviral"
+        ],
+        "history": "由 anti-（对抗）加希腊语 bios（生命）构成，字面是『对抗（细菌）生命的』；20 世纪青霉素问世后，antibiotic 成为现代医学最具代表性的词之一。",
+        "mnemonic": "anti（对抗）+ biotic（生命）：专门对抗细菌生命的药，就是抗生素。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antibiotic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗语境标准词，日常就医时也天天用；既是名词（药）也是形容词（如 antibiotic cream）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国就医场景里 antibiotic 是必备词。",
+          "evidence": [
+            "美国医生常说 You need an antibiotic for that",
+            "美国药房标识里的 antibiotic ointment（抗生素软膏）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæn taɪ baɪ ˈɑ tɪk",
+          "fastIpa": "ˌæntaɪbaɪˈɑtɪk",
+          "notes": "主重音在第四音节 -ot-；anti- 美式常读 /æntaɪ/，bi 读 /baɪ/。"
+        },
+        "usageNotes": "铁律：antibiotic 只杀 bacteria（细菌），对 virus（病毒）无效——普通感冒是病毒引起的，美国医生不给开抗生素正是这个原因。整个疗程要吃完，半途停药会养出抗药性。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "immune",
+      "chinese": "免疫的",
+      "ipa": "ɪˈmjun",
+      "image": "vocab/bacteria-viruses/07.webp",
+      "analysis": {
+        "sense": "Protected against a disease, because your body has learned to fight it; also, relating to the body's defense system.",
+        "definition": "Having protection against an infection — from a vaccine or a past illness — so the same pathogen cannot easily make you sick again; immune to can also mean unaffected by something.",
+        "examples": [
+          "After getting the vaccine, most people are immune to the disease.",
+          "Kids who had chickenpox are usually immune for life."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "immunity",
+            "pos": "noun",
+            "chinese": "免疫力"
+          },
+          {
+            "word": "immune system",
+            "pos": "noun",
+            "chinese": "免疫系统"
+          },
+          {
+            "word": "immunize",
+            "pos": "verb",
+            "chinese": "使免疫；给…接种"
+          }
+        ],
+        "synonyms": [
+          "protected",
+          "resistant"
+        ],
+        "antonyms": [
+          "vulnerable",
+          "susceptible"
+        ],
+        "confusables": [
+          "immunize"
+        ],
+        "history": "源自拉丁语 immunis（免除义务的），由 in-（不）加 munus（义务、税负）构成；本义是『不用交税的人』，后引申为身体『免于』疾病侵袭。",
+        "mnemonic": "immune 的老本行是『免税』：身体对病原体说『我免交』——疾病这笔『税』收不到它头上，就是免疫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Immune' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；immune to 既可指免疫疾病，也可引申指『对批评/诱惑无动于衷』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国疫苗与健康讨论里 immune 是核心词。",
+          "evidence": [
+            "美国疫苗宣传常说 protect yourself and stay immune",
+            "immune system 是美国健康科普的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪ ˈmjun",
+          "fastIpa": "ɪˈmjun",
+          "notes": "重音在第二音节；-mune 读 /mjun/，先有 /j/ 的滑音再收 /un/。"
+        },
+        "usageNotes": "immune 是形容词：be immune to + 疾病；它的名词是 immunity（免疫力）。来源帖标音的长音 uː 已按美式 ɪˈmjun 统一。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "infection",
+      "chinese": "感染",
+      "ipa": "ɪnˈfɛkʃən",
+      "image": "vocab/bacteria-viruses/08.webp",
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "美国诊所常见诊断 an ear infection",
+            "伤口护理说明里的 signs of infection"
+          ],
+          "explanation": "美英通用；美国就诊时 infection 是医生解释病情的核心词之一。",
+          "status": "shared"
+        },
+        "antonyms": [
+          "sterility",
+          "recovery"
+        ],
+        "confusables": [
+          "inflammation"
+        ],
+        "definition": "The invasion of the body or a body part by disease-causing germs, and the illness that follows; doctors specify the site, as in a chest infection or an ear infection.",
+        "examples": [
+          "The cut got red and swollen — it might be an infection.",
+          "She's on antibiotics for a sinus infection."
+        ],
+        "forms": [
+          "infections"
+        ],
+        "history": "源自拉丁语 inficere（浸入、玷污、毒害），由 in- 加 facere（做）构成；本义是『把坏东西做进（身体）里』——细菌病毒潜入繁殖，就是 infection 的词源画面。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Infection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "mnemonic": "infection 是 in（进入）+ 做坏事：病菌潜入身体里搞破坏，就是感染。",
+        "pronunciation": {
+          "fastIpa": "ɪnˈfɛkʃən",
+          "notes": "重音在第二音节；末尾 -tion 读 /ʃən/ 弱化，别按来源帖的 [ʃan] 读成 a。",
+          "slowIpa": "ɪn ˈfɛk ʃən"
+        },
+        "register": {
+          "explanation": "口语医疗都通用；说部位时用 a + 部位 + infection（ear/chest/sinus infection）是最地道的描述法。",
+          "level": "中性"
+        },
+        "sense": "An illness caused by germs — bacteria or viruses — entering and multiplying in the body, or in one part of it.",
+        "synonyms": [
+          "contamination (of a wound)",
+          "sepsis (severe, medical)"
+        ],
+        "usageNotes": "infection（感染，病原体引起）别和 inflammation（炎症，身体的反应）混：感染常引起炎症，但过敏引起的炎症没有感染。来源帖标音尾音写成 jan，本卡按美式 ɪnˈfɛkʃən 重标。",
+        "wordFamily": [
+          {
+            "chinese": "感染；传染",
+            "pos": "verb",
+            "word": "infect"
+          },
+          {
+            "chinese": "传染性的",
+            "pos": "adjective",
+            "word": "infectious"
+          },
+          {
+            "chinese": "被感染的",
+            "pos": "adjective",
+            "word": "infected"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09",
+      "word": "bacterium",
+      "chinese": "细菌（单数）",
+      "ipa": "bækˈtɪriəm",
+      "image": "vocab/bacteria-viruses/09.webp",
+      "analysis": {
+        "sense": "One single bacterium: a single microscopic single-celled organism. This is the singular form of bacteria.",
+        "definition": "The singular of bacteria — one individual microscopic cell of the kind that lives almost everywhere, some kinds causing disease and many kinds harmless.",
+        "examples": [
+          "A single bacterium can divide into millions within hours.",
+          "This bacterium lives in hot springs where almost nothing else survives."
+        ],
+        "forms": [
+          "bacteria"
+        ],
+        "wordFamily": [
+          {
+            "word": "bacteria",
+            "pos": "noun",
+            "chinese": "细菌（复数）"
+          },
+          {
+            "word": "bacterial",
+            "pos": "adjective",
+            "chinese": "细菌的；细菌性的"
+          }
+        ],
+        "synonyms": [
+          "microbe",
+          "germ"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bacteria"
+        ],
+        "history": "源自希腊语 bakterion（小棍子）的单数形式；显微镜下杆状细菌像小棍子，拉丁语借来作单数 bacterium，复数按拉丁语规则变成 bacteria。",
+        "mnemonic": "bacterium 是『一根小棍子』：一根是 bacterium，一把棍子（复数）就是 bacteria。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Bacterium' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "正式与科学写作里区分单复数时用；日常口语里美国人很少单说一个 bacterium，多用 bacteria 笼统指代。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国科学写作里单复数区分严格，bacterium 是规范单数。",
+          "evidence": [
+            "美国教材写法 a single bacterium",
+            "美式发音词尾 /iəm/ 带 m 音，与 bacteria 区分"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bæk ˈtɪ ri əm",
+          "fastIpa": "bækˈtɪriəm",
+          "notes": "重音在第二音节；词尾 -ium 读 /iəm/，比 bacteria 的词尾多一个 /m/。"
+        },
+        "usageNotes": "⚠️ 本条与第 02 条 bacteria 是同一词的单复数：一个用 bacterium，一群用 bacteria。来源帖特意标注『细菌（单数）』，本卡 gloss 保留这一区分；标音中的双 t 与尾音已按美式重标。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "viral",
+      "chinese": "病毒的；病毒性的",
+      "ipa": "ˈvaɪrəl",
+      "image": "vocab/bacteria-viruses/10.webp",
+      "analysis": {
+        "sense": "Caused by a virus, or relating to a virus — as in a viral infection, which antibiotics cannot cure.",
+        "definition": "Connected with viruses: a viral infection is an illness a virus causes (like the flu), and viral also describes tests, loads, and treatments in virus medicine.",
+        "examples": [
+          "It's a viral infection, so antibiotics won't help.",
+          "The doctor ordered a test for viral pneumonia."
+        ],
+        "forms": [
+          "virally"
+        ],
+        "wordFamily": [
+          {
+            "word": "virus",
+            "pos": "noun",
+            "chinese": "病毒"
+          },
+          {
+            "word": "antiviral",
+            "pos": "adjective",
+            "chinese": "抗病毒的"
+          }
+        ],
+        "synonyms": [
+          "virus-caused"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bacterial"
+        ],
+        "history": "由 virus（拉丁语『毒液』）加形容词后缀 -al 构成，本义就是『病毒的』；这个医学义是它的老本行，20 世纪末才借病毒传播的画面引申出网络爆红义。",
+        "mnemonic": "viral 的老家在医院：先记住『病毒性的』（viral infection），爆红义是从这个画面借走的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Viral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "本卡取医学义，语气专业中性；就医时听懂 viral 还是 bacterial，直接决定医生给不给抗生素。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国医生解释病情时 viral infection 是最高频的说法之一。",
+          "evidence": [
+            "美国医生常说 It's viral, not bacterial",
+            "美国检验报告里的 viral load（病毒载量）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvaɪ rəl",
+          "fastIpa": "ˈvaɪrəl",
+          "notes": "重音在第一音节；vi- 读 /vaɪ/，词尾 -ral 轻读 /rəl/ 并带 r 音。"
+        },
+        "usageNotes": "⚠️ 本条与《社交媒体》主题的 viral 不同义：那条指内容在网上『病毒式传播、爆红』（go viral）；本条是医学义『病毒的、病毒性的』（viral infection 病毒感染）。两条不要互相替换。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "colony",
+      "chinese": "菌落",
+      "ipa": "ˈkɑləni",
+      "image": "vocab/bacteria-viruses/11.webp",
+      "analysis": {
+        "sense": "In a lab, a visible cluster of bacteria or fungi that grew from a single cell on a culture dish; in general use, a group living together in one place.",
+        "definition": "A mass of microbes grown in one spot on a petri dish, all descended from one original cell — scientists count colonies to measure how many bacteria a sample contains.",
+        "examples": [
+          "Each colony on the dish started from a single bacterium.",
+          "The lab counted over a hundred colonies in the water sample."
+        ],
+        "forms": [
+          "colonies"
+        ],
+        "wordFamily": [
+          {
+            "word": "colonize",
+            "pos": "verb",
+            "chinese": "定殖；殖民"
+          },
+          {
+            "word": "bacterial colony",
+            "pos": "noun",
+            "chinese": "细菌菌落"
+          }
+        ],
+        "synonyms": [
+          "cluster",
+          "culture"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "culture"
+        ],
+        "history": "源自拉丁语 colonia（殖民地、定居点），来自 colonus（农夫、定居者）；实验室里一群细菌在培养皿上『定居开荒』长成一团，科学家就借用了这个词。",
+        "mnemonic": "colony 本是『殖民地』：细菌在培养皿上占一块地、安家繁衍，长成的那一团就是菌落。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Colony' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "本卡取微生物学义；colony 的日常义是『殖民地/聚居地』（如 a colony of ants 蚁群），靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国生物实验课里 colony 是培养皿计数的标准词。",
+          "evidence": [
+            "美国实验室常说 count the colonies",
+            "bacterial colony 是美国教材的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑ lə ni",
+          "fastIpa": "ˈkɑləni",
+          "notes": "重音在第一音节；开头的 co 读 /kɑ/，别读成『科』的长音。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss『菌落』是本帖语境义：一团由单个细菌繁殖出的后代。看到 colony 别只想到殖民地——在培养皿和蚂蚁话题里它都是『一群聚居者』。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "host",
+      "chinese": "宿主",
+      "ipa": "hoʊst",
+      "image": "vocab/bacteria-viruses/12.webp",
+      "analysis": {
+        "sense": "The living organism — a person, animal, plant, or cell — in or on which a pathogen, parasite, or virus lives and multiplies.",
+        "definition": "In biology, the body that shelters and feeds another organism: bacteria live in a human host, and a virus must enter a host cell to replicate.",
+        "examples": [
+          "The virus jumps from its animal host to humans.",
+          "A healthy host can often fight off the infection on its own."
+        ],
+        "forms": [
+          "hosts"
+        ],
+        "wordFamily": [
+          {
+            "word": "host cell",
+            "pos": "noun",
+            "chinese": "宿主细胞"
+          },
+          {
+            "word": "host",
+            "pos": "verb",
+            "chinese": "主办；主持"
+          }
+        ],
+        "synonyms": [
+          "carrier organism"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "guest"
+        ],
+        "history": "源自拉丁语 hospes（主人、客人），与 hospital、hotel 同根，都是『接待者』的意思；生物学借它指『接待』病原体住下的那个身体——这位主人并不情愿。",
+        "mnemonic": "host 和 hotel 同根：宿主就是被病原体『住店』的身体，而且这位客人还不付钱。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Host' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "本卡取生物学义；host 的日常义是『主人、主持人、主办方』，是美国口语高频词，靠语境区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；来源帖标音 [həʊst] 是英式读法，美式读 hoʊst，本卡已重标。",
+          "evidence": [
+            "美国疫情报道常说 the virus's animal host",
+            "美国生物课的固定说法 host cell（宿主细胞）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "hoʊst",
+          "fastIpa": "hoʊst",
+          "notes": "只有一个音节；ho- 读 /hoʊ/ 双元音，收尾 /st/ 要发干净。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 是英式 [həʊst]，已按美式 hoʊst 重标。本帖里 host 不是请客的主人，而是被病原体寄居的身体；病毒离开宿主细胞就无法复制。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "antibody",
+      "chinese": "抗体",
+      "ipa": "ˈæntaɪˌbɑdi",
+      "image": "vocab/bacteria-viruses/13.webp",
+      "analysis": {
+        "sense": "A protein the immune system makes to recognize and attack a specific antigen, helping the body destroy that pathogen.",
+        "definition": "A Y-shaped protein produced by immune cells that locks onto a specific invader and marks it for destruction — vaccines work by teaching the body to make antibodies in advance.",
+        "examples": [
+          "After the vaccine, her body produced antibodies against the virus.",
+          "The blood test checks for antibodies to the disease."
+        ],
+        "forms": [
+          "antibodies"
+        ],
+        "wordFamily": [
+          {
+            "word": "antigen",
+            "pos": "noun",
+            "chinese": "抗原"
+          },
+          {
+            "word": "immune system",
+            "pos": "noun",
+            "chinese": "免疫系统"
+          }
+        ],
+        "synonyms": [
+          "immune protein"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antigen"
+        ],
+        "history": "20 世纪初由德语 Antikörper 直译而来：anti-（对抗）加 body（体），字面是『对抗（外来物）的体』；它与 antigen 是免疫学里成对出现的核心词。",
+        "mnemonic": "antibody = anti（对抗）+ body（体）：身体造出来专门对抗入侵者的蛋白质，就是抗体。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antibody' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学专业词，疫苗与体检报道里高频；美国人聊疫苗时 antibody 是必懂词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国疫苗与抗体检测报道里 antibody 是标准词。",
+          "evidence": [
+            "美国新闻常写 antibody test（抗体检测）",
+            "美国医生说 Your body will make antibodies"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈæn taɪ ˌbɑ di",
+          "fastIpa": "ˈæntaɪˌbɑdi",
+          "notes": "主重音在第一音节；anti- 读 /æntaɪ/，body 部分读 /bɑdi/，别读成『波迪』。"
+        },
+        "usageNotes": "antibody（抗体，身体造的武器）和 antigen（抗原，入侵者身上的标记）是一对：先有抗原这个『通缉令照片』，身体才照着造抗体。别把两者说反。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "antigen",
+      "chinese": "抗原",
+      "ipa": "ˈæntɪdʒən",
+      "image": "vocab/bacteria-viruses/14.webp",
+      "analysis": {
+        "sense": "A substance — usually part of a pathogen — that triggers the immune system to react and produce antibodies against it.",
+        "definition": "Any molecule the immune system treats as foreign and worth attacking: antigens sit on the surface of viruses and bacteria, and rapid antigen tests look for them directly.",
+        "examples": [
+          "The rapid antigen test came back positive.",
+          "Vaccines present a harmless antigen so the body can practice its response."
+        ],
+        "forms": [
+          "antigens"
+        ],
+        "wordFamily": [
+          {
+            "word": "antibody",
+            "pos": "noun",
+            "chinese": "抗体"
+          },
+          {
+            "word": "antigen test",
+            "pos": "noun",
+            "chinese": "抗原检测"
+          }
+        ],
+        "synonyms": [
+          "foreign substance"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antibody"
+        ],
+        "history": "由 anti- 加希腊语 -gen（产生）构成的缩合词，本义是『促使（抗体）产生的东西』；名字本身就写明了它的功能：抗原是因，抗体是果。",
+        "mnemonic": "antigen 的名字自带剧本：它一出现，就『催产』抗体——抗原负责触发，抗体负责攻击。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Antigen' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学专业词；疫情期间 antigen test（抗原快筛）让这个词进入了美国千家万户。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人家用快筛盒上印的 antigen test 就是这个词。",
+          "evidence": [
+            "美国药房出售的 at-home antigen tests",
+            "美国学校通知里常写 antigen testing"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈæn tɪ dʒən",
+          "fastIpa": "ˈæntɪdʒən",
+          "notes": "重音在第一音节；-gen 读 /dʒən/，别读成『根』。"
+        },
+        "usageNotes": "antigen test（抗原检测）查的是病原体本身的零件，antibody test（抗体检测）查的是身体留下的免疫记录——一个查『现在有没有』，一个查『以前得过没』。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "resistance",
+      "chinese": "抗性；抗药性",
+      "ipa": "rɪˈzɪstəns",
+      "image": "vocab/bacteria-viruses/15.webp",
+      "analysis": {
+        "sense": "The ability of bacteria to survive and keep growing despite a drug meant to kill them — antibiotic resistance; in general, the act of fighting against something.",
+        "definition": "When bacteria evolve so an antibiotic no longer works on them, that is resistance; doctors call antibiotic resistance one of the biggest threats in modern medicine.",
+        "examples": [
+          "Antibiotic resistance makes some infections very hard to treat.",
+          "Overusing antibiotics speeds up resistance in bacteria."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "resistant",
+            "pos": "adjective",
+            "chinese": "有抗性的；耐药的"
+          },
+          {
+            "word": "resist",
+            "pos": "verb",
+            "chinese": "抵抗；抗拒"
+          }
+        ],
+        "synonyms": [
+          "drug resistance",
+          "immunity (of germs)"
+        ],
+        "antonyms": [
+          "susceptibility",
+          "sensitivity"
+        ],
+        "confusables": [
+          "resistant"
+        ],
+        "history": "源自拉丁语 resistere（站住、顶住），由 re-（回）加 sistere（站立）构成；字面是『顶回去、站着不倒』——细菌顶住了药物，就是抗性。",
+        "mnemonic": "resistance 里有 sist（站）：药物压过来，细菌还站着不倒，这就是抗药性。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Resistance' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "本卡取微生物抗药性义；resistance 的通用义是『抵抗、阻力』，健身与电学语境也常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公共卫生机构把 antibiotic resistance 列为重大威胁，报道极多。",
+          "evidence": [
+            "美国 CDC 常用说法 antibiotic resistance is rising",
+            "美国新闻里的 drug-resistant bacteria（耐药菌）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈzɪs təns",
+          "fastIpa": "rɪˈzɪstəns",
+          "notes": "重音在第二音节；-sis- 读 /zɪs/，别按来源帖读成 /zes/。"
+        },
+        "usageNotes": "⚠️ 来源帖 gloss 只写『抗性』，在本帖细菌语境里它主要指『抗药性』（antibiotic resistance），本卡已补全。来源帖标音把中间元音写成 e，本卡按美式 rɪˈzɪstəns 重标。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "mutation",
+      "chinese": "突变",
+      "ipa": "mjuˈteɪʃən",
+      "image": "vocab/bacteria-viruses/16.webp",
+      "analysis": {
+        "sense": "A permanent change in the genetic code of an organism or virus, which can make it behave differently — for example, spread faster.",
+        "definition": "A random change in DNA or RNA that is passed on when a cell or virus copies itself; most mutations do nothing, but some create new variants.",
+        "examples": [
+          "A mutation made this version of the virus spread faster.",
+          "Scientists track each new mutation in the virus's genes."
+        ],
+        "forms": [
+          "mutations"
+        ],
+        "wordFamily": [
+          {
+            "word": "mutate",
+            "pos": "verb",
+            "chinese": "突变；变异"
+          },
+          {
+            "word": "mutant",
+            "pos": "noun",
+            "chinese": "突变体；变种"
+          }
+        ],
+        "synonyms": [
+          "genetic change",
+          "variation"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "mutagen"
+        ],
+        "history": "源自拉丁语 mutatio（变化），来自 mutare（改变），与 mutual 里的『交换、改变』同根；基因在复制时『改了一个字』，就是突变。",
+        "mnemonic": "mutation 的核心就是 change：基因抄写时改错一个字，新版本就诞生了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Mutation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "科普与新闻里高频，疫情报道让 mutation 成为美国大众熟词；语气中性偏专业。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国疫情报道里 mutation 与 variant 是成对高频词。",
+          "evidence": [
+            "美国新闻常写 a new mutation in the virus",
+            "美国科普说法 random mutations drive evolution"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mju ˈteɪ ʃən",
+          "fastIpa": "mjuˈteɪʃən",
+          "notes": "重音在第二音节；开头 mu- 读 /mju/ 带滑音，-ta- 读 /teɪ/。"
+        },
+        "usageNotes": "mutation（突变，基因层面的改变）是过程和事件，variant（变异株）是突变积累出的结果：先有突变，才有新变异株。来源帖标音缺 /ɪ/ 等细节，已按美式重标。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "toxin",
+      "chinese": "毒素",
+      "ipa": "ˈtɑksɪn",
+      "image": "vocab/bacteria-viruses/17.webp",
+      "analysis": {
+        "sense": "A poisonous substance made by a living organism — some bacteria release toxins that damage the body and cause symptoms.",
+        "definition": "A poison produced by bacteria, plants, or animals: bacterial toxins, not always the bacteria themselves, are what make people feel sick in many infections and food poisoning.",
+        "examples": [
+          "The bacteria release a toxin that causes severe stomach pain.",
+          "This toxin attacks the nervous system."
+        ],
+        "forms": [
+          "toxins"
+        ],
+        "wordFamily": [
+          {
+            "word": "toxic",
+            "pos": "adjective",
+            "chinese": "有毒的"
+          },
+          {
+            "word": "toxicity",
+            "pos": "noun",
+            "chinese": "毒性"
+          }
+        ],
+        "synonyms": [
+          "poison",
+          "venom (animal-made)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "poison"
+        ],
+        "history": "源自希腊语 toxikon（箭毒），来自 toxon（弓）；古希腊人把毒涂在箭头上，toxin 的老本行就是『箭上的毒』，后专指生物产生的毒物。",
+        "mnemonic": "toxin 出身于箭头上的毒：细菌造出来的毒物，就是 toxin。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Toxin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学与食品安全语境标准词；日常夸张说法里的 detox（排毒）与它同根但语境不同。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国食品安全报道里 bacterial toxin 是常见说法。",
+          "evidence": [
+            "美国食源性疾病报道常写 a toxin produced by the bacteria",
+            "美国医生说 The toxin is what makes you sick"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtɑk sɪn",
+          "fastIpa": "ˈtɑksɪn",
+          "notes": "重音在第一音节；tox- 读 /tɑk/，-in 读 /sɪn/ 别读成『辛』的重音。"
+        },
+        "usageNotes": "toxin 专指『生物产生的』毒（细菌、动植物），化学合成的毒物用 poison 更合适；蛇毒液作为名词还常说 venom。来源帖标音用 o，已按美式 ˈtɑksɪn 重标。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "lysosome",
+      "chinese": "溶酶体",
+      "ipa": "ˈlaɪsəˌsoʊm",
+      "image": "vocab/bacteria-viruses/18.webp",
+      "analysis": {
+        "sense": "A small sac inside a cell filled with enzymes that break down waste, worn-out parts, and invading germs — the cell's cleanup crew.",
+        "definition": "An organelle inside cells that digests waste and destroys swallowed bacteria with powerful enzymes; without lysosomes, garbage would pile up inside the cell.",
+        "examples": [
+          "Lysosomes break down old cell parts and recycle the pieces.",
+          "Inside the cell, a lysosome can digest an invading bacterium."
+        ],
+        "forms": [
+          "lysosomes"
+        ],
+        "wordFamily": [
+          {
+            "word": "enzyme",
+            "pos": "noun",
+            "chinese": "酶"
+          },
+          {
+            "word": "lysozyme",
+            "pos": "noun",
+            "chinese": "溶菌酶"
+          }
+        ],
+        "synonyms": [
+          "digestive sac (of a cell)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "lysozyme"
+        ],
+        "history": "由希腊语 lysis（溶解、分解）加 soma（体）构成，字面是『负责溶解的小体』；20 世纪 50 年代发现这种细胞器时，按它的消化功能命了名。",
+        "mnemonic": "lysosome = lyso（溶解）+ some（小体）：细胞里专门溶解垃圾的小体，就是溶酶体。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Lysosome' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "细胞生物学专业词，美国高中与大学生物课必学；日常口语几乎不用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国生物教材里 lysosome 是细胞器清单的固定成员。",
+          "evidence": [
+            "美国生物课常说 the lysosome is the cell's cleanup crew",
+            "美式发音 -some 读 /soʊm/"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlaɪ sə ˌsoʊm",
+          "fastIpa": "ˈlaɪsəˌsoʊm",
+          "notes": "主重音在第一音节；-some 读 /soʊm/，别按来源帖读成 /suːm/。"
+        },
+        "usageNotes": "⚠️ 最易混的一对：lysosome 是『溶酶体』（细胞器，装酶的囊），lysozyme 是『溶菌酶』（一种能溶细菌的酶，眼泪唾液里有）。来源帖 gloss 溶酶体对应 lysosome，没写错；其标音尾音失真，已重标。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "replicate",
+      "chinese": "复制",
+      "ipa": "ˈrɛpləˌkeɪt",
+      "image": "vocab/bacteria-viruses/19.webp",
+      "analysis": {
+        "sense": "To make exact copies of yourself or itself — what a virus or bacterium does when it multiplies inside a host; also, to repeat a study or result.",
+        "definition": "For viruses, to produce new copies inside a host cell until the cell bursts or releases them; in science generally, to reproduce an experiment or finding.",
+        "examples": [
+          "The virus replicates quickly inside the nose and throat.",
+          "A single bacterium can replicate every twenty minutes."
+        ],
+        "forms": [
+          "replicates",
+          "replicated",
+          "replicating"
+        ],
+        "wordFamily": [
+          {
+            "word": "replication",
+            "pos": "noun",
+            "chinese": "复制（过程）"
+          },
+          {
+            "word": "replica",
+            "pos": "noun",
+            "chinese": "复制品；仿制品"
+          }
+        ],
+        "synonyms": [
+          "copy",
+          "multiply",
+          "reproduce"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "duplicate"
+        ],
+        "history": "源自拉丁语 replicare（折回、重复），由 re-（再）加 plicare（折叠）构成；本义是『再折一次』，引申为照原样再做一份——复制就是这样来的。",
+        "mnemonic": "replicate 是『照着再折一份』：病毒在细胞里一份变两份、两份变四份，就是复制。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Replicate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "生物学与科研语境高频；美国疫情科普里 virus replicates 是核心句型。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国科普报道病毒增殖时 replicate 是标准动词。",
+          "evidence": [
+            "美国科普常写 the virus replicates in the airways",
+            "科研新闻里的 replicate the study（重复实验）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛ plə ˌkeɪt",
+          "fastIpa": "ˈrɛpləˌkeɪt",
+          "notes": "主重音在第一音节；中间 -pli- 弱读 /plə/，别读成来源帖那样一字一顿。"
+        },
+        "usageNotes": "⚠️ 来源帖标音漏掉中间的弱读 /ə/，本卡按美式 ˈrɛpləˌkeɪt 重标。病毒自己不会复制——它要钻进 host cell（宿主细胞）借别人的机器复制，这正是它和细菌最大的不同。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "pathogenic",
+      "chinese": "致病的",
+      "ipa": "ˌpæθəˈdʒɛnɪk",
+      "image": "vocab/bacteria-viruses/20.webp",
+      "analysis": {
+        "sense": "Able to cause disease — used for bacteria, viruses, and other microbes that make people, animals, or plants sick.",
+        "definition": "Disease-causing: a pathogenic bacterium is one that harms its host, unlike the many harmless or helpful bacteria living on and in us.",
+        "examples": [
+          "Only a few of these bacteria are pathogenic to humans.",
+          "The test checks whether the strain is pathogenic."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "pathogen",
+            "pos": "noun",
+            "chinese": "病原体"
+          },
+          {
+            "word": "pathogenicity",
+            "pos": "noun",
+            "chinese": "致病性"
+          }
+        ],
+        "synonyms": [
+          "disease-causing",
+          "harmful (of microbes)"
+        ],
+        "antonyms": [
+          "harmless",
+          "nonpathogenic"
+        ],
+        "confusables": [
+          "pathogen"
+        ],
+        "history": "由希腊语 pathos（疾病）加 -genic（产生的）构成，字面是『能产生疾病的』；它是 pathogen（病原体）对应的形容词，19 世纪细菌学说兴起时进入医学英语。",
+        "mnemonic": "pathogenic 是 pathogen 的形容词版：pathogen 是『致病的东西』，pathogenic 是『致病的』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about bacteria and viruses showing the English word 'Pathogenic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学专业形容词，检验报告与论文高频；日常口语里普通人会说 It can make you sick。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国实验室报告描述菌株时 pathogenic 是标准用词。",
+          "evidence": [
+            "美国检验报告常写 pathogenic bacteria detected",
+            "美式发音 -gen- 读 /dʒɛn/，重音在此"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌpæ θə ˈdʒɛ nɪk",
+          "fastIpa": "ˌpæθəˈdʒɛnɪk",
+          "notes": "主重音在第三音节 -gen-；-nic 读 /nɪk/ 收尾干净。"
+        },
+        "usageNotes": "本条是第 05 条 pathogen 的形容词搭档：名词说『病原体』，形容词说『致病的』。来源帖标音把 -gen- 的元音写成 eɪ 一类音，本卡按美式 ˌpæθəˈdʒɛnɪk 重标。"
+      }
+    }
+  ]
+}

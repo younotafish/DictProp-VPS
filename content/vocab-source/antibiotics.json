@@ -1,0 +1,850 @@
+{
+  "id": "antibiotics",
+  "accent": "emerald",
+  "theme": "各种抗生素",
+  "themeEn": "Antibiotics",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6aed2ca3000000002802267f?type=video&xsec_token=ABDn9XuvCBFvBrkCMpLJsY7irMyCj4VUG5Ea1UHSK8TuU=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|各种抗生素英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处字符损坏、个别释义有误，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "trimethoprim",
+      "chinese": "甲氧苄啶",
+      "ipa": "traɪˈmɛθəprɪm",
+      "image": "vocab/antibiotics/01.webp",
+      "analysis": {
+        "sense": "An antibacterial drug that blocks bacteria from making folate, most often combined with sulfamethoxazole to treat urinary and other infections.",
+        "definition": "A folate-blocking antibacterial, usually paired with sulfamethoxazole (the combination is sold as Bactrim) for urinary tract infections and certain other bacterial infections.",
+        "examples": [
+          "The lab report said the bacteria were resistant to trimethoprim, so the doctor switched antibiotics.",
+          "Trimethoprim is usually prescribed together with sulfamethoxazole rather than on its own."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "trimethoprim-sulfamethoxazole",
+            "pos": "noun",
+            "chinese": "复方新诺明（甲氧苄啶+磺胺甲噁唑）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "sulfamethoxazole"
+        ],
+        "history": "名字来自它的化学结构：tri-（三）+ methoxy（甲氧基）+ pyrimidine（嘧啶环）拼合而成——三个甲氧基挂在一个嘧啶环上，就是 trimethoprim 这个名字的由来。",
+        "mnemonic": "把名字拆开记：tri（三）+ meth（甲基）+ prim（嘧啶）：三甲氧基嘧啶，就是甲氧苄啶。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Trimethoprim' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国药房里 Bactrim 的成分栏写的就是 trimethoprim-sulfamethoxazole"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "traɪ ˈmɛ θə prɪm",
+          "fastIpa": "traɪˈmɛθəprɪm",
+          "notes": "重音在第二音节；meth 读 /mɛθ/，齿间音 /θ/ 要咬舌尖，别读成『麦斯』。"
+        },
+        "usageNotes": "它最常见的身份是复方药的一半：和 sulfamethoxazole（磺胺甲噁唑）合起来就是美国人熟知的 Bactrim。来源帖标音在 θ 后混入了多余字符，本卡已按标准美式重标。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "penicillin",
+      "chinese": "青霉素",
+      "ipa": "ˌpɛnəˈsɪlɪn",
+      "image": "vocab/antibiotics/02.webp",
+      "analysis": {
+        "sense": "The original antibiotic, discovered from Penicillium mold, and the family name for a whole class of bacteria-killing drugs.",
+        "definition": "A landmark antibiotic obtained originally from Penicillium mold; the name also covers its many derivatives used against strep, syphilis, and other bacterial infections.",
+        "examples": [
+          "Penicillin changed medicine forever when it reached patients in the 1940s.",
+          "Before prescribing penicillin, the nurse always asks whether you have a penicillin allergy."
+        ],
+        "forms": [
+          "penicillins"
+        ],
+        "wordFamily": [
+          {
+            "word": "penicillinase",
+            "pos": "noun",
+            "chinese": "青霉素酶（细菌分解青霉素的酶）"
+          },
+          {
+            "word": "penicillin-resistant",
+            "pos": "adjective",
+            "chinese": "耐青霉素的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ampicillin"
+        ],
+        "history": "源自拉丁语 penicillum（小刷子）：产这种抗生素的霉菌 Penicillium 在显微镜下像一把小刷子。1928 年 Fleming 发现它，人类自此有了第一种真正的抗生素。",
+        "mnemonic": "penicillin 里藏着 pencil 的亲戚 penicillum（小刷子）：刷子一样的霉菌，产出了青霉素。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Penicillin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国诊所问诊的固定问题之一就是 Are you allergic to penicillin?"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌpɛ nə ˈsɪ lɪn",
+          "fastIpa": "ˌpɛnəˈsɪlɪn",
+          "notes": "重音在第三音节 -cil-；开头 pe 读 /pɛ/ 弱化，别读成『派尼』。"
+        },
+        "usageNotes": "penicillin 既是具体药名，也是整个『青霉素类』的家族名；本帖后面的 amoxicillin、ampicillin 都是它的后代。用药前美国诊所必问 penicillin allergy（青霉素过敏），这句要听懂。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "amoxicillin",
+      "chinese": "阿莫西林",
+      "ipa": "əˌmɑksəˈsɪlɪn",
+      "image": "vocab/antibiotics/03.webp",
+      "analysis": {
+        "sense": "A widely used penicillin-type antibiotic taken by mouth for ear, sinus, throat, and dental infections.",
+        "definition": "A semi-synthetic penicillin antibiotic absorbed well by mouth, among the most commonly prescribed antibiotics in the United States for ear infections, sinusitis, and strep throat.",
+        "examples": [
+          "The pediatrician prescribed amoxicillin for my daughter's ear infection.",
+          "Amoxicillin is usually the first antibiotic American dentists reach for after a tooth extraction."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "amoxicillin-clavulanate",
+            "pos": "noun",
+            "chinese": "阿莫西林-克拉维酸复方（奥格门汀）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ampicillin"
+        ],
+        "history": "半合成青霉素：在 penicillin 的骨架上加了 amino（氨基）和 hydroxy（羟基）基团，名字就是 a(mino) + (hydr)ox(y) + (pen)icillin 的拼合，改造目的是让它能口服、吸收更好。",
+        "mnemonic": "amoxicillin = 青霉素（-cillin）前面加了料：记住词尾 -cillin 就认出它是青霉素家族。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Amoxicillin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国儿科诊所开耳炎处方时 amoxicillin 是出现频率最高的药名之一"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˌmɑk sə ˈsɪ lɪn",
+          "fastIpa": "əˌmɑksəˈsɪlɪn",
+          "notes": "开头 a 弱读 /ə/；重音在 -cil-；-cillin 一律读 /ˈsɪlɪn/，是所有青霉素类药名的共同尾音。"
+        },
+        "usageNotes": "美国最常开的抗生素之一，儿科耳炎、鼻窦炎高频出现。注意和 ampicillin 只差一个字母段：amOxicillin 多了 ox，口服吸收更好，两者别混。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "imipenem",
+      "chinese": "亚胺培南",
+      "ipa": "ˌɪmɪˈpɛnəm",
+      "image": "vocab/antibiotics/04.webp",
+      "analysis": {
+        "sense": "A very broad-spectrum hospital antibiotic of the carbapenem class, given by IV for serious infections.",
+        "definition": "A powerful carbapenem antibiotic given intravenously in hospitals, almost always combined with cilastatin, and reserved for severe or drug-resistant infections.",
+        "examples": [
+          "Because the infection was resistant to standard drugs, the ICU team switched her to imipenem.",
+          "Imipenem is a hospital-only antibiotic — you will never get it as a take-home pill."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "imipenem-cilastatin",
+            "pos": "noun",
+            "chinese": "亚胺培南-西司他丁复方（注射用复方制剂）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "meropenem"
+        ],
+        "history": "名字由 imi-（亚胺基）+ penem（培南环，即碳青霉烯类的 β-内酰胺环骨架）拼成；-penem 这个词尾就是它所属家族的姓，同族的还有 meropenem（美罗培南）。",
+        "mnemonic": "看到 -penem 就想『培南』：imipenem、meropenem 都是医院里的重症王牌药。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Imipenem' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国医院药房的 Primaxin 标签上成分写的是 imipenem-cilastatin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌɪ mɪ ˈpɛ nəm",
+          "fastIpa": "ˌɪmɪˈpɛnəm",
+          "notes": "重音在 -pe-；词尾 -penem 读 /ˈpɛnəm/，是碳青霉烯类药名的共同词尾。"
+        },
+        "usageNotes": "它几乎从不单独出现：处方和药瓶上写的是 imipenem-cilastatin（西司他丁保护它不被肾脏分解）。属于医院静脉用药，日常门诊见不到。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "ampicillin",
+      "chinese": "氨苄西林",
+      "ipa": "ˌæmpəˈsɪlɪn",
+      "image": "vocab/antibiotics/05.webp",
+      "analysis": {
+        "sense": "An early penicillin-type antibiotic, the predecessor of amoxicillin, still used in hospitals and for certain infections in pregnancy.",
+        "definition": "A penicillin-class antibiotic developed in the 1960s; amoxicillin was later created from it for better absorption by mouth, but ampicillin is still used by IV and for group B strep in labor.",
+        "examples": [
+          "The hospital gave her IV ampicillin during labor to protect the baby from group B strep.",
+          "Ampicillin came first; amoxicillin is its better-absorbed cousin."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ampicillin-sulbactam",
+            "pos": "noun",
+            "chinese": "氨苄西林-舒巴坦复方"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "amoxicillin"
+        ],
+        "history": "名字是 a(mino) + (benzyl)penicillin 的缩合：氨苄基青霉素。它是 1960 年代的突破——青霉素家族第一次能对付不少革兰阴性菌，后来才有了口服更好的 amoxicillin。",
+        "mnemonic": "ampicillin 里有个 amp：像放大器一样把青霉素的抗菌谱『放大』了一圈。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Ampicillin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国产房预防新生儿 B 组链球菌感染时常用 IV ampicillin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæm pə ˈsɪ lɪn",
+          "fastIpa": "ˌæmpəˈsɪlɪn",
+          "notes": "重音在 -cil-；开头 amp 读 /æmp/ 嘴巴张开，别和 amoxicillin 的弱读开头混。"
+        },
+        "usageNotes": "⚠️ 与 amoxicillin 是全帖最容易混的一对：ampicillin 拼写里有 p、没有 ox；口服吸收差，所以医院里多见它的静脉剂型。来源帖 gloss『氨苄西林』无误。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "vancomycin",
+      "chinese": "万古霉素",
+      "ipa": "ˌvæŋkəˈmaɪsɪn",
+      "image": "vocab/antibiotics/06.webp",
+      "analysis": {
+        "sense": "A powerful antibiotic reserved for serious infections, especially MRSA and severe gut infections caused by C. diff.",
+        "definition": "A glycopeptide antibiotic used for hard-to-treat infections such as MRSA; given by IV in hospitals, or by mouth for C. difficile infections in the gut.",
+        "examples": [
+          "When the wound turned out to be MRSA, the team started IV vancomycin right away.",
+          "Oral vancomycin is one of the standard treatments for a C. diff infection."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "vancomycin-resistant",
+            "pos": "adjective",
+            "chinese": "耐万古霉素的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "gentamicin"
+        ],
+        "history": "名字据说来自 vanquish（征服、战胜）：1950 年代它从婆罗洲土壤的放线菌里分离出来，对当时无药可治的耐药葡萄球菌所向披靡，研发者便以『征服』为它命名。",
+        "mnemonic": "vancomycin 开头是 vanquish（征服）：专治别的药打不过的耐药菌，所以叫『万古霉素』也像『万胜霉素』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Vancomycin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国医院 MRSA 治疗指南里 vancomycin 长期是首选药名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌvæŋ kə ˈmaɪ sɪn",
+          "fastIpa": "ˌvæŋkəˈmaɪsɪn",
+          "notes": "开头 van 读 /væŋ/，带鼻音 /ŋ/；-mycin 读 /ˈmaɪsɪn/，重音在这里。"
+        },
+        "usageNotes": "来源帖标音把 /ŋk/ 误写成 g、又用 oo 拼 /uː/，本卡已重标。它是医院重症常用药；vancomycin-resistant（如 VRE 耐万古霉素肠球菌）是院内感染新闻里的高频词。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "cefuroxime",
+      "chinese": "头孢呋辛",
+      "ipa": "ˌsɛfjʊˈrɑksim",
+      "image": "vocab/antibiotics/07.webp",
+      "analysis": {
+        "sense": "A second-generation cephalosporin antibiotic used for sinus, ear, lung, and skin infections.",
+        "definition": "A cephalosporin antibiotic (brand name Ceftin in its oral form) used for bronchitis, sinus infections, and Lyme disease in its early stage, among others.",
+        "examples": [
+          "The urgent care doctor prescribed cefuroxime for his stubborn sinus infection.",
+          "Cefuroxime axetil is the pill form; the same drug is also given by IV in hospitals."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "cefuroxime axetil",
+            "pos": "noun",
+            "chinese": "头孢呋辛酯（口服剂型）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ceftriaxone"
+        ],
+        "history": "头孢类药名都姓 cef-：源自顶头孢霉 Cephalosporium（1945 年在撒丁岛海边污水中发现）。cefuroxime 的后半段来自它结构里的呋喃（fur）与肟（oxime）基团。",
+        "mnemonic": "cef- 是头孢家的姓：cefuroxime、ceftriaxone 见面先认 cef-，再分后面。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Cefuroxime' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国药房 Ceftin 的通用名标注就是 cefuroxime axetil"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌsɛf jʊ ˈrɑk sim",
+          "fastIpa": "ˌsɛfjʊˈrɑksim",
+          "notes": "开头 cef- 读 /sɛf/；重音在 -rox-；词尾 -xime 读 /ksim/，别读成『西米』。"
+        },
+        "usageNotes": "口服剂型全名 cefuroxime axetil，美国品牌名 Ceftin。来源帖标音含英式 /ɒ/ 且词尾失真，本卡按美式重标。对青霉素过敏的人用头孢需先问医生，两类药有交叉过敏的可能。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "clindamycin",
+      "chinese": "克林霉素",
+      "ipa": "ˌklɪndəˈmaɪsɪn",
+      "image": "vocab/antibiotics/08.webp",
+      "analysis": {
+        "sense": "An antibiotic used for skin, dental, and anaerobic infections, and a common alternative for people allergic to penicillin.",
+        "definition": "A lincosamide antibiotic effective against many skin and dental infections and bacteria that live without oxygen; available as pills, IV, and a skin gel for acne.",
+        "examples": [
+          "Because he's allergic to penicillin, the dentist prescribed clindamycin instead.",
+          "Clindamycin gel is a familiar prescription for stubborn acne."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "clindamycin phosphate",
+            "pos": "noun",
+            "chinese": "克林霉素磷酸酯（外用剂型成分）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "clarithromycin"
+        ],
+        "history": "它是 lincomycin（林可霉素）的氯代改造版：名字 clin- 正来自 lincomycin 的改造——在原分子上加一个氯（chloro），抗菌力大增。林可霉素的名字则来自发现地内布拉斯加州 Lincoln 市郊的土壤。",
+        "mnemonic": "clindamycin 是 lincomycin 的『升级版』：clin 还是那个 lin，只是加了氯、更强了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Clindamycin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国牙科对青霉素过敏患者的常用替代处方就是 clindamycin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌklɪn də ˈmaɪ sɪn",
+          "fastIpa": "ˌklɪndəˈmaɪsɪn",
+          "notes": "重音在 -my-；开头 clin 读 /klɪn/ 短促，别拖长。"
+        },
+        "usageNotes": "痤疮药膏和牙科处方里都很常见（美国品牌 Cleocin）。注意别和同帖的 clarithromycin 混：一个是克林霉素，一个是克拉霉素，只差几个字母。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "ceftriaxone",
+      "chinese": "头孢曲松",
+      "ipa": "ˌsɛftraɪˈæksoʊn",
+      "image": "vocab/antibiotics/09.webp",
+      "analysis": {
+        "sense": "A long-acting cephalosporin given as a once-a-day shot or IV, common in ERs for pneumonia and other serious infections.",
+        "definition": "A third-generation cephalosporin (brand name Rocephin) given by injection once a day, widely used in emergency rooms for pneumonia, meningitis, and gonorrhea.",
+        "examples": [
+          "The ER treated her pneumonia with a daily shot of ceftriaxone.",
+          "One dose of ceftriaxone is the standard first treatment for gonorrhea in the US."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ceftriaxone sodium",
+            "pos": "noun",
+            "chinese": "头孢曲松钠（注射剂型成分）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "cefuroxime"
+        ],
+        "history": "同样姓 cef-（头孢霉家族）；名字中段的 -tri- 来自它结构里的三嗪（triazine）环，-axone 是这一代头孢的命名尾段。1980 年代问世后因一天一针、不用频繁给药而风靡急诊室。",
+        "mnemonic": "cef + tri（三嗪环）：ceftriaxone，一天一针的头孢曲松。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Ceftriaxone' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国急诊科肺炎与淋病治疗指南里 ceftriaxone 都是核心药名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌsɛf traɪ ˈæk soʊn",
+          "fastIpa": "ˌsɛftraɪˈæksoʊn",
+          "notes": "重音在 -ax-；cef- 读 /sɛf/；-one 结尾读 /oʊn/。"
+        },
+        "usageNotes": "它没有口服版，只有针剂；美国品牌名 Rocephin。与同帖 cefuroxime 的区别：ceftriaxone 是第三代、打针用，cefuroxime 是第二代、有口服片。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "metronidazole",
+      "chinese": "甲硝唑",
+      "ipa": "ˌmɛtrəˈnaɪdəˌzoʊl",
+      "image": "vocab/antibiotics/10.webp",
+      "analysis": {
+        "sense": "An antibiotic that also kills parasites, famous under the brand name Flagyl, used for gut, dental, and gynecological infections.",
+        "definition": "A nitroimidazole drug that kills anaerobic bacteria and certain parasites; used for C. diff, bacterial vaginosis, dental infections, and giardia, and well known by its old brand name Flagyl.",
+        "examples": [
+          "The dentist added metronidazole to cover the bacteria that live without oxygen.",
+          "A classic warning with metronidazole: don't drink alcohol while taking it."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "metformin"
+        ],
+        "history": "纯化学命名：me(thyl)（甲基）+ (ni)tro（硝基）+ (imid)azole（咪唑环）层层拼合，1950 年代末在法国问世，最初治滴虫，后来发现对厌氧菌同样致命。",
+        "mnemonic": "metronidazole 太长就拆段背：metro-nida-zole，三段式，和地铁一节节车厢一样。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Metronidazole' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国药房 Flagyl 的通用名就是 metronidazole"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌmɛ trə ˈnaɪ də ˌzoʊl",
+          "fastIpa": "ˌmɛtrəˈnaɪdəˌzoʊl",
+          "notes": "重音在 -ni-；词尾 -zole 读 /zoʊl/；全词五个音节，慢读拆开就不难。"
+        },
+        "usageNotes": "⚠️ 服药期间不能喝酒是它最有名的医嘱（会引起剧烈不适）。它和治糖尿病的 metformin（二甲双胍）名字像、用途完全不同，是药房著名的易混对。美国老品牌名 Flagyl 知名度极高。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "ciprofloxacin",
+      "chinese": "环丙沙星",
+      "ipa": "ˌsɪprəˈflɑksəsɪn",
+      "image": "vocab/antibiotics/11.webp",
+      "analysis": {
+        "sense": "A fluoroquinolone antibiotic, famous as Cipro, once front-page news as the anthrax drug after 2001.",
+        "definition": "A broad-spectrum fluoroquinolone (brand name Cipro) used for urinary, gut, and certain lung infections; doctors now save it for cases without simpler options because of its side-effect profile.",
+        "examples": [
+          "Ciprofloxacin — everyone just calls it Cipro — was the antibiotic stockpiled during the anthrax scare.",
+          "For a simple bladder infection, guidelines now prefer safer drugs over ciprofloxacin."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "levofloxacin"
+        ],
+        "history": "名字里的 cipro- 来自它结构上的环丙基（cyclopropyl），后半段 -floxacin 是氟喹诺酮（fluoroquinolone）家族的统一词尾：带氟的喹诺酮，词尾都姓 floxacin。",
+        "mnemonic": "全家姓 floxacin：cipro- 是环丙基的身份证，环丙沙星就靠它认。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Ciprofloxacin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国新闻和 FDA 警告里都直接用简称 Cipro 指 ciprofloxacin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌsɪ prə ˈflɑk sə sɪn",
+          "fastIpa": "ˌsɪprəˈflɑksəsɪn",
+          "notes": "开头 ci 读 /sɪ/；重音在 -flox-；-floxacin 是氟喹诺酮类的共同词尾。"
+        },
+        "usageNotes": "美国人几乎只叫它简称 Cipro；2001 年炭疽邮件事件后它一度家喻户晓。因肌腱、神经等副作用风险，FDA 要求它退居二线——普通感染先用更安全的药。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "gentamicin",
+      "chinese": "庆大霉素",
+      "ipa": "ˌdʒɛntəˈmaɪsɪn",
+      "image": "vocab/antibiotics/12.webp",
+      "analysis": {
+        "sense": "An aminoglycoside antibiotic given by IV or as eye and ear drops, used for serious infections, with hearing and kidney risks doctors watch closely.",
+        "definition": "An older injectable antibiotic from the aminoglycoside family, still used in hospitals and in antibiotic eye drops; blood levels are monitored because it can affect the kidneys and hearing.",
+        "examples": [
+          "The newborn received gentamicin in the NICU while the cultures were pending.",
+          "Gentamicin eye drops are a standard prescription for bacterial pink eye."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "gentamicin sulfate",
+            "pos": "noun",
+            "chinese": "硫酸庆大霉素（常用盐形式）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "vancomycin"
+        ],
+        "history": "拼写藏着出身：它由小单孢菌 Micromonospora 产生，所以按惯例拼 -micin（i）；链霉菌 Streptomyces 产的才拼 -mycin（y）。中文名『庆大』据传源于庆祝九大召开之年研制成功的时代印记。",
+        "mnemonic": "gentamicin 用 i 不用 y：i 代表小单孢菌（Micromonospora），这是药学界著名的拼写暗号。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Gentamicin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国医院新生儿科经验性治疗的经典组合是 ampicillin 加 gentamicin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌdʒɛn tə ˈmaɪ sɪn",
+          "fastIpa": "ˌdʒɛntəˈmaɪsɪn",
+          "notes": "开头 gen 读 /dʒɛn/；重音在 -my-。注意拼写是 -micin（i），不是 -mycin。"
+        },
+        "usageNotes": "⚠️ 本词拼写最易错：gentamicin 的 -micin 是 i。来源帖标音漏了中间的弱读 /ə/，本卡已补。它是氨基糖苷类，用药时医院会抽血监测浓度，保护肾脏和听力。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "levofloxacin",
+      "chinese": "左氧氟沙星",
+      "ipa": "ˌlɛvəˈflɑksəsɪn",
+      "image": "vocab/antibiotics/13.webp",
+      "analysis": {
+        "sense": "The left-handed half of ofloxacin, sold as Levaquin, a strong fluoroquinolone for pneumonia and complicated infections.",
+        "definition": "A fluoroquinolone antibiotic (brand name Levaquin) that is the active left-handed isomer of ofloxacin, used for pneumonia, sinus, and urinary infections when other drugs won't do.",
+        "examples": [
+          "With two antibiotics already failed, the doctor moved him to levofloxacin for the pneumonia.",
+          "Levofloxacin is basically the stronger, purified half of the older ofloxacin."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ofloxacin",
+            "pos": "noun",
+            "chinese": "氧氟沙星（左氧氟沙星的母体药）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ofloxacin"
+        ],
+        "history": "levo- 是拉丁语『左』：ofloxacin 分子有左右两种镜像（旋光异构体），单独提纯出左旋的那一半，就是 levofloxacin——药效更强、剂量减半。",
+        "mnemonic": "levo = 左：左旋的那一半氧氟沙星，就是左氧氟沙星。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Levofloxacin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国肺炎指南里 levofloxacin 是经典的『呼吸喹诺酮』代表药"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌlɛ və ˈflɑk sə sɪn",
+          "fastIpa": "ˌlɛvəˈflɑksəsɪn",
+          "notes": "开头 levo- 读 /ˈlɛvə/；重音在 -flox-；和 ofloxacin 只差开头的 levo-。"
+        },
+        "usageNotes": "美国品牌名 Levaquin。它与同帖 ofloxacin 是『母子关系』：先有 ofloxacin，后有提纯版 levofloxacin。同属氟喹诺酮类，和 ciprofloxacin 一样被 FDA 要求谨慎使用。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "tetracycline",
+      "chinese": "四环素",
+      "ipa": "ˌtɛtrəˈsaɪklin",
+      "image": "vocab/antibiotics/14.webp",
+      "analysis": {
+        "sense": "The original member of the tetracycline family — antibiotics built on four joined rings, long used for acne and many infections.",
+        "definition": "An antibiotic family prototype from the 1940s whose four-ring structure gave the whole class its name; the class (including doxycycline) treats acne, Lyme disease, and many atypical infections.",
+        "examples": [
+          "Tetracycline was the acne prescription of choice for a whole generation of teenagers.",
+          "Doctors warn that tetracycline-class drugs can stain developing teeth, so kids under eight avoid them."
+        ],
+        "forms": [
+          "tetracyclines"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "doxycycline"
+        ],
+        "history": "名字就是结构：tetra-（四）+ cycline（环）——分子由四个并排的环组成。1948 年从土壤链霉菌中发现，是继青霉素之后的大宗抗生素家族始祖。",
+        "mnemonic": "tetra 是四，cycle 是环：四个环排成一排，就是四环素。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Tetracycline' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国皮肤科痤疮治疗史上 tetracycline 是第一代口服药代表"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌtɛ trə ˈsaɪ klin",
+          "fastIpa": "ˌtɛtrəˈsaɪklin",
+          "notes": "重音在 -cy-；开头 tetra- 读 /ˈtɛtrə/；词尾 -cline 读 /klin/。"
+        },
+        "usageNotes": "现在日常更常见的是它的后代 doxycycline（多西环素）。四环素类会让儿童牙齿着色，所以美国儿科对 8 岁以下儿童慎用——这是它最有名的知识点。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "clarithromycin",
+      "chinese": "克拉霉素",
+      "ipa": "kləˌrɪθrəˈmaɪsɪn",
+      "image": "vocab/antibiotics/15.webp",
+      "analysis": {
+        "sense": "A macrolide antibiotic (brand name Biaxin), part of the standard triple therapy that clears H. pylori stomach infections.",
+        "definition": "A macrolide antibiotic related to erythromycin but easier to take; best known as one of the drugs in the combination therapy that eradicates H. pylori, the stomach ulcer bacterium.",
+        "examples": [
+          "His stomach treatment combined clarithromycin with amoxicillin and a stomach-acid pill for two weeks.",
+          "Clarithromycin fixed erythromycin's worst flaw — it is much gentler on the stomach."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "erythromycin"
+        ],
+        "history": "它是红霉素的半合成升级版：1980 年代日本大正制药在 erythromycin 分子上做甲基化改造，耐酸性大增。名字 clarithro- 为制药命名，与 -mycin（霉素）词尾拼合而成。",
+        "mnemonic": "clarithromycin 是 erythromycin 的改良版：记住『克拉』替掉了红霉素爱闹肚子的毛病。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Clarithromycin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国幽门螺杆菌治疗指南的标准方案里 clarithromycin 是核心药名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "klə ˌrɪθ rə ˈmaɪ sɪn",
+          "fastIpa": "kləˌrɪθrəˈmaɪsɪn",
+          "notes": "开头 cla 弱读 /klə/；重音在 -my-；中间的 /θr/ 连读要把舌尖送出来。"
+        },
+        "usageNotes": "⚠️ 来源帖把它的中文 gloss 误写成『红霉素』（那是 erythromycin），本卡订正为『克拉霉素』。它最出名的出场是根除幽门螺杆菌的三联/四联疗法，和同帖 amoxicillin 经常同框。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "ofloxacin",
+      "chinese": "氧氟沙星",
+      "ipa": "əˈflɑksəsɪn",
+      "image": "vocab/antibiotics/16.webp",
+      "analysis": {
+        "sense": "An earlier fluoroquinolone antibiotic, now mostly seen in eye and ear drops; the parent drug of levofloxacin.",
+        "definition": "A fluoroquinolone antibiotic from the 1980s; the pill form is rarely used in the US today, but ofloxacin eye and ear drops remain common prescriptions.",
+        "examples": [
+          "The pediatrician prescribed ofloxacin ear drops for her swimmer's ear.",
+          "Ofloxacin came first; levofloxacin is its refined left-handed half."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "levofloxacin",
+            "pos": "noun",
+            "chinese": "左氧氟沙星（氧氟沙星的左旋异构体）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "levofloxacin"
+        ],
+        "history": "氟喹诺酮家族的早期成员，名字由喹诺酮骨架的命名片段拼合，词尾 -floxacin 与 ciprofloxacin、levofloxacin 共享，是这一家族的统一姓氏。",
+        "mnemonic": "记 -floxacin 这个姓就够了：ofloxacin 是这个家族里资历最老的几个之一。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Ofloxacin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国儿科外耳道炎处方里 ofloxacin 滴耳液非常常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈflɑk sə sɪn",
+          "fastIpa": "əˈflɑksəsɪn",
+          "notes": "重音在 -flox-；开头 o 弱读 /ə/，别按字母读成『奥』。"
+        },
+        "usageNotes": "来源帖标音用 oo 表示开头元音，实际是弱读 /ə/，本卡已重标。它在美国如今主要以滴眼液、滴耳液出现；口服市场基本让位给它的提纯版 levofloxacin（同帖）。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "erythromycin",
+      "chinese": "红霉素",
+      "ipa": "ɪˌrɪθrəˈmaɪsɪn",
+      "image": "vocab/antibiotics/17.webp",
+      "analysis": {
+        "sense": "The first macrolide antibiotic, isolated in 1949 from Philippine soil, still used in eye ointment for newborns.",
+        "definition": "A macrolide antibiotic discovered in soil samples from the Philippines; famous for stomach side effects as a pill, and for the eye ointment put in newborns' eyes in US hospitals.",
+        "examples": [
+          "Every baby born in a US hospital gets erythromycin ointment in the eyes — few parents know its name.",
+          "Erythromycin pills are notorious for cramping, so newer macrolides largely replaced them."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "azithromycin"
+        ],
+        "history": "名字来自产它的菌 Streptomyces erythreus：希腊语 erythros 是『红色』，这种菌的菌落带红色——中文『红霉素』正是照着这个意思译的。1949 年分离自菲律宾的土壤样本。",
+        "mnemonic": "erythro- 就是 red：红色的菌、红色的名，红霉素中英文在这里对上了。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Erythromycin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国各州法律普遍要求新生儿使用 erythromycin 眼膏预防眼部感染"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪ ˌrɪθ rə ˈmaɪ sɪn",
+          "fastIpa": "ɪˌrɪθrəˈmaɪsɪn",
+          "notes": "开头 e 读 /ɪ/；重音在 -my-；/θr/ 连读是难点，舌尖先咬再弹开。"
+        },
+        "usageNotes": "它在美国产房无处不在：新生儿眼膏就是它。同帖 clarithromycin、azithromycin 都是它的后代；来源帖把 clarithromycin 也标成『红霉素』是帖子的错误，别跟着记混。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "azithromycin",
+      "chinese": "阿奇霉素",
+      "ipa": "əˌzɪθrəˈmaɪsɪn",
+      "image": "vocab/antibiotics/18.webp",
+      "analysis": {
+        "sense": "The famous Z-Pak antibiotic: a long-acting macrolide taken for just a few days, one of America's most prescribed antibiotics.",
+        "definition": "A macrolide antibiotic (brand name Zithromax), usually taken as a five-day Z-Pak; it stays in the body long after the last pill and treats many respiratory and sexually transmitted infections.",
+        "examples": [
+          "The doctor handed her a Z-Pak — five days of azithromycin for the chest infection.",
+          "Azithromycin is a single-dose treatment option for chlamydia, the clinic nurse explained."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "erythromycin"
+        ],
+        "history": "它是在红霉素的环里插入一个氮原子（aza- 表示含氮）改造出的新一代大环内酯，1980 年代在克罗地亚 Pliva 公司诞生；一个氮原子的改动让药效从一天多次变成一天一次。",
+        "mnemonic": "azithromycin 里有个 aza（氮）：红霉素环里塞进一个氮，药效就脱胎换骨。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about antibiotics showing the English word 'Azithromycin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药名属于医学词汇，但在美国看病、拿药时病人天天会碰到：医生、药剂师和药品说明书用的都是这个通用名，不是学术场合专属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "国际通用药品名（INN/USAN 体系），美国医生处方、药房标签和 FDA 说明书都用这个名字，美英拼写一致。",
+          "evidence": [
+            "美国门诊最常开的抗生素之一就是 azithromycin，俗称 Z-Pak"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˌzɪθ rə ˈmaɪ sɪn",
+          "fastIpa": "əˌzɪθrəˈmaɪsɪn",
+          "notes": "开头 a 弱读 /ə/；重音在 -my-；zi 读 /zɪ/，别读成『阿奇』的汉语拼音式发音。"
+        },
+        "usageNotes": "美国人更熟悉它的商品名说法 Z-Pak（五天装）和 Zithromax。它是 erythromycin 的孙子辈；和同帖 clarithromycin 同属大环内酯类，三者的 -mycin 词尾相同、别混中文名：红霉素/克拉霉素/阿奇霉素。"
+      }
+    }
+  ]
+}

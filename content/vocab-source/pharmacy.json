@@ -1,0 +1,1152 @@
+{
+  "id": "pharmacy",
+  "accent": "amber",
+  "theme": "药店",
+  "themeEn": "At the Pharmacy",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6ab9cc90000000001301be12?type=video&xsec_token=ABZl8K9-7vOt9QsxVc6Vpc96nO7ZQeaCjDKELtlC2w9Qs=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|药店的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "stethoscope",
+      "chinese": "听诊器",
+      "ipa": "ˈstɛθəˌskoʊp",
+      "image": "vocab/pharmacy/01.webp",
+      "analysis": {
+        "sense": "A medical instrument with earpieces and a chest piece, used to listen to sounds inside the body such as the heartbeat and breathing.",
+        "definition": "A medical instrument used by doctors and nurses to listen to a patient's heart, lungs, and other internal sounds.",
+        "examples": [
+          "The doctor placed the stethoscope on my chest and listened to my heartbeat.",
+          "Every medical student learns how to use a stethoscope in the first year."
+        ],
+        "forms": [
+          "stethoscopes"
+        ],
+        "wordFamily": [
+          {
+            "word": "stethoscopic",
+            "pos": "adjective",
+            "chinese": "听诊的"
+          }
+        ],
+        "synonyms": [
+          "listening device (for the body)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "microscope"
+        ],
+        "history": "源自希腊语 stethos（胸膛）加 skopein（看、察看），字面是『察看胸膛的工具』；19 世纪初发明时先是纸筒，后演变成今天双耳听筒加胸件的样子。",
+        "mnemonic": "stetho- 是『胸膛』，-scope 是『看』（telescope 望远镜同根）：贴在胸口『看』身体内部动静的，就是听诊器。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Stethoscope' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗专业词，日常生活中在诊所、体检和看病场景里也常见；普通人一般只在就医时听到它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用医疗词；美国诊所里医生进门脖子上挂的通常就是 stethoscope。",
+          "evidence": [
+            "美国儿科体检时常说 Let me listen with my stethoscope",
+            "美式读法带 r 音之外的标准读法为 ˈstɛθəˌskoʊp"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈstɛ θə ˌskoʊp",
+          "fastIpa": "ˈstɛθəˌskoʊp",
+          "notes": "重音在第一音节；th 读 /θ/，舌尖轻触上齿；scope 读 /skoʊp/，不要读成『斯考普』的重读双音。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 写成近似 [ˈsteheskeop] 的自创简标，th 音和弱化音都丢了，本卡按标准美式 ˈstɛθəˌskoʊp 重标。在药店主题里它属于店里和诊所常见的医疗器械，不是药品。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "pharmacy",
+      "chinese": "药房；药店",
+      "ipa": "ˈfɑrməsi",
+      "image": "vocab/pharmacy/02.webp",
+      "analysis": {
+        "sense": "A store or part of a store where prescription medicines are prepared and sold; also the practice of preparing and dispensing medicines.",
+        "definition": "A place where medicines are sold and prescriptions are filled, often inside a larger drugstore in the United States; also the profession of preparing medicines.",
+        "examples": [
+          "You can pick up your prescription at the pharmacy counter.",
+          "The pharmacy closes at nine, but the rest of the store stays open."
+        ],
+        "forms": [
+          "pharmacies"
+        ],
+        "wordFamily": [
+          {
+            "word": "pharmacist",
+            "pos": "noun",
+            "chinese": "药剂师"
+          },
+          {
+            "word": "pharmaceutical",
+            "pos": "adjective",
+            "chinese": "制药的；药物的"
+          }
+        ],
+        "synonyms": [
+          "drugstore (US)",
+          "chemist's (UK)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "pharmacist"
+        ],
+        "history": "源自希腊语 pharmakon（药物；也可指毒药），经拉丁语和法语进入英语；同一个词根既出 pharmacy（药房），也出 pharmacology（药理学），核心始终是『药』。",
+        "mnemonic": "pharmacy 里藏着 pharm-（药）：凡带 pharm- 的词都和药有关，pharmacy 就是卖药、配药的地方。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Pharmacy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；在美国，pharmacy 常指大型 drugstore 里的处方柜台，单独成店的也叫 pharmacy。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国特有的一点是 pharmacy 多在 CVS、Walgreens 这类 drugstore 内部，英国对应说法是 chemist's。",
+          "evidence": [
+            "美国人常说 pick up a prescription at the pharmacy",
+            "CVS Pharmacy、Walgreens Pharmacy 是美国连锁药房的招牌名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfɑr mə si",
+          "fastIpa": "ˈfɑrməsi",
+          "notes": "重音在第一音节；phar- 美式带 r 音读 /fɑr/，后两音节都弱化，别逐字读满。"
+        },
+        "usageNotes": "本帖主题是『药店』：pharmacy 既可译『药房』也可译『药店』，本卡 gloss 补为『药房；药店』。柜台后的专业人员叫 pharmacist（药剂师），不要和 pharmacy 混淆。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "medicine",
+      "chinese": "药物",
+      "ipa": "ˈmɛdəsən",
+      "image": "vocab/pharmacy/03.webp",
+      "analysis": {
+        "sense": "A substance used to treat illness or pain, taken by mouth or applied to the body; also the science and practice of treating disease.",
+        "definition": "Any substance used for treating illness — pills, liquids, and other remedies — and, in its broader sense, the field of medical treatment itself.",
+        "examples": [
+          "Take this medicine twice a day after meals.",
+          "The medicine started working within an hour."
+        ],
+        "forms": [
+          "medicines"
+        ],
+        "wordFamily": [
+          {
+            "word": "medical",
+            "pos": "adjective",
+            "chinese": "医疗的；医学的"
+          },
+          {
+            "word": "medicate",
+            "pos": "verb",
+            "chinese": "用药治疗"
+          },
+          {
+            "word": "medicinal",
+            "pos": "adjective",
+            "chinese": "药用的"
+          }
+        ],
+        "synonyms": [
+          "medication",
+          "drug",
+          "remedy"
+        ],
+        "antonyms": [
+          "poison"
+        ],
+        "confusables": [
+          "medication"
+        ],
+        "history": "源自拉丁语 medicina（医术、药物），来自 medicus（医生）；本义是『医生用的东西』，后同时指药物本身和医学这门学问，两义今天都常用。",
+        "mnemonic": "medicine 和 medical、medic 同根：都围着『医生治病』转——治病用的东西就是 medicine。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Medicine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；日常说『吃药』时 medicine 和 medication 都可以，medicine 更口语、更泛。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人日常说 take your medicine，正式医疗文件里更常用 medication。",
+          "evidence": [
+            "美国日常高频句 Don't forget to take your medicine",
+            "美国非处方药常标 OTC medicine"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɛ də sən",
+          "fastIpa": "ˈmɛdəsən",
+          "notes": "美式口语常读两到三个音节 /ˈmɛdəsən/，中间的 i 几乎不发音，别读成清晰的『梅迪辛』四拍。"
+        },
+        "usageNotes": "medicine 是最泛的『药』：口服的、涂抹的都算。正式语境（病历、说明书）里美国人更爱用 medication；medicine 还可指『医学』（study medicine 读医学）。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "thermometer",
+      "chinese": "体温计",
+      "ipa": "θɚˈmɑmətɚ",
+      "image": "vocab/pharmacy/04.webp",
+      "analysis": {
+        "sense": "An instrument used to measure temperature, especially body temperature when someone may have a fever.",
+        "definition": "A device that measures temperature; at a pharmacy it most often means the kind used to check body temperature for a fever.",
+        "examples": [
+          "The thermometer showed 101 degrees, so she definitely had a fever.",
+          "We keep a digital thermometer in the medicine cabinet."
+        ],
+        "forms": [
+          "thermometers"
+        ],
+        "wordFamily": [
+          {
+            "word": "thermal",
+            "pos": "adjective",
+            "chinese": "热的；温度的"
+          }
+        ],
+        "synonyms": [
+          "temperature gauge"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "thermostat"
+        ],
+        "history": "由希腊语 therme（热）加 metron（测量）构成，字面是『量热的工具』，与 thermal（热的）、thermos（保温瓶）同根；量体温的用途是它最贴近日常的一面。",
+        "mnemonic": "thermo- 是『热』，-meter 是『表』（speedometer 车速表同根）：量热的表，量体温时就是体温计。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Thermometer' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；美国家庭药箱里 digital thermometer（电子体温计）是最常见的居家医疗用品之一。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国量体温用华氏度，thermometer 读数常说 one-oh-one（101°F）。",
+          "evidence": [
+            "美国人发烧时常说 The thermometer says 101",
+            "美式读法两个 r 音都保留：θɚˈmɑmətɚ"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "θɚ ˈmɑ mə tɚ",
+          "fastIpa": "θɚˈmɑmətɚ",
+          "notes": "重音在第二音节；开头和结尾都是儿化音，美式读 /θɚ/ 和 /tɚ/，别按英式读成无 r 音。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 是自创简标且重音含混，本卡按美式 θɚˈmɑmətɚ 重标。注意美国体温用华氏：正常体温约 98.6°F，超过 100.4°F 算发烧。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "prescription",
+      "chinese": "处方",
+      "ipa": "prɪˈskrɪpʃən",
+      "image": "vocab/pharmacy/05.webp",
+      "analysis": {
+        "sense": "A written or electronic order from a doctor that allows a patient to receive a specific medicine from a pharmacy.",
+        "definition": "An official instruction from a doctor or other licensed provider telling a pharmacy which medicine, dose, and schedule a patient should receive.",
+        "examples": [
+          "The doctor sent the prescription straight to the pharmacy.",
+          "You need a prescription to buy this antibiotic in the US."
+        ],
+        "forms": [
+          "prescriptions"
+        ],
+        "wordFamily": [
+          {
+            "word": "prescribe",
+            "pos": "verb",
+            "chinese": "开处方"
+          },
+          {
+            "word": "prescribed",
+            "pos": "adjective",
+            "chinese": "凭处方开的"
+          }
+        ],
+        "synonyms": [
+          "doctor's order",
+          "script (informal US)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "description"
+        ],
+        "history": "源自拉丁语 praescribere（预先写下），由 prae-（预先）加 scribere（写）构成，与 prescribe 同源；处方的本质就是医生『预先写下』的用药指令。",
+        "mnemonic": "pre- 是『预先』，script 是『写』：医生预先写好的单子，就是 prescription。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Prescription' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗与药房场景的标准词；日常口语里美国人也常简称 script，但正式场合要用 prescription。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国语境里 prescription drugs 与 OTC（非处方药）的区分是药房购药的基本框架。",
+          "evidence": [
+            "美国人常说 fill a prescription（按处方配药）",
+            "refill a prescription 是美国药房的高频说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "prɪ ˈskrɪp ʃən",
+          "fastIpa": "prɪˈskrɪpʃən",
+          "notes": "重音在第二音节；-tion 读 /ʃən/，不要读成『申』的清晰音节加尾音。"
+        },
+        "usageNotes": "药房核心词：fill a prescription 是『按方配药』，refill 是『续配』。与之相对的是 OTC（over-the-counter，非处方药），不用处方就能买。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "bandage",
+      "chinese": "绷带",
+      "ipa": "ˈbændɪdʒ",
+      "image": "vocab/pharmacy/06.webp",
+      "analysis": {
+        "sense": "A strip of cloth or other material used to cover and protect a wound; also, to cover a wound with such a strip.",
+        "definition": "A length of soft material wrapped around an injury to protect it, stop bleeding, or hold a dressing in place; the word is also a verb meaning to wrap a wound this way.",
+        "examples": [
+          "She put a bandage on the cut to stop the bleeding.",
+          "He bandaged his ankle after the fall."
+        ],
+        "forms": [
+          "bandages",
+          "bandaged",
+          "bandaging"
+        ],
+        "wordFamily": [
+          {
+            "word": "bandaged",
+            "pos": "adjective",
+            "chinese": "包着绷带的"
+          }
+        ],
+        "synonyms": [
+          "dressing",
+          "wrap"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "bandana"
+        ],
+        "history": "源自法语 bande（条、带），本义就是『一条布带』；英语里它既指绷带本身，也可作动词表示包扎，两个用法都来自『缠上一条带子』的画面。",
+        "mnemonic": "bandage 里有 band（带子）：缠在伤口上的一条带子，就是绷带。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Bandage' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；不过日常小伤口美国人更常说 Band-Aid（创可贴的品牌名，已泛化）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国语境里 Band-Aid 是 adhesive bandage 的代名词，这一点最具美式特色。",
+          "evidence": [
+            "美国人处理小割伤常说 Put a Band-Aid on it",
+            "药店货架上 bandages 与 first aid（急救用品）放在一起"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbæn dɪdʒ",
+          "fastIpa": "ˈbændɪdʒ",
+          "notes": "重音在第一音节；dage 读 /dɪdʒ/ 一个音节收尾，不要读成『带治』两拍。"
+        },
+        "usageNotes": "区分大小：大面积包扎用 bandage（绷带）；小伤口贴的创可贴，美国人直接说 Band-Aid。来源帖 gloss『绷带』准确，本卡保留。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "drug",
+      "chinese": "药品",
+      "ipa": "drʌɡ",
+      "image": "vocab/pharmacy/07.webp",
+      "analysis": {
+        "sense": "A substance used as a medicine to treat illness; also, an illegal substance taken for its effect on the mind or body.",
+        "definition": "Any chemical substance used in medicine to diagnose, treat, or prevent disease — and, in a separate common sense, an illegal substance used recreationally.",
+        "examples": [
+          "This drug is used to lower blood pressure.",
+          "The new drug was approved by the FDA last year."
+        ],
+        "forms": [
+          "drugs",
+          "drugged",
+          "drugging"
+        ],
+        "wordFamily": [
+          {
+            "word": "drugstore",
+            "pos": "noun",
+            "chinese": "药房；便利药店（美式）"
+          },
+          {
+            "word": "druggist",
+            "pos": "noun",
+            "chinese": "药剂师（较旧说法）"
+          }
+        ],
+        "synonyms": [
+          "medicine",
+          "medication"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "drag"
+        ],
+        "history": "来源有争议，一般认为经古法语 drogue（药物、干货原料）进入英语，最初泛指配药用的干制原料；后既指药品，也引申出毒品义，两义并存至今。",
+        "mnemonic": "drug 的画面从『药房里的干药材』开始：正经用途是药品，滥用时就成了毒品——一个词，两面性。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Drug' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词，但语境决定褒贬：医疗语境是『药品』，新闻语境单独说 drugs 常指毒品，要靠搭配区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；最具美式色彩的是 drugstore——美国的『药店』常兼卖日用品和零食。",
+          "evidence": [
+            "美国机构名 FDA（Food and Drug Administration）里的 Drug 就是药品义",
+            "drugstore 是美国街角最常见的店型之一"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "drʌɡ",
+          "fastIpa": "drʌɡ",
+          "notes": "单音节；u 读短音 /ʌ/，g 收尾干净，不要拖长成『德拉格』。"
+        },
+        "usageNotes": "⚠️ drug 一词两面：prescription drugs 是处方药，illegal drugs 则是毒品。来源帖 gloss 只给『药品』，在药店语境里没错，但读新闻时看到 drug 要先看语境。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "antacid",
+      "chinese": "抗酸药",
+      "ipa": "ænˈtæsɪd",
+      "image": "vocab/pharmacy/08.webp",
+      "analysis": {
+        "sense": "A medicine that neutralizes stomach acid, used to relieve heartburn and indigestion.",
+        "definition": "A drug that counteracts excess acid in the stomach, commonly taken for heartburn, acid reflux, or an upset stomach.",
+        "examples": [
+          "He took an antacid after the spicy meal gave him heartburn.",
+          "Antacids are sold over the counter at any pharmacy."
+        ],
+        "forms": [
+          "antacids"
+        ],
+        "wordFamily": [
+          {
+            "word": "acid",
+            "pos": "noun",
+            "chinese": "酸"
+          },
+          {
+            "word": "antacid (adj.)",
+            "pos": "adjective",
+            "chinese": "抗酸的"
+          }
+        ],
+        "synonyms": [
+          "heartburn medicine",
+          "acid reducer"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antibiotic"
+        ],
+        "history": "由 anti-（对抗）加 acid（酸）拼成，字面就是『对抗酸的东西』；它是构词最透明的一类药名，作用直接写在脸上。",
+        "mnemonic": "anti-（抗）+ acid（酸）= antacid：胃酸多了烧心，就用『抗酸』的药压下去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antacid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药房非处方药区的标准品类名；日常口语里美国人更常直接说品牌名 Tums 或说 heartburn medicine。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房里 antacid 是 OTC 货架的固定分区，Tums、Rolaids 是常见品牌。",
+          "evidence": [
+            "美国人常说 pop an antacid（随手吃一片抗酸药）",
+            "heartburn（烧心）是 antacid 最常见的用药场景"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "æn ˈtæ sɪd",
+          "fastIpa": "ænˈtæsɪd",
+          "notes": "重音在第二音节；ant- 读 /æn/ 不要读成『安特』，-acid 的 a 读 /æ/。"
+        },
+        "usageNotes": "antacid 专治胃酸过多引起的烧心、反酸，属非处方药。注意别和 antibiotic（抗生素）混淆：一个抗酸，一个抗菌，完全两回事。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "tablet",
+      "chinese": "药片",
+      "ipa": "ˈtæblət",
+      "image": "vocab/pharmacy/09.webp",
+      "analysis": {
+        "sense": "A small, solid, flat piece of medicine that is swallowed; also a flat electronic device with a touchscreen, such as an iPad.",
+        "definition": "A small solid dose of medicine, usually round and flat, made to be swallowed whole or chewed; in a pharmacy it is one of the most basic forms of medicine.",
+        "examples": [
+          "Take one tablet by mouth three times a day.",
+          "The tablets come in a bottle of thirty."
+        ],
+        "forms": [
+          "tablets"
+        ],
+        "wordFamily": [
+          {
+            "word": "tablet (computing)",
+            "pos": "noun",
+            "chinese": "平板电脑（同词另一义）"
+          }
+        ],
+        "synonyms": [
+          "pill",
+          "caplet"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "table"
+        ],
+        "history": "源自拉丁语 tabula（平板、小牌）经法语进入英语，本义是『小平板』；药片是压成小平板的药，平板电脑 tablet 是同一个『平板』画面的现代延伸。",
+        "mnemonic": "tablet 的核心画面是『小平板』：压扁的药片是小平板，能触屏的平板电脑也是小平板。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Tablet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；药房语境里指药片，科技语境里指平板电脑，靠场景区分。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国处方标签上最常见的写法就是 Take one tablet by mouth。",
+          "evidence": [
+            "美国处方瓶标签高频句 Take one tablet by mouth twice daily",
+            "chewable tablet（咀嚼片）是美国儿童药的常见剂型"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtæ blət",
+          "fastIpa": "ˈtæblət",
+          "notes": "重音在第一音节；-let 读 /lət/ 弱化，不要读成博主标的那种『布鲁特』。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA [ˈteeblut] 失真严重，本卡按美式 ˈtæblət 重标。tablet 与 pill 的区别：pill 是泛称，tablet 特指压制成片的片剂；capsule 则是胶囊。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "laxative",
+      "chinese": "泻药",
+      "ipa": "ˈlæksətɪv",
+      "image": "vocab/pharmacy/10.webp",
+      "analysis": {
+        "sense": "A medicine that helps empty the bowels, used to relieve constipation.",
+        "definition": "A drug that loosens the bowels and makes it easier to pass stool, taken when someone is constipated.",
+        "examples": [
+          "The doctor suggested a mild laxative for her constipation.",
+          "Don't take a laxative right before a long flight."
+        ],
+        "forms": [
+          "laxatives"
+        ],
+        "wordFamily": [
+          {
+            "word": "lax",
+            "pos": "adjective",
+            "chinese": "松懈的；不严格的"
+          }
+        ],
+        "synonyms": [
+          "stool softener (milder)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "relaxative (not a word)"
+        ],
+        "history": "源自拉丁语 laxare（放松、松开），来自 laxus（松的）；泻药的作用就是让肠道『松开、通畅』，词源和 relax（放松）是同一个『松』的根。",
+        "mnemonic": "laxative 和 relax 同根（lax- 是『松』）：让堵住的肠道松开、通下去，就是泻药。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Laxative' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药房与医疗场景用词；日常聊天里美国人更委婉地说 something for constipation。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房里 laxative 是 OTC 区品类名，Miralax 等品牌就摆在这个区。",
+          "evidence": [
+            "美国药店货架分区标识 laxatives",
+            "constipation（便秘）是 laxative 对应的症状词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlæk sə tɪv",
+          "fastIpa": "ˈlæksətɪv",
+          "notes": "重音在第一音节；x 读 /ks/，中间音节弱化成 /sə/，不要逐字读成『拉克萨提夫』四重拍。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 写成近似 [ˈleeksetry] 的乱码，与真实读音无关，本卡按美式 ˈlæksətɪv 重标。laxative 对应症状是 constipation（便秘）。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "capsule",
+      "chinese": "胶囊",
+      "ipa": "ˈkæpsəl",
+      "image": "vocab/pharmacy/11.webp",
+      "analysis": {
+        "sense": "A small case made of gelatin or a similar material, filled with medicine and swallowed whole; it dissolves in the stomach.",
+        "definition": "A small soluble container filled with a measured dose of medicine, designed to be swallowed whole and release its contents after dissolving.",
+        "examples": [
+          "This capsule is easier to swallow than a big tablet.",
+          "Take two capsules with a full glass of water."
+        ],
+        "forms": [
+          "capsules"
+        ],
+        "wordFamily": [
+          {
+            "word": "capsular",
+            "pos": "adjective",
+            "chinese": "胶囊状的；囊状的"
+          }
+        ],
+        "synonyms": [
+          "pill (general)"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 capsula（小盒子），是 capsa（盒子）的指小形式；药用胶囊就是装药粉的『小盒子』，太空舱 capsule 也是同一个『小舱盒』的比喻。",
+        "mnemonic": "capsule 是个『小盒子』：药粉装进小盒子里吞下去，宇航员坐进小舱里升空——同一个词。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Capsule' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "药房剂型标准词；日常口语里美国人也常把胶囊笼统叫 pill，严格区分时才用 capsule。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国处方标签上 capsule 与 tablet 并列是最常见的两种口服剂型。",
+          "evidence": [
+            "美国处方标签高频句 Take one capsule by mouth",
+            "time-release capsule（缓释胶囊）是美国常见剂型说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæp səl",
+          "fastIpa": "ˈkæpsəl",
+          "notes": "重音在第一音节；-sule 美式常弱化读 /səl/，不要读成『苏尔』的饱满音。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把尾音标成饱满的长音 [uː]，美式实际弱化为 /səl/，本卡按 ˈkæpsəl 重标。胶囊要整粒吞服，不要掰开——这是 capsule 与 tablet 的关键使用区别。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "antihistamine",
+      "chinese": "抗组胺药",
+      "ipa": "ˌæntiˈhɪstəmin",
+      "image": "vocab/pharmacy/12.webp",
+      "analysis": {
+        "sense": "A medicine used to treat allergies by blocking histamine, relieving sneezing, itching, and a runny nose.",
+        "definition": "A drug that blocks the effects of histamine in the body, used for hay fever, hives, and other allergic reactions.",
+        "examples": [
+          "She takes an antihistamine every spring for her pollen allergy.",
+          "Some antihistamines make you drowsy, so check the label."
+        ],
+        "forms": [
+          "antihistamines"
+        ],
+        "wordFamily": [
+          {
+            "word": "histamine",
+            "pos": "noun",
+            "chinese": "组胺"
+          },
+          {
+            "word": "antihistamine (adj.)",
+            "pos": "adjective",
+            "chinese": "抗组胺的"
+          }
+        ],
+        "synonyms": [
+          "allergy medicine"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antibiotic"
+        ],
+        "history": "由 anti-（对抗）加 histamine（组胺）构成；组胺是身体过敏时释放的物质，antihistamine 就是专门『对抗组胺』的药，名字直接写明了作用机制。",
+        "mnemonic": "anti- + histamine：过敏是组胺在捣乱，antihistamine 就是冲着组胺去的『对抗者』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antihistamine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗与药房用词；日常口语里美国人更常说 allergy medicine 或直接说品牌名 Benadryl、Zyrtec。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国过敏季（尤其春季花粉）里 antihistamine 是药房销量最高的品类之一。",
+          "evidence": [
+            "美国人春季常说 My allergies are acting up, I need an antihistamine",
+            "non-drowsy antihistamine（不嗜睡型）是美国货架上的常见标注"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæn ti ˈhɪs tə min",
+          "fastIpa": "ˌæntiˈhɪstəmin",
+          "notes": "主重音在第三音节 his-；词虽长，但节奏是弱-弱-强-弱-弱，结尾 -mine 读 /min/ 不要拖长。"
+        },
+        "usageNotes": "抗组胺药治过敏：打喷嚏、流鼻涕、荨麻疹都用它。注意有些会让人犯困（drowsy），开车前看标签。来源帖 gloss『抗组胺药』准确，本卡保留。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "syrup",
+      "chinese": "糖浆",
+      "ipa": "ˈsɪrəp",
+      "image": "vocab/pharmacy/13.webp",
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "美国早餐的 maple syrup",
+            "药店货架上的 cough syrup"
+          ],
+          "explanation": "美英同词；美式发音以 /ˈsɪrəp/ 为主（也有人读 /ˈsɝəp/），拼写 syrup 两地相同。",
+          "status": "shared"
+        },
+        "antonyms": [],
+        "confusables": [
+          "syrupy"
+        ],
+        "definition": "A thick sweet liquid made from sugar — poured on pancakes as maple syrup, or used as the base of liquid medicines like cough syrup.",
+        "examples": [
+          "Take two teaspoons of cough syrup before bed.",
+          "He poured maple syrup all over his pancakes."
+        ],
+        "forms": [
+          "syrups"
+        ],
+        "history": "源自阿拉伯语 sharab（饮料、糖浆），经拉丁语 sirupus 和古法语进入英语；词源本身就是『甜饮料』——从中东的甜饮到美式煎饼的枫糖浆，再到药水基底，一条甜味线串下来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Syrup' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "mnemonic": "syrup 的祖先是阿拉伯语的『甜饮料』：凡是黏稠香甜的液体，都归它管。",
+        "pronunciation": {
+          "fastIpa": "ˈsɪrəp",
+          "notes": "重音在第一音节；syr- 读 /sɪr/，别按来源帖的 ['sirep] 读成『赛雷普』。",
+          "slowIpa": "ˈsɪ rəp"
+        },
+        "register": {
+          "explanation": "日常口语词；在本帖感冒语境里默认指 cough syrup（止咳糖浆），餐桌上则指 maple syrup（枫糖浆）。",
+          "level": "日常口语"
+        },
+        "sense": "A thick, sweet liquid; in the medicine context, a sweet liquid medicine such as cough syrup that is easy to swallow.",
+        "synonyms": [
+          "cough medicine (liquid form)"
+        ],
+        "usageNotes": "⚠️ 来源帖 IPA ['sirep] 元音全错，已按美式 ˈsɪrəp 重标。感冒语境看到单独的 syrup，先想到 cough syrup。",
+        "wordFamily": [
+          {
+            "chinese": "糖浆般黏稠的；过分煽情的",
+            "pos": "adjective",
+            "word": "syrupy"
+          },
+          {
+            "chinese": "止咳糖浆",
+            "pos": "noun",
+            "word": "cough syrup"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "word": "painkiller",
+      "chinese": "止痛药",
+      "ipa": "ˈpeɪnˌkɪlɚ",
+      "image": "vocab/pharmacy/14.webp",
+      "analysis": {
+        "americanEnglish": {
+          "evidence": [
+            "美国药店的 pain relief 货架",
+            "新闻里关于 prescription painkillers（处方止痛药）的报道"
+          ],
+          "explanation": "美英通用；美国人也常说 pain reliever，两词可互换，painkiller 略更口语。",
+          "status": "shared"
+        },
+        "antonyms": [],
+        "confusables": [
+          "pain reliever"
+        ],
+        "definition": "Any drug taken to relieve pain — from over-the-counter tablets for a headache to stronger prescription medicines after surgery.",
+        "examples": [
+          "Take a painkiller if your head still hurts.",
+          "The dentist prescribed a stronger painkiller after the surgery."
+        ],
+        "forms": [
+          "painkillers"
+        ],
+        "history": "复合词：pain（疼痛，源自拉丁语 poena，惩罚）加 killer（杀手）；19 世纪麻醉与镇痛药普及后出现，字面就是『疼痛杀手』——只管杀痛，不管病因。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Painkiller' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "mnemonic": "painkiller = pain（痛）+ killer（杀手）：专杀疼痛的药，就是止痛药。",
+        "pronunciation": {
+          "fastIpa": "ˈpeɪnˌkɪlɚ",
+          "notes": "主重音在 pain 上；pain 读 /peɪn/，别按海报误标的 [pern] 读。",
+          "slowIpa": "ˈpeɪn ˌkɪ lɚ"
+        },
+        "register": {
+          "explanation": "日常口语词；医学正式名是 analgesic。美国药店货架与处方语境里 painkiller 都通用。",
+          "level": "日常口语"
+        },
+        "sense": "A medicine that reduces or stops pain, such as ibuprofen or acetaminophen, without necessarily treating the cause.",
+        "synonyms": [
+          "pain reliever",
+          "analgesic (medical)"
+        ],
+        "usageNotes": "⚠️ 来源帖 IPA 把 pain 误标成近似 [pern]，本卡按美式 ˈpeɪnˌkɪlɚ 重标。painkiller 是口语总称，正式药物分类名叫 analgesic。",
+        "wordFamily": [
+          {
+            "chinese": "疼痛",
+            "pos": "noun",
+            "word": "pain"
+          },
+          {
+            "chinese": "疼痛的",
+            "pos": "adjective",
+            "word": "painful"
+          },
+          {
+            "chinese": "无痛的",
+            "pos": "adjective",
+            "word": "painless"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "word": "ointment",
+      "chinese": "软膏",
+      "ipa": "ˈɔɪntmənt",
+      "image": "vocab/pharmacy/15.webp",
+      "analysis": {
+        "sense": "A smooth, thick, oily substance rubbed on the skin to heal it or relieve pain and itching.",
+        "definition": "A semi-solid preparation applied to the skin — for rashes, burns, insect bites, or sore muscles — that stays on the surface and protects or treats it.",
+        "examples": [
+          "Apply a thin layer of ointment to the rash twice a day.",
+          "This ointment helps with itching from bug bites."
+        ],
+        "forms": [
+          "ointments"
+        ],
+        "wordFamily": [
+          {
+            "word": "anoint",
+            "pos": "verb",
+            "chinese": "涂油（宗教仪式）"
+          }
+        ],
+        "synonyms": [
+          "cream (lighter)",
+          "salve"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "ointment vs. cream（剂型勿混）"
+        ],
+        "history": "源自拉丁语 unguentum（涂抹的油膏），经法语进入英语，与 anoint（涂油礼）同根；本义就是『抹在身上的油膏』，从宗教涂油到药房软膏一脉相承。",
+        "mnemonic": "ointment 的根是『油膏』：凡是抹在皮肤上、油乎乎的一层，都是 ointment 这一家。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Ointment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；说明书里是标准剂型名，日常美国人也会说 cream，但严格说 ointment 更油、更厚。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房里 antibiotic ointment（如 Neosporin）是处理小伤口的国民常备药。",
+          "evidence": [
+            "美国急救常备说法 antibiotic ointment",
+            "first aid ointment 是美国药店货架的固定品类"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔɪnt mənt",
+          "fastIpa": "ˈɔɪntmənt",
+          "notes": "两音节；oint- 读 /ɔɪnt/ 一个音节到位，-ment 弱化，不要读成三音节。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA [ˈomtment] 漏掉了 /ɪn/ 音，本卡按美式 ˈɔɪntmənt 重标。ointment 与 cream 的区别：ointment 油性重、封闭性强；cream 水润易推开。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "antibiotic",
+      "chinese": "抗生素",
+      "ipa": "ˌæntaɪbaɪˈɑtɪk",
+      "image": "vocab/pharmacy/16.webp",
+      "analysis": {
+        "sense": "A medicine that kills bacteria or stops them from growing, used to treat bacterial infections; it does not work on viruses.",
+        "definition": "A drug made to fight bacteria — it can kill them or stop them multiplying — prescribed for infections like strep throat or pneumonia, but useless against colds and flu.",
+        "examples": [
+          "The doctor prescribed an antibiotic for her ear infection.",
+          "Don't stop taking the antibiotic early, even if you feel better."
+        ],
+        "forms": [
+          "antibiotics"
+        ],
+        "wordFamily": [
+          {
+            "word": "antibacterial",
+            "pos": "adjective",
+            "chinese": "抗菌的"
+          },
+          {
+            "word": "antibiotic resistance",
+            "pos": "noun",
+            "chinese": "抗生素耐药性"
+          }
+        ],
+        "synonyms": [
+          "antibacterial drug"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "antiviral"
+        ],
+        "history": "由 anti-（对抗）加希腊语 bios（生命）构成，字面是『对抗（细菌）生命的』；20 世纪青霉素问世后，antibiotic 成为现代医学最具代表性的词之一。",
+        "mnemonic": "anti（对抗）+ biotic（生命）：专门对抗细菌生命的药，就是抗生素。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Antibiotic' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗语境标准词，日常就医时也天天用；既是名词（药）也是形容词（如 antibiotic cream）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国就医场景里 antibiotic 是必备词。",
+          "evidence": [
+            "美国医生常说 You need an antibiotic for that",
+            "美国药房标识里的 antibiotic ointment（抗生素软膏）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæn taɪ baɪ ˈɑ tɪk",
+          "fastIpa": "ˌæntaɪbaɪˈɑtɪk",
+          "notes": "主重音在第四音节 -ot-；anti- 美式常读 /æntaɪ/，bi 读 /baɪ/。"
+        },
+        "usageNotes": "铁律：antibiotic 只杀 bacteria（细菌），对 virus（病毒）无效——普通感冒是病毒引起的，美国医生不给开抗生素正是这个原因。整个疗程要吃完，半途停药会养出抗药性。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "cream",
+      "chinese": "乳膏",
+      "ipa": "krim",
+      "image": "vocab/pharmacy/17.webp",
+      "analysis": {
+        "sense": "A thick, smooth substance put on the skin to soothe, protect, or treat it; also the fatty part of milk used in food and drinks.",
+        "definition": "In a pharmacy, a smooth white preparation spread on the skin to treat rashes, dryness, or irritation — lighter and less greasy than an ointment.",
+        "examples": [
+          "Apply the cream to the dry skin on your hands.",
+          "The doctor recommended a steroid cream for the rash."
+        ],
+        "forms": [
+          "creams",
+          "creamed",
+          "creaming"
+        ],
+        "wordFamily": [
+          {
+            "word": "creamy",
+            "pos": "adjective",
+            "chinese": "乳脂般的；顺滑的"
+          }
+        ],
+        "synonyms": [
+          "lotion (thinner)",
+          "ointment (greasier)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "cream vs. ointment（剂型勿混）"
+        ],
+        "history": "源自古法语 cresme（乳脂），可能与拉丁语 chrisma（圣油）有关；本指牛奶上层的乳脂，后引申为一切乳脂状的东西，药膏 cream 就是『像乳脂一样抹开』的剂型。",
+        "mnemonic": "cream 本是牛奶上的乳脂层：药膏做成乳脂的质地、抹开顺滑，就叫 cream。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Cream' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；药房语境指外用乳膏，食品语境指奶油，靠场景区分毫不费力。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房里 hydrocortisone cream（氢化可的松乳膏）是最常见的止痒常备药。",
+          "evidence": [
+            "美国货架常见标注 anti-itch cream（止痒乳膏）",
+            "moisturizing cream 是美国护肤区的标准品类名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "krim",
+          "fastIpa": "krim",
+          "notes": "单音节；ea 读长音 /i/，m 收尾，不要读成『克瑞姆』两拍。"
+        },
+        "usageNotes": "在药店里 cream 是外用乳膏，比 ointment 清爽、比 lotion 浓稠。来源帖 gloss『乳膏』是药房语境的准确译法；食品语境里它才是『奶油』。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "vitamin",
+      "chinese": "维生素",
+      "ipa": "ˈvaɪtəmɪn",
+      "image": "vocab/pharmacy/18.webp",
+      "analysis": {
+        "sense": "An organic substance found in food that the body needs in small amounts to stay healthy; also a pill or supplement containing such a substance.",
+        "definition": "Any of a group of essential nutrients — such as vitamin C or vitamin D — that the body cannot make enough of on its own, also sold as daily supplements at a pharmacy.",
+        "examples": [
+          "Oranges are a good source of vitamin C.",
+          "She takes a vitamin D supplement in the winter."
+        ],
+        "forms": [
+          "vitamins"
+        ],
+        "wordFamily": [
+          {
+            "word": "multivitamin",
+            "pos": "noun",
+            "chinese": "复合维生素"
+          }
+        ],
+        "synonyms": [
+          "supplement (broader)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "vital (同根 vita 生命)"
+        ],
+        "history": "20 世纪初由波兰科学家冯克拼造：拉丁语 vita（生命）加 amine（胺），原以为这类物质都是『生命所需的胺』；后虽发现并非全是胺，vitamin 这个名字保留了下来（末尾的 e 也随之去掉）。",
+        "mnemonic": "vita 是『生命』：身体离不了、少了就生病的『保命』营养素，就是 vitamin。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Vitamin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；药房里 vitamin 在 supplement（膳食补充剂）区，是美国人日常保健消费的大品类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英共用同一个词，但读音分家：美式读 ˈvaɪtəmɪn（VY-），英式读 ˈvɪtəmɪn——听读音就能分出说话人来自哪边。",
+          "evidence": [
+            "美国人常说 take my vitamins 指吃每日补充剂",
+            "gummy vitamins（软糖维生素）是美国药房的热门品类"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvaɪ tə mɪn",
+          "fastIpa": "ˈvaɪtəmɪn",
+          "notes": "美式第一音节读 /vaɪ/（VY-），这是和英式 /vɪ/ 最醒目的区别；重音在第一音节。"
+        },
+        "usageNotes": "⚠️ 读音是本词的美式身份证：美国人读 VY-tuh-min，来源帖标的 [ˈvaɪtamin] 首音节方向恰好是美式，但尾音失真，本卡按 ˈvaɪtəmɪn 重标。药房里它属于 supplement 区，不是药品。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "injection",
+      "chinese": "注射",
+      "ipa": "ɪnˈdʒɛkʃən",
+      "image": "vocab/pharmacy/19.webp",
+      "analysis": {
+        "sense": "The act of putting a liquid, such as a vaccine or medicine, into the body with a needle and syringe; also the dose given this way.",
+        "definition": "Introducing a liquid substance into the body using a syringe — the way vaccines and some medicines are given — or a single dose delivered this way.",
+        "examples": [
+          "The flu injection is available at the pharmacy every fall.",
+          "She gets a vitamin B12 injection once a month."
+        ],
+        "forms": [
+          "injections"
+        ],
+        "wordFamily": [
+          {
+            "word": "inject",
+            "pos": "verb",
+            "chinese": "注射"
+          },
+          {
+            "word": "injectable",
+            "pos": "adjective",
+            "chinese": "可注射的"
+          }
+        ],
+        "synonyms": [
+          "shot (informal US)",
+          "jab (informal UK)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "infection"
+        ],
+        "history": "源自拉丁语 inicere（投入、射入），由 in-（进入）加 iacere（投掷）构成；注射的本质就是把药液『投进』身体，针头只是现代投掷工具。",
+        "mnemonic": "in-（进）+ ject（投）：把药液投进身体里，就是 injection；project、reject 里的 ject 都是同一个『投』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Injection' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗正式词；日常口语里美国人几乎都说 shot（如 flu shot 流感针），injection 多见于书面和医护场合。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，但日常口头词不同：美国人说 shot，英国人更常说 jab——正式文件里两边都写 injection。",
+          "evidence": [
+            "美国药房每年秋季的标语是 Get your flu shot here",
+            "书面病历与说明书里统一用 injection"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈdʒɛk ʃən",
+          "fastIpa": "ɪnˈdʒɛkʃən",
+          "notes": "重音在第二音节；jec- 读 /dʒɛk/，-tion 读 /ʃən/，不要读成『因杰克申』的逐字三拍。"
+        },
+        "usageNotes": "正式说法是 injection，美国人日常说 shot：get a flu shot 就是『打流感针』。药房现在也能打疫苗，所以 injection 是药店的真实服务项目，不只是医院的事。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "powder",
+      "chinese": "粉末",
+      "ipa": "ˈpaʊdɚ",
+      "image": "vocab/pharmacy/20.webp",
+      "analysis": {
+        "sense": "A dry substance made of very fine particles, produced by crushing or grinding something solid; in a pharmacy, medicine in this dry form.",
+        "definition": "Fine, dry particles like dust made from a ground solid — at a pharmacy this includes medicated powders for skin and powder-form medicines mixed with water.",
+        "examples": [
+          "Sprinkle some powder on the baby's skin to keep it dry.",
+          "The medicine comes as a powder you mix with water."
+        ],
+        "forms": [
+          "powders",
+          "powdered",
+          "powdering"
+        ],
+        "wordFamily": [
+          {
+            "word": "powdery",
+            "pos": "adjective",
+            "chinese": "粉状的；满是粉的"
+          }
+        ],
+        "synonyms": [
+          "dust (fine particles)"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "power"
+        ],
+        "history": "源自拉丁语 pulvis（灰尘、粉末），经古法语 poudre 进入英语，与 pulp、pulverize 沾亲；本义就是『细到像灰』的干颗粒，药粉、爽身粉都是这一类。",
+        "mnemonic": "powder 的画面是『细得像灰尘』：固体磨到飞得起来，就是 powder。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about a pharmacy showing the English word 'Powder' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语书面通用；药房语境里既指药粉，也指爽身粉、足粉等外用粉剂。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药房里 baby powder、foot powder 是护理货架的常客。",
+          "evidence": [
+            "美国药店护理区常见品类 baby powder（婴儿爽身粉）",
+            "美式读法词尾带儿化音 ˈpaʊdɚ"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpaʊ dɚ",
+          "fastIpa": "ˈpaʊdɚ",
+          "notes": "重音在第一音节；pow- 读 /paʊ/ 双元音滑到位，词尾 -er 是儿化音 /dɚ/。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把词尾标成近似 [der] 的全音节，本卡按美式 ˈpaʊdɚ（儿化收尾）重标。在药店语境里 powder 常指药粉或爽身粉，本卡 gloss 在『粉末』之外，词义以药房场景为准理解即可。"
+      }
+    }
+  ]
+}

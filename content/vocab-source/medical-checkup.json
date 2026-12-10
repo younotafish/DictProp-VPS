@@ -1,0 +1,1121 @@
+{
+  "id": "medical-checkup",
+  "accent": "sky",
+  "theme": "体检",
+  "themeEn": "Medical Checkup",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6acaf06e000000001a020871?type=video&xsec_token=ABpLKFairm1iD0mh7WGXE4WB_4UCrQC2ZW6q3u2oImUiQ=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|体检的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层有个别字符乱码，词头无误，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "physical examination",
+      "chinese": "体检",
+      "ipa": "ˌfɪzɪkəl ɪɡˌzæməˈneɪʃən",
+      "image": "vocab/medical-checkup/01.webp",
+      "analysis": {
+        "sense": "A complete medical checkup in which a doctor examines your body, listens to your heart and lungs, and reviews basic health measures.",
+        "definition": "A head-to-toe medical examination performed by a doctor or nurse to check your overall health, often together with blood and urine tests; in everyday American English it is usually shortened to 'a physical.'",
+        "examples": [
+          "You need a physical examination before you can join the team.",
+          "My annual physical examination includes blood work and a vision test."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "physical",
+            "pos": "adjective",
+            "chinese": "身体的；物理的"
+          },
+          {
+            "word": "examine",
+            "pos": "verb",
+            "chinese": "检查；审查"
+          },
+          {
+            "word": "exam",
+            "pos": "noun",
+            "chinese": "考试；检查"
+          }
+        ],
+        "synonyms": [
+          "checkup",
+          "medical exam",
+          "physical"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "physical education"
+        ],
+        "history": "examination 源自拉丁语 examinare（称量、检验），本义是用天平逐项称一称；physical 来自希腊语 physikos（自然的、身体的）——合起来就是『把身体逐项称量检查一遍』。",
+        "mnemonic": "physical examination 就是给身体做一次『称量检验』：从头量到脚，每一项都过一遍秤。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Physical examination' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "正式的医学说法，体检报告、保险和学校入职表格上都用它；美国人日常口头只说 a physical 或 a checkup。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用术语；美国语境里入职、入学、运动队体检表格上印的都是 physical examination，口头则普遍简称 physical。",
+          "evidence": [
+            "美国学校与雇主表格上的 pre-employment physical examination",
+            "口头高频说法 I have my annual physical next week"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌfɪ zɪ kəl ɪɡ ˌzæ mə ˈneɪ ʃən",
+          "fastIpa": "ˌfɪzɪkəl ɪɡˌzæməˈneɪʃən",
+          "notes": "主重音在 -na- 上；examination 的 ex- 读 /ɪɡz/，别按字母读成『埃克斯』。"
+        },
+        "usageNotes": "⚠️ 来源帖标音把 examination 写成 zæamɪˈnatʃan 一类乱码，本卡已按标准美式重标。记住口语捷径：get a physical 就是『去做个体检』，比全称常用得多。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "blood test",
+      "chinese": "血液检查",
+      "ipa": "blʌd tɛst",
+      "image": "vocab/medical-checkup/02.webp",
+      "analysis": {
+        "sense": "A laboratory test on a sample of your blood, used to check things like blood sugar, cholesterol, and cell counts.",
+        "definition": "A medical test in which a small sample of blood is taken and analyzed in a lab to measure substances such as glucose and cholesterol or to look for disease.",
+        "examples": [
+          "The doctor ordered a blood test to check my cholesterol.",
+          "Your blood test results will be ready tomorrow morning."
+        ],
+        "forms": [
+          "blood tests"
+        ],
+        "wordFamily": [
+          {
+            "word": "blood work",
+            "pos": "noun",
+            "chinese": "血液化验（总称）"
+          },
+          {
+            "word": "blood sample",
+            "pos": "noun",
+            "chinese": "血样"
+          }
+        ],
+        "synonyms": [
+          "blood work",
+          "lab test"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "blood pressure"
+        ],
+        "history": "blood 源自古英语 blod，test 源自拉丁语 testum（陶土坩埚，古时用来检验金属纯度）——blood test 的字面画面就是『把血样放进检验器皿里验一验』。",
+        "mnemonic": "test 原是验金属的陶锅：抽一管血放进『锅』里化验，就是 blood test。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Blood test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗场景标准说法，日常口语也完全通用；美国人还会笼统地说 blood work 指一整套血液化验。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国诊所里 order a blood test / get blood work done 都是日常说法。",
+          "evidence": [
+            "美国诊所常用句 The doctor ordered a blood test",
+            "化验总称 blood work 在美国口语里极高频"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blʌd tɛst",
+          "fastIpa": "blʌd tɛst",
+          "notes": "两个词各读一个音节，blood 读 /blʌd/ 不是『布拉德』；连读时 t 轻收即可。"
+        },
+        "usageNotes": "blood test 是单项或泛指一次抽血化验；一整套抽血项目美国人更常说 blood work。来源帖标音把 test 的元音略去，本卡按 blʌd tɛst 收录。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "weight",
+      "chinese": "体重",
+      "ipa": "weɪt",
+      "image": "vocab/medical-checkup/03.webp",
+      "analysis": {
+        "sense": "How heavy a person or thing is; at a checkup, the number measured when you step on a scale.",
+        "definition": "The measure of how heavy someone or something is, measured in pounds in the US; also, importance or influence in a figurative sense.",
+        "examples": [
+          "The nurse recorded my weight and height at the checkup.",
+          "He has gained some weight since last winter."
+        ],
+        "forms": [
+          "weights"
+        ],
+        "wordFamily": [
+          {
+            "word": "weigh",
+            "pos": "verb",
+            "chinese": "称重；权衡"
+          },
+          {
+            "word": "weight loss",
+            "pos": "noun",
+            "chinese": "减重"
+          },
+          {
+            "word": "overweight",
+            "pos": "adjective",
+            "chinese": "超重的"
+          }
+        ],
+        "synonyms": [
+          "heaviness",
+          "body weight"
+        ],
+        "antonyms": [
+          "lightness"
+        ],
+        "confusables": [
+          "height"
+        ],
+        "history": "源自古英语 gewiht，与动词 weigh（称量）同根，本义就是『称出来的分量』；gh 是历史拼写残留，现代发音里已经不发音。",
+        "mnemonic": "weight 里的 gh 是『哑巴字母』：记住 weigh（称）加 t，分量就出来了，gh 不出声。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Weight' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最日常的基础词，口语书面都用；美国称体重用 pounds（磅），诊所里常问 What's your weight?"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；区别只在单位——美国用磅（lb），英国常用 stone 和公斤，词本身无差别。",
+          "evidence": [
+            "美国诊所问诊高频句 How much do you weigh",
+            "体重秤上的读数以 pounds 为单位"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "weɪt",
+          "fastIpa": "weɪt",
+          "notes": "单音节 /weɪt/，gh 不发音，别读成『喂格特』。"
+        },
+        "usageNotes": "体检三件套之一：weight（体重）、height（身高）、blood pressure（血压）通常一起量。动词是 weigh：I weigh 150 pounds。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "height",
+      "chinese": "身高",
+      "ipa": "haɪt",
+      "image": "vocab/medical-checkup/04.webp",
+      "analysis": {
+        "sense": "How tall a person is, measured from head to foot; more generally, how high something is.",
+        "definition": "The measurement of someone or something from bottom to top; for a person it means how tall they are, measured in feet and inches in the US.",
+        "examples": [
+          "The form asks for your height and weight.",
+          "Her height is five feet six inches."
+        ],
+        "forms": [
+          "heights"
+        ],
+        "wordFamily": [
+          {
+            "word": "high",
+            "pos": "adjective",
+            "chinese": "高的"
+          },
+          {
+            "word": "heighten",
+            "pos": "verb",
+            "chinese": "增高；加强"
+          }
+        ],
+        "synonyms": [
+          "tallness",
+          "stature"
+        ],
+        "antonyms": [
+          "depth",
+          "lowness"
+        ],
+        "confusables": [
+          "weight"
+        ],
+        "history": "源自古英语 hiehthu（高处），与 high 同根；拼写里的 gh 同样是古英语摩擦音的残留，现代读音只剩 /haɪt/。",
+        "mnemonic": "height = high（高）换个名词脸：把『高』量出数字，就是身高。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Height' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常基础词；美国量身高用 feet and inches，如 five foot ten（5 英尺 10 英寸）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用词；美国身高单位是英尺英寸，驾照和体检表上都这么填。",
+          "evidence": [
+            "美国驾照上 height 一栏填 5'10\"",
+            "诊所量身高的说法 height and weight"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "haɪt",
+          "fastIpa": "haɪt",
+          "notes": "单音节 /haɪt/，gh 不发音；来源帖标成 [həɪt] 首元音不对，本卡已订正。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [həɪt] 把首元音标错，正确读法是 haɪt，和 high 的元音一致。问身高：How tall are you? 比 What's your height 更口语。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "urine test",
+      "chinese": "尿液检查",
+      "ipa": "ˈjʊrən tɛst",
+      "image": "vocab/medical-checkup/05.webp",
+      "analysis": {
+        "sense": "A laboratory test on a urine sample, used to check kidney health, blood sugar, infections, or drugs.",
+        "definition": "A medical test that analyzes a sample of urine to screen for kidney problems, diabetes, infections, pregnancy, or drug use; also called urinalysis in formal medical language.",
+        "examples": [
+          "A urine test can detect signs of kidney disease early.",
+          "He had to take a urine test for the new job."
+        ],
+        "forms": [
+          "urine tests"
+        ],
+        "wordFamily": [
+          {
+            "word": "urinalysis",
+            "pos": "noun",
+            "chinese": "尿液分析（正式医学名）"
+          },
+          {
+            "word": "urine sample",
+            "pos": "noun",
+            "chinese": "尿样"
+          }
+        ],
+        "synonyms": [
+          "urinalysis",
+          "urine screening"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "blood test"
+        ],
+        "history": "urine 源自拉丁语 urina，经古法语进入英语，是欧洲医学的老词根；test 同样源于『检验器皿』，合起来就是对尿样做化验筛查。",
+        "mnemonic": "urine test 的正式大名是 urinalysis：记住 -lysis 是『分析』，尿样送去分析就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Urine test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "体检与入职筛查的标准说法；正式报告上写 urinalysis，美国入职药检也常包含 urine test。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国入职、保险体检里 urine drug test 是常见项目。",
+          "evidence": [
+            "美国入职筛查的 pre-employment urine test",
+            "化验单上的 urinalysis"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈjʊ rə n tɛst",
+          "fastIpa": "ˈjʊrən tɛst",
+          "notes": "urine 读 /ˈjʊrən/ 两音节，重音在第一音节；来源帖标的 joerm 是乱码，本卡已重标。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [ˈjoerm test] 严重失真，已按美式 ˈjʊrən tɛst 重标。体检时护士会说 We need a urine sample（需要一份尿样）。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "ultrasound",
+      "chinese": "超声波检查",
+      "ipa": "ˈʌltrəˌsaʊnd",
+      "image": "vocab/medical-checkup/06.webp",
+      "analysis": {
+        "sense": "An imaging test that uses high-frequency sound waves to create pictures of the inside of the body; also the sound waves themselves.",
+        "definition": "A scan that uses sound waves too high for humans to hear to produce live images of organs, blood flow, or a baby during pregnancy, without radiation.",
+        "examples": [
+          "The ultrasound showed that the baby was healthy.",
+          "She had an ultrasound of her thyroid at the checkup."
+        ],
+        "forms": [
+          "ultrasounds"
+        ],
+        "wordFamily": [
+          {
+            "word": "sonogram",
+            "pos": "noun",
+            "chinese": "超声影像（图）"
+          },
+          {
+            "word": "ultrasonic",
+            "pos": "adjective",
+            "chinese": "超声的"
+          }
+        ],
+        "synonyms": [
+          "sonogram",
+          "scan"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "X-ray"
+        ],
+        "history": "由 ultra-（超、越）加 sound（声音）构成，字面是『超出听觉的声音』；20 世纪中期医学影像借它命名用声波成像的检查。",
+        "mnemonic": "ultra（超）+ sound（声）：听不见的超高声音拿来给身体『拍照』，就是 ultrasound。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Ultrasound' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗标准词，日常也通用；孕期产检、甲状腺和腹部检查都用它。口语里美国人也直接说 a scan。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国产检说 ultrasound，拍出的图叫 sonogram，两个词常被混用。",
+          "evidence": [
+            "美国产检高频句 an ultrasound appointment",
+            "检查图本身叫 sonogram"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈʌl trə ˌsaʊnd",
+          "fastIpa": "ˈʌltrəˌsaʊnd",
+          "notes": "重音在第一音节；sound 读 /saʊnd/，来源帖标的 saond 是乱码拼写，已订正。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [ˈʌltreˌsaond] 中 saond 失真，已重标。注意与 X-ray 区分：ultrasound 无辐射、靠声波成像。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "pulse",
+      "chinese": "脉搏",
+      "ipa": "pʌls",
+      "image": "vocab/medical-checkup/07.webp",
+      "analysis": {
+        "sense": "The regular beating of blood through your arteries as your heart pumps, felt at the wrist or neck; the rate is counted in beats per minute.",
+        "definition": "The rhythmic throbbing you can feel at the wrist or neck each time the heart beats; also, figuratively, the mood or heartbeat of a place or group.",
+        "examples": [
+          "The nurse took my pulse and blood pressure.",
+          "After the run, his pulse was racing."
+        ],
+        "forms": [
+          "pulses"
+        ],
+        "wordFamily": [
+          {
+            "word": "pulse rate",
+            "pos": "noun",
+            "chinese": "脉率"
+          },
+          {
+            "word": "heartbeat",
+            "pos": "noun",
+            "chinese": "心跳"
+          }
+        ],
+        "synonyms": [
+          "heartbeat",
+          "pulse rate"
+        ],
+        "antonyms": [
+          "flatline"
+        ],
+        "confusables": [
+          "blood pressure"
+        ],
+        "history": "源自拉丁语 pulsus（推动、搏动），来自 pellere（推）；心脏每推一次血，动脉就跳一次——pulse 的词源就是『推』的动作。",
+        "mnemonic": "pulse 是心脏『推』血的节奏：手腕上一下一下跳的，就是那股推力。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Pulse' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常与医疗都通用；体检时 take your pulse 是固定搭配，心率数值说 pulse rate 或 heart rate。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国诊所查体时 pulse 与 heart rate 常互换，正式记录多写 heart rate (HR)。",
+          "evidence": [
+            "美国诊所说法 take your pulse",
+            "体征记录里的 resting heart rate"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pʌls",
+          "fastIpa": "pʌls",
+          "notes": "单音节 /pʌls/，收尾的 -lse 要读全，别吞掉 l。"
+        },
+        "usageNotes": "take someone's pulse 是『给某人摸脉』；引申义 have your finger on the pulse 是『紧跟最新动态』，美国口语很常见。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "vision test",
+      "chinese": "视力检查",
+      "ipa": "ˈvɪʒən tɛst",
+      "image": "vocab/medical-checkup/08.webp",
+      "analysis": {
+        "sense": "An eye examination that checks how clearly you can see, usually by reading letters on a chart from a distance.",
+        "definition": "A test of eyesight in which you read rows of shrinking letters on an eye chart; it measures visual acuity and helps decide whether you need glasses.",
+        "examples": [
+          "I need a vision test before I renew my driver's license.",
+          "The school gives every child a free vision test."
+        ],
+        "forms": [
+          "vision tests"
+        ],
+        "wordFamily": [
+          {
+            "word": "eye exam",
+            "pos": "noun",
+            "chinese": "眼科检查（更全面）"
+          },
+          {
+            "word": "vision",
+            "pos": "noun",
+            "chinese": "视力；视觉"
+          }
+        ],
+        "synonyms": [
+          "eye test",
+          "eye exam"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "hearing test"
+        ],
+        "history": "vision 源自拉丁语 visio（看），来自 videre（看见），与 video、visible 同根；vision test 就是『测一测看的能力』的直白组合。",
+        "mnemonic": "vision 和 video 同根（都是『看』）：vision test 测的就是你『看』的本事。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Vision test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "体检与驾照更新场景的标准说法；全面的眼科检查美国人更常说 eye exam，单纯测视力表才是 vision test。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国各州考驾照、换驾照时 vision test 是必过项目。",
+          "evidence": [
+            "美国驾照更新的 vision test 要求",
+            "学校体检里的 vision screening"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvɪ ʒən tɛst",
+          "fastIpa": "ˈvɪʒən tɛst",
+          "notes": "vision 的 sion 读 /ʒən/，是浊音 /ʒ/，别读成 /ʃən/；来源帖标成 vɪʒen，元音已订正。"
+        },
+        "usageNotes": "⚠️ 来源帖标音把 vision 第二音节标成 en，已按 ˈvɪʒən 订正。视力结果美国用 20/20 这种写法（20 英尺处能看清正常人 20 英尺该看清的字母）。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "endoscopy",
+      "chinese": "内窥镜检查",
+      "ipa": "ɛnˈdɑskəpi",
+      "image": "vocab/medical-checkup/09.webp",
+      "analysis": {
+        "sense": "A medical procedure in which a thin tube with a camera is passed into the body to look at organs such as the stomach or colon.",
+        "definition": "A procedure using a flexible tube with a light and camera (an endoscope) to examine the inside of the digestive tract or other hollow organs, without major surgery.",
+        "examples": [
+          "The doctor recommended an endoscopy to find the cause of the stomach pain.",
+          "An upper endoscopy usually takes about twenty minutes."
+        ],
+        "forms": [
+          "endoscopies"
+        ],
+        "wordFamily": [
+          {
+            "word": "endoscope",
+            "pos": "noun",
+            "chinese": "内窥镜"
+          },
+          {
+            "word": "colonoscopy",
+            "pos": "noun",
+            "chinese": "结肠镜检查"
+          },
+          {
+            "word": "gastroscopy",
+            "pos": "noun",
+            "chinese": "胃镜检查"
+          }
+        ],
+        "synonyms": [
+          "scope procedure"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "colonoscopy"
+        ],
+        "history": "由希腊语 endon（内部）加 skopein（看）构成，字面是『往里面看』；19 世纪医生造出能伸进体内的窥镜后，这个词随之固定下来。",
+        "mnemonic": "endo-（内）+ -scopy（看）：伸一根带摄像头的管子『往里看』，就是 endoscopy。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Endoscopy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "纯医学术语，日常口语里美国人常按部位说具体名：查胃说 upper endoscopy，查肠说 colonoscopy。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用医学词；美国体检加项里 colonoscopy（结肠镜）是 45 岁后推荐筛查，知名度最高。",
+          "evidence": [
+            "美国结直肠癌筛查指南推荐的 colonoscopy",
+            "胃镜的口头说法 an upper endoscopy"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɛn ˈdɑ skə pi",
+          "fastIpa": "ɛnˈdɑskəpi",
+          "notes": "重音在第二音节 -dos-；来源帖标的 doske 是乱码，已按 ɛnˈdɑskəpi 重标。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [enˈdoske pi] 失真，已订正。endoscopy 是总称；具体到胃是 gastroscopy、到结肠是 colonoscopy，美国体检语境里后者出现率最高。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "hearing test",
+      "chinese": "听力检查",
+      "ipa": "ˈhɪrɪŋ tɛst",
+      "image": "vocab/medical-checkup/10.webp",
+      "analysis": {
+        "sense": "A test that checks how well you can hear sounds of different pitches and volumes, usually with headphones in a quiet booth.",
+        "definition": "An examination of hearing ability in which tones at different frequencies and loudness levels are played, and you signal which ones you can hear; formally called an audiometry test.",
+        "examples": [
+          "The hearing test showed some loss in his left ear.",
+          "Kids usually get a hearing test before starting school."
+        ],
+        "forms": [
+          "hearing tests"
+        ],
+        "wordFamily": [
+          {
+            "word": "audiometry",
+            "pos": "noun",
+            "chinese": "听力测定（正式名）"
+          },
+          {
+            "word": "hearing loss",
+            "pos": "noun",
+            "chinese": "听力损失"
+          }
+        ],
+        "synonyms": [
+          "audiometry test",
+          "hearing screening"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "vision test"
+        ],
+        "history": "hearing 是 hear（听，源自古英语 hieran）的名词形式，test 为检验义；组合直白，就是『测一测听的能力』，与 vision test 成对出现。",
+        "mnemonic": "hearing test 和 vision test 是体检里的一对：一个测耳朵（hear），一个测眼睛（vision）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Hearing test' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "体检、入学和职业健康场景的标准说法；正式医学名是 audiometry，日常和诊所口头都说 hearing test。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国学校和儿科体检里 hearing screening 是常规项目。",
+          "evidence": [
+            "美国学校体检的 hearing screening",
+            "职业健康检查中的 annual hearing test"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhɪ rɪŋ tɛst",
+          "fastIpa": "ˈhɪrɪŋ tɛst",
+          "notes": "hearing 读 /ˈhɪrɪŋ/，带 r 音；-ing 收尾是鼻音 /ŋ/，别读成『希尔润』。"
+        },
+        "usageNotes": "结果异常时报告会写 hearing loss（听力损失）并按分贝（dB）分级；来源帖标音与标准美式基本一致，已统一重标为 ˈhɪrɪŋ tɛst。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "thyroid",
+      "chinese": "甲状腺",
+      "ipa": "ˈθaɪrɔɪd",
+      "image": "vocab/medical-checkup/11.webp",
+      "analysis": {
+        "sense": "The butterfly-shaped gland in the front of the neck that controls metabolism with its hormones.",
+        "definition": "The small gland wrapped around the front of your windpipe that releases hormones setting how fast your body burns energy, affecting weight, energy, and heart rate.",
+        "examples": [
+          "Her thyroid was underactive, so she felt tired all the time.",
+          "The doctor felt her neck to check her thyroid."
+        ],
+        "forms": [
+          "thyroids"
+        ],
+        "wordFamily": [
+          {
+            "word": "hypothyroidism",
+            "pos": "noun",
+            "chinese": "甲状腺功能减退（甲减）"
+          },
+          {
+            "word": "hyperthyroidism",
+            "pos": "noun",
+            "chinese": "甲状腺功能亢进（甲亢）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "thyroid gland（全称）"
+        ],
+        "history": "源自希腊语 thyreos（长方形盾牌）加 -oid（像……的）——这块腺体的软骨与腺体形状像一面盾牌；它管着全身的『油门』：甲状腺激素决定新陈代谢的快慢。",
+        "mnemonic": "thyroid 长得像面小盾牌（thyreos=盾），却是全身的油门：它慢了人发胖犯困，它快了人心慌手抖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Thyroid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学词，但在美国极日常：甲状腺检查是常规体检项，很多人每天吃甲状腺药（如 levothyroxine）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国体检化验单上查甲状腺功能的指标是 TSH，全民体检语境里知名度很高。",
+          "evidence": [
+            "化验单上的 TSH (thyroid-stimulating hormone)",
+            "口语说法 an underactive thyroid 指甲减"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈθaɪ rɔɪd",
+          "fastIpa": "ˈθaɪrɔɪd",
+          "notes": "重音在第一音节；th 读咬舌音 /θ/，-roid 读 /rɔɪd/。"
+        },
+        "usageNotes": "全称 thyroid gland；常见病：hypothyroidism（甲减）与 hyperthyroidism（甲亢），记 hypo-=低、hyper-=高 就不会反。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "blood pressure",
+      "chinese": "血压",
+      "ipa": "blʌd ˈprɛʃɚ",
+      "image": "vocab/medical-checkup/12.webp",
+      "analysis": {
+        "sense": "The force of blood pushing against the walls of the arteries, measured with two numbers such as 120 over 80.",
+        "definition": "The pressure of circulating blood on artery walls, recorded as systolic over diastolic (for example 120/80 mmHg); a core vital sign measured at almost every checkup.",
+        "examples": [
+          "The nurse checked my blood pressure twice.",
+          "High blood pressure often has no symptoms."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "hypertension",
+            "pos": "noun",
+            "chinese": "高血压（正式医学名）"
+          },
+          {
+            "word": "systolic",
+            "pos": "adjective",
+            "chinese": "收缩期的"
+          },
+          {
+            "word": "diastolic",
+            "pos": "adjective",
+            "chinese": "舒张期的"
+          }
+        ],
+        "synonyms": [
+          "BP",
+          "hypertension（高血压时）"
+        ],
+        "antonyms": [
+          "low blood pressure"
+        ],
+        "confusables": [
+          "blood test"
+        ],
+        "history": "pressure 源自拉丁语 pressura（压），来自 premere（按压）；blood pressure 就是血液『按压』血管壁的力，量血压的袖带正是靠加压再放压来测它。",
+        "mnemonic": "量血压时袖带先把胳膊『压』紧再慢慢松——pressure 的词源动作就是袖带在做的事。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Blood pressure' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医疗标准词，日常也天天用；口头常缩写为 BP，读数说法是 120 over 80。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国心脏协会（AHA）的正常标准是低于 120/80，诊所每次就诊几乎必量。",
+          "evidence": [
+            "美国就诊必查的 vital signs 包含 blood pressure",
+            "读数口头说法 one-twenty over eighty"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "blʌd ˈprɛ ʃɚ",
+          "fastIpa": "blʌd ˈprɛʃɚ",
+          "notes": "pressure 读 /ˈprɛʃɚ/ 带儿化尾；来源帖标成 preʃer（无儿化、元音含混），已按美式订正。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [blʌd ˈpreʃer] 非美式，已重标。高血压的正式名是 hypertension，但美国人日常只说 high blood pressure。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "kidney function",
+      "chinese": "肾功能",
+      "ipa": "ˈkɪdni ˈfʌŋkʃən",
+      "image": "vocab/medical-checkup/13.webp",
+      "analysis": {
+        "sense": "How well the kidneys filter waste and extra fluid from the blood, usually judged by lab values such as creatinine and eGFR.",
+        "definition": "The kidneys' ability to clean the blood and balance fluids, assessed on a blood test through markers like creatinine and the estimated glomerular filtration rate (eGFR).",
+        "examples": [
+          "The blood test includes kidney function and liver function panels.",
+          "His kidney function has improved since he changed his diet."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "kidney",
+            "pos": "noun",
+            "chinese": "肾；肾脏"
+          },
+          {
+            "word": "creatinine",
+            "pos": "noun",
+            "chinese": "肌酐"
+          },
+          {
+            "word": "renal function",
+            "pos": "noun",
+            "chinese": "肾功能（正式医学说法）"
+          }
+        ],
+        "synonyms": [
+          "renal function"
+        ],
+        "antonyms": [
+          "kidney failure"
+        ],
+        "confusables": [
+          "liver function"
+        ],
+        "history": "kidney 源自中古英语 kidenei（词源有争议，一说与『腹部』的古词有关）；function 源自拉丁语 functio（执行、运作）——kidney function 就是『肾脏干活的本事』。",
+        "mnemonic": "function 是『干活的表现』：kidney function 就是看两颗肾干活干得怎么样，化验单上看肌酐和 eGFR。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Kidney function' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "化验单与医患沟通的标准说法；更正式的医学文书写 renal function，口头和报告通俗版都用 kidney function。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国体检化验套餐（metabolic panel）必含 kidney function 指标 creatinine 与 eGFR。",
+          "evidence": [
+            "美国化验套餐 comprehensive metabolic panel 含肾功能",
+            "报告指标 creatinine / eGFR"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɪd ni ˈfʌŋk ʃən",
+          "fastIpa": "ˈkɪdni ˈfʌŋkʃən",
+          "notes": "function 读 /ˈfʌŋkʃən/，-tion 是 /ʃən/ 不是 /ʃen/；来源帖标成 fʌŋkʃen，已订正。"
+        },
+        "usageNotes": "⚠️ 来源帖把 function 标成 fʌŋkʃen，尾音节元音错误，已重标。kidney function 与 liver function 在化验单上总是成对出现，一起记最省事。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "liver function",
+      "chinese": "肝功能",
+      "ipa": "ˈlɪvɚ ˈfʌŋkʃən",
+      "image": "vocab/medical-checkup/14.webp",
+      "analysis": {
+        "sense": "How well the liver is working, judged by blood tests measuring enzymes and proteins such as ALT, AST, and bilirubin.",
+        "definition": "The liver's performance in processing nutrients, filtering toxins, and making proteins, assessed through a liver function test (LFT) panel on a blood sample.",
+        "examples": [
+          "His liver function tests came back normal.",
+          "Drinking less alcohol improved her liver function."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "liver",
+            "pos": "noun",
+            "chinese": "肝；肝脏"
+          },
+          {
+            "word": "liver function test",
+            "pos": "noun",
+            "chinese": "肝功能检查（LFT）"
+          },
+          {
+            "word": "bilirubin",
+            "pos": "noun",
+            "chinese": "胆红素"
+          }
+        ],
+        "synonyms": [
+          "LFT panel",
+          "hepatic function"
+        ],
+        "antonyms": [
+          "liver failure"
+        ],
+        "confusables": [
+          "kidney function"
+        ],
+        "history": "liver 源自古英语 lifer，与 life（生命）自古纠缠——古人视肝为生命与情感的居所；function 为『运作』义，合起来是『肝脏运作得怎么样』。",
+        "mnemonic": "老英语里 liver 和 life 是一家：古人觉得肝就是命根子，所以 liver function 查的是命根子的状态。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Liver function' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "化验单标准说法，缩写 LFT；正式医学文书写 hepatic function，日常报告都用 liver function。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国体检 metabolic panel 里 ALT、AST 等肝功能指标是固定项。",
+          "evidence": [
+            "化验单缩写 LFT (liver function test)",
+            "指标 ALT / AST / bilirubin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪ vɚ ˈfʌŋk ʃən",
+          "fastIpa": "ˈlɪvɚ ˈfʌŋkʃən",
+          "notes": "liver 美式读 /ˈlɪvɚ/ 带儿化尾，来源帖写作 liver 的拼写式标音；function 同样订正为 ˈfʌŋkʃən。"
+        },
+        "usageNotes": "⚠️ 来源帖 function 标成 fʌŋkʃen、liver 未标儿化音，已按美式重标。报告里说 liver function tests (LFTs) came back normal 就是『肝功能正常』。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "cholesterol",
+      "chinese": "胆固醇",
+      "ipa": "kəˈlɛstəˌrɔl",
+      "image": "vocab/medical-checkup/15.webp",
+      "analysis": {
+        "sense": "A fatty, waxy substance in the blood that the body needs in small amounts but that raises heart-disease risk when too high.",
+        "definition": "A waxy fat-like substance made by the liver and found in food; blood levels of LDL ('bad') and HDL ('good') cholesterol are key numbers on a checkup report.",
+        "examples": [
+          "My total cholesterol is a little high this year.",
+          "Eating more fiber can help lower your cholesterol."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "LDL",
+            "pos": "noun",
+            "chinese": "低密度脂蛋白（坏胆固醇）"
+          },
+          {
+            "word": "HDL",
+            "pos": "noun",
+            "chinese": "高密度脂蛋白（好胆固醇）"
+          },
+          {
+            "word": "triglycerides",
+            "pos": "noun",
+            "chinese": "甘油三酯"
+          }
+        ],
+        "synonyms": [
+          "blood fat（非正式）"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "glucose"
+        ],
+        "history": "由希腊语 chole（胆汁）加 stereos（固体的）构成，再加化学后缀 -ol（醇）：最早正是从胆结石里分离出的固体物质，字面是『胆汁里的固体醇』。",
+        "mnemonic": "chole- 是『胆汁』：cholesterol 最早从胆结石里被发现，名字里就写着它的出身。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Cholesterol' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "健康语境高频词，日常新闻和食品广告里也天天见；报告上分 total、LDL、HDL 三项看。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国体检报告里 cholesterol 是最受关注的数字之一，单位 mg/dL。",
+          "evidence": [
+            "美国化验报告的 lipid panel 含 cholesterol",
+            "日常说法 lower your cholesterol"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kə ˈlɛ stə ˌrɔl",
+          "fastIpa": "kəˈlɛstəˌrɔl",
+          "notes": "首音节弱读 /kə/ 不是 /ke/，ch 读 /k/ 不读 /tʃ/；来源帖标成 keˈlesteˌrol，已订正。"
+        },
+        "usageNotes": "⚠️ 来源帖标音首尾两处不准（ke、rol），已按 kəˈlɛstəˌrɔl 重标。记住搭配：high cholesterol（胆固醇高）、lower your cholesterol（降胆固醇）。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "platelets",
+      "chinese": "血小板",
+      "ipa": "ˈpleɪtləts",
+      "image": "vocab/medical-checkup/16.webp",
+      "analysis": {
+        "sense": "Tiny cell fragments in the blood that gather at a wound and form clots to stop bleeding.",
+        "definition": "Small disc-shaped fragments in the blood, produced in the bone marrow, whose job is to clump together and plug injuries so bleeding stops; counted on a standard blood test (CBC).",
+        "examples": [
+          "His platelets were low, so the doctor repeated the blood test.",
+          "Platelets help your blood clot after a cut."
+        ],
+        "forms": [
+          "platelet"
+        ],
+        "wordFamily": [
+          {
+            "word": "platelet count",
+            "pos": "noun",
+            "chinese": "血小板计数"
+          },
+          {
+            "word": "clot",
+            "pos": "verb",
+            "chinese": "凝结；形成血块"
+          },
+          {
+            "word": "thrombocyte",
+            "pos": "noun",
+            "chinese": "血小板（正式医学名）"
+          }
+        ],
+        "synonyms": [
+          "thrombocytes"
+        ],
+        "antonyms": [
+          "hemoglobin"
+        ],
+        "confusables": [
+          "hemoglobin"
+        ],
+        "history": "platelet 是 plate（盘子）的小称：这种血细胞碎片在显微镜下像一只只小盘子，19 世纪命名时就按形状叫开了；正式名 thrombocyte 来自希腊语 thrombos（血块）。",
+        "mnemonic": "platelets 就是血里的一群『小盘子』：伤口一来，它们叠起来把口子堵住。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Platelets' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "化验单词汇；血常规（CBC）里写作 PLT，报告口头解读时医生会直接说 your platelets。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国血常规报告 PLT 正常范围约 150–450 K/µL，体检必查。",
+          "evidence": [
+            "美国血常规 CBC 中的 platelet count",
+            "报告缩写 PLT"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpleɪt ləts",
+          "fastIpa": "ˈpleɪtləts",
+          "notes": "读 /ˈpleɪtləts/，plate 的 a 是 /eɪ/；来源帖标成 plertluts 属乱码，已重标。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [ˈplertluts] 严重失真，已订正。海报名词用复数 platelets（血小板在血里成群计数），单数是 platelet；数值低叫 low platelets。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "hemoglobin",
+      "chinese": "血红蛋白",
+      "ipa": "ˈhiməˌɡloʊbɪn",
+      "image": "vocab/medical-checkup/17.webp",
+      "analysis": {
+        "sense": "The protein inside red blood cells that carries oxygen from the lungs to the rest of the body; its level shows whether someone is anemic.",
+        "definition": "An iron-containing protein in red blood cells that binds oxygen in the lungs and delivers it to tissues; measured on a blood test (Hgb) to screen for anemia.",
+        "examples": [
+          "Her hemoglobin was low, which explained the fatigue.",
+          "The hemoglobin test is part of a routine blood panel."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "anemia",
+            "pos": "noun",
+            "chinese": "贫血"
+          },
+          {
+            "word": "red blood cell",
+            "pos": "noun",
+            "chinese": "红细胞"
+          },
+          {
+            "word": "hematocrit",
+            "pos": "noun",
+            "chinese": "红细胞压积"
+          }
+        ],
+        "synonyms": [
+          "Hgb（报告缩写）"
+        ],
+        "antonyms": [
+          "platelets"
+        ],
+        "confusables": [
+          "glucose"
+        ],
+        "history": "由希腊语 haima（血）加拉丁语 globus（球）构成：这种蛋白质是血红细胞里呈球状结构的『血球蛋白』，19 世纪血液化学兴起时定名。",
+        "mnemonic": "hemo- 是『血』、globin 是『球蛋白』：hemoglobin 就是红细胞里背着氧气跑的血球蛋白。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Hemoglobin' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "化验单标准词，缩写 Hgb 或 Hb；数值低直接指向贫血，是体检报告的核心指标之一。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "拼写是美式 hemoglobin（英式多写 haemoglobin，多一个 a）；发音与用法美英相同，美国化验单统一用 hemoglobin / Hgb。",
+          "evidence": [
+            "美国化验单缩写 Hgb",
+            "美式拼写 hemoglobin 对比英式 haemoglobin"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhi mə ˌɡloʊ bɪn",
+          "fastIpa": "ˈhiməˌɡloʊbɪn",
+          "notes": "重音在第一音节，glo- 读 /ɡloʊ/；来源帖标成 hi:meˈgloobɪn，重音与元音全错，已重标。"
+        },
+        "usageNotes": "⚠️ 来源帖标音 [ˌhi:meˈgloobɪn] 失真，已订正。注意拼写用美式 hemoglobin，不要写成英式 haemoglobin；报告上数值低 = 可能贫血（anemia）。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "glucose",
+      "chinese": "葡萄糖",
+      "ipa": "ˈɡluˌkoʊs",
+      "image": "vocab/medical-checkup/18.webp",
+      "analysis": {
+        "sense": "The main sugar in your blood and the body's primary quick fuel, made by breaking down carbohydrates.",
+        "definition": "A simple sugar (monosaccharide) that is the chief source of energy for cells; blood glucose levels are regulated by insulin and glucagon and monitored closely in diabetes.",
+        "examples": [
+          "The nurse checked his blood glucose before breakfast.",
+          "Carbohydrates are broken down into glucose during digestion."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "glycogen",
+            "pos": "noun",
+            "chinese": "糖原"
+          },
+          {
+            "word": "glucagon",
+            "pos": "noun",
+            "chinese": "胰高血糖素"
+          },
+          {
+            "word": "glycolysis",
+            "pos": "noun",
+            "chinese": "糖酵解"
+          }
+        ],
+        "synonyms": [
+          "blood sugar",
+          "dextrose"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "glycogen"
+        ],
+        "history": "源自希腊语 gleukos（甜酒、葡萄汁），19 世纪初由法语化学家命名；因最初从葡萄汁中分离得到而得名，中文『葡萄糖』即意译其来源。",
+        "mnemonic": "glucose 出自『葡萄』：从葡萄汁里分离出的甜糖，就是血液里跑的燃料葡萄糖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about medical checkups showing the English word 'Glucose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "医学/专业",
+          "explanation": "医学术语；美国日常口语更常说 blood sugar（血糖），化验单和医生口中则用 glucose。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美式读法 glu- 读 /ɡlu/，-cose 读 /koʊs/。美国糖尿病管理里 glucose monitor（血糖仪）是日常用品。",
+          "evidence": [
+            "美国药房常见品 glucose monitor / glucose tablets",
+            "体检项目 fasting glucose（空腹血糖）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡlu ˌkoʊs",
+          "fastIpa": "ˈɡluˌkoʊs",
+          "notes": "重音在第一音节；cose 读 /koʊs/ 带双元音滑音，别读成短促的『库斯』。"
+        },
+        "usageNotes": "⚠️ 来源帖 IPA 把 /u/ 拉长写成 u: 且漏标次重音，本卡已重标。glucose 是流通形式，glycogen（本主题第 15 词）是它的仓储形式：血糖低时糖原分解放回 glucose，两词不要混用。"
+      }
+    }
+  ]
+}
