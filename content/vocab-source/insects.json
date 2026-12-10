@@ -1,0 +1,944 @@
+{
+  "id": "insects",
+  "accent": "amber",
+  "theme": "昆虫",
+  "themeEn": "Insects",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b08e05d000000001f0179d7?type=video&xsec_token=ABmyQ62CcKu_vh0L51iIL2UpxB6J_gvkwa4_d1xf0XuFk=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|昆虫的英语词汇",
+  "description": "本主题海报为 AI 生成：标音层多处失真，词条均经逐词核对订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "aphid",
+      "chinese": "蚜虫",
+      "ipa": "ˈeɪfɪd",
+      "image": "vocab/insects/01.webp",
+      "analysis": {
+        "sense": "A tiny soft-bodied insect that feeds on plant sap and often clusters on stems and leaves.",
+        "definition": "A very small, pear-shaped insect that sucks sap from plants; aphids multiply fast and are a common garden pest, often tended by ants for their sweet honeydew.",
+        "examples": [
+          "Aphids covered the underside of the rose leaves.",
+          "Ladybugs help keep aphids under control in the garden."
+        ],
+        "forms": [
+          "aphids"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "aphid 是 18 世纪博物学家造出的学名式词，来源说法不一，可能与希腊语里『丰饶、大量』的意思有关——正合它一窝蜂繁殖的样子；年代与词源都只能说『可能』。",
+        "mnemonic": "aphid 读起来像 a kid 的近亲：小小一只、成群结队，专吸植物汁液。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'aphid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺和农事语境里的标准词；日常闲聊不常用，种菜、养花的人会说。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国园艺店的杀虫剂标签和种植指南里 aphid 是固定词。",
+          "evidence": [
+            "美国园艺指南里 aphids on roses 是常见搭配",
+            "杀虫剂标签常写 controls aphids"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈeɪ fɪd",
+          "fastIpa": "ˈeɪfɪd",
+          "notes": "两个音节，重音在第一音节；ph 读 /f/，词尾 -id 是短促的 /ɪd/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈeɪfɪd。蚜虫常和蚂蚁共生，英文里说 ants farm aphids（蚂蚁『放牧』蚜虫）。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "cicada",
+      "chinese": "蝉",
+      "ipa": "sɪˈkeɪdə",
+      "image": "vocab/insects/02.webp",
+      "analysis": {
+        "sense": "A large insect with transparent wings that makes a loud, buzzing song in summer.",
+        "definition": "A stout insect with clear, veined wings; males sing loudly in hot weather, and some North American broods emerge only every 13 or 17 years.",
+        "examples": [
+          "Cicadas were singing in the trees all afternoon.",
+          "She found an empty cicada shell on the fence."
+        ],
+        "forms": [
+          "cicadas",
+          "cicadae"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 cicada，古罗马人就用这个词指蝉，词形几乎原样进入英语；它响亮的鸣声在地中海文学里被写了两千多年。",
+        "mnemonic": "cicada 里藏着 sing 的影子：夏天一到，它就在树上开演唱会。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cicada' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "自然与新闻语境词；美国东部周期蝉大爆发年份，cicada 会上全国新闻。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国有著名的 17 年周期蝉（periodical cicadas），是本土自然话题。",
+          "evidence": [
+            "美国新闻常报 periodical cicada emergence",
+            "夏季天气预报会提 cicada chorus（蝉鸣合唱）"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "sɪ ˈkeɪ də",
+          "fastIpa": "sɪˈkeɪdə",
+          "notes": "三个音节，重音在第二音节 /keɪ/；首音节是弱读的 /sɪ/，别读成『西卡达』。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 sɪˈkeɪdə。美国口语里也有人把第二音节读作 /kɑ/，两种都通。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "ant",
+      "chinese": "蚂蚁",
+      "ipa": "ænt",
+      "image": "vocab/insects/03.webp",
+      "analysis": {
+        "sense": "A small social insect that lives in colonies and is known for carrying loads many times its weight.",
+        "definition": "A small insect that lives in organized colonies with a queen and workers; ants forage in trails and can lift many times their own body weight.",
+        "examples": [
+          "Ants were marching across the picnic blanket.",
+          "He watched an ant drag a crumb twice its size."
+        ],
+        "forms": [
+          "ants"
+        ],
+        "wordFamily": [
+          {
+            "word": "anthill",
+            "pos": "noun",
+            "chinese": "蚁丘"
+          },
+          {
+            "word": "anteater",
+            "pos": "noun",
+            "chinese": "食蚁兽"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "aunt"
+        ],
+        "history": "源自古英语 æmette，一千多年里慢慢缩短成 ant；anteater（食蚁兽）、anthill（蚁丘）都是在它身上长出来的复合词。",
+        "mnemonic": "ant 和 aunt 在很多美国人口中同音：蚂蚁阿姨傻傻分不清，靠语境。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'ant' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；野餐、厨房、院子话题里天天出现，fire ants（火蚁）是美国南方生活词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国南方 fire ants、carpenter ants 都是日常害虫词。",
+          "evidence": [
+            "美国野餐文化里 ants at a picnic 是固定笑话",
+            "灭虫公司广告常写 ant control"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ænt",
+          "fastIpa": "ænt",
+          "notes": "单音节；元音是开口的 /æ/，词尾 nt 两个辅音都要带出来，别吞掉 t。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ænt。注意与 aunt（阿姨）同音：My aunt saw an ant。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "bee",
+      "chinese": "蜜蜂",
+      "ipa": "bi",
+      "image": "vocab/insects/04.webp",
+      "analysis": {
+        "sense": "A flying insect that collects nectar and pollen from flowers and makes honey.",
+        "definition": "A social flying insect that gathers nectar and pollen, pollinates flowers, and, in the honeybee's case, produces honey and wax in a hive.",
+        "examples": [
+          "A bee landed on the sunflower.",
+          "Bees were buzzing around the hive."
+        ],
+        "forms": [
+          "bees"
+        ],
+        "wordFamily": [
+          {
+            "word": "beehive",
+            "pos": "noun",
+            "chinese": "蜂巢；蜂箱"
+          },
+          {
+            "word": "beekeeper",
+            "pos": "noun",
+            "chinese": "养蜂人"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "be"
+        ],
+        "history": "源自古英语 bēo，与德语 Biene 同源；beehive、beekeeper、honeybee 都是围绕它的复合词，busy as a bee 的比喻也用了几百年。",
+        "mnemonic": "bee 和 be 同音：To bee or not to bee，蜜蜂版的生存问题。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'bee' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；花园、蜂蜜、过敏话题都离不开，bee sting（蜂蜇）是生活词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国农业和环保新闻里 save the bees 是固定口号。",
+          "evidence": [
+            "美国农场靠 rented bees 给杏树授粉",
+            "蜂蜜标签常写 raw honey from local bees"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bi",
+          "fastIpa": "bi",
+          "notes": "单音节，长音 /i/ 读满；与 be 完全同音。"
+        },
+        "usageNotes": "海报标音 [bi:] 方向对，本卡按美式去掉长音符号写 bi。泛指蜜蜂用 bee，专指产蜜的西方蜜蜂是 honeybee。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "butterfly",
+      "chinese": "蝴蝶",
+      "ipa": "ˈbʌtɚˌflaɪ",
+      "image": "vocab/insects/05.webp",
+      "analysis": {
+        "sense": "An insect with large, often colorful wings that develops from a caterpillar.",
+        "definition": "A flying insect with two pairs of broad, often brightly patterned wings; it begins life as a caterpillar, pupates in a chrysalis, and feeds on nectar.",
+        "examples": [
+          "A monarch butterfly rested on the milkweed.",
+          "Butterflies drifted over the flower bed."
+        ],
+        "forms": [
+          "butterflies"
+        ],
+        "wordFamily": [
+          {
+            "word": "butterfly",
+            "pos": "verb",
+            "chinese": "切开摊平（如 butterfly a chicken）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 buttorflēoge，字面是『黄油苍蝇』；为什么叫黄油，民间说法很多——有人说源于它淡黄的翅色，有人说源于偷吃黄油的传说，都只能算传说。",
+        "mnemonic": "butter（黄油）+ fly（飞）：一块会飞的黄油，就是蝴蝶。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'butterfly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；花园、儿童读物、纹身图案里都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国的 monarch butterfly 迁徙是全国性自然话题。",
+          "evidence": [
+            "美国学校常养 caterpillars 看它们变成 butterflies",
+            "monarch butterfly migration 是新闻固定词组"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbʌ tɚ ˌflaɪ",
+          "fastIpa": "ˈbʌtɚˌflaɪ",
+          "notes": "三个音节，重音在第一音节，fly 带次重音；中间的 -ter- 弱化成 /tɚ/，t 还会闪音化，听起来接近 /d/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈbʌtɚˌflaɪ。⚠️ 与已上线的《网络热词》social butterfly（社交达人）区分：那是比喻义，本卡是真蝴蝶。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "mantis",
+      "chinese": "螳螂",
+      "ipa": "ˈmæntɪs",
+      "image": "vocab/insects/06.webp",
+      "analysis": {
+        "sense": "A predatory insect with folded, spiny front legs that it holds up as if praying.",
+        "definition": "A long-bodied predatory insect whose grasping front legs fold up like hands in prayer; it ambushes other insects and can turn its triangular head to watch prey.",
+        "examples": [
+          "A mantis sat motionless on the porch rail.",
+          "The mantis turned its head and looked straight at us."
+        ],
+        "forms": [
+          "mantises",
+          "mantes"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自希腊语 mantis，意思是『先知、预言家』——古人觉得它合十前足的样子像在祈祷或占卜，praying mantis（祈祷的螳螂）由此得名。",
+        "mnemonic": "mantis 是『先知』：合着手、转着头，像在预言下一只猎物。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'mantis' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "自然观察词；日常口语里更常说全称 praying mantis，单说 mantis 也通。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国花园指南把 praying mantis 列为益虫出售。",
+          "evidence": [
+            "美国园艺店卖 praying mantis egg cases 治虫",
+            "儿童自然读物里 mantis 是常客"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmæn tɪs",
+          "fastIpa": "ˈmæntɪs",
+          "notes": "两个音节，重音在第一音节；元音 /æ/ 开口读，词尾 -tis 是 /tɪs/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈmæntɪs。日常说法常加 praying：a praying mantis。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "dragonfly",
+      "chinese": "蜻蜓",
+      "ipa": "ˈdræɡənˌflaɪ",
+      "image": "vocab/insects/07.webp",
+      "analysis": {
+        "sense": "A slender insect with two pairs of long transparent wings that hunts other insects near water.",
+        "definition": "A fast, slender insect with huge compound eyes and two pairs of clear wings held out flat; it darts over ponds catching mosquitoes and other small insects in flight.",
+        "examples": [
+          "A dragonfly hovered over the pond.",
+          "Dragonflies skimmed the surface of the lake at dusk."
+        ],
+        "forms": [
+          "dragonflies"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "dragon（龙）+ fly（飞）的复合词，近代英语才定型；它细长的身体和透明翅膀被比作小龙，民间还有 devil's darning needle 之类的旧称。",
+        "mnemonic": "dragon（龙）+ fly（飞）：一条会飞的小龙，就是蜻蜓。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'dragonfly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常自然词；池塘、湖边、夏日话题里常见，也是常见装饰图案。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国自然中心和儿童读物里 dragonfly 都是标准词。",
+          "evidence": [
+            "美国池塘边常见 dragonflies catching mosquitoes",
+            "dragonfly 是常见园艺装饰主题"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdræ ɡən ˌflaɪ",
+          "fastIpa": "ˈdræɡənˌflaɪ",
+          "notes": "三个音节，重音在第一音节，fly 带次重音；中间 -gon- 弱读 /ɡən/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈdræɡənˌflaɪ。注意与 damselfly（豆娘）区分：豆娘更细小，停歇时翅膀合拢。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "termite",
+      "chinese": "白蚁",
+      "ipa": "ˈtɝmaɪt",
+      "image": "vocab/insects/08.webp",
+      "analysis": {
+        "sense": "A pale social insect that feeds on wood and can seriously damage houses.",
+        "definition": "A soft, pale insect that lives in large colonies and eats wood and other plant material; in warm regions termites are a major cause of structural damage to homes.",
+        "examples": [
+          "The inspector found termite damage in the garage.",
+          "Termites had hollowed out the fence post."
+        ],
+        "forms": [
+          "termites"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 termes（蛀木的虫），经法语进入英语；它和蚂蚁长得像，亲缘却更接近蟑螂，是个常见的冷知识。",
+        "mnemonic": "termite 里有 mite（小虫）：专啃木头的小虫，就是白蚁。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'termite' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "房产与害虫防治语境词；美国买房验房报告里 termite inspection 是固定项。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国南部和西部房屋买卖常要求 termite report。",
+          "evidence": [
+            "美国验房清单里有 termite inspection",
+            "灭虫广告常写 termite control"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtɝ maɪt",
+          "fastIpa": "ˈtɝmaɪt",
+          "notes": "两个音节，重音在第一音节；第一音节是重读 r 化元音 /tɝ/，第二音节 /maɪt/ 读满。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈtɝmaɪt。白蚁不是蚂蚁，英文里别说 white ant。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "grasshopper",
+      "chinese": "蚱蜢",
+      "ipa": "ˈɡræsˌhɑpɚ",
+      "image": "vocab/insects/09.webp",
+      "analysis": {
+        "sense": "A jumping insect with long hind legs that feeds on grass and other plants.",
+        "definition": "An insect with powerful hind legs for jumping and short antennae; grasshoppers feed on grasses and crops, and some species swarm as locusts.",
+        "examples": [
+          "A grasshopper jumped out of the tall grass.",
+          "Grasshoppers clicked and leaped around our feet."
+        ],
+        "forms": [
+          "grasshoppers"
+        ],
+        "wordFamily": [
+          {
+            "word": "hop",
+            "pos": "verb",
+            "chinese": "跳跃"
+          },
+          {
+            "word": "hopper",
+            "pos": "noun",
+            "chinese": "跳跃者；料斗"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "grass（草）+ hopper（跳跃者）的复合词，中世纪英语已有；hopper 来自 hop（跳），字面就是『草丛里的跳跳虫』。",
+        "mnemonic": "grass（草）+ hopper（跳的）：在草里蹦来蹦去的，就是蚱蜢。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'grasshopper' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常自然词；草地、农场、儿童读物里常见，也是一杯鸡尾酒的名字。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国西部历史上 grasshopper swarms 是农业新闻词。",
+          "evidence": [
+            "美国儿童读物 The Grasshopper and the Ants 广为人知",
+            "grasshopper 也是薄荷味鸡尾酒名"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɡræs ˌhɑ pɚ",
+          "fastIpa": "ˈɡræsˌhɑpɚ",
+          "notes": "三个音节，重音在第一音节，hopper 带次重音；词尾 -per 弱化成 /pɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈɡræsˌhɑpɚ。成群成灾的蝗虫是 locust，单只蹦跶的蚱蜢用 grasshopper。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "flea",
+      "chinese": "跳蚤",
+      "ipa": "fli",
+      "image": "vocab/insects/10.webp",
+      "analysis": {
+        "sense": "A tiny wingless jumping insect that feeds on the blood of mammals and birds.",
+        "definition": "A very small, wingless insect with powerful hind legs for jumping; fleas feed on the blood of pets and people and are a common household pest.",
+        "examples": [
+          "The dog kept scratching because of fleas.",
+          "Flea season starts early this year."
+        ],
+        "forms": [
+          "fleas"
+        ],
+        "wordFamily": [
+          {
+            "word": "flea market",
+            "pos": "noun",
+            "chinese": "跳蚤市场"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "flee"
+        ],
+        "history": "源自古英语 flēa，与 flee（逃跑）只是同音、并非同源（flee 源自古英语 flēon）；它一跳能跳出自身体长几十倍，flea market（跳蚤市场）据传因旧货市场跳蚤多而得名，属民间说法。",
+        "mnemonic": "flea 和 flee（逃）同音：跳蚤一来，你就想 flee。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'flea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常宠物词；flea collar（驱蚤项圈）、flea treatment 是养宠家庭高频词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国宠物店 flea and tick prevention 是固定货架名。",
+          "evidence": [
+            "美国兽医常问 flea prevention",
+            "flea market 在美国指二手旧货市场"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fli",
+          "fastIpa": "fli",
+          "notes": "单音节，长音 /i/ 读满；与 flee 完全同音。"
+        },
+        "usageNotes": "海报标音 [fli:] 方向对，本卡按美式去掉长音符号写 fli。注意与 flee（逃跑）同音不同义，靠语境区分。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "ladybug",
+      "chinese": "瓢虫",
+      "ipa": "ˈleɪdiˌbʌɡ",
+      "image": "vocab/insects/11.webp",
+      "analysis": {
+        "sense": "A small round beetle, often red with black spots, that eats aphids and is considered lucky.",
+        "definition": "A small, dome-shaped beetle, typically red or orange with black spots; ladybugs feed on aphids and other plant pests, so gardeners welcome them.",
+        "examples": [
+          "A ladybug landed on her sleeve.",
+          "Ladybugs were feasting on the aphids."
+        ],
+        "forms": [
+          "ladybugs"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "lady（圣母玛利亚的尊称 Our Lady）+ bug（虫）：中世纪农民把瓢虫看作圣母派来吃害虫的使者，红翅黑点被联想成圣母的斗篷；英国叫它 ladybird。",
+        "mnemonic": "lady（淑女）+ bug（虫）：穿红裙子的小淑女，就是瓢虫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'ladybug' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；儿童、园艺、好运话题里都常见。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "ladybug 是美式说法；英式日常叫 ladybird，美国人几乎只说 ladybug。",
+          "evidence": [
+            "美国儿童读物和园艺指南一律用 ladybug",
+            "美国园艺店出售 live ladybugs 治蚜虫"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈleɪ di ˌbʌɡ",
+          "fastIpa": "ˈleɪdiˌbʌɡ",
+          "notes": "三个音节，重音在第一音节，bug 带次重音；中间 -dy- 弱读 /di/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈleɪdiˌbʌɡ。⚠️ 英式说法是 ladybird，在美国说 ladybug 才自然。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "cricket",
+      "chinese": "蟋蟀",
+      "ipa": "ˈkrɪkɪt",
+      "image": "vocab/insects/12.webp",
+      "analysis": {
+        "sense": "A jumping insect whose males make a chirping sound by rubbing their wings together.",
+        "definition": "A brown or black jumping insect related to grasshoppers, with long antennae; males chirp by rubbing their forewings, a classic sound of summer nights.",
+        "examples": [
+          "Crickets chirped outside the tent all night.",
+          "A cricket got into the garage and sang for hours."
+        ],
+        "forms": [
+          "crickets"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 criquet，是拟声词，模仿它的鸣叫声；与板球运动 cricket 拼写相同、来源不同，纯属撞名。",
+        "mnemonic": "cricket 拟声而来：cri-cri-cri，夜里叫个不停的就是蟋蟀。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cricket' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常自然词；夏夜、露营、宠物饲料（喂爬宠的活蟋蟀）话题里常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国宠物店卖 live crickets 喂蜥蜴。",
+          "evidence": [
+            "美国夏夜背景音常被形容为 crickets chirping",
+            "宠物店货架有 live crickets"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkrɪ kɪt",
+          "fastIpa": "ˈkrɪkɪt",
+          "notes": "两个音节，重音在第一音节；两个音节都是短促的 /ɪ/，别读成『克里克特』。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkrɪkɪt。注意 cricket 也是板球运动，靠语境区分。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "mosquito",
+      "chinese": "蚊子",
+      "ipa": "məˈskitoʊ",
+      "image": "vocab/insects/13.webp",
+      "analysis": {
+        "sense": "A small flying insect whose females bite people and animals to feed on blood.",
+        "definition": "A slender flying insect; females of most species pierce skin to drink blood, leaving itchy bites, and some species spread diseases such as malaria and West Nile virus.",
+        "examples": [
+          "Mosquitoes ate us alive at the lake.",
+          "She slapped a mosquito on her arm."
+        ],
+        "forms": [
+          "mosquitoes",
+          "mosquitos"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自西班牙语 mosquito，是 mosca（苍蝇）的小称，字面『小苍蝇』；16 世纪经探险者带入英语，如今是全球通用词。",
+        "mnemonic": "mosquito 是西班牙语『小苍蝇』：小小一只，专咬人。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'mosquito' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；夏天、露营、防蚊液话题离不开，mosquito bite 是生活词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国疾病防控新闻里 mosquito control 是固定词组。",
+          "evidence": [
+            "美国超市防蚊液标 insect repellent for mosquitoes",
+            "县政府夏季发 mosquito spraying 通知"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mə ˈski toʊ",
+          "fastIpa": "məˈskitoʊ",
+          "notes": "三个音节，重音在第二音节 /ski/；首音节弱读 /mə/，词尾 -to 读 /toʊ/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 məˈskitoʊ。复数 mosquitoes 是最常见拼法。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "wasp",
+      "chinese": "黄蜂",
+      "ipa": "wɑsp",
+      "image": "vocab/insects/14.webp",
+      "analysis": {
+        "sense": "A stinging flying insect with a narrow waist, often yellow and black, that can sting repeatedly.",
+        "definition": "A predatory or scavenging flying insect with a pinched waist and a smooth stinger; unlike honeybees, wasps can sting more than once and often gather around sweet food.",
+        "examples": [
+          "A wasp kept circling our soda cans.",
+          "Wasps built a nest under the eaves."
+        ],
+        "forms": [
+          "wasps"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 wæps，与拉丁语 vespa 同源，Vespa 摩托车的名字也来自这里——车身形状被比作黄蜂的细腰。",
+        "mnemonic": "wasp 细腰带刺：野餐桌上抢汽水的就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'wasp' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；野餐、院子、过敏话题里常见，常与 bee 混淆。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国灭虫广告 wasp nest removal 是固定服务名。",
+          "evidence": [
+            "美国野餐常被 wasps 骚扰",
+            "wasp sting 过敏是急救话题"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wɑsp",
+          "fastIpa": "wɑsp",
+          "notes": "单音节；元音是 /ɑ/，词尾 sp 两个辅音连读收尾。"
+        },
+        "usageNotes": "海报标音 [wosp] 元音有误，本卡按美式重标 wɑsp。⚠️ wasp 泛指黄蜂类，蜜蜂是 bee；被黄蜂蜇了说 wasp sting。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "cockroach",
+      "chinese": "蟑螂",
+      "ipa": "ˈkɑkˌroʊtʃ",
+      "image": "vocab/insects/15.webp",
+      "analysis": {
+        "sense": "A flat-bodied insect that lives in warm buildings and is a common household pest.",
+        "definition": "A flattened, fast-running insect with long antennae that hides in kitchens and walls; cockroaches are hardy household pests and can trigger allergies and asthma.",
+        "examples": [
+          "A cockroach darted under the fridge.",
+          "The apartment had a cockroach problem."
+        ],
+        "forms": [
+          "cockroaches"
+        ],
+        "wordFamily": [],
+        "synonyms": [
+          "roach"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自西班牙语 cucaracha，17 世纪进入英语后被民间词源改造成 cock（公鸡）+ roach（鲤鱼）的拼法——和公鸡、鱼其实毫无关系。",
+        "mnemonic": "cockroach 名字是误会：既不是鸡也不是鱼，就是蟑螂。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'cockroach' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常害虫词；租房、卫生话题高频，口语里常缩略成 roach。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国租房投诉里 roaches 是高频词。",
+          "evidence": [
+            "美国公寓灭虫服务常写 roach treatment",
+            "口语缩略 roach 比全称更常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑk ˌroʊtʃ",
+          "fastIpa": "ˈkɑkˌroʊtʃ",
+          "notes": "两个音节，重音在第一音节，roach 带次重音；词尾 -ch 读 /tʃ/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkɑkˌroʊtʃ。日常口语常只说 roach：There are roaches in the kitchen。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "moth",
+      "chinese": "蛾",
+      "ipa": "mɔθ",
+      "image": "vocab/insects/16.webp",
+      "analysis": {
+        "sense": "An insect like a butterfly that mostly flies at night and is attracted to light.",
+        "definition": "A mostly nocturnal insect related to butterflies, usually with dull coloring and feathery antennae; many moths are drawn to lights, and clothes moths damage woolens.",
+        "examples": [
+          "A moth kept bumping against the porch light.",
+          "Moths had eaten holes in the wool sweater."
+        ],
+        "forms": [
+          "moths"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "month"
+        ],
+        "history": "源自古英语 moððe，本义就与『啃咬』有关——蛀衣蛾啃羊毛的形象刻进了词里；mothball（樟脑丸）由此而来。",
+        "mnemonic": "moth 爱啃衣服、爱扑灯：夜里围着灯转的就是蛾。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'moth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常词；衣柜防蛀、夜灯话题常见，mothball 是生活词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国衣柜用品 mothballs、cedar blocks 防蛀是固定搭配。",
+          "evidence": [
+            "美国超市卖 mothballs 防蛀",
+            "like a moth to a flame 是常用比喻"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mɔθ",
+          "fastIpa": "mɔθ",
+          "notes": "单音节；元音 /ɔ/ 圆唇，词尾是咬舌的 /θ/，别读成 /s/ 或 /f/。"
+        },
+        "usageNotes": "海报标音 [mo:θ] 元音有误，本卡按美式重标 mɔθ。注意与 month（月份）只差一个音，别听混。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "firefly",
+      "chinese": "萤火虫",
+      "ipa": "ˈfaɪɚˌflaɪ",
+      "image": "vocab/insects/17.webp",
+      "analysis": {
+        "sense": "A beetle that produces flashes of light from its abdomen on summer evenings.",
+        "definition": "A soft-bodied beetle that makes its own light through a chemical reaction in its abdomen; fireflies flash in species-specific patterns to attract mates on warm summer nights.",
+        "examples": [
+          "Fireflies blinked over the lawn at dusk.",
+          "The kids caught fireflies in a jar and let them go."
+        ],
+        "forms": [
+          "fireflies"
+        ],
+        "wordFamily": [],
+        "synonyms": [
+          "lightning bug"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "fire（火）+ fly（飞）的复合词，17 世纪已有；它其实是甲虫不是苍蝇，美国中西部和南部也叫它 lightning bug（闪电虫）。",
+        "mnemonic": "fire（火）+ fly（飞）：屁股带灯飞的，就是萤火虫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'firefly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常夏日词；童年回忆、夏夜话题高频，也是常见文艺意象。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 lightning bug 是同义的地区说法，firefly 全国都通。",
+          "evidence": [
+            "美国夏夜 fireflies 是童年记忆标配",
+            "lightning bug 在美国中西部口语常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfaɪɚ ˌflaɪ",
+          "fastIpa": "ˈfaɪɚˌflaɪ",
+          "notes": "两个部分，重音在 fire，fly 带次重音；fire 读 /faɪɚ/ 一口气带过，别拆成两个词顿开。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈfaɪɚˌflaɪ。同义词 lightning bug 在美国口语里也很常见。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "caterpillar",
+      "chinese": "毛毛虫",
+      "ipa": "ˈkætɚˌpɪlɚ",
+      "image": "vocab/insects/18.webp",
+      "analysis": {
+        "sense": "The larva of a butterfly or moth, with a long segmented body and many small legs.",
+        "definition": "The worm-like larval stage of a butterfly or moth; caterpillars feed heavily on leaves, then pupate and transform into the adult insect.",
+        "examples": [
+          "A fuzzy caterpillar inched along the branch.",
+          "The caterpillar will turn into a butterfly."
+        ],
+        "forms": [
+          "caterpillars"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古法语 chatepelose，字面大意『毛茸茸的猫』，中世纪英语里慢慢变形为 caterpillar——毛毛虫被比作小毛猫，画面感十足。",
+        "mnemonic": "caterpillar 老家是『毛茸茸的小猫』：毛乎乎爬着的就是它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'caterpillar' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常自然词；儿童读物《好饿的毛毛虫》让它家喻户晓。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国儿童书 The Very Hungry Caterpillar 是国民级绘本。",
+          "evidence": [
+            "美国幼儿园常养 caterpillars 观察变态",
+            "绘本 The Very Hungry Caterpillar 人人皆知"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæ tɚ ˌpɪ lɚ",
+          "fastIpa": "ˈkætɚˌpɪlɚ",
+          "notes": "四个音节，重音在第一音节，pillar 部分带次重音；两个 -er 都弱化成 /ɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈkætɚˌpɪlɚ。蝴蝶的蛹是 chrysalis，毛毛虫阶段才是 caterpillar。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "beetle",
+      "chinese": "甲虫",
+      "ipa": "ˈbitəl",
+      "image": "vocab/insects/19.webp",
+      "analysis": {
+        "sense": "An insect with a hard shell-like pair of front wings that cover the flying wings.",
+        "definition": "An insect whose front wings form a hard protective shell over the folded flying wings; beetles are the largest order of insects, from ladybugs to scarabs.",
+        "examples": [
+          "A shiny green beetle crawled across the path.",
+          "Beetles were munching the garden leaves."
+        ],
+        "forms": [
+          "beetles"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 bitela，意思是『咬人的小东西』，与 bite（咬）同源；瓢虫、圣甲虫、金龟子都属于甲虫大家族。",
+        "mnemonic": "beetle 和 bite 同源：带硬壳、会咬叶子的，就是甲虫。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'beetle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常自然词；花园、儿童读物常见，也容易联想到乐队 The Beatles 的谐音梗。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国园艺话题 Japanese beetles 是常见害虫名。",
+          "evidence": [
+            "美国花园害虫 Japanese beetles 常上园艺专栏",
+            "beetle 与 Beatles 谐音是经典笑话"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbi təl",
+          "fastIpa": "ˈbitəl",
+          "notes": "两个音节，重音在第一音节；词尾 -tle 是成音节的 /təl/，别读成『比特』。"
+        },
+        "usageNotes": "海报标音 ['bi:tl] 接近，本卡按美式重标 ˈbitəl。瓢虫 ladybug 其实也是甲虫的一种。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "spider",
+      "chinese": "蜘蛛",
+      "ipa": "ˈspaɪdɚ",
+      "image": "vocab/insects/20.webp",
+      "analysis": {
+        "sense": "An eight-legged arachnid that spins webs to catch prey; not an insect.",
+        "definition": "An arachnid with eight legs and two body parts, most of which spin silk webs to trap insects; spiders are not insects, which have six legs and three body parts.",
+        "examples": [
+          "A spider spun its web across the corner of the porch.",
+          "She gently carried the spider outside in a cup."
+        ],
+        "forms": [
+          "spiders"
+        ],
+        "wordFamily": [
+          {
+            "word": "spiderweb",
+            "pos": "noun",
+            "chinese": "蜘蛛网"
+          },
+          {
+            "word": "spidery",
+            "pos": "adjective",
+            "chinese": "细长如蛛腿的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自古英语 spīthra，意思是『纺织者』，与 spin（纺纱）同源——蜘蛛就是那个自己纺丝织网的工匠。",
+        "mnemonic": "spider 是『纺织者』：自己纺丝、自己织网，就是蜘蛛。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about insects showing the English word 'spider' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；家里、院子、万圣节装饰话题都常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国万圣节 spider webs 是固定装饰词。",
+          "evidence": [
+            "美国万圣节装饰 spider webs 无处不在",
+            "spider bite 是日常医疗话题"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspaɪ dɚ",
+          "fastIpa": "ˈspaɪdɚ",
+          "notes": "两个音节，重音在第一音节；sp- 连读开头，词尾 -der 弱化成 /dɚ/。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 ˈspaɪdɚ。⚠️ 蜘蛛有八条腿，是蛛形纲，不是昆虫；海报把它放进昆虫主题是分类小误，词本身照常学。"
+      }
+    }
+  ]
+}

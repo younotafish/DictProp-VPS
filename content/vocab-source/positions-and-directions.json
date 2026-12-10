@@ -1,0 +1,1315 @@
+{
+  "id": "positions-and-directions",
+  "accent": "emerald",
+  "theme": "位置和方向",
+  "themeEn": "Positions & Directions",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6abdc9d600000000150175a4?type=video&xsec_token=ABTuUAf_-jtW-JL0GmhoMedWtxk8Zhtt3TTOVKKzfFuOI=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|位置和方向英语词汇",
+  "description": "本主题海报疑似 AI 生成：个别释义汉字错置、标音层字符失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "along",
+      "chinese": "沿着",
+      "ipa": "əˈlɔŋ",
+      "image": "vocab/positions-and-directions/01.webp",
+      "analysis": {
+        "sense": "Moving or extending beside the length of something, such as a road or river.",
+        "definition": "From one end toward the other, following the length or edge of something; also used to say something is beside a road, river, or path.",
+        "examples": [
+          "We walked along the river after dinner.",
+          "There are cafés all along this street."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "long",
+            "pos": "adjective",
+            "chinese": "长的；长久的"
+          }
+        ],
+        "synonyms": [
+          "beside"
+        ],
+        "antonyms": [
+          "across"
+        ],
+        "confusables": [
+          "alone"
+        ],
+        "history": "along 源自古英语 andlang，本义是『沿着全长』，由 and（对着）加 lang（长）构成，后来词形缩成 along，核心画面始终是贴着一条长线走。",
+        "mnemonic": "a + long：贴着一条 long（长）线走，就是 along（沿着）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'along' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指路和描述路线时天天用，walk along、along the street 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人指路时 go along this road 是最自然的说法之一。",
+          "evidence": [
+            "美国导航语音常说 continue along this road",
+            "along the coast 是美国旅游文案的固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈlɔŋ",
+          "fastIpa": "əˈlɔŋ",
+          "notes": "两个音节，重音在后：ə-ˈlɔŋ。词尾是鼻音 /ŋ/，舌根抬起，不要读成 /n/。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 əˈlɔŋ。along 强调贴着长度方向走；go along 还可表示『一起去、配合』，如 Do you want to come along?"
+      }
+    },
+    {
+      "id": "02",
+      "word": "across",
+      "chinese": "穿过",
+      "ipa": "əˈkrɔs",
+      "image": "vocab/positions-and-directions/02.webp",
+      "analysis": {
+        "sense": "From one side of something to the other side.",
+        "definition": "Moving or reaching from one side to the opposite side of a street, river, room, or area; also located on the other side.",
+        "examples": [
+          "Look both ways before you walk across the street.",
+          "The bank is across the street from the post office."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "cross",
+            "pos": "verb",
+            "chinese": "穿过；横穿"
+          }
+        ],
+        "synonyms": [
+          "over"
+        ],
+        "antonyms": [
+          "along"
+        ],
+        "confusables": [],
+        "history": "across 源自古法语 a croix（成十字地），经中古英语 a-cros 演变而来，画面是横着切过一条线，后来专指从一侧到另一侧。",
+        "mnemonic": "a + cross（横穿）：横着 cross 过去，就是 across（穿过）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'across' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "过马路、指位置都离不开它，across the street 是美国人指路的高频短语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国城市指路说 across the street、across town 都很自然。",
+          "evidence": [
+            "美国人说 across town 指城市另一头",
+            "across the street from 是指位置的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈkrɔs",
+          "fastIpa": "əˈkrɔs",
+          "notes": "两个音节，重音在后：ə-ˈkrɔs。词尾 /s/ 要发清，不要读成 /z/。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 əˈkrɔs。across from 表示『在……对面』，如 across from the park；它和 along 的区别是：across 横穿，along 纵走。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "above",
+      "chinese": "上方；在……上方",
+      "ipa": "əˈbʌv",
+      "image": "vocab/positions-and-directions/03.webp",
+      "analysis": {
+        "sense": "Higher than something, or over it without touching it.",
+        "definition": "In a higher position than something else, often with space between; also used for amounts and temperatures higher than a level.",
+        "examples": [
+          "The plane flew above the clouds.",
+          "Hang the picture above the sofa."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "aboveboard",
+            "pos": "adjective",
+            "chinese": "光明正大的"
+          }
+        ],
+        "synonyms": [
+          "over"
+        ],
+        "antonyms": [
+          "below"
+        ],
+        "confusables": [],
+        "history": "above 源自古英语 abufan，由 a（在）加 bufan（上面）构成，bufan 又和 by、up 有关，几百年里一直表示位置更高。",
+        "mnemonic": "a + bove 记成『在上面飘着』：above 是悬在上方、不挨着。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'above' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "口语和书面都常用；above zero、above average 这类数量说法在天气预报和新闻里很常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国天气预报说 temperatures above freezing 是固定说法。",
+          "evidence": [
+            "美国天气预报常说 above freezing（零度以上）",
+            "above average 在美国学校和职场评价里常用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈbʌv",
+          "fastIpa": "əˈbʌv",
+          "notes": "两个音节，重音在后：ə-ˈbʌv。中间元音是 /ʌ/，像 but 里的音，不要读成 /ɑ/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『上面』，本卡扩为『上方；在……上方』，因为 above 是介词，后面要接参照物，如 above the clouds。above 和 over 都可表上方，over 更强调正上方或覆盖，above 只说位置更高。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "below",
+      "chinese": "下方；在……下方",
+      "ipa": "bɪˈloʊ",
+      "image": "vocab/positions-and-directions/04.webp",
+      "analysis": {
+        "sense": "Lower than something, or under it.",
+        "definition": "In a lower position than something else; also used for temperatures and amounts under a level, such as below freezing.",
+        "examples": [
+          "The valley lies below the mountain.",
+          "It was ten degrees below zero last night."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "low",
+            "pos": "adjective",
+            "chinese": "低的；矮的"
+          }
+        ],
+        "synonyms": [
+          "under"
+        ],
+        "antonyms": [
+          "above"
+        ],
+        "confusables": [
+          "believe"
+        ],
+        "history": "below 由 be- 加 low 拼合而成，字面就是『在低处』，后来固定为 above 的反义词。",
+        "mnemonic": "be + low（低）：处在 low 的位置，就是 below（在下方）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'below' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "日常和书面都常用；below zero、below average 是美国天气预报与统计报道的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国北方冬天常说 below zero 指华氏零度以下。",
+          "evidence": [
+            "美国天气预报常说 below freezing（冰点以下）",
+            "below sea level 是美国地理报道的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɪ ˈloʊ",
+          "fastIpa": "bɪˈloʊ",
+          "notes": "两个音节，重音在后：bɪ-ˈloʊ。第二个音节是双元音 /oʊ/，嘴唇要收圆，不要读成短促的『漏』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『下面』，本卡扩为『下方；在……下方』，因为 below 是介词，后面要接参照物。海报标音不规范，本卡按美式写 bɪˈloʊ。below 与 under 的区别：below 只说位置更低，under 常带正下方或被盖住的感觉。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "beside",
+      "chinese": "旁边",
+      "ipa": "bɪˈsaɪd",
+      "image": "vocab/positions-and-directions/05.webp",
+      "analysis": {
+        "sense": "Next to someone or something, at their side.",
+        "definition": "At the side of a person or thing; the standard way to say someone is sitting or standing right next to you.",
+        "examples": [
+          "She sat beside me on the bus.",
+          "Put the lamp beside the bed."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "side",
+            "pos": "noun",
+            "chinese": "侧面；旁边"
+          }
+        ],
+        "synonyms": [
+          "next to"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "besides"
+        ],
+        "history": "beside 源自古英语 be sidan，字面是『在边上』，be 是『在』，side 是『边』，拼合后一直表示紧挨着某人某物。",
+        "mnemonic": "be + side（边）：站在 side 边上，就是 beside（旁边）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'beside' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "描述座位和位置时非常常用，sit beside me 比任何书面说法都自然。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 beside the point 表示『与要点无关』，是常见习语。",
+          "evidence": [
+            "sit beside me 是美国日常口语的高频说法",
+            "beside the point 是美国会议和写作里的常见习语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɪ ˈsaɪd",
+          "fastIpa": "bɪˈsaɪd",
+          "notes": "两个音节，重音在后：bɪ-ˈsaɪd。第二个音节是双元音 /aɪ/，不要读成『塞德』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 印成『劳边』（『旁』误印为『劳』），本卡订正为『旁边』。海报标音不规范，本卡按美式写 bɪˈsaɪd。⚠️ beside（旁边）和 besides（此外；除……之外）只差一个 s，意思完全不同：besides 是副词/介词表『另外』，不能用来指位置。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "backward",
+      "chinese": "向后",
+      "ipa": "ˈbækwɚd",
+      "image": "vocab/positions-and-directions/06.webp",
+      "analysis": {
+        "sense": "Toward the back, or in the opposite direction of forward.",
+        "definition": "Moving or facing toward the rear; also used for a step or glance directed behind you.",
+        "examples": [
+          "He took a step backward when the dog barked.",
+          "She glanced backward over her shoulder."
+        ],
+        "forms": [
+          "backwards"
+        ],
+        "wordFamily": [
+          {
+            "word": "back",
+            "pos": "noun",
+            "chinese": "背部；后面"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "forward"
+        ],
+        "confusables": [
+          "backyard"
+        ],
+        "history": "backward 由 back 加后缀 -ward（朝向）构成，-ward 源自古英语 -weard，表示方向；back 本身源自古英语 bæc（背部）。",
+        "mnemonic": "back（背）+ ward（朝向）：朝背的方向，就是 backward（向后）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'backward' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常动作描写常用；take a step backward、fall backward 都是自然搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国英语里作副词 backward 和 backwards 都能用，backward 更常见于正式写作。",
+          "evidence": [
+            "美国运动解说常说 fall backward（向后倒）",
+            "a step backward 是美国新闻里的常见说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbæk wɚd",
+          "fastIpa": "ˈbækwɚd",
+          "notes": "两个音节，重音在前：ˈbæk-wɚd。第一个元音是 /æ/，嘴张大；词尾是弱读的 /ɚd/。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 ˈbækwɚd。backward 作形容词还可表示『落后的』，如 a backward region；指方向时和 backwards 基本可互换，美式写作更偏好 backward。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "between",
+      "chinese": "之间",
+      "ipa": "bɪˈtwin",
+      "image": "vocab/positions-and-directions/07.webp",
+      "analysis": {
+        "sense": "In the space or time separating two things or people.",
+        "definition": "In the middle of two objects, places, people, or times; used when there are two clear sides or endpoints.",
+        "examples": [
+          "The café is between the bank and the bookstore.",
+          "Let's meet between six and seven."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "among"
+        ],
+        "history": "between 源自古英语 betweonum，由 be（在）加 tweonum（两个之间）构成，tweonum 与 two 同源，所以 between 天生和『两个』绑在一起。",
+        "mnemonic": "be + tween（联想 two）：夹在 two 个东西中间，就是 between（之间）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'between' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指位置、时间、选择都常用，between A and B 是美国人每天都在说的结构。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 between you and me 表示『咱俩私下说』，是常见口头习语。",
+          "evidence": [
+            "between you and me 是美国口语的常见习语",
+            "between jobs 是美国人委婉说失业的说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɪ ˈtwin",
+          "fastIpa": "bɪˈtwin",
+          "notes": "两个音节，重音在后：bɪ-ˈtwin。第二个音节元音是长 /i/，词尾 /n/ 要收住。"
+        },
+        "usageNotes": "海报标音方向接近，本卡按美式写 bɪˈtwin。between 用于两个明确对象之间，among 用于一群之中：between the two houses，但 among the trees。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "forward",
+      "chinese": "向前",
+      "ipa": "ˈfɔrwɚd",
+      "image": "vocab/positions-and-directions/08.webp",
+      "analysis": {
+        "sense": "Toward the front, or in the direction ahead.",
+        "definition": "Moving ahead or toward the front; also used for progress, as in a step forward.",
+        "examples": [
+          "Please move forward so others can get on the bus.",
+          "This is a big step forward for the team."
+        ],
+        "forms": [
+          "forwards"
+        ],
+        "wordFamily": [
+          {
+            "word": "fore",
+            "pos": "adjective",
+            "chinese": "前部的"
+          }
+        ],
+        "synonyms": [
+          "ahead"
+        ],
+        "antonyms": [
+          "backward"
+        ],
+        "confusables": [
+          "foreword"
+        ],
+        "history": "forward 由 fore（前）加 -ward（朝向）构成，fore 源自古英语 fora（在前面），和 before、forehead 里的 fore 是同一个成分。",
+        "mnemonic": "fore（前）+ ward（朝向）：朝前面去，就是 forward（向前）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'forward' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "乘车、排队、谈进展都常用，move forward、step forward 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 look forward to 表示『期待』，是邮件和口语的高频短语。",
+          "evidence": [
+            "look forward to 是美国商务邮件的固定结尾说法",
+            "move forward 是美国职场会议的高频短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfɔr wɚd",
+          "fastIpa": "ˈfɔrwɚd",
+          "notes": "两个音节，重音在前：ˈfɔr-wɚd。第一个音节带 /r/，读成 fɔr，不要丢掉 r 音。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 ˈfɔrwɚd。forward 和 forwards 都可作副词，美式更常用 forward；foreword（前言）和 forward 发音接近但拼写、意思都不同。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "behind",
+      "chinese": "在……后面",
+      "ipa": "bɪˈhaɪnd",
+      "image": "vocab/positions-and-directions/09.webp",
+      "analysis": {
+        "sense": "At the back of someone or something, or following after them.",
+        "definition": "In a position at the rear of a person or thing, or later than a schedule or another person.",
+        "examples": [
+          "The garden is behind the house.",
+          "We're behind schedule, so let's hurry."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "hind",
+            "pos": "adjective",
+            "chinese": "后部的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "in front of"
+        ],
+        "confusables": [
+          "behave"
+        ],
+        "history": "behind 源自古英语 behindan，由 be（在）加 hindan（在后面）构成，hind 与后腿、后部有关，几百年里一直表示位置靠后。",
+        "mnemonic": "be + hind（后部）：待在 hind 后面，就是 behind（在后面）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'behind' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指位置和进度都常用，behind schedule、fall behind 是美国职场和学校的高频说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 behind the scenes 表示『幕后』，是新闻和影视报道的常见说法。",
+          "evidence": [
+            "behind schedule 是美国职场的高频说法",
+            "behind the scenes 是美国媒体报道的固定短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɪ ˈhaɪnd",
+          "fastIpa": "bɪˈhaɪnd",
+          "notes": "两个音节，重音在后：bɪ-ˈhaɪnd。第二个音节是双元音 /aɪ/，词尾 /nd/ 两个辅音都要发出来。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『后面』，本卡扩为『在……后面』，因为 behind 是介词，后面要接参照物，如 behind the house。海报标音不规范，本卡按美式写 bɪˈhaɪnd。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "down",
+      "chinese": "下；向下",
+      "ipa": "daʊn",
+      "image": "vocab/positions-and-directions/10.webp",
+      "analysis": {
+        "sense": "Toward a lower place, or in a lower position.",
+        "definition": "Moving from a higher place to a lower one, or pointing toward the ground; also used when something is not working, as in the system is down.",
+        "examples": [
+          "Walk down the stairs and turn left.",
+          "Sit down and make yourself comfortable."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "downstairs",
+            "pos": "adverb",
+            "chinese": "在楼下；往楼下"
+          },
+          {
+            "word": "downtown",
+            "pos": "noun",
+            "chinese": "市中心"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "up"
+        ],
+        "confusables": [
+          "dawn"
+        ],
+        "history": "down 源自古英语 dun，早期指山丘，后来在短语 of dune（从山上下来）里弱化成方向词，逐渐变成今天表示向下的 down。",
+        "mnemonic": "down 和 dawn（黎明）只差一个字母：太阳升起是 dawn，人往下走是 down。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'down' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的方向词之一；sit down、calm down、write down 都是美国人天天说的短语动词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 downtown 指市中心，是城市生活的基本词。",
+          "evidence": [
+            "downtown 是美国城市生活的核心词",
+            "the system is down 是美国职场说系统故障的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "daʊn",
+          "fastIpa": "daʊn",
+          "notes": "单音节：daʊn。元音是双元音 /aʊ/，从 /a/ 滑向 /ʊ/，不要读成『当』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『下』，本卡扩为『下；向下』。海报标音不规范，本卡按美式写 daʊn。down 还可表示『故障、停机』，如 The website is down。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "in front of",
+      "chinese": "在……前面",
+      "ipa": "ɪn ˈfrʌnt əv",
+      "image": "vocab/positions-and-directions/11.webp",
+      "analysis": {
+        "sense": "Directly ahead of someone or something, facing them or before them.",
+        "definition": "In a position ahead of a person or thing, often facing it; the opposite of behind.",
+        "examples": [
+          "A bus stopped right in front of us.",
+          "There's a small park in front of the library."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "front",
+            "pos": "noun",
+            "chinese": "前面；正面"
+          }
+        ],
+        "synonyms": [
+          "ahead of"
+        ],
+        "antonyms": [
+          "behind"
+        ],
+        "confusables": [
+          "in front"
+        ],
+        "history": "in front of 由 in 加 front 加 of 构成，front 源自拉丁语 frons（额头），经古法语进入英语，先指额头和正面，后来扩展为『前面』。",
+        "mnemonic": "front 是『正面、前面』，in front of 就是『在……的正前方』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'in front of' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指位置最常用的短语之一，美国人指路、描述排队位置都离不开它。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人排队时说 in front of me、cut in front of 是日常说法。",
+          "evidence": [
+            "cut in front of 是美国人说插队的固定说法",
+            "in front of the class 是美国学校场景的常见短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈfrʌnt əv",
+          "fastIpa": "ɪn ˈfrʌnt əv",
+          "notes": "三个词连读，重音落在 front：ɪn ˈfrʌnt əv。of 弱读成 /əv/，不要重读。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『前面』，本卡扩为『在……前面』，因为这个短语后面必须接参照物。注意 in front of（在外部前面）和 in the front of（在内部前部，如车厢前部）不同：in the front of the bus 指车内前排。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "up",
+      "chinese": "上；向上",
+      "ipa": "ʌp",
+      "image": "vocab/positions-and-directions/12.webp",
+      "analysis": {
+        "sense": "Toward a higher place, or in a higher position.",
+        "definition": "Moving to a higher place or level, or pointing toward the sky; also used when time is finished, as in time is up.",
+        "examples": [
+          "Look up — there's a rainbow.",
+          "Stand up when your name is called."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "upstairs",
+            "pos": "adverb",
+            "chinese": "在楼上；往楼上"
+          },
+          {
+            "word": "uphill",
+            "pos": "adverb",
+            "chinese": "上坡；费力地"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "down"
+        ],
+        "confusables": [
+          "upon"
+        ],
+        "history": "up 源自古英语 upp，是英语里最古老的方向词之一，和德语 auf 同源，几千年里一直表示向上或在高处。",
+        "mnemonic": "up 只有两个字母、一个音节，短促有力，像往上跳一下。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'up' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的方向词；get up、wake up、hurry up 是美国人每天说的短语动词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 what's up 打招呼，是极常见的口语说法。",
+          "evidence": [
+            "what's up 是美国口语的经典招呼语",
+            "time is up 是美国考试和比赛的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ʌp",
+          "fastIpa": "ʌp",
+          "notes": "单音节：ʌp。元音是短促的 /ʌ/，像 but 里的音，词尾 /p/ 轻爆破即可。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『上』，本卡扩为『上；向上』。海报标音方向接近，本卡按美式写 ʌp。up 还可表示『结束、到期』，如 Time is up；指路时 up ahead 表示『就在前面不远』。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "inside",
+      "chinese": "里面；在里面",
+      "ipa": "ɪnˈsaɪd",
+      "image": "vocab/positions-and-directions/13.webp",
+      "analysis": {
+        "sense": "Within a room, building, or container; not outside.",
+        "definition": "In or into the inner part of something; used for being indoors or within a boundary.",
+        "examples": [
+          "It's cold — let's go inside.",
+          "The keys are inside the drawer."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "side",
+            "pos": "noun",
+            "chinese": "侧面；边"
+          }
+        ],
+        "synonyms": [
+          "indoors"
+        ],
+        "antonyms": [
+          "outside"
+        ],
+        "confusables": [
+          "insight"
+        ],
+        "history": "inside 由 in 加 side 构成，中古英语写作 inside，字面是『在边以内』，后来专指内部空间，和 outside 正好成对。",
+        "mnemonic": "in（在内）+ side（边）：在边的以内，就是 inside（里面）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'inside' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常位置词；go inside、inside the house 都是美国人天天说的话。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 inside information 表示『内部消息』，是新闻常见说法。",
+          "evidence": [
+            "go inside 是美国日常口语的高频说法",
+            "inside information 是美国新闻报道的常见短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪn ˈsaɪd",
+          "fastIpa": "ɪnˈsaɪd",
+          "notes": "两个音节，重音在后：ɪn-ˈsaɪd。作名词指『内部』时重音可前移，但指位置时重音在后。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『里面』，本卡扩为『里面；在里面』。海报标音不规范，本卡按美式写 ɪnˈsaɪd。inside 可作副词（go inside）也可作介词（inside the house），两种用法都常见。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "west",
+      "chinese": "西；西方",
+      "ipa": "wɛst",
+      "image": "vocab/positions-and-directions/14.webp",
+      "analysis": {
+        "sense": "The direction where the sun sets, opposite east.",
+        "definition": "The direction toward the sunset; also the western part of a country or region, as in the West Coast.",
+        "examples": [
+          "The sun sets in the west.",
+          "They drove west toward the coast."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "western",
+            "pos": "adjective",
+            "chinese": "西方的"
+          },
+          {
+            "word": "westward",
+            "pos": "adverb",
+            "chinese": "向西"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "east"
+        ],
+        "confusables": [
+          "wet"
+        ],
+        "history": "west 源自古英语 west，和德语 Westen 同源，可能与表示『傍晚』的词根有关——太阳落山的方向就是西。",
+        "mnemonic": "west 里藏着 set 的影子：太阳 set（落下）的方向是 west（西）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'west' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "方向、地理、旅行都常用；West Coast、the Midwest 是美国人谈地理的基本词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 West Coast、the Wild West 都是文化核心词。",
+          "evidence": [
+            "West Coast 是美国地理与文化的核心说法",
+            "the Midwest 是美国中西部地区的固定名称"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wɛst",
+          "fastIpa": "wɛst",
+          "notes": "单音节：wɛst。元音是 /ɛ/，像 bed 里的音；词尾 /st/ 两个辅音都要发清。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『西』，本卡扩为『西；西方』。海报标音方向接近，本卡按美式写 wɛst。指方向用 go west，指地区用 the west 或 the West（美国西部）。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "outside",
+      "chinese": "外面；在外面",
+      "ipa": "aʊtˈsaɪd",
+      "image": "vocab/positions-and-directions/15.webp",
+      "analysis": {
+        "sense": "Not inside a building; in the open air or beyond a boundary.",
+        "definition": "On or to the outer side of something; used for being outdoors or beyond the limits of a place.",
+        "examples": [
+          "The kids are playing outside.",
+          "Wait for me outside the station."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "side",
+            "pos": "noun",
+            "chinese": "侧面；边"
+          },
+          {
+            "word": "outsider",
+            "pos": "noun",
+            "chinese": "局外人"
+          }
+        ],
+        "synonyms": [
+          "outdoors"
+        ],
+        "antonyms": [
+          "inside"
+        ],
+        "confusables": [
+          "outside of"
+        ],
+        "history": "outside 由 out 加 side 构成，字面是『在边以外』，与 inside 同时期形成，正好构成一对反义词。",
+        "mnemonic": "out（在外）+ side（边）：在边的以外，就是 outside（外面）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'outside' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常位置词；play outside、outside the door 是美国人天天说的话。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 think outside the box 表示『跳出常规思考』，是职场习语。",
+          "evidence": [
+            "think outside the box 是美国职场的经典习语",
+            "play outside 是美国家庭日常的高频说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "aʊt ˈsaɪd",
+          "fastIpa": "aʊtˈsaɪd",
+          "notes": "两个音节，重音在后：aʊt-ˈsaɪd。第一个音节是双元音 /aʊ/，不要读成『安特』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『外面』，本卡扩为『外面；在外面』。海报标音不规范，本卡按美式写 aʊtˈsaɪd。outside 可作副词（go outside）也可作介词（outside the house）；口语里 outside of 也能听见，但正式写作直接用 outside。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "east",
+      "chinese": "东；东方",
+      "ipa": "ist",
+      "image": "vocab/positions-and-directions/16.webp",
+      "analysis": {
+        "sense": "The direction where the sun rises, opposite west.",
+        "definition": "The direction toward the sunrise; also the eastern part of a country or region, as in the East Coast.",
+        "examples": [
+          "The sun rises in the east.",
+          "We drove east for two hours."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "eastern",
+            "pos": "adjective",
+            "chinese": "东方的"
+          },
+          {
+            "word": "eastward",
+            "pos": "adverb",
+            "chinese": "向东"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "west"
+        ],
+        "confusables": [
+          "ease"
+        ],
+        "history": "east 源自古英语 east，与表示『黎明、发光』的古老词根有关——太阳升起、发光的方向就是东，德语 Ost、拉丁语 aurora 都出自同一词根。",
+        "mnemonic": "east 和 eat 只差一个 s：太阳『吃』掉黑暗升起的方向是 east（东）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'east' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "方向、地理、旅行都常用；East Coast 是美国人谈地理的基本词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 East Coast、back East 都是日常地理说法。",
+          "evidence": [
+            "East Coast 是美国地理的核心说法",
+            "back East 是美国西部人指东部的口头说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ist",
+          "fastIpa": "ist",
+          "notes": "单音节：ist。元音是长 /i/，像 eat 里的音，不要读成短促的『一斯特』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『东』，本卡扩为『东；东方』。海报标音方向接近，本卡按美式写 ist。指方向用 go east，指地区用 the east 或 the East。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "near",
+      "chinese": "附近；靠近",
+      "ipa": "nɪr",
+      "image": "vocab/positions-and-directions/17.webp",
+      "analysis": {
+        "sense": "Close to a place, person, or time; not far away.",
+        "definition": "A short distance from something, or close in time; used for locations and approaching events.",
+        "examples": [
+          "Is there a pharmacy near here?",
+          "The hotel is near the airport."
+        ],
+        "forms": [
+          "nearer",
+          "nearest"
+        ],
+        "wordFamily": [
+          {
+            "word": "nearby",
+            "pos": "adjective",
+            "chinese": "附近的"
+          },
+          {
+            "word": "nearly",
+            "pos": "adverb",
+            "chinese": "几乎"
+          }
+        ],
+        "synonyms": [
+          "close to"
+        ],
+        "antonyms": [
+          "far"
+        ],
+        "confusables": [],
+        "history": "near 源自古英语 near，本义是『更近的』，是 nigh（近）的比较级，后来独立成词，表示距离或时间上接近。",
+        "mnemonic": "near 和 hear 只差首字母：近到能 hear（听见），就是 near（附近）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'near' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "问路、订酒店、约时间都离不开它，near here、near the station 是高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 near future、near miss 都是常见说法。",
+          "evidence": [
+            "near miss 是美国新闻说险些相撞的固定说法",
+            "in the near future 是美国写作的常见短语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "nɪr",
+          "fastIpa": "nɪr",
+          "notes": "单音节：nɪr。元音是 /ɪ/ 加 r 音，读成 nɪr，不要读成『尼尔』的长音。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『附近』，本卡扩为『附近；靠近』。海报标音不规范，本卡按美式写 nɪr。near 后面直接接地点，不加 to：near the station；close to 才需要 to。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "south",
+      "chinese": "南；南方",
+      "ipa": "saʊθ",
+      "image": "vocab/positions-and-directions/18.webp",
+      "analysis": {
+        "sense": "The direction opposite north, toward the equator from the US.",
+        "definition": "The direction to your right when facing the sunrise; also the southern part of a country, as in the American South.",
+        "examples": [
+          "Birds fly south for the winter.",
+          "The town is south of the river."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "southern",
+            "pos": "adjective",
+            "chinese": "南方的"
+          },
+          {
+            "word": "southward",
+            "pos": "adverb",
+            "chinese": "向南"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "north"
+        ],
+        "confusables": [
+          "mouth"
+        ],
+        "history": "south 源自古英语 suð，与古高地德语 sund 同源，可能源于表示『太阳』的词根——在北半球，太阳正午所在的方向是南。",
+        "mnemonic": "south 和 mouth 押韵：张开 mouth 朝南喊，记住 saʊθ 的尾音是 /θ/。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'south' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "方向、地理、旅行都常用；the South、Deep South 是美国文化的基本词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 the South 特指美国南部，带历史文化含义。",
+          "evidence": [
+            "the South 是美国地理与文化的核心说法",
+            "go south 是美国口语说『变糟、下跌』的习语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "saʊθ",
+          "fastIpa": "saʊθ",
+          "notes": "单音节：saʊθ。元音是双元音 /aʊ/，词尾是清齿擦音 /θ/，舌尖轻触上齿，不要读成 /s/ 或 /f/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『南』，本卡扩为『南；南方』。海报标音不规范，本卡按美式写 saʊθ。go south 在美国口语里还表示『情况变糟』，如 The plan went south。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "far",
+      "chinese": "远；远的",
+      "ipa": "fɑr",
+      "image": "vocab/positions-and-directions/19.webp",
+      "analysis": {
+        "sense": "A long distance away, or to a great distance.",
+        "definition": "At or to a great distance in space or time; used in questions about distance and in phrases like far away.",
+        "examples": [
+          "How far is the airport from here?",
+          "The store isn't far — about five minutes."
+        ],
+        "forms": [
+          "farther",
+          "farthest"
+        ],
+        "wordFamily": [
+          {
+            "word": "faraway",
+            "pos": "adjective",
+            "chinese": "遥远的"
+          }
+        ],
+        "synonyms": [
+          "distant"
+        ],
+        "antonyms": [
+          "near"
+        ],
+        "confusables": [
+          "fur"
+        ],
+        "history": "far 源自古英语 feorr，与德语 fern 同源，是印欧语里表示『远』的古老词根的后代，几千年里意思基本没变。",
+        "mnemonic": "far 只有三个字母却表示很远：字母少，距离长。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'far' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "问距离必用：How far…? 是美国人问路的第一句；far away、so far 也是高频说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 so far 表示『到目前为止』，是口语和写作的高频短语。",
+          "evidence": [
+            "How far is it 是美国人问路的固定问法",
+            "so far, so good 是美国口语的经典说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "fɑr",
+          "fastIpa": "fɑr",
+          "notes": "单音节：fɑr。元音是 /ɑ/ 加 r 音，嘴张大，不要读成『法尔』的长音。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 写『远处』，本卡订正为『远；远的』，因为 far 是副词/形容词，不是表示地点的名词。海报标音不规范，本卡按美式写 fɑr。far 多用于疑问和否定句，肯定句里说 far away 或 a long way 更自然。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "north",
+      "chinese": "北；北方",
+      "ipa": "nɔrθ",
+      "image": "vocab/positions-and-directions/20.webp",
+      "analysis": {
+        "sense": "The direction opposite south, toward the North Pole.",
+        "definition": "The direction to your left when facing the sunrise; also the northern part of a country or region.",
+        "examples": [
+          "The wind is blowing from the north.",
+          "Drive north on the highway for ten miles."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "northern",
+            "pos": "adjective",
+            "chinese": "北方的"
+          },
+          {
+            "word": "northward",
+            "pos": "adverb",
+            "chinese": "向北"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "south"
+        ],
+        "confusables": [
+          "mouth"
+        ],
+        "history": "north 源自古英语 norð，与德语 Norden 同源，可能源于表示『左』或『下面』的古老词根——面朝太阳升起的方向时，左手边是北。",
+        "mnemonic": "north 里有 or：记住 n-ɔr-θ，词尾 /θ/ 和 south 一样咬舌尖。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'north' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "方向、地理、旅行都常用；North America、the North 是美国人谈地理的基本词。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 up north 指北部地区，是日常口头说法。",
+          "evidence": [
+            "up north 是美国人指北部的口头说法",
+            "North America 是美国地理的基本词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "nɔrθ",
+          "fastIpa": "nɔrθ",
+          "notes": "单音节：nɔrθ。元音是 /ɔ/ 加 r 音，词尾是清齿擦音 /θ/，不要读成 /t/。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『北』，本卡扩为『北；北方』。海报标音不规范，本卡按美式写 nɔrθ，词尾是咬舌的 /θ/。指方向用 go north，指地区用 the north。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "center",
+      "chinese": "中心",
+      "ipa": "ˈsɛntɚ",
+      "image": "vocab/positions-and-directions/21.webp",
+      "analysis": {
+        "sense": "The middle point or part of something.",
+        "definition": "The point or area in the middle of a place, object, or activity; also a building where a particular activity happens, as in a shopping center.",
+        "examples": [
+          "Put the flowers in the center of the table.",
+          "There's a new shopping center near our house."
+        ],
+        "forms": [
+          "centers"
+        ],
+        "wordFamily": [
+          {
+            "word": "central",
+            "pos": "adjective",
+            "chinese": "中央的；中心的"
+          },
+          {
+            "word": "centered",
+            "pos": "adjective",
+            "chinese": "居中的"
+          }
+        ],
+        "synonyms": [
+          "middle"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "century"
+        ],
+        "history": "center 源自拉丁语 centrum（圆规的针尖），经古法语 centre 进入英语；美式拼写 center 把词尾改成 -er，和 theater、fiber 是同一类美式拼写改革。",
+        "mnemonic": "center 的词尾是美式 -er：像 theater 一样，er 在后就是美式拼法。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'center' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "地理、建筑、日常位置都常用；shopping center、city center 是美国生活的基本词。"
+        },
+        "americanEnglish": {
+          "status": "american",
+          "explanation": "center 是美式拼写，英式拼作 centre；美国所有正式出版物、路牌和商场名都用 center。",
+          "evidence": [
+            "美国商场普遍叫 shopping center",
+            "center 的 -er 词尾是美式拼写的标志"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɛn tɚ",
+          "fastIpa": "ˈsɛntɚ",
+          "notes": "两个音节，重音在前：ˈsɛn-tɚ。第二个音节是弱读的 /tɚ/，不要读成『特』的重音。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 ˈsɛntɚ。⚠️ center 是美式拼写，英式是 centre，在美国写作和考试里用 center。center 还可指活动场所，如 community center（社区中心）。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "middle",
+      "chinese": "中间",
+      "ipa": "ˈmɪdəl",
+      "image": "vocab/positions-and-directions/22.webp",
+      "analysis": {
+        "sense": "The point or part halfway between two ends or sides.",
+        "definition": "The central part of something, equally distant from both sides; also used for the middle of a period of time.",
+        "examples": [
+          "We sat in the middle of the row.",
+          "I woke up in the middle of the night."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "mid",
+            "pos": "adjective",
+            "chinese": "中间的"
+          },
+          {
+            "word": "middleman",
+            "pos": "noun",
+            "chinese": "中间人"
+          }
+        ],
+        "synonyms": [
+          "center"
+        ],
+        "antonyms": [],
+        "confusables": [
+          "medal"
+        ],
+        "history": "middle 源自古英语 middel，由 mid（中间）加后缀 -el 构成，mid 与拉丁语 medius（中间）同源，middle school 里的 middle 就是这个意思。",
+        "mnemonic": "mid（中间）+ dle：被夹在中间的，就是 middle（中间）。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'middle' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "位置和时间都常用；in the middle of 是美国人天天说的短语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国学制里的 middle school（初中）是这个词最日常的用法之一。",
+          "evidence": [
+            "in the middle of 是美国口语的高频短语",
+            "middle school 是美国教育体系的基本词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɪd əl",
+          "fastIpa": "ˈmɪdəl",
+          "notes": "两个音节，重音在前：ˈmɪd-əl。第二个音节是成音节的 /dəl/，舌尖抵住上齿龈，不要读成『豆』。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 ˈmɪdəl。middle 和 center 的区别：middle 强调两端之间的中间位置，center 强调几何中心点；in the middle of 还可表示『正忙于』。"
+      }
+    },
+    {
+      "id": "23",
+      "word": "right",
+      "chinese": "右边；右边的",
+      "ipa": "raɪt",
+      "image": "vocab/positions-and-directions/23.webp",
+      "analysis": {
+        "sense": "The side opposite left; the direction toward your right hand.",
+        "definition": "On or toward the side of the body that is opposite the left; used for directions, turns, and positions.",
+        "examples": [
+          "Turn right at the next light.",
+          "The pharmacy is on your right."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "right-hand",
+            "pos": "adjective",
+            "chinese": "右手的；右侧的"
+          },
+          {
+            "word": "rightly",
+            "pos": "adverb",
+            "chinese": "正确地；恰当地（源自『对』义，与方向义『右』无关）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "left"
+        ],
+        "confusables": [
+          "write"
+        ],
+        "history": "right 源自古英语 riht，本义是『直的、正确的』，后来引申出『右边』——在多数文化里右手被视为『正确、灵巧』的一侧，法语 droit、德语 recht 都有同样的双义。",
+        "mnemonic": "right 既是『对』又是『右』：右手是对的那只手，记住这个双关。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'right' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指路必用：turn right、on your right 是美国人指路的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人指路说 turn right、keep right 都是导航和口语的固定说法。",
+          "evidence": [
+            "turn right 是美国导航语音的固定指令",
+            "on your right 是美国人指位置的日常说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "raɪt",
+          "fastIpa": "raɪt",
+          "notes": "单音节：raɪt。元音是双元音 /aɪ/，gh 不发音，不要读成『瑞特』。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『右边』，本卡扩为『右边；右边的』。海报标音不规范，本卡按美式写 raɪt。right 在《老外口头禅》主题里是『对』的意思，这里是方向义『右』，靠语境区分；write（写）和 right 同音。"
+      }
+    },
+    {
+      "id": "24",
+      "word": "left",
+      "chinese": "左边；左边的",
+      "ipa": "lɛft",
+      "image": "vocab/positions-and-directions/24.webp",
+      "analysis": {
+        "sense": "The side opposite right; the direction toward your left hand.",
+        "definition": "On or toward the side of the body that is opposite the right; used for directions, turns, and positions.",
+        "examples": [
+          "Turn left at the stop sign.",
+          "The library is on your left."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "left-hand",
+            "pos": "adjective",
+            "chinese": "左手的；左侧的"
+          },
+          {
+            "word": "lefty",
+            "pos": "noun",
+            "chinese": "左撇子（口语）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "right"
+        ],
+        "confusables": [
+          "lift"
+        ],
+        "history": "left 源自古英语 lyft，本义可能是『弱的、无用的』——左手在古代被视为较弱的一侧，这个词后来固定为 right 的反义词。",
+        "mnemonic": "left 和 lift 只差一个字母：向左转是 turn left，电梯是 lift，别混。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about positions and directions showing the English word 'left' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "指路必用：turn left、on your left 是美国人指路的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人指路说 turn left、on your left 都是导航和口语的固定说法。",
+          "evidence": [
+            "turn left 是美国导航语音的固定指令",
+            "on your left 是美国人指位置的日常说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "lɛft",
+          "fastIpa": "lɛft",
+          "notes": "单音节：lɛft。元音是 /ɛ/，像 bed 里的音；词尾 /ft/ 两个辅音都要发出来。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 只写『左边』，本卡扩为『左边；左边的』。海报标音方向接近，本卡按美式写 lɛft。left 还是 leave 的过去式（离开了），如 She left early，靠语境区分方向义和离开义。"
+      }
+    }
+  ]
+}

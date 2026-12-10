@@ -1,0 +1,1047 @@
+{
+  "id": "common-flowers",
+  "accent": "violet",
+  "theme": "常见花卉",
+  "themeEn": "Common Flowers",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6acd9b01000000001500c37d?type=video&xsec_token=AB3hOeg96AaGqDT78RU8uz1sywNC7t9ZsHGd2owhvA-Vk=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|常见花卉的英语词汇",
+  "description": "本主题海报疑似 AI 生成：个别释义与标题汉字错置、标音层失真，均已在词卡中订正。",
+  "words": [
+    {
+      "id": "01",
+      "word": "azalea",
+      "chinese": "杜鹃花",
+      "ipa": "əˈzeɪliə",
+      "image": "vocab/common-flowers/01.webp",
+      "analysis": {
+        "sense": "A flowering shrub with clusters of pink, red, or white trumpet-shaped blooms in spring.",
+        "definition": "A deciduous or evergreen shrub in the rhododendron family, grown for its dense spring display of funnel-shaped flowers.",
+        "examples": [
+          "Azaleas bloom all over our street in April.",
+          "She planted a pink azalea by the front steps."
+        ],
+        "forms": [
+          "azaleas"
+        ],
+        "wordFamily": [
+          {
+            "word": "rhododendron",
+            "pos": "noun",
+            "chinese": "杜鹃花属植物"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "rhododendron"
+        ],
+        "history": "源自希腊语 azaleos（干燥的）；名字虽带『干』，实际栽培喜湿润、排水好的酸性土，并非干旱多石生境。18 世纪传入欧洲园艺后成为春季庭院的标志花木。",
+        "mnemonic": "a-ZAY-lee-a 重音在第二音节，像春天里喊了一声『啊，绽了呀』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'azalea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺与日常庭院语境的标准词，美国东南部春季 azalea 节庆很常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国南部庭院和 Masters 高尔夫球场都以 azalea 闻名。",
+          "evidence": [
+            "Augusta 的 Masters 球场以盛开的 azaleas 为标志",
+            "美国苗圃春季主推 azalea 盆栽"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈzeɪ li ə",
+          "fastIpa": "əˈzeɪliə",
+          "notes": "四音节，重音在第二音节 /zeɪ/；首音节弱读 /ə/，别读成『阿扎利亚』。"
+        },
+        "usageNotes": "海报标音方向对，本卡按美式写 əˈzeɪliə。⚠️ azalea 全株对宠物有毒，家里有猫狗要留意。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "gardenia",
+      "chinese": "栀子花",
+      "ipa": "ɡɑrˈdiniə",
+      "image": "vocab/common-flowers/02.webp",
+      "analysis": {
+        "sense": "A shrub with glossy evergreen leaves and intensely fragrant white flowers.",
+        "definition": "A tropical evergreen shrub prized for its waxy, creamy-white, strongly scented blooms and shiny dark-green foliage.",
+        "examples": [
+          "The gardenia by the porch perfumes the whole yard.",
+          "She wore a gardenia in her hair for the wedding."
+        ],
+        "forms": [
+          "gardenias"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "magnolia"
+        ],
+        "history": "为纪念苏格兰博物学家 Alexander Garden 而命名，18 世纪由植物学家 John Ellis 拟名；原产亚洲，栀子果在中药与染色中用了上千年。",
+        "mnemonic": "gar-DEE-nee-a：花园 garden 里开出的白花，中间的 dee 要重读。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'gardenia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺、花艺与香水语境常用词，日常提及时多指其香气。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国南方庭院和婚礼胸花里 gardenia 是经典选择。",
+          "evidence": [
+            "美国南方 gardenia 常作庭院灌木",
+            "婚礼花艺里 gardenia corsage 很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɡɑr ˈdi ni ə",
+          "fastIpa": "ɡɑrˈdiniə",
+          "notes": "四音节，重音在第二音节 /di/；首音节 /ɡɑr/ 带 r 音。"
+        },
+        "usageNotes": "海报标音 [ɡɑ:r'di:niə] 方向对，本卡去掉长音符号按美式收录。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "rose",
+      "chinese": "玫瑰",
+      "ipa": "roʊz",
+      "image": "vocab/common-flowers/03.webp",
+      "analysis": {
+        "sense": "A woody plant with thorny stems and layered, fragrant flowers, usually red, pink, or white.",
+        "definition": "A prickly-stemmed shrub grown worldwide for its showy, scented blooms, long a symbol of love and the classic cut flower.",
+        "examples": [
+          "He brought her a dozen red roses.",
+          "The roses in the garden need pruning this winter."
+        ],
+        "forms": [
+          "roses"
+        ],
+        "wordFamily": [
+          {
+            "word": "rosy",
+            "pos": "adjective",
+            "chinese": "玫瑰色的；乐观的"
+          },
+          {
+            "word": "rosebud",
+            "pos": "noun",
+            "chinese": "玫瑰花蕾"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "rosé"
+        ],
+        "history": "源自拉丁语 rosa，可追溯到希腊语 rhodon；玫瑰栽培史超过两千年，现代月季多由中国月季与欧洲蔷薇杂交而成。",
+        "mnemonic": "rose 与 rows 同音：成排成排的玫瑰，读 /roʊz/ 收尾带 z 音。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'rose' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最日常的花名之一，情人节、婚礼、庭院语境高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；a dozen roses 是美国送花标配说法。",
+          "evidence": [
+            "美国情人节 a dozen red roses 是经典订单",
+            "白宫玫瑰园 Rose Garden 是固定名称"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "roʊz",
+          "fastIpa": "roʊz",
+          "notes": "单音节 /roʊz/，元音是双元音 /oʊ/，结尾 s 读 /z/。"
+        },
+        "usageNotes": "海报标音 [rooz] 把双元音写成了 oo，本卡订正为 roʊz。⚠️ 和带重音符的 rosé（桃红葡萄酒）区分：那个词重音在后。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "lily",
+      "chinese": "百合",
+      "ipa": "ˈlɪli",
+      "image": "vocab/common-flowers/04.webp",
+      "analysis": {
+        "sense": "A tall plant with large trumpet-shaped flowers, often white and strongly scented.",
+        "definition": "A bulbous plant bearing large, showy, often fragrant blooms on tall stems; Easter lilies and daylilies are common garden types.",
+        "examples": [
+          "White lilies filled the vase on the table.",
+          "The lilies open in early summer."
+        ],
+        "forms": [
+          "lilies"
+        ],
+        "wordFamily": [
+          {
+            "word": "daylily",
+            "pos": "noun",
+            "chinese": "萱草；黄花菜"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lilac"
+        ],
+        "history": "源自拉丁语 lilium，源头可能是古埃及语；在西方文化里白百合象征纯洁，复活节的 Easter lily 是其代表。",
+        "mnemonic": "LI-ly 两音节都短促，像百合花瓣轻轻合上。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'lily' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "花店、婚礼、庭院日常词；Easter lily 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用，美国花店与复活节装饰里 lily 随处可见。",
+          "evidence": [
+            "Easter lily 是美国复活节标配花",
+            "美国婚礼花束常用 calla lily"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlɪ li",
+          "fastIpa": "ˈlɪli",
+          "notes": "两音节重音在前，两个 /ɪ/ 都短促，别拖成长音。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 ˈlɪli。⚠️ 真百合对猫剧毒，养猫家庭插花要避开。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "tulip",
+      "chinese": "郁金香",
+      "ipa": "ˈtulɪp",
+      "image": "vocab/common-flowers/05.webp",
+      "analysis": {
+        "sense": "A spring flower with a cup-shaped bloom on a single stem, grown from a bulb.",
+        "definition": "A bulbous spring plant with a single cup- or bell-shaped flower in almost any color, famously mass-planted in the Netherlands.",
+        "examples": [
+          "Tulips line the walkway every April.",
+          "She bought a bunch of yellow tulips at the market."
+        ],
+        "forms": [
+          "tulips"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "turnip"
+        ],
+        "history": "源自土耳其语 tülbent（头巾），因花形似头巾得名；17 世纪荷兰『郁金香狂热』中球茎价格曾炒到天价。",
+        "mnemonic": "TU-lip：两片花瓣像两只杯子，第一音节重读。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'tulip' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "春季花卉日常词，美国各城市春季花展主角。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；华盛顿州 Skagit Valley 的 tulip festival 是美国著名春季活动。",
+          "evidence": [
+            "Skagit Valley Tulip Festival 每年四月举办",
+            "美国超市春季整捆出售 tulips"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtu lɪp",
+          "fastIpa": "ˈtulɪp",
+          "notes": "两音节重音在前；首音节 /tu/，别读成『图利普』拖长尾音。"
+        },
+        "usageNotes": "海报标音 [ˈtu:lɪp] 方向对，本卡去掉长音符号收录。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "sunflower",
+      "chinese": "向日葵",
+      "ipa": "ˈsʌnˌflaʊɚ",
+      "image": "vocab/common-flowers/06.webp",
+      "analysis": {
+        "sense": "A very tall plant with a huge yellow flower head that produces edible seeds.",
+        "definition": "A tall annual plant with a large disk of seeds ringed by bright yellow petals, grown for its seeds, oil, and summer display.",
+        "examples": [
+          "Sunflowers tower over the fence by August.",
+          "We snack on roasted sunflower seeds at the game."
+        ],
+        "forms": [
+          "sunflowers"
+        ],
+        "wordFamily": [
+          {
+            "word": "sun",
+            "pos": "noun",
+            "chinese": "太阳"
+          },
+          {
+            "word": "flower",
+            "pos": "noun",
+            "chinese": "花"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sun + flower 的直译复合词，原产北美，原住民几千年前就已栽培取籽；花盘幼时随太阳转动，故得此名。",
+        "mnemonic": "sun（太阳）+ flower（花）= 追着太阳的花，构词一目了然。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'sunflower' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "夏季日常词，种子零食 sunflower seeds 是美国球场标配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；堪萨斯州的州花就是 sunflower。",
+          "evidence": [
+            "Kansas 州花为 sunflower",
+            "美国棒球场 sunflower seeds 是经典零食"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsʌn ˌflaʊ ɚ",
+          "fastIpa": "ˈsʌnˌflaʊɚ",
+          "notes": "三音节，主重音在 sun，次重音在 flower 的 /flaʊ/；尾音弱读 /ɚ/。"
+        },
+        "usageNotes": "⚠️ 海报标音把 flower 部分写成了带 g 的字形，本卡按美式订正为 ˈsʌnˌflaʊɚ。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "pansy",
+      "chinese": "三色堇",
+      "ipa": "ˈpænzi",
+      "image": "vocab/common-flowers/07.webp",
+      "analysis": {
+        "sense": "A small garden flower with velvety petals in purple, yellow, and white patterns.",
+        "definition": "A low-growing bedding plant with flat, velvety, often multicolored blooms, bred from wild violets and planted in cool seasons.",
+        "examples": [
+          "Pansies add color to the porch pots in fall.",
+          "She edged the flower bed with purple pansies."
+        ],
+        "forms": [
+          "pansies"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "violet"
+        ],
+        "history": "源自法语 pensée（思念），中世纪花语里三色堇象征相思；莎士比亚在《哈姆雷特》里也写过 pansies。",
+        "mnemonic": "PAN-zee：花瓣像一张小脸，『盼』着人看它。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'pansy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词，美国秋冬花坛与盆栽常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国苗圃秋冬季 pansies 是主推的耐寒花。",
+          "evidence": [
+            "美国南方秋冬花坛常种 pansies",
+            "苗圃按 flats 出售 pansy 苗"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpæn zi",
+          "fastIpa": "ˈpænzi",
+          "notes": "两音节重音在前，/æ/ 张口读，尾音 /zi/ 带 z 音。"
+        },
+        "usageNotes": "⚠️ 海报标音首元音失真，写成 æa 两个元音字形，本卡订正为 ˈpænzi。⚠️ pansy 作俚语也可指『软弱的人』，日常夸花时别乱用在人身上。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "jasmine",
+      "chinese": "茉莉",
+      "ipa": "ˈdʒæzmɪn",
+      "image": "vocab/common-flowers/08.webp",
+      "analysis": {
+        "sense": "A climbing plant with small white star-shaped flowers known for their sweet fragrance.",
+        "definition": "A vine or shrub bearing clusters of small, intensely fragrant white or yellow flowers, used in tea, perfume, and garlands.",
+        "examples": [
+          "Jasmine scents the evening air on the patio.",
+          "Jasmine tea is her favorite after dinner."
+        ],
+        "forms": [
+          "jasmines"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "gardenia"
+        ],
+        "history": "经法语 jasmin 源自波斯语 yāsamīn，沿丝绸之路传入中国后与茶结合成茉莉花茶；香水工业中茉莉是核心香料。",
+        "mnemonic": "JAZ-min：茉莉香像爵士 jazz 一样一下子抓住人。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'jasmine' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "茶饮、香氛、庭院日常词，jasmine tea 高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国亚超与茶店 jasmine tea 是固定货品。",
+          "evidence": [
+            "美国茶店菜单 jasmine green tea 常见",
+            "南方庭院 Confederate jasmine 作藤本种植"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʒæz mɪn",
+          "fastIpa": "ˈdʒæzmɪn",
+          "notes": "两音节重音在前；首音节 /dʒæz/，第二个 /mɪn/ 短促收尾。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 ˈdʒæzmɪn。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "begonia",
+      "chinese": "秋海棠",
+      "ipa": "bɪˈɡoʊniə",
+      "image": "vocab/common-flowers/09.webp",
+      "analysis": {
+        "sense": "A plant with waxy leaves and clusters of pink, red, or white flowers, often grown in pots.",
+        "definition": "A tropical plant grown for its colorful, often asymmetric leaves and waxy blooms, popular in shade gardens and hanging baskets.",
+        "examples": [
+          "Begonias brighten the shady side of the house.",
+          "She keeps a begonia on the windowsill."
+        ],
+        "forms": [
+          "begonias"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "azalea"
+        ],
+        "history": "为纪念法国殖民地官员 Michel Bégon 而命名，17 世纪植物学家 Plumier 在加勒比考察时拟名；全属有一千八百多种。",
+        "mnemonic": "be-GO-nee-a 重音在 go：秋海棠『够』耐阴，阴处也开花。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'begonia' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词，美国阴生花坛与室内盆栽常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国苗圃 wax begonia 是夏季花坛主力。",
+          "evidence": [
+            "美国苗圃 wax begonias 按 flats 出售",
+            "室内盆栽 Rex begonia 以叶色取胜"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "bɪ ˈɡoʊ ni ə",
+          "fastIpa": "bɪˈɡoʊniə",
+          "notes": "四音节，重音在第二音节 /ɡoʊ/；首音节弱读 /bɪ/。"
+        },
+        "usageNotes": "海报标音把双元音写成了 oo，本卡订正为 bɪˈɡoʊniə。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "orchid",
+      "chinese": "兰花",
+      "ipa": "ˈɔrkɪd",
+      "image": "vocab/common-flowers/10.webp",
+      "analysis": {
+        "sense": "A plant with exotic, symmetrical flowers, often grown indoors in pots.",
+        "definition": "A large family of flowering plants with intricate, long-lasting blooms, widely grown as houseplants and cut flowers.",
+        "examples": [
+          "An orchid blooms on her desk all winter.",
+          "He gave her a white orchid for graduation."
+        ],
+        "forms": [
+          "orchids"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "iris"
+        ],
+        "history": "源自希腊语 orkhis（睾丸），因其块茎形状得名；兰科是植物界最大的科之一，香草 vanilla 也来自一种兰花。",
+        "mnemonic": "OR-kid：兰花金贵，像『欧』洲贵族的孩子。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'orchid' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "室内盆栽与送礼日常词，美国超市常年有售。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；phalaenopsis 蝴蝶兰是美国超市最常见的 orchid。",
+          "evidence": [
+            "美国超市花卉区常年出售 potted orchids",
+            "夏威夷 lei 花环常用 orchid"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔr kɪd",
+          "fastIpa": "ˈɔrkɪd",
+          "notes": "两音节重音在前，/ɔr/ 带 r 音张口读。"
+        },
+        "usageNotes": "海报标音 [ˈɔ:rkɪd] 方向对，本卡去掉长音符号收录。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "cactus",
+      "chinese": "仙人掌",
+      "ipa": "ˈkæktəs",
+      "image": "vocab/common-flowers/11.webp",
+      "analysis": {
+        "sense": "A desert plant with thick fleshy stems, spines instead of leaves, and stored water inside.",
+        "definition": "A succulent desert plant adapted to dry climates, with spines, thick water-storing stems, and often showy short-lived flowers.",
+        "examples": [
+          "A tall cactus stands by the desert road.",
+          "She waters her cactus once a month."
+        ],
+        "forms": [
+          "cacti",
+          "cactuses"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "succulent"
+        ],
+        "history": "源自希腊语 kaktos，原指一种带刺的西西里植物；林奈借来命名美洲的仙人掌科，复数 cacti 是拉丁式变法。",
+        "mnemonic": "CAC-tus：两个音节都短促带刺，像碰了一下仙人掌。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'cactus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常词，西南部景观与室内多肉语境高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；亚利桑那的 saguaro 是美国标志性 cactus。",
+          "evidence": [
+            "Saguaro National Park 以巨型 cactus 闻名",
+            "美国室内植物店 cactus 与 succulents 并列出售"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkæk təs",
+          "fastIpa": "ˈkæktəs",
+          "notes": "两音节重音在前，尾音弱读 /təs/。"
+        },
+        "usageNotes": "⚠️ 仙人掌是多肉植物、不是花卉，海报把它归进花卉不准。海报标音基本正确，本卡按美式写 ˈkæktəs。⚠️ 复数 cacti 与 cactuses 都对，日常口语 cactuses 更常见。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "carnation",
+      "chinese": "康乃馨",
+      "ipa": "kɑrˈneɪʃən",
+      "image": "vocab/common-flowers/12.webp",
+      "analysis": {
+        "sense": "A flower with frilly, clove-scented petals, often given on Mother's Day.",
+        "definition": "A garden flower with ruffled, spicy-scented blooms in pink, red, or white, long used in bouquets and boutonnieres.",
+        "examples": [
+          "Pink carnations are a Mother's Day classic.",
+          "He pinned a white carnation to his jacket."
+        ],
+        "forms": [
+          "carnations"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "chrysanthemum"
+        ],
+        "history": "可能源自拉丁语 caro（肉），指其肉粉色花瓣；一说与 coronation（加冕）花环有关。美国母亲节以康乃馨为象征花。",
+        "mnemonic": "car-NAY-shun：母亲节的花，『康乃馨』的馨香靠中间的 nay 撑起来。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'carnation' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "送花日常词，母亲节与婚礼胸花高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国母亲节 pink carnation 是传统象征。",
+          "evidence": [
+            "美国母亲节 carnations 销量居前",
+            "婚礼 boutonniere 常用 carnation"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "kɑr ˈneɪ ʃən",
+          "fastIpa": "kɑrˈneɪʃən",
+          "notes": "三音节，重音在第二音节 /neɪ/；尾音 /ʃən/ 弱读。"
+        },
+        "usageNotes": "⚠️ 海报中文把『康乃馨』误印成『康刀馨』，本卡已订正。⚠️ 海报标音后半失真：重读音节双元音写成 e、尾音节写成 ɪn，本卡订正为 kɑrˈneɪʃən。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "lilac",
+      "chinese": "丁香",
+      "ipa": "ˈlaɪlæk",
+      "image": "vocab/common-flowers/13.webp",
+      "analysis": {
+        "sense": "A shrub with clusters of small purple or white flowers that bloom in late spring.",
+        "definition": "A deciduous shrub bearing dense panicles of fragrant purple, pink, or white spring flowers; also the pale purple color of those blooms.",
+        "examples": [
+          "Lilacs bloom for just a few weeks each spring.",
+          "The lilac by the fence smells wonderful."
+        ],
+        "forms": [
+          "lilacs"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lily"
+        ],
+        "history": "经法语与阿拉伯语源自波斯语 nīlak（带蓝色的），指其淡紫色花；18 世纪传入北美后成为老宅庭院的标志。",
+        "mnemonic": "LIE-lack：丁香花开两周就谢，『来』得快去得也快。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'lilac' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺与颜色词；作颜色指淡紫色，服装家居语境常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国东北部春季 lilac 节庆不少。",
+          "evidence": [
+            "Rochester 的 Lilac Festival 是美国知名花节",
+            "服装颜色表里 lilac 指淡紫色"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlaɪ læk",
+          "fastIpa": "ˈlaɪlæk",
+          "notes": "两音节重音在前；第二音节 /læk/ 张口，别读成『莱拉克』拖长。"
+        },
+        "usageNotes": "⚠️ 海报标音多处失真：首音节双元音写成 a、中间多一个 l、尾音节写成 e，本卡订正为 ˈlaɪlæk。lilac 还可作颜色名『淡紫色』。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "peony",
+      "chinese": "牡丹",
+      "ipa": "ˈpiəni",
+      "image": "vocab/common-flowers/14.webp",
+      "analysis": {
+        "sense": "A plant with very large, layered pink, red, or white flowers in late spring.",
+        "definition": "A perennial or woody shrub grown for its huge, lush, often fragrant late-spring blooms, prized in gardens and wedding bouquets.",
+        "examples": [
+          "Peonies open just before summer arrives.",
+          "Her bouquet was full of blush peonies."
+        ],
+        "forms": [
+          "peonies"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "poppy"
+        ],
+        "history": "源自希腊神话医神 Paeon，传说他用这种植物治伤；牡丹在中国被称为『花王』，洛阳牡丹文化已有一千多年。",
+        "mnemonic": "PEE-uh-nee 三音节轻快：牡丹花大，名字却读得轻。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'peony' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺与婚礼花艺词，春季花市高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国婚礼季 peony 是最受欢迎的花材之一。",
+          "evidence": [
+            "美国婚礼花艺 peony 季节性很强",
+            "牡丹在中国洛阳有专门花会"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpi ə ni",
+          "fastIpa": "ˈpiəni",
+          "notes": "三音节重音在前，中间 /ə/ 弱读，别读成两音节。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 ˈpiəni。⚠️ peony 既指木本牡丹也指草本芍药，英文不分，靠语境。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "hydrangea",
+      "chinese": "绣球花",
+      "ipa": "haɪˈdreɪndʒə",
+      "image": "vocab/common-flowers/15.webp",
+      "analysis": {
+        "sense": "A shrub with big ball-shaped clusters of blue, pink, or white flowers.",
+        "definition": "A deciduous shrub grown for its large mophead or lacecap flower clusters, whose color shifts with soil acidity.",
+        "examples": [
+          "Blue hydrangeas line the front of the house.",
+          "She cut hydrangeas for the dining table."
+        ],
+        "forms": [
+          "hydrangeas"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "azalea"
+        ],
+        "history": "源自希腊语 hydor（水）+ angeion（容器），指其蒴果形似水罐；绣球喜水，英文名正好提醒多浇水。",
+        "mnemonic": "hy-DRAYN-juh：hydro 是水，绣球花最爱水。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'hydrangea' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词，美国东部庭院与婚礼花艺常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；Cape Cod 的 blue hydrangeas 是新英格兰标志景观。",
+          "evidence": [
+            "Cape Cod 夏季 hydrangeas 成片开放",
+            "土壤酸碱决定 hydrangea 花色是园艺常识"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "haɪ ˈdreɪn dʒə",
+          "fastIpa": "haɪˈdreɪndʒə",
+          "notes": "三音节，重音在第二音节 /dreɪn/；尾音 /dʒə/ 弱读。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 haɪˈdreɪndʒə。⚠️ 花色随土壤酸碱变：酸土开蓝花，碱土开粉花。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "lotus",
+      "chinese": "莲花",
+      "ipa": "ˈloʊtəs",
+      "image": "vocab/common-flowers/16.webp",
+      "analysis": {
+        "sense": "A water plant with large round leaves and pink or white flowers rising above the surface.",
+        "definition": "An aquatic plant with broad floating leaves and showy blooms, sacred in Asian religions and grown for its edible seeds and roots.",
+        "examples": [
+          "Lotus flowers rise above the pond in July.",
+          "Lotus seeds go into the sweet soup."
+        ],
+        "forms": [
+          "lotuses"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "water lily"
+        ],
+        "history": "经拉丁语源自希腊语 lōtos，古希腊人用它指多种植物；亚洲的莲（Nelumbo）与睡莲并非同科，英文里常被混叫。",
+        "mnemonic": "LO-tus：莲花出淤泥，读的时候 o 要滑成双元音。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'lotus' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺、饮食与文化语境词，莲子莲藕在亚超常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国植物园夏季 lotus 池是观赏热点。",
+          "evidence": [
+            "美国亚超出售 lotus root 与 lotus seeds",
+            "植物园 lotus 盛花期在盛夏"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈloʊ təs",
+          "fastIpa": "ˈloʊtəs",
+          "notes": "两音节重音在前，首音节双元音 /oʊ/，尾音弱读 /təs/。"
+        },
+        "usageNotes": "海报标音把双元音写成了 oo，本卡订正为 ˈloʊtəs。⚠️ lotus 是莲，water lily 是睡莲，两者不同科。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "violet",
+      "chinese": "紫罗兰",
+      "ipa": "ˈvaɪələt",
+      "image": "vocab/common-flowers/17.webp",
+      "analysis": {
+        "sense": "A small plant with purple, blue, or white flowers; also the bluish-purple color.",
+        "definition": "A low-growing plant with heart-shaped leaves and small five-petaled blooms in spring; the word also names a blue-purple color.",
+        "examples": [
+          "Violets carpet the shady corner in spring.",
+          "A single violet bloomed by the garden gate."
+        ],
+        "forms": [
+          "violets"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "violent",
+          "pansy"
+        ],
+        "history": "源自拉丁语 viola，紫罗兰在古罗马就是花环材料；三色堇 pansy 正是由野生 violet 培育而来。",
+        "mnemonic": "VY-uh-let 三音节：紫罗兰小小一朵，名字读三拍。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'violet' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "花名兼颜色名，日常与服装语境都常用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；African violet 是美国室内盆栽常客。",
+          "evidence": [
+            "African violet 是美国超市常见盆栽",
+            "彩虹七色里 violet 是紫色一端"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvaɪ ə lət",
+          "fastIpa": "ˈvaɪələt",
+          "notes": "三音节重音在前，中间 /ə/ 弱读；别与 violent 混读。"
+        },
+        "usageNotes": "海报标音元音多处失真，本卡订正为 ˈvaɪələt。⚠️ violet（紫罗兰/紫色）与 violent（暴力的）只差一个字母。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "daisy",
+      "chinese": "雏菊",
+      "ipa": "ˈdeɪzi",
+      "image": "vocab/common-flowers/18.webp",
+      "analysis": {
+        "sense": "A small flower with white petals around a yellow center.",
+        "definition": "A cheerful flower with a yellow disk surrounded by white or colored rays, common in lawns, meadows, and bouquets.",
+        "examples": [
+          "Daisies dot the lawn all summer.",
+          "She picked a daisy chain for her hair."
+        ],
+        "forms": [
+          "daisies"
+        ],
+        "wordFamily": [
+          {
+            "word": "day",
+            "pos": "noun",
+            "chinese": "白天"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "chrysanthemum"
+        ],
+        "history": "源自古英语 dæges eage（白天的眼睛），因雏菊清晨开放、夜晚闭合得名，后缩略成 daisy。",
+        "mnemonic": "DAY-zee：day 的眼睛，清晨睁开的花。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'daisy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常花名，草坪野花与花束语境高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；Gerbera daisy 是美国花店主力切花。",
+          "evidence": [
+            "美国花店 Gerbera daisies 常年有售",
+            "习语 fresh as a daisy 表示精神焕发"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdeɪ zi",
+          "fastIpa": "ˈdeɪzi",
+          "notes": "两音节重音在前，/eɪ/ 双元音滑到位，尾音 /zi/。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 ˈdeɪzi。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "daffodil",
+      "chinese": "水仙花",
+      "ipa": "ˈdæfədɪl",
+      "image": "vocab/common-flowers/19.webp",
+      "analysis": {
+        "sense": "A spring flower with a trumpet-shaped yellow center and pale petals.",
+        "definition": "A bulbous spring flower, usually yellow, with a central trumpet surrounded by six petals, among the first blooms of the season.",
+        "examples": [
+          "Daffodils are the first sign of spring here.",
+          "She planted daffodil bulbs last fall."
+        ],
+        "forms": [
+          "daffodils"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "narcissus"
+        ],
+        "history": "可能源自中古荷兰语 de affodil，与 asphodel（日光兰）有关；威尔士以水仙为象征，华兹华斯的名诗也写它。",
+        "mnemonic": "DAF-uh-dil：春天第一批花，名字三拍轻快。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'daffodil' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词，美国春季庭院与花市常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国春季 daffodils 是庭院标配。",
+          "evidence": [
+            "美国苗圃秋季出售 daffodil 球茎",
+            "威尔士国花是 daffodil"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdæf ə dɪl",
+          "fastIpa": "ˈdæfədɪl",
+          "notes": "三音节重音在前，中间 /ə/ 弱读，尾音 /dɪl/ 短促。"
+        },
+        "usageNotes": "海报标音基本正确，本卡按美式写 ˈdæfədɪl。⚠️ 英文 daffodil 多指洋水仙（黄水仙），中国水仙常说 narcissus 或 Chinese sacred lily。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "iris",
+      "chinese": "鸢尾花",
+      "ipa": "ˈaɪrɪs",
+      "image": "vocab/common-flowers/20.webp",
+      "analysis": {
+        "sense": "A plant with sword-shaped leaves and large purple, blue, or yellow flowers.",
+        "definition": "A perennial with upright sword-like leaves and showy three-petaled blooms, named for the Greek goddess of the rainbow.",
+        "examples": [
+          "Purple irises bloom along the pond edge.",
+          "She divided the iris clumps in fall."
+        ],
+        "forms": [
+          "irises"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "orchid"
+        ],
+        "history": "源自希腊语 iris（彩虹），因花色丰富如彩虹得名；眼睛的虹膜也叫 iris，同样取其颜色之意。",
+        "mnemonic": "EYE-ris：彩虹女神的名字，花和眼睛共用。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'iris' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词；同形词在医学语境指虹膜。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；田纳西州州花是 iris。",
+          "evidence": [
+            "Tennessee 州花为 iris",
+            "梵高名画《鸢尾花》英文题名 Irises"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈaɪ rɪs",
+          "fastIpa": "ˈaɪrɪs",
+          "notes": "两音节重音在前，/aɪr/ 带 r 音。"
+        },
+        "usageNotes": "⚠️ iris 在《五官描述》主题里指眼睛的虹膜，本卡是鸢尾花，靠语境区分。海报标音基本正确，本卡按美式写 ˈaɪrɪs。"
+      }
+    },
+    {
+      "id": "21",
+      "word": "hyacinth",
+      "chinese": "风信子",
+      "ipa": "ˈhaɪəsɪnθ",
+      "image": "vocab/common-flowers/21.webp",
+      "analysis": {
+        "sense": "A spring bulb flower with dense spikes of fragrant bell-shaped blooms.",
+        "definition": "A bulbous spring plant bearing a thick spike of waxy, strongly scented flowers in purple, pink, white, or blue.",
+        "examples": [
+          "Hyacinths perfume the whole entryway.",
+          "She forces hyacinth bulbs indoors for winter blooms."
+        ],
+        "forms": [
+          "hyacinths"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lilac"
+        ],
+        "history": "源自希腊神话少年 Hyacinthus，传说他死后血中生出此花；荷兰是风信子球茎的主要产地。",
+        "mnemonic": "HY-uh-sinth：风信子的香三拍送到，尾音 th 轻咬舌。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'hyacinth' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "园艺语境词，春季盆栽与切花常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国春季超市 hyacinth 盆栽很常见。",
+          "evidence": [
+            "美国超市春季出售 potted hyacinths",
+            "荷兰球茎出口以 hyacinth 为大宗之一"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhaɪ ə sɪnθ",
+          "fastIpa": "ˈhaɪəsɪnθ",
+          "notes": "三音节重音在前，中间 /ə/ 弱读，尾音 /sɪnθ/ 带 th。"
+        },
+        "usageNotes": "⚠️ 海报标音把第二音节写成了带 r 的字形，本卡订正为 ˈhaɪəsɪnθ。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "lavender",
+      "chinese": "薰衣草",
+      "ipa": "ˈlævəndɚ",
+      "image": "vocab/common-flowers/22.webp",
+      "analysis": {
+        "sense": "A plant with purple flower spikes and a calming scent, used in oils and sachets.",
+        "definition": "A Mediterranean herb with gray-green leaves and fragrant purple flower spikes, widely used in aromatherapy, soap, and cooking.",
+        "examples": [
+          "Lavender lines the garden path.",
+          "She keeps a lavender sachet in the drawer."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "lavender",
+            "pos": "adjective",
+            "chinese": "淡紫色的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "lilac"
+        ],
+        "history": "常说源自拉丁语 lavare（洗涤），古罗马人把薰衣草放进洗澡水增香；此说流传广但词源并不完全确定。普罗旺斯的薰衣草田是其文化标志。",
+        "mnemonic": "LAV-en-der：洗澡水里放的花，名字里藏着 lavare。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about common flowers showing the English word 'lavender' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "香氛、家居、园艺日常词，essential oil 语境高频。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 lavender essential oil 是家居常备。",
+          "evidence": [
+            "美国家居店 lavender 香氛产品成排出售",
+            "华盛顿州 Sequim 有 lavender festival"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈlæv ən dɚ",
+          "fastIpa": "ˈlævəndɚ",
+          "notes": "三音节重音在前，尾音弱读 /dɚ/ 带 r 音。"
+        },
+        "usageNotes": "⚠️ 海报标音多处失真：首元音写成 æe、词尾写成 dar，本卡订正为 ˈlævəndɚ。lavender 还可作颜色名『淡紫色』（见《常见颜色》），本卡收花卉义。"
+      }
+    }
+  ]
+}

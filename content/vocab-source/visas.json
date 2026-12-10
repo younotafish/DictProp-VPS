@@ -1,0 +1,1163 @@
+{
+  "id": "visas",
+  "accent": "sky",
+  "theme": "签证",
+  "themeEn": "Visas",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b0b7d8c0000000025008378?type=video&xsec_token=ABnqo-T0TYViynPbPkF7WgvTGvvdTj0yrhVl57jnsgEwY=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|签证的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "sponsor",
+      "chinese": "担保人",
+      "ipa": "ˈspɑnsɚ",
+      "image": "vocab/visas/01.webp",
+      "analysis": {
+        "sense": "A person or organization that supports someone, for example by paying or vouching for them.",
+        "definition": "A person or organization that takes responsibility for another person, such as an employer or family member who petitions for a visa, or a company that funds an event.",
+        "examples": [
+          "Her employer agreed to be her sponsor for the work visa.",
+          "The sponsor must show enough income to support the applicant."
+        ],
+        "forms": [
+          "sponsors"
+        ],
+        "wordFamily": [
+          {
+            "word": "sponsor",
+            "pos": "verb",
+            "chinese": "赞助；担保"
+          },
+          {
+            "word": "sponsorship",
+            "pos": "noun",
+            "chinese": "赞助；担保关系"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 spondere（郑重承诺），sponsor 本义是『作保的人』，后来也指赞助商。",
+        "mnemonic": "sponsor 是『站出来作保的人』：签证里是担保人，比赛里是赞助商。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'sponsor' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "移民和商务都用；visa sponsor 指为申请人作保的雇主或亲属。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国移民流程里 sponsor 是为亲属或雇员递交申请的人。",
+          "evidence": [
+            "美国亲属移民要 sponsor 填经济担保表",
+            "employer sponsor 是工作签证的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈspɑn sɚ",
+          "fastIpa": "ˈspɑnsɚ",
+          "notes": "两音节，重音在首音节 ˈspɑn；o 读 /ɑ/，词尾 -sor 弱读儿化 /sɚ/。"
+        },
+        "usageNotes": "海报标音 ['spa:nser] 元音带长音符号、词尾标错，本卡订正为 ˈspɑnsɚ。sponsor 在签证语境是担保人，在体育赛事里是赞助商，靠场景区分。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "proof",
+      "chinese": "证明",
+      "ipa": "pruf",
+      "image": "vocab/visas/02.webp",
+      "analysis": {
+        "sense": "Evidence that shows something is true.",
+        "definition": "Information or documents that show a fact is true, such as proof of income, proof of address, or proof of enrollment required with an application.",
+        "examples": [
+          "Bring proof of income to the interview.",
+          "The officer asked for proof that she would return home."
+        ],
+        "forms": [
+          "proofs"
+        ],
+        "wordFamily": [
+          {
+            "word": "prove",
+            "pos": "verb",
+            "chinese": "证明；证实"
+          },
+          {
+            "word": "proven",
+            "pos": "adjective",
+            "chinese": "已被证实的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "evidence"
+        ],
+        "history": "源自拉丁语 probare（检验、证明），经法语进入英语，本义是『检验的结果』。",
+        "mnemonic": "proof 和 prove 同根：能把事情证实的东西，就是 proof 证明。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'proof' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政和日常都用；proof of income、proof of address 是申请材料的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签证和贷款申请都要 proof of income。",
+          "evidence": [
+            "美国签证面谈带 proof of ties",
+            "proof of address 是办事材料固定词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pruf",
+          "fastIpa": "pruf",
+          "notes": "单音节，oo 读长音 /u/，词尾 f 是清音；不要读成 prove 的 /v/ 结尾。"
+        },
+        "usageNotes": "海报标音 [pru:f] 方向对，本卡按美式去掉长音符号写 pruf。proof 是能定案的证明，evidence 是证据材料；签证材料里 proof of ... 是固定搭配。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "visa",
+      "chinese": "签证",
+      "ipa": "ˈvizə",
+      "image": "vocab/visas/03.webp",
+      "analysis": {
+        "sense": "An official mark or document that allows a person to enter a foreign country.",
+        "definition": "Official permission, usually a sticker in a passport or an electronic record, that allows a person to travel to and request entry into another country for a stated purpose and period.",
+        "examples": [
+          "She applied for a student visa.",
+          "His visa expires in June."
+        ],
+        "forms": [
+          "visas"
+        ],
+        "wordFamily": [
+          {
+            "word": "visa-free",
+            "pos": "adjective",
+            "chinese": "免签的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 videre（看）的过去分词 visa，本义是『已查验』：文件被官员看过盖章，就是签证。",
+        "mnemonic": "visa 本义『已查验』：护照上被查验盖章的那页，就是签证。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'visa' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "旅行和移民通用词；tourist visa、student visa、work visa 按目的分类。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签证由国务院签发，入境停留期由海关决定。",
+          "evidence": [
+            "美国 B1/B2 是商务旅游 visa",
+            "visa interview 是面签的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvi zə",
+          "fastIpa": "ˈvizə",
+          "notes": "两音节，重音在首音节 ˈvi；s 读浊音 /z/，词尾 a 弱读 /ə/。"
+        },
+        "usageNotes": "海报标音 ['vi:za] 词尾元音标错，本卡订正为 ˈvizə。⚠️ visa 是入境许可贴纸，有效期和每次停留时长是两回事，入境时海关给的停留期才算数。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "passport",
+      "chinese": "护照",
+      "ipa": "ˈpæˌspɔrt",
+      "image": "vocab/visas/04.webp",
+      "analysis": {
+        "sense": "The official booklet that proves your identity and nationality when you travel abroad.",
+        "definition": "A passport is a government-issued travel document with your photo and personal details, required for international flights and checked at check-in and border control.",
+        "examples": [
+          "The agent asked for my passport and boarding pass.",
+          "Make sure your passport is valid for at least six months."
+        ],
+        "forms": [
+          "passports"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "由 pass（通过）+ port（港口）构成：中世纪出入港口、关口需要官方许可文书，pass the port 的凭证后来演变成现代护照。",
+        "mnemonic": "pass（通过）+ port（口岸）：能让你通过口岸的那本小册子就是护照。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'passport' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "出境旅行必备词；美国国内航班不用护照，用驾照等带照片的 ID 即可。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国国务院签发 U.S. passport，机场查验说法一致。",
+          "evidence": [
+            "美国机场国际柜台查验 passport",
+            "TSA 接受 passport 作为身份证件"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpæ ˌspɔrt",
+          "fastIpa": "ˈpæˌspɔrt",
+          "notes": "主重音在第一音节、次重音在 port：ˈpæˌspɔrt；第一音节元音 /æ/，port 带儿化 /ɔr/。"
+        },
+        "usageNotes": "海报标音 ['pæspo:rt] 元音带长音符号，本卡订正为 ˈpæˌspɔrt。⚠️ 签证贴在护照上，护照有效期不足六个月时很多国家不让入境，申请签证前先查护照到期日。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "consulate",
+      "chinese": "领事馆",
+      "ipa": "ˈkɑnsələt",
+      "image": "vocab/visas/05.webp",
+      "analysis": {
+        "sense": "The office of a country's officials in a foreign city, handling visas and citizens' needs.",
+        "definition": "A government office in a foreign city that issues visas and helps its own citizens abroad; it is smaller than an embassy and there can be several in one country.",
+        "examples": [
+          "She renewed her passport at the consulate.",
+          "The consulate is closed on local holidays."
+        ],
+        "forms": [
+          "consulates"
+        ],
+        "wordFamily": [
+          {
+            "word": "consul",
+            "pos": "noun",
+            "chinese": "领事"
+          },
+          {
+            "word": "consular",
+            "pos": "adjective",
+            "chinese": "领事的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "embassy"
+        ],
+        "history": "源自拉丁语 consul（执政官、领事），consulate 就是领事办公的地方。",
+        "mnemonic": "consul（领事）加 -ate（机构）：领事办公处就是 consulate 领事馆。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'consulate' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "外交和行政用语；consulate general 指总领事馆，consular services 指领事服务。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国在各国大城市设 consulate 办签证业务。",
+          "evidence": [
+            "美国驻外 consulate 负责 visa interview",
+            "consulate general 是总领事馆的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑn sə lət",
+          "fastIpa": "ˈkɑnsələt",
+          "notes": "三音节，重音在首音节 ˈkɑn；后两音节弱读，词尾 -ate 读 /ət/ 不读 /eɪt/。"
+        },
+        "usageNotes": "海报标音 ['ka:nsəlat] 元音和词尾都标错，本卡订正为 ˈkɑnsələt。consulate 办签证和公民事务，一国可有多个；embassy 是使馆，通常一国一个、在首都。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "application",
+      "chinese": "申请",
+      "ipa": "ˌæplɪˈkeɪʃən",
+      "image": "vocab/visas/06.webp",
+      "analysis": {
+        "sense": "A formal request for a visa or other official permission, usually made on a form.",
+        "definition": "A formal written request submitted to an authority, such as a visa application with its form and supporting documents; also used for jobs, school admission, or loans.",
+        "examples": [
+          "Submit your visa application before the interview.",
+          "The application asks for your travel history."
+        ],
+        "forms": [
+          "applications"
+        ],
+        "wordFamily": [
+          {
+            "word": "apply",
+            "pos": "verb",
+            "chinese": "申请；应用"
+          },
+          {
+            "word": "applicant",
+            "pos": "noun",
+            "chinese": "申请人"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自 apply，来自拉丁语 applicare（贴上去、附上），ad- 向 + plicare 折叠；把请求『贴』到机构面前，就是申请。",
+        "mnemonic": "把请求贴到机构面前，就是 application 申请。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'application' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政通用词；visa application、application form、application fee 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签证申请要交 online application，求职、大学申请也交 application。",
+          "evidence": [
+            "美国签证申请表 DS-160 是 online application",
+            "application fee 是美国办事的固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌæ plɪ ˈkeɪ ʃən",
+          "fastIpa": "ˌæplɪˈkeɪʃən",
+          "notes": "四音节，主重音在第三音节 ˈkeɪ，词首有次重音；第二音节读 /plɪ/ 不是 r。"
+        },
+        "usageNotes": "海报标音 [,æplı'keıʃn] 方向接近，本卡按美式写 ˌæplɪˈkeɪʃən，词尾 -tion 展开读 /ʃən/。application 是申请表和申请材料；申请人是 applicant，动词是 apply for。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "embassy",
+      "chinese": "大使馆",
+      "ipa": "ˈɛmbəsi",
+      "image": "vocab/visas/07.webp",
+      "analysis": {
+        "sense": "The official office of a country's ambassador in a foreign capital.",
+        "definition": "The headquarters of a country's diplomatic mission in another country's capital, headed by an ambassador; it handles relations between the two governments.",
+        "examples": [
+          "The embassy issued a travel warning.",
+          "Protesters gathered outside the embassy."
+        ],
+        "forms": [
+          "embassies"
+        ],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "consulate"
+        ],
+        "history": "经法语 ambassade 进入英语，与 ambassador（大使）同源，本义是『大使的使命和驻地』。",
+        "mnemonic": "embassy 是大使驻地：一个国家在外国首都的官方代表处。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'embassy' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "外交用语；U.S. Embassy 指美国大使馆，embassy staff 指使馆工作人员。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国大使馆通常只设在各国首都，签证业务多在领事馆办。",
+          "evidence": [
+            "U.S. Embassy 发布旅行警告",
+            "embassy 和 consulate 分工不同"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɛm bə si",
+          "fastIpa": "ˈɛmbəsi",
+          "notes": "三音节，重音在首音节 ˈɛm；ss 读 /s/，词尾 -y 弱读 /si/。"
+        },
+        "usageNotes": "海报标音 ['embesi] 第二音节元音标错，本卡订正为 ˈɛmbəsi。embassy 在首都、一国一个；consulate 在各大城市办签证和公民事务，别混。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "interview",
+      "chinese": "面试",
+      "ipa": "ˈɪntɚˌvju",
+      "image": "vocab/visas/08.webp",
+      "analysis": {
+        "sense": "A formal meeting where an officer or employer asks a person questions to decide on a visa or a job.",
+        "definition": "A formal meeting in which an official asks an applicant questions, for example a visa officer deciding whether to grant a visa, or an employer deciding whether to hire a candidate.",
+        "examples": [
+          "Her visa interview is scheduled for next Tuesday.",
+          "The interview lasted only three minutes."
+        ],
+        "forms": [
+          "interviews"
+        ],
+        "wordFamily": [
+          {
+            "word": "interviewer",
+            "pos": "noun",
+            "chinese": "面试官"
+          },
+          {
+            "word": "interviewee",
+            "pos": "noun",
+            "chinese": "受访者；应聘者"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自法语 entrevue（会面），来自 s'entrevoir（互相看见），entre- 之间 + voir 看；两个人面对面『互看』，就是面试、采访。",
+        "mnemonic": "inter（之间）+ view（看）：面对面互看，就是 interview 面试。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'interview' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政和求职通用词；visa interview（面签）、job interview 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国求职流程 phone screen 后就是 interview。",
+          "evidence": [
+            "美国签证流程有 visa interview 环节",
+            "mock interview 是面签和求职练习的说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɪn tɚ ˌvju",
+          "fastIpa": "ˈɪntɚˌvju",
+          "notes": "三音节，主重音在第一音节 ˈɪn，view 有次重音；ter 儿化成 tɚ，别读成 /ter/。"
+        },
+        "usageNotes": "海报标音 ['ıntervju:] 方向接近，本卡按美式写 ˈɪntɚˌvju，ter 儿化。interview 在签证语境是面签，在求职语境是面试；提问的人是 interviewer。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "bilateral",
+      "chinese": "双边的",
+      "ipa": "baɪˈlætərəl",
+      "image": "vocab/visas/09.webp",
+      "analysis": {
+        "sense": "Involving two countries or two sides.",
+        "definition": "Involving or agreed between two countries, groups, or sides, such as a bilateral agreement on trade or visa policy between two governments.",
+        "examples": [
+          "The two countries signed a bilateral trade agreement.",
+          "Bilateral talks resumed after a long pause."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "lateral",
+            "pos": "adjective",
+            "chinese": "侧面的；横向的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "unilateral"
+        ],
+        "confusables": [],
+        "history": "源自拉丁语 bi-（二）加 latus（侧面），本义是『两侧的』，外交上指两国之间的。",
+        "mnemonic": "bi（二）+ lateral（侧）：两侧都参与，就是 bilateral 双边的。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'bilateral' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "外交和新闻用语；bilateral agreement、bilateral relations 是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国新闻里 bilateral talks 指双边会谈。",
+          "evidence": [
+            "bilateral trade agreement 是新闻固定词",
+            "美国与盟国的 bilateral relations"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "baɪ ˈlæ tə rəl",
+          "fastIpa": "baɪˈlætərəl",
+          "notes": "四音节，重音在第二音节 ˈlæ；bi 读双元音 /baɪ/，词尾 -al 弱读 /əl/。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 baɪˈlætərəl。bilateral 是两国双边的，unilateral 是单边的，multilateral 是多边的。⚠️ 海报 gloss 只写『双边』，本卡写『双边的』：bilateral 是形容词，修饰 agreement、relations 等名词，如 bilateral agreement（双边协议）。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "document",
+      "chinese": "文件",
+      "ipa": "ˈdɑkjəmənt",
+      "image": "vocab/visas/10.webp",
+      "analysis": {
+        "sense": "A written or electronic record that contains information.",
+        "definition": "A piece of writing or an electronic file that records information, such as a contract, a report, or an official form.",
+        "examples": [
+          "Please sign the document and send it back.",
+          "I saved the document to the shared drive."
+        ],
+        "forms": [
+          "documents"
+        ],
+        "wordFamily": [
+          {
+            "word": "documentation",
+            "pos": "noun",
+            "chinese": "文档；证明文件"
+          },
+          {
+            "word": "documentary",
+            "pos": "noun",
+            "chinese": "纪录片"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 documentum（教训、证据），来自 docere（教）；最初是『用来证明、教导的东西』，后来专指文件、文书。",
+        "mnemonic": "doc- 是『教、证明』：能拿来作证的纸面记录，就是 document 文件。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'document' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "职场和行政通用词；sign a document、official document、document file 都是常见搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国办公室和政府机构都用 document 指文件。",
+          "evidence": [
+            "美国入职要签一堆 documents",
+            "Google Docs 在美国日常就叫 document"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɑ kjə mənt",
+          "fastIpa": "ˈdɑkjəmənt",
+          "notes": "三音节，重音在第一音节 ˈdɑkjəmənt；cu 读 /kjə/，后两个音节弱读，别读成 /kjuːment/。"
+        },
+        "usageNotes": "海报标音 ['da:kjument] 元音带长音符号、音节标错，本卡订正为 ˈdɑkjəmənt。签证材料里的 supporting documents 指辅助证明文件；document 也可作动词『记录、留档』。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "visa-free",
+      "chinese": "免签的",
+      "ipa": "ˈvizə ˌfri",
+      "image": "vocab/visas/11.webp",
+      "analysis": {
+        "sense": "Not requiring a visa for entry into a country.",
+        "definition": "Describing travel or entry that does not require a visa in advance, usually under an agreement between countries for short tourist or business stays.",
+        "examples": [
+          "Citizens of many countries enjoy visa-free entry for tourism.",
+          "The visa-free stay is limited to ninety days."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "visa（签证）加 free（免除的）：-free 作后缀表示『没有、免除』，visa-free 就是免签证。",
+        "mnemonic": "visa + free：不用签证就能入境，就是 visa-free 免签。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'visa-free' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "旅行和新闻用语；visa-free entry、visa-free travel 是固定搭配，常带停留天数上限。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 Visa Waiver Program 让符合条件国家的公民免签入境。",
+          "evidence": [
+            "visa-free entry 通常限 90 天",
+            "美国免签项目叫 Visa Waiver Program"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈvi zə ˌfri",
+          "fastIpa": "ˈvizə ˌfri",
+          "notes": "visa 两音节主重音在 ˈvi，free 带次重音；s 读浊音 /z/。"
+        },
+        "usageNotes": "海报标音 ['vi:za fri:] 词尾元音标错，本卡订正为 ˈvizə ˌfri。visa-free 只免签证，护照和入境审查照常，停留天数也有上限。⚠️ 海报 gloss 只写『免签』，本卡写『免签的』：visa-free 是形容词，修饰 entry、travel、stay，如 visa-free entry（免签入境）。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "approval",
+      "chinese": "批准",
+      "ipa": "əˈpruvəl",
+      "image": "vocab/visas/12.webp",
+      "analysis": {
+        "sense": "Official permission or agreement for something to happen.",
+        "definition": "Official authorization granting a request, such as approval of a visa application by a consulate; also formal permission for a plan or expense.",
+        "examples": [
+          "Her visa application received approval last week.",
+          "We are still waiting for approval from the consulate."
+        ],
+        "forms": [
+          "approvals"
+        ],
+        "wordFamily": [
+          {
+            "word": "approve",
+            "pos": "verb",
+            "chinese": "批准；赞成"
+          },
+          {
+            "word": "approved",
+            "pos": "adjective",
+            "chinese": "已批准的"
+          }
+        ],
+        "synonyms": [
+          "authorization"
+        ],
+        "antonyms": [
+          "rejection",
+          "disapproval"
+        ],
+        "confusables": [],
+        "history": "由 approve（批准）加 -al 构成；approve 源自拉丁语 approbare『证明为好』——认定是好的、放行，就是批准。",
+        "mnemonic": "approve 是『认定为好并放行』：放行的结果，就是批准。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'approval' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政流程常用词；pending approval 指待批准，approval notice 指批准通知。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国移民和行政流程里 pending approval、approval notice 是固定说法。",
+          "evidence": [
+            "pending approval 是美国行政系统的固定状态名",
+            "approval notice 是美国移民局的通知说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈpruv əl",
+          "fastIpa": "əˈpruvəl",
+          "notes": "三个音节，重音在第二音节 /pruv/；首尾弱读，词尾 /vəl/ 轻读。"
+        },
+        "usageNotes": "海报标音 [ə'pru:vl] 词尾弱音节未展开、长音符号多余，本卡订正为 əˈpruvəl。approval 是批准、通过；反义是 denial 或 rejection。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "transit",
+      "chinese": "过境",
+      "ipa": "ˈtrænzɪt",
+      "image": "vocab/visas/13.webp",
+      "analysis": {
+        "sense": "Passing through a place on the way to somewhere else.",
+        "definition": "The act of passing through a country or airport on the way to a final destination, sometimes requiring a transit visa even if you do not leave the airport.",
+        "examples": [
+          "Passengers in transit must stay in the international area.",
+          "Some countries require a transit visa for a short layover."
+        ],
+        "forms": [
+          "transits"
+        ],
+        "wordFamily": [
+          {
+            "word": "transit",
+            "pos": "verb",
+            "chinese": "通过；过境"
+          },
+          {
+            "word": "transition",
+            "pos": "noun",
+            "chinese": "过渡；转变"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 transire（穿过），trans-（穿过）加 ire（走），本义是『穿行而过』。",
+        "mnemonic": "trans- 是『穿过』：穿过一国去别处，就是 transit 过境。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'transit' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "旅行和交通用语；in transit 指在途、过境中，transit visa 指过境签证。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国机场没有国际过境区，过境也要入境审查。",
+          "evidence": [
+            "in transit 是行李和航班的固定状态词",
+            "transit visa 是过境签的说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtræn zɪt",
+          "fastIpa": "ˈtrænzɪt",
+          "notes": "两音节，重音在首音节 ˈtræn；s 在两元音间读浊音 /z/。"
+        },
+        "usageNotes": "海报标音 ['trænzıt] 方向对，本卡按美式写 ˈtrænzɪt。transit 是过境、在途；美国转机即使不入境也要过海关，过境前先查签证要求。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "denial",
+      "chinese": "拒绝",
+      "ipa": "dɪˈnaɪəl",
+      "image": "vocab/visas/14.webp",
+      "analysis": {
+        "sense": "An official refusal to grant a request, such as a visa.",
+        "definition": "The act of refusing to grant something requested, for example a visa denial when an officer decides an applicant does not qualify; also a statement that something is not true.",
+        "examples": [
+          "A visa denial can be hard to appeal.",
+          "The denial letter did not give a detailed reason."
+        ],
+        "forms": [
+          "denials"
+        ],
+        "wordFamily": [
+          {
+            "word": "deny",
+            "pos": "verb",
+            "chinese": "拒绝；否认"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "approval"
+        ],
+        "confusables": [],
+        "history": "deny（拒绝）加 -al：deny 源自拉丁语 denegare（完全拒绝），denial 就是拒绝这一结果。",
+        "mnemonic": "deny 的名词是 denial：申请被拒，就是收到 denial。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'denial' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "行政和法律用语；visa denial 指拒签，denial letter 指拒绝信。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签证拒签后给的说明信常被叫 denial letter。",
+          "evidence": [
+            "visa denial 后可重新申请",
+            "denial of entry 指拒绝入境"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dɪ ˈnaɪ əl",
+          "fastIpa": "dɪˈnaɪəl",
+          "notes": "三音节，重音在第二音节 ˈnaɪ；首音节弱读 /dɪ/，词尾 -al 弱读 /əl/。"
+        },
+        "usageNotes": "海报标音不规范，本卡按美式写 dɪˈnaɪəl。denial 在签证语境是拒签、拒绝；日常还可指否认，如 in denial（不肯接受现实）。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "residence",
+      "chinese": "居留",
+      "ipa": "ˈrɛzɪdəns",
+      "image": "vocab/visas/15.webp",
+      "analysis": {
+        "sense": "The legal right or status of living in a country.",
+        "definition": "The status of legally living in a place, as in permanent residence, the right to live in a country indefinitely; a residence permit is the document that proves this status.",
+        "examples": [
+          "Permanent residence allows her to live and work in the country.",
+          "His residence permit expires next year."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "resident",
+            "pos": "noun",
+            "chinese": "居民；居留者"
+          },
+          {
+            "word": "reside",
+            "pos": "verb",
+            "chinese": "居住"
+          },
+          {
+            "word": "residential",
+            "pos": "adjective",
+            "chinese": "住宅的；居住的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 residere（坐下、停留），本义是『安顿下来住』，移民语境里指合法居留身份。",
+        "mnemonic": "residence 在签证语境是居留身份：permanent residence 就是永久居留。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'residence' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "移民和行政用语；permanent residence（永久居留）、residence permit（居留许可）是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国永久居民身份叫 lawful permanent residence，证件是绿卡。",
+          "evidence": [
+            "美国 lawful permanent residence 是绿卡身份",
+            "residence permit 是居留许可的说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛ zɪ dəns",
+          "fastIpa": "ˈrɛzɪdəns",
+          "notes": "三音节，重音在首音节 ˈrɛ；s 读浊音 /z/，词尾 -ence 弱读 /əns/。"
+        },
+        "usageNotes": "海报标音 ['rezıdans] 词尾元音标错，本卡订正为 ˈrɛzɪdəns。此处 residence 是居留身份；《身份》主题里 residence 指居住地、住所，靠搭配区分。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "extension",
+      "chinese": "延期",
+      "ipa": "ɪkˈstɛnʃən",
+      "image": "vocab/visas/16.webp",
+      "analysis": {
+        "sense": "Extra time added to a deadline or a permitted stay.",
+        "definition": "An act of making something longer, especially extra time granted beyond an original limit, such as an extension of stay for a visitor or an extension of a deadline.",
+        "examples": [
+          "He filed for an extension of his tourist stay.",
+          "The deadline extension gave us two more weeks."
+        ],
+        "forms": [
+          "extensions"
+        ],
+        "wordFamily": [
+          {
+            "word": "extend",
+            "pos": "verb",
+            "chinese": "延长；延伸"
+          },
+          {
+            "word": "extensive",
+            "pos": "adjective",
+            "chinese": "广泛的；大量的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 extendere（伸展），ex-（向外）加 tendere（伸），本义是『向外伸长』，时间上就是延期。",
+        "mnemonic": "extend 是『拉长』：把期限拉长，就是 extension 延期。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'extension' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政和日常都用；extension of stay 指延长停留期，file an extension 指递交延期申请。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国访客延长停留要向移民局递交 extension 申请。",
+          "evidence": [
+            "extension of stay 是美国移民表格用语",
+            "deadline extension 是日常固定搭配"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ɪk ˈstɛn ʃən",
+          "fastIpa": "ɪkˈstɛnʃən",
+          "notes": "三音节，重音在第二音节 ˈstɛn；x 读 /ks/，tion 读 /ʃən/。"
+        },
+        "usageNotes": "海报标音 [ık'stenʃn] 词尾弱音节未展开，本卡订正为 ɪkˈstɛnʃən。extension 是延期、延长；电话分机也叫 extension，靠场景区分。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "business",
+      "chinese": "商务",
+      "ipa": "ˈbɪznəs",
+      "image": "vocab/visas/17.webp",
+      "analysis": {
+        "sense": "Work and commercial activity; a business visa is for work-related travel, not tourism.",
+        "definition": "Commercial activity and the work of companies; in business visa or business travel it means travel done for work, such as meetings or conferences, rather than for vacation.",
+        "examples": [
+          "She traveled on a business visa for a conference.",
+          "The trip was for business, not pleasure."
+        ],
+        "forms": [
+          "businesses"
+        ],
+        "wordFamily": [
+          {
+            "word": "busy",
+            "pos": "adjective",
+            "chinese": "忙的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "busy（忙）加 -ness：本义是『忙碌的状态』，后来落到『生意、事务』上；拼写保留了 busy 的 y 变 i，读音却弱化成了 /ˈbɪznəs/。",
+        "mnemonic": "business 商务：busy 加 -ness，忙的事就是 business；出差就是 business trip。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'business' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "中性词；business visa（商务签证）、on business（因公）是签证和出差场景的核心搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国职场 business trip、business travel 是固定说法。",
+          "evidence": [
+            "美国 B-1 是 business visitor 签证类别",
+            "on business 与 on vacation 相对"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɪz nəs",
+          "fastIpa": "ˈbɪznəs",
+          "notes": "重音在第一音节，只有两个音节；busi 读 /bɪz/，不要按拼写读成三个音节。"
+        },
+        "usageNotes": "海报标音 ['bıznəs] 方向对，本卡按美式写 ˈbɪznəs 并提醒：business 只有两个音节。business visa 是商务签证，on business 是因公出行，和 tourist 旅游相对。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "renewal",
+      "chinese": "续签；续期",
+      "ipa": "rɪˈnuəl",
+      "image": "vocab/visas/18.webp",
+      "analysis": {
+        "sense": "The act of extending the validity of a document or permission for another period.",
+        "definition": "The process of making a visa, passport, license, or contract valid again for a new period, usually by applying and paying a fee before it expires.",
+        "examples": [
+          "Passport renewal takes about six weeks.",
+          "Visa renewal may not require another interview."
+        ],
+        "forms": [
+          "renewals"
+        ],
+        "wordFamily": [
+          {
+            "word": "renew",
+            "pos": "verb",
+            "chinese": "更新；续期"
+          },
+          {
+            "word": "renewable",
+            "pos": "adjective",
+            "chinese": "可续期的；可再生的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "renew（更新）加 -al：renew 源自 re-（再）加 new（新），本义是『再变新一次』，证件上就是续期。",
+        "mnemonic": "re（再）+ new（新）：让证件再新一轮，就是 renewal 续签。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'renewal' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "行政和日常都用；passport renewal、visa renewal、license renewal 都是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国护照和驾照到期都要 renewal，可邮寄或在线办。",
+          "evidence": [
+            "passport renewal 是美国国务院固定业务名",
+            "visa renewal 常可免面谈"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈnu əl",
+          "fastIpa": "rɪˈnuəl",
+          "notes": "三音节，重音在第二音节 ˈnu；首音节弱读 /rɪ/，词尾 -al 弱读 /əl/。"
+        },
+        "usageNotes": "海报标音 [rı'nu:əl] 方向接近，本卡按美式去掉长音符号写 rɪˈnuəl。⚠️ 海报 gloss 只写『续签』，本卡扩为『续签；续期』，护照、驾照到期续办也用 renewal。过期后再办可能要重新申请，提前办最稳妥。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "tourist",
+      "chinese": "游客；旅游的",
+      "ipa": "ˈtʊrɪst",
+      "image": "vocab/visas/19.webp",
+      "analysis": {
+        "sense": "A person who travels to a place for pleasure.",
+        "definition": "A person who visits a place for sightseeing and leisure rather than work; as an adjective it describes things for such travelers, such as a tourist visa or tourist season.",
+        "examples": [
+          "The city is full of tourists in summer.",
+          "She entered on a tourist visa."
+        ],
+        "forms": [
+          "tourists"
+        ],
+        "wordFamily": [
+          {
+            "word": "tour",
+            "pos": "noun",
+            "chinese": "旅行；游览"
+          },
+          {
+            "word": "tourism",
+            "pos": "noun",
+            "chinese": "旅游业"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "tour（旅行）加 -ist（人）：tour 源自法语 tour（绕一圈），tourist 就是绕着游览的人。",
+        "mnemonic": "tour + ist：出去游览的人是 tourist 游客，旅游业是 tourism。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'tourist' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常高频词；tourist visa（旅游签证）、tourist attraction（景点）是固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国 B-2 是 tourist visa 类别，入境时官员问 purpose of visit。",
+          "evidence": [
+            "tourist visa 是美国 B-2 的通俗说法",
+            "tourist season 指旅游旺季"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈtʊ rɪst",
+          "fastIpa": "ˈtʊrɪst",
+          "notes": "两音节，重音在首音节 ˈtʊ；ou 读短音 /ʊ/，不要读成 /tu/ 的长音。"
+        },
+        "usageNotes": "⚠️ 海报只译『旅游』，本卡订正为『游客；旅游的』：tourist 是人或形容词，『旅游』这个活动是 tourism 或 travel。海报标音 ['turıst] 首元音标错，本卡订正为 ˈtʊrɪst。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "type",
+      "chinese": "类型",
+      "ipa": "taɪp",
+      "image": "vocab/visas/20.webp",
+      "analysis": {
+        "sense": "A category of things that share common features.",
+        "definition": "A group or category of things with shared characteristics, such as visa type, blood type, or file type; on forms it asks which category applies.",
+        "examples": [
+          "What type of visa do you need?",
+          "This type of document must be signed."
+        ],
+        "forms": [
+          "types"
+        ],
+        "wordFamily": [
+          {
+            "word": "type",
+            "pos": "verb",
+            "chinese": "打字"
+          },
+          {
+            "word": "typical",
+            "pos": "adjective",
+            "chinese": "典型的"
+          }
+        ],
+        "synonyms": [
+          "kind",
+          "category"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自希腊语 typos（印记、模型），本义是『打出的印子』，后来指按模型分的类别。",
+        "mnemonic": "type 本义是印模：按同一个模子分的，就是同一 type 类型。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'type' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "日常和表格都高频；visa type、type of ... 是固定问法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国表格常问 type of visa、document type。",
+          "evidence": [
+            "type of visa 是面签常见问法",
+            "file type 是电脑日常词"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "taɪp",
+          "fastIpa": "taɪp",
+          "notes": "单音节，y 读双元音 /aɪ/，词尾 p 是清音、收尾干脆。"
+        },
+        "usageNotes": "海报标音 [taıp] 方向对，本卡按美式写 taɪp。type 作名词是类型，作动词是打字；问类别常用 What type of ...?"
+      }
+    },
+    {
+      "id": "21",
+      "word": "duration",
+      "chinese": "持续时间",
+      "ipa": "dʊˈreɪʃən",
+      "image": "vocab/visas/21.webp",
+      "analysis": {
+        "sense": "The length of time something lasts, such as a permitted stay.",
+        "definition": "The length of time that something continues, for example how long a visitor may stay in a country or how long a visa remains valid.",
+        "examples": [
+          "The duration of stay is decided at the border.",
+          "Check the duration of your visa before booking flights."
+        ],
+        "forms": [
+          "durations"
+        ],
+        "wordFamily": [
+          {
+            "word": "durable",
+            "pos": "adjective",
+            "chinese": "耐用的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "源自拉丁语 durare（持续、变硬），与 durable（耐用）同根：持续多久，就是 duration。",
+        "mnemonic": "duration 是『持续多久』：停留多久、有效多久，都问 duration。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'duration' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "条款和表格用语；口语问多久常说 How long?，duration of stay 是入境停留期的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国入境时给的停留时长叫 duration of stay，签证页标注 duration of validity（有效期）。",
+          "evidence": [
+            "美国入境记录写 duration of stay",
+            "签证页标注 duration of validity"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "dʊ ˈreɪ ʃən",
+          "fastIpa": "dʊˈreɪʃən",
+          "notes": "三音节，重音在第二音节 /ˈreɪ/；首音节弱读 /dʊ/，别读成『丢瑞深』。"
+        },
+        "usageNotes": "海报标音 [du'reıʃn] 词尾弱音节未展开，本卡订正为 dʊˈreɪʃən。duration of stay 是入境时给的停留时长，和签证本身的有效期是两回事。"
+      }
+    },
+    {
+      "id": "22",
+      "word": "validity",
+      "chinese": "有效期",
+      "ipa": "vəˈlɪdəti",
+      "image": "vocab/visas/22.webp",
+      "analysis": {
+        "sense": "The period during which a document or permission is legally effective.",
+        "definition": "The state of being legally effective, and the period for which a visa, passport, or license remains in force before it expires.",
+        "examples": [
+          "Check the validity of your passport before you travel.",
+          "The visa has a validity of ten years."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "valid",
+            "pos": "adjective",
+            "chinese": "有效的"
+          },
+          {
+            "word": "validate",
+            "pos": "verb",
+            "chinese": "使生效；验证"
+          },
+          {
+            "word": "validation",
+            "pos": "noun",
+            "chinese": "验证；确认"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "valid（有效的）加 -ity：valid 源自拉丁语 validus（强壮的、有力的），validity 就是『有法律效力的状态和期限』。",
+        "mnemonic": "valid（有效）加 -ity：有效到什么时候，就是 validity 有效期。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about visas showing the English word 'validity' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "行政和法律用语；period of validity、validity period 指有效期，valid ID 指有效证件。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国签证页的 validity 指签证可用期限。",
+          "evidence": [
+            "visa validity 和停留期是两回事",
+            "valid ID 是美国日常固定说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "və ˈlɪ də ti",
+          "fastIpa": "vəˈlɪdəti",
+          "notes": "四音节，重音在第二音节 ˈlɪ；首音节弱读 /və/，词尾 -ty 弱读 /ti/。"
+        },
+        "usageNotes": "海报标音 [və'lıdəti] 方向接近，本卡按美式写 vəˈlɪdəti。validity 是有效期；签证 validity 长不等于单次停留久，停留期入境时另定。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1064 @@
+{
+  "id": "frequency-adverbs",
+  "accent": "indigo",
+  "theme": "频率副词",
+  "themeEn": "Frequency Adverbs",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6b10c3580000000006024d2d?type=video&xsec_token=ABAHpqtQLeYsX_g72rDMdS26xQiDXwBVGy4cq9trnS7CM=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|频率副词的英语词汇",
+  "words": [
+    {
+      "id": "01",
+      "word": "never",
+      "chinese": "从不",
+      "ipa": "ˈnɛvɚ",
+      "image": "vocab/frequency-adverbs/01.webp",
+      "analysis": {
+        "sense": "At no time; not ever, not on any occasion.",
+        "definition": "A frequency adverb meaning at no time in the past or future; it makes the whole sentence negative by itself, so the verb stays in its plain form.",
+        "examples": [
+          "She never drinks coffee after noon.",
+          "I have never seen snow in April."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "ever",
+            "pos": "adverb",
+            "chinese": "曾经；究竟（疑问/否定句中）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "always"
+        ],
+        "confusables": [],
+        "history": "never 由古英语 nāfre（nā『不』+ ǣfre『总是、永远』）缩合而来，字面就是『永远不』，和 ever 同源、一正一反。",
+        "mnemonic": "n + ever：把 ever 前面堵上一个 n，就是『永远不』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'never' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "频率副词里最极端的一端，口语书面都高频；单独答一句 Never. 就是斩钉截铁的『绝不』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常对话和标语里 never 都是最高频的否定副词之一。",
+          "evidence": [
+            "美国人常说 Never give up",
+            "问句 Have you ever…? 的否定回答就是 Never"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈnɛ vɚ",
+          "fastIpa": "ˈnɛvɚ",
+          "notes": "两音节，重音在第一音节；词尾是弱读的 /ɚ/，美式带卷舌色彩，别读成『内沃』。"
+        },
+        "usageNotes": "海报标音 ['nevə(r)] 是英式式写法，本卡按美式重标 ˈnɛvɚ，词尾 r 要带出来。never 本身已含否定，句子里不要再加 not：说 I never go，不说 I don't never go。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "ever",
+      "chinese": "曾经",
+      "ipa": "ˈɛvɚ",
+      "image": "vocab/frequency-adverbs/02.webp",
+      "analysis": {
+        "sense": "At any time; used mainly in questions and negative sentences.",
+        "definition": "An adverb meaning at any time up to now; in everyday speech it lives mostly in questions (Have you ever…?) and after negatives or superlatives.",
+        "examples": [
+          "Have you ever tried sushi?",
+          "This is the best meal I have ever had."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "never",
+            "pos": "adverb",
+            "chinese": "从不"
+          },
+          {
+            "word": "forever",
+            "pos": "adverb",
+            "chinese": "永远"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "never"
+        ],
+        "confusables": [],
+        "history": "ever 源自古英语 ǣfre（总是、永远），never 就是在它前面加了否定前缀；ever 的『曾经』义是它在疑问句里弱化出来的用法。",
+        "mnemonic": "ever 问『有没有过』，never 答『从来没有』，一对反义词一起记。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'ever' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语里几乎只出现在疑问、否定和最高级句中；肯定句里单用 ever 说『曾经』不自然。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；Have you ever…? 是美国人闲聊开场最常见的句型之一。",
+          "evidence": [
+            "美国人聊天常问 Have you ever been to…?",
+            "最高级句 the best I have ever seen 很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɛ vɚ",
+          "fastIpa": "ˈɛvɚ",
+          "notes": "两音节，重音在第一音节；词尾弱读 /ɚ/ 带卷舌，和 never 只差词首的 n。"
+        },
+        "usageNotes": "海报标音 ['evə(r)] 是英式式写法，本卡按美式重标 ˈɛvɚ。⚠️ ever 不是肯定句里的『曾经』：『我曾经去过』要说 I went there once 或 I have been there，不能说 I ever went。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "always",
+      "chinese": "总是",
+      "ipa": "ˈɔlˌweɪz",
+      "image": "vocab/frequency-adverbs/03.webp",
+      "analysis": {
+        "sense": "At all times; on every occasion, without exception.",
+        "definition": "A frequency adverb meaning every time or all the time; it sits before the main verb, or after the verb be.",
+        "examples": [
+          "He always takes the bus to work.",
+          "She is always on time."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [],
+        "antonyms": [
+          "never"
+        ],
+        "confusables": [],
+        "history": "always 由 all（全部）+ way（路、方式）的属格形式演变而来，本义是『在所有情况下』，后来固定成『总是』。",
+        "mnemonic": "all + ways：所有路子都走遍了，就是『总是』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'always' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的频率副词，口语书面通用；放在 be 动词之后、实义动词之前。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常作息描述里 always 是默认的『总是』。",
+          "evidence": [
+            "美国人常说 I always wake up at seven",
+            "标语 As always 表示『一如既往』"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔl ˌweɪz",
+          "fastIpa": "ˈɔlˌweɪz",
+          "notes": "两音节，主重音在第一音节，次重音在第二音节；词尾是浊音 /z/，别读成 /s/。"
+        },
+        "usageNotes": "海报标音 ['ɔ:lweiz] 方向对，本卡按美式去掉长音符号写 ˈɔlˌweɪz。注意位置：She is always late（be 后），She always arrives late（实义动词前）。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "usually",
+      "chinese": "通常",
+      "ipa": "ˈjuʒəli",
+      "image": "vocab/frequency-adverbs/04.webp",
+      "analysis": {
+        "sense": "Most of the time; in the way that happens most often.",
+        "definition": "A frequency adverb meaning most of the time but not always; it describes a normal routine with room for exceptions.",
+        "examples": [
+          "We usually eat dinner at home.",
+          "The store usually closes at nine."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "usual",
+            "pos": "adjective",
+            "chinese": "通常的；惯常的"
+          },
+          {
+            "word": "unusually",
+            "pos": "adverb",
+            "chinese": "异常地"
+          }
+        ],
+        "synonyms": [
+          "normally",
+          "generally"
+        ],
+        "antonyms": [
+          "rarely"
+        ],
+        "confusables": [],
+        "history": "usually 来自 usual（惯常的），usual 源自拉丁语 ūsuālis（日常使用的），和 use 同源——用惯了的，就是通常的。",
+        "mnemonic": "usual（惯常的）+ ly：惯常地发生，就是『通常』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'usually' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "谈日常习惯的第一选择，比 normally 更口语；句首句中都可放。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人描述作息时 usually 是最高频的『通常』。",
+          "evidence": [
+            "美国人常说 I usually drive to work",
+            "问句 What do you usually do on weekends? 很常见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈju ʒə li",
+          "fastIpa": "ˈjuʒəli",
+          "notes": "三音节，重音在第一音节；中间是 /ʒ/ 音（measure 里的音），别读成 /ʃ/ 或『朱』。"
+        },
+        "usageNotes": "海报标音 ['ju:ʒuəli] 多标了一个音节，本卡按美式重标 ˈjuʒəli（三音节）。usually 是『大多数时候』，不是『总是』，留了例外空间。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "often",
+      "chinese": "经常",
+      "ipa": "ˈɔfən",
+      "image": "vocab/frequency-adverbs/05.webp",
+      "analysis": {
+        "sense": "Many times; frequently, on many occasions.",
+        "definition": "A frequency adverb meaning many times or in many cases; it is the everyday word for something that happens a lot but not always.",
+        "examples": [
+          "We often go hiking on Saturdays.",
+          "How often do you exercise?"
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [
+          "frequently"
+        ],
+        "antonyms": [
+          "rarely",
+          "seldom"
+        ],
+        "confusables": [],
+        "history": "often 源自古英语 oft（屡次），-en 是后来加上的后缀；它的 t 在口语中常被吞掉，两种读法都通行。",
+        "mnemonic": "How often 问频率，often 答『经常』，问答一对一起记。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'often' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语里比 frequently 更常用；How often…? 是问频率的固定问法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语中 often 的 t 多数人不发音，读 /ˈɔfən/。",
+          "evidence": [
+            "美国人常问 How often do you…?",
+            "I often see her at the gym 是日常说法"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈɔ fən",
+          "fastIpa": "ˈɔfən",
+          "notes": "两音节，重音在第一音节；t 可以不发音读 /ˈɔfən/，发音读 /ˈɔftən/ 也完全可以。"
+        },
+        "usageNotes": "海报标音 ['of(ə)n] 方向对，本卡按美式重标 ˈɔfən。often 的 t 读不读都对，美国人多半不读，不必纠结。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "frequently",
+      "chinese": "频繁地",
+      "ipa": "ˈfrikwəntli",
+      "image": "vocab/frequency-adverbs/06.webp",
+      "analysis": {
+        "sense": "Very often; happening many times in a short period.",
+        "definition": "A frequency adverb meaning very often or repeatedly over a short time; slightly more formal than often, common in writing and instructions.",
+        "examples": [
+          "Flights are frequently delayed in winter.",
+          "He checks his phone frequently during meetings."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "frequent",
+            "pos": "adjective",
+            "chinese": "频繁的；常见的"
+          },
+          {
+            "word": "frequency",
+            "pos": "noun",
+            "chinese": "频率"
+          }
+        ],
+        "synonyms": [
+          "often"
+        ],
+        "antonyms": [
+          "rarely"
+        ],
+        "confusables": [],
+        "history": "frequently 来自 frequent（频繁的），源自拉丁语 frequēns（拥挤的、众多的）——人挤人出现的地方，就是频繁。",
+        "mnemonic": "frequent（频繁的）+ ly，词根 frequ- 就是『频』，frequency 频率同源。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'frequently' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "比 often 稍正式，书面、说明文、新闻里更常见；口语里 often 更自然。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国药品说明和新闻报道里 frequently 是标准用词。",
+          "evidence": [
+            "美国机场与新闻里常说 flights are frequently delayed",
+            "新闻里 frequently asked questions 就是 FAQ"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfri kwənt li",
+          "fastIpa": "ˈfrikwəntli",
+          "notes": "三音节，重音在第一音节；qu 读 /kw/，别把 frequent 读成『弗瑞昆特』式逐字母拼读。"
+        },
+        "usageNotes": "海报标音 ['fri:kwəntli] 方向对，本卡按美式去掉长音符号写 ˈfrikwəntli。frequently 强调『次数密』，often 只是『经常』，程度略高一档。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "sometimes",
+      "chinese": "有时",
+      "ipa": "ˈsʌmˌtaɪmz",
+      "image": "vocab/frequency-adverbs/07.webp",
+      "analysis": {
+        "sense": "On some occasions but not others; occasionally.",
+        "definition": "A frequency adverb meaning on some occasions; it sits in the middle of the frequency scale, between often and rarely.",
+        "examples": [
+          "Sometimes I walk to work instead of driving.",
+          "She sometimes forgets her keys."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "sometime",
+            "pos": "adverb",
+            "chinese": "某个时候（将来）"
+          }
+        ],
+        "synonyms": [
+          "occasionally"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "sometimes 由 some（一些）+ times（时候）拼成，字面就是『有些时候』；词尾的 s 是副词化的老标记。",
+        "mnemonic": "some + times：有些时候发生，就是『有时』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'sometimes' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的『有时』，可放句首、句中、句尾，位置最灵活。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 sometimes 是中段频率的默认词。",
+          "evidence": [
+            "美国人常说 Sometimes I just stay home",
+            "歌词和日常对话里 sometimes 无处不在"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsʌm ˌtaɪmz",
+          "fastIpa": "ˈsʌmˌtaɪmz",
+          "notes": "两音节，主重音在第一音节，次重音在第二音节；some 读 /sʌm/，别读成『桑』。"
+        },
+        "usageNotes": "海报标音 ['sumtaimz] 把 /ʌ/ 写成了 u，本卡按美式重标 ˈsʌmˌtaɪmz。⚠️ 和 sometime 分清：sometimes 是『有时』，sometime 是『将来某个时候』（Let's meet sometime）。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "occasionally",
+      "chinese": "偶尔",
+      "ipa": "əˈkeɪʒənəli",
+      "image": "vocab/frequency-adverbs/08.webp",
+      "analysis": {
+        "sense": "Once in a while; not often, but now and then.",
+        "definition": "A frequency adverb meaning now and then, less often than sometimes; it suggests something happens from time to time without a regular pattern.",
+        "examples": [
+          "We occasionally order takeout on Fridays.",
+          "He occasionally works from a coffee shop."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "occasional",
+            "pos": "adjective",
+            "chinese": "偶尔的"
+          },
+          {
+            "word": "occasion",
+            "pos": "noun",
+            "chinese": "场合；时机"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "frequently"
+        ],
+        "confusables": [],
+        "history": "occasionally 来自 occasional（偶尔的），源自拉丁语 occāsiō（时机、机会）——碰上时机才发生，所以是偶尔。",
+        "mnemonic": "occasion（时机）+ ally：碰上时机才来一次，就是『偶尔』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'occasionally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "比 sometimes 稍书面，频率也更低；口语里 once in a while 是同义的更口语说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国书面语和口语都用 occasionally 表示低频。",
+          "evidence": [
+            "美国人会说 We eat out occasionally",
+            "once in a while 是口语版的 occasionally"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ə ˈkeɪ ʒə nə li",
+          "fastIpa": "əˈkeɪʒənəli",
+          "notes": "五音节，重音在第二音节 /keɪ/；中间的 si 读 /ʒ/，别逐字母读成『欧卡西奥纳利』。"
+        },
+        "usageNotes": "海报标音 [ə'keɪʒənali] 少了一个弱音节，本卡按美式重标 əˈkeɪʒənəli。频率上 occasionally < sometimes：sometimes 是『时不时』，occasionally 是『偶尔一次』。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "periodically",
+      "chinese": "定期地",
+      "ipa": "ˌpɪriˈɑdɪkli",
+      "image": "vocab/frequency-adverbs/09.webp",
+      "analysis": {
+        "sense": "At regular intervals; from time to time on a repeating schedule.",
+        "definition": "A frequency adverb meaning at regular intervals over time, like every month or every year; used for checks, updates, and reviews that repeat on a cycle.",
+        "examples": [
+          "The system is updated periodically.",
+          "You should back up your files periodically."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "periodic",
+            "pos": "adjective",
+            "chinese": "周期性的"
+          },
+          {
+            "word": "period",
+            "pos": "noun",
+            "chinese": "时期；周期"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "periodically 来自 periodic（周期性的），源自希腊语 periodos（绕行一周）——绕一圈回来一次，就是定期。",
+        "mnemonic": "period（周期）+ ically：按周期回来，就是『定期地』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'periodically' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "偏书面和技术语境，软件提示、说明书、报告里常见；日常口语多说 every so often。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国软件和设备说明里 periodically 是标准用词。",
+          "evidence": [
+            "美国软件提示常写 check periodically for updates",
+            "说明书里 inspect periodically 表示定期检查"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˌpɪ ri ˈɑ dɪk li",
+          "fastIpa": "ˌpɪriˈɑdɪkli",
+          "notes": "五音节，主重音在第三音节 /ɑ/，第一音节是次重音；别把重音放错到第一音节读成『皮尔奥迪克利』。"
+        },
+        "usageNotes": "海报标音 [,preri'odikli] 首音节少了元音，本卡按美式重标 ˌpɪriˈɑdɪkli。periodically 强调『按周期重复』，和 occasionally 的『偶尔碰上』不同。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "repeatedly",
+      "chinese": "反复地",
+      "ipa": "rɪˈpitɪdli",
+      "image": "vocab/frequency-adverbs/10.webp",
+      "analysis": {
+        "sense": "Again and again; many times over.",
+        "definition": "A frequency adverb meaning again and again, often with a sense that it keeps happening, sometimes annoyingly.",
+        "examples": [
+          "He repeatedly asked for a refund.",
+          "The alarm went off repeatedly during the night."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "repeat",
+            "pos": "verb",
+            "chinese": "重复"
+          },
+          {
+            "word": "repeated",
+            "pos": "adjective",
+            "chinese": "反复的"
+          }
+        ],
+        "synonyms": [
+          "over and over"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "repeatedly 来自 repeat（重复），源自拉丁语 repetere（再次去取、重来）——一遍遍重来，就是反复地。",
+        "mnemonic": "repeat（重复）+ edly：重复了又重复，就是『反复地』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'repeatedly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "书面口语都可用，常带一点『没完没了』的语气；口语同义说法是 over and over。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国新闻和投诉语境里 repeatedly 很常见。",
+          "evidence": [
+            "美国新闻常写 repeatedly denied 表示一再否认",
+            "口语版说法是 over and over again"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "rɪ ˈpi tɪd li",
+          "fastIpa": "rɪˈpitɪdli",
+          "notes": "四音节，重音在第二音节 /pi/；词首是弱读 /rɪ/，别读成『瑞皮特得利』式重读首音节。"
+        },
+        "usageNotes": "海报标音首音节写成无元音的 rr，本卡按美式重标 rɪˈpitɪdli，首音节是弱读的 /rɪ/。repeatedly 常带负面色彩（反复催、反复出错），中性陈述次数用 frequently 更稳。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "regularly",
+      "chinese": "有规律地",
+      "ipa": "ˈrɛɡjəlɚli",
+      "image": "vocab/frequency-adverbs/11.webp",
+      "analysis": {
+        "sense": "At regular times or intervals; as part of a steady routine.",
+        "definition": "A frequency adverb meaning at regular intervals or as a steady habit, like exercising three times a week; it stresses the pattern, not just the count.",
+        "examples": [
+          "She exercises regularly, three times a week.",
+          "We meet regularly to review progress."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "regular",
+            "pos": "adjective",
+            "chinese": "有规律的；定期的"
+          },
+          {
+            "word": "irregularly",
+            "pos": "adverb",
+            "chinese": "不规律地"
+          }
+        ],
+        "synonyms": [
+          "routinely"
+        ],
+        "antonyms": [
+          "irregularly"
+        ],
+        "confusables": [],
+        "history": "regularly 来自 regular（有规律的），源自拉丁语 rēgula（尺子、规则）——按尺子量着来，就是有规律。",
+        "mnemonic": "regular（有规律的）+ ly：按规矩来，就是『有规律地』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'regularly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "健康、习惯、工作安排语境的高频词；强调节奏稳定，不只是次数多。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国医生和健身语境里 regularly 是标准说法。",
+          "evidence": [
+            "美国医生常说 exercise regularly",
+            "regularly scheduled meetings 指定期会议"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛɡ jə lɚ li",
+          "fastIpa": "ˈrɛɡjəlɚli",
+          "notes": "四音节，重音在第一音节；中间 g 读 /ɡj/ 连读，别读成『瑞古拉利』。"
+        },
+        "usageNotes": "海报标音 ['regjələli] 方向对，本卡按美式重标 ˈrɛɡjəlɚli。regularly 是『有节奏地』，frequently 是『次数密』：每周三次是 regularly，一天十次是 frequently。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "normally",
+      "chinese": "通常",
+      "ipa": "ˈnɔrməli",
+      "image": "vocab/frequency-adverbs/12.webp",
+      "analysis": {
+        "sense": "Usually; in the normal or expected way.",
+        "definition": "A frequency adverb meaning usually or as things normally go; it can also mean in a normal manner, as in behaving normally.",
+        "examples": [
+          "Normally, the office opens at eight.",
+          "He normally drives, but today he took the train."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "normal",
+            "pos": "adjective",
+            "chinese": "正常的；通常的"
+          },
+          {
+            "word": "abnormally",
+            "pos": "adverb",
+            "chinese": "异常地"
+          }
+        ],
+        "synonyms": [
+          "usually",
+          "generally"
+        ],
+        "antonyms": [
+          "rarely"
+        ],
+        "confusables": [],
+        "history": "normally 来自 normal（正常的），源自拉丁语 nōrma（木匠的直角尺）——合乎尺度的，就是正常、通常。",
+        "mnemonic": "normal（正常）+ ly：按正常情况，就是『通常』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'normally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "和 usually 意思接近，normally 更强调『按常理/惯例』，句首使用很常见。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人说 Normally, … 开头交代惯例很自然。",
+          "evidence": [
+            "美国人常说 Normally I work from home",
+            "act normally 表示表现得正常"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈnɔr mə li",
+          "fastIpa": "ˈnɔrməli",
+          "notes": "三音节，重音在第一音节；or 读 /ɔr/ 带卷舌，别吞掉 r。"
+        },
+        "usageNotes": "海报标音 ['no:məli] 把元音写成长 o，本卡按美式重标 ˈnɔrməli。normally 还有『正常地』一义（breathe normally 正常呼吸），靠语境区分。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "generally",
+      "chinese": "一般地",
+      "ipa": "ˈdʒɛnrəli",
+      "image": "vocab/frequency-adverbs/13.webp",
+      "analysis": {
+        "sense": "In most cases; as a general rule.",
+        "definition": "A frequency adverb meaning in most cases or as a general rule; it softens a statement so it holds broadly without claiming it is always true.",
+        "examples": [
+          "Generally, winters here are mild.",
+          "People generally prefer to pay by card."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "general",
+            "pos": "adjective",
+            "chinese": "一般的；总体的"
+          }
+        ],
+        "synonyms": [
+          "usually",
+          "normally"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "generally 来自 general（一般的），源自拉丁语 generālis（属于全体的）——对全体成立的，就是一般地。",
+        "mnemonic": "general（一般）+ ly：generally speaking 就是『一般来说』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'generally' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "偏书面和正式陈述，给结论留余地时常用；口语里 usually 更顺口。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国报告和新闻里 generally 是常见的限定词。",
+          "evidence": [
+            "美国新闻常写 generally considered 表示普遍认为",
+            "generally speaking 是演讲开场常用语"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdʒɛn rə li",
+          "fastIpa": "ˈdʒɛnrəli",
+          "notes": "三音节，重音在第一音节；g 读 /dʒ/，中间弱读成 /rə/，别读成『杰内拉利』四音节。"
+        },
+        "usageNotes": "海报标音 ['dʒenrəli] 方向对，本卡按美式重标 ˈdʒɛnrəli。generally 是给判断留余地（大体如此），usually 是讲习惯频率，两者别完全混用。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "commonly",
+      "chinese": "普遍地",
+      "ipa": "ˈkɑmənli",
+      "image": "vocab/frequency-adverbs/14.webp",
+      "analysis": {
+        "sense": "Very often and widely; in a way shared by many people.",
+        "definition": "A frequency adverb meaning very often or widely; it describes something many people do, use, or believe, not just one person's habit.",
+        "examples": [
+          "This plant is commonly found near rivers.",
+          "The word is commonly used in everyday speech."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "common",
+            "pos": "adjective",
+            "chinese": "常见的；共同的"
+          },
+          {
+            "word": "uncommonly",
+            "pos": "adverb",
+            "chinese": "罕见地"
+          }
+        ],
+        "synonyms": [
+          "generally",
+          "widely"
+        ],
+        "antonyms": [
+          "rarely"
+        ],
+        "confusables": [],
+        "history": "commonly 来自 common（共同的、常见的），源自拉丁语 commūnis（大家共享的）——大家都这样，就是普遍地。",
+        "mnemonic": "common（共同）+ ly：大家都如此，就是『普遍地』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'commonly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "多用于描述群体现象和普遍做法，个人习惯一般不用 commonly。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国科普和说明文里 commonly known as 是固定搭配。",
+          "evidence": [
+            "美国文章常写 commonly known as 表示俗称",
+            "commonly used 表示普遍使用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈkɑ mən li",
+          "fastIpa": "ˈkɑmənli",
+          "notes": "三音节，重音在第一音节；o 读 /ɑ/，别读成『科门利』的长 o。"
+        },
+        "usageNotes": "海报标音 ['komənli] 把元音写成 o，本卡按美式重标 ˈkɑmənli。⚠️ commonly 讲的是『大家普遍』，不是个人『经常』：我经常跑步说 I often run，不说 I commonly run。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "habitually",
+      "chinese": "习惯性地",
+      "ipa": "həˈbɪtʃuəli",
+      "image": "vocab/frequency-adverbs/15.webp",
+      "analysis": {
+        "sense": "As a habit; regularly and almost automatically.",
+        "definition": "A frequency adverb meaning as a settled habit, done regularly and almost without thinking; slightly formal, often used about behavior patterns.",
+        "examples": [
+          "He habitually checks his phone at the table.",
+          "She habitually arrives a few minutes early."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "habit",
+            "pos": "noun",
+            "chinese": "习惯"
+          },
+          {
+            "word": "habitual",
+            "pos": "adjective",
+            "chinese": "习惯性的"
+          }
+        ],
+        "synonyms": [
+          "routinely"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "habitually 来自 habitual（习惯性的），源自拉丁语 habitus（状态、习性），和 habit（习惯）同源——成了习性的，就是习惯性地。",
+        "mnemonic": "habit（习惯）+ ually：成了习惯地做，就是『习惯性地』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'habitually' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "偏书面，描述行为模式时用；日常口语多说 always 或 has a habit of。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国书面语里 habitually late 表示习惯性迟到。",
+          "evidence": [
+            "美国文章里 habitually late 是常见搭配",
+            "口语版说法是 He has a habit of…"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "hə ˈbɪ tʃu ə li",
+          "fastIpa": "həˈbɪtʃuəli",
+          "notes": "五音节，重音在第二音节；tu 连读成 /tʃu/，别读成『哈比特尤阿里』。"
+        },
+        "usageNotes": "海报标音多出一个 /ɪ/、重音落在后面的 /uə/ 上，本卡按美式重标 həˈbɪtʃuəli，重音在第二音节 /bɪ/。habitually 带一点评判色彩（习惯性迟到、习惯性刷手机），中性习惯用 regularly。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "rarely",
+      "chinese": "很少",
+      "ipa": "ˈrɛrli",
+      "image": "vocab/frequency-adverbs/16.webp",
+      "analysis": {
+        "sense": "Not often; almost never.",
+        "definition": "A frequency adverb meaning not often, close to never but not quite; it already carries a negative sense, so the verb stays plain.",
+        "examples": [
+          "We rarely eat out these days.",
+          "She rarely complains about anything."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "rare",
+            "pos": "adjective",
+            "chinese": "稀有的；罕见的"
+          }
+        ],
+        "synonyms": [
+          "seldom"
+        ],
+        "antonyms": [
+          "often",
+          "frequently"
+        ],
+        "confusables": [
+          "really"
+        ],
+        "history": "rarely 来自 rare（稀有的），源自拉丁语 rārus（稀疏的）——稀疏到几乎碰不上，就是很少。",
+        "mnemonic": "rare（稀有）+ ly：稀有地发生，就是『很少』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'rarely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语书面都高频，是『很少』的第一选择；本身含否定意味，不再加 not。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常对话里 rarely 是低频的默认词。",
+          "evidence": [
+            "美国人常说 I rarely watch TV",
+            "rarely seen 表示很少见"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈrɛr li",
+          "fastIpa": "ˈrɛrli",
+          "notes": "两音节，重音在第一音节；ar 读 /ɛr/，别和 really 的 /ˈrɪli/ 混读。"
+        },
+        "usageNotes": "海报标音 ['reəli] 是英式式写法，本卡按美式重标 ˈrɛrli，r 要带出来。⚠️ rarely 和 really 只差一个音：rarely 是『很少』，really 是『真的』，听力里靠重音和元音区分。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "seldom",
+      "chinese": "不常",
+      "ipa": "ˈsɛldəm",
+      "image": "vocab/frequency-adverbs/17.webp",
+      "analysis": {
+        "sense": "Not often; rarely.",
+        "definition": "A frequency adverb meaning not often; a slightly more formal or old-fashioned partner of rarely, still common in writing.",
+        "examples": [
+          "He seldom writes letters anymore.",
+          "Such chances seldom come twice."
+        ],
+        "forms": [],
+        "wordFamily": [],
+        "synonyms": [
+          "rarely"
+        ],
+        "antonyms": [
+          "often"
+        ],
+        "confusables": [],
+        "history": "seldom 源自古英语 seldan（罕见地），和德语 selten 同源。",
+        "mnemonic": "seldom 和 rarely 一对：rarely 口语，seldom 稍书面，意思都是『不常』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'seldom' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "比 rarely 稍正式、带一点书面腔；日常口语美国人更常说 rarely 或 hardly ever。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国书面语和格言里 seldom 仍常见，口语频率低于 rarely。",
+          "evidence": [
+            "格言 Seldom seen, soon forgotten 流传很广",
+            "书面句 He seldom spoke 表示他很少说话"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɛl dəm",
+          "fastIpa": "ˈsɛldəm",
+          "notes": "两音节，重音在第一音节；词尾弱读 /dəm/，别读成『塞尔多姆』。"
+        },
+        "usageNotes": "海报标音 ['seldəm] 方向对，本卡按美式重标 ˈsɛldəm。seldom 放句首要倒装（Seldom do we see…），日常使用放动词前即可。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "hardly",
+      "chinese": "几乎不",
+      "ipa": "ˈhɑrdli",
+      "image": "vocab/frequency-adverbs/18.webp",
+      "analysis": {
+        "sense": "Almost not; barely, used to downplay or deny something.",
+        "definition": "An adverb meaning almost not or only just; it says something barely happens or is barely true, close to never but not quite.",
+        "examples": [
+          "He hardly said a word during the whole meeting.",
+          "We hardly ever eat out anymore."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "hard",
+            "pos": "adjective",
+            "chinese": "困难的；坚硬的"
+          },
+          {
+            "word": "hard",
+            "pos": "adverb",
+            "chinese": "努力地；猛烈地"
+          },
+          {
+            "word": "hardship",
+            "pos": "noun",
+            "chinese": "艰难；困苦"
+          }
+        ],
+        "synonyms": [
+          "barely",
+          "scarcely"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "hardly 由 hard 加 -ly 构成，古英语里本义是『有力地、勇敢地』，后来语义漂移成『几乎不』，是英语里著名的『假朋友』：和 hard 的现代义几乎反着来。",
+        "mnemonic": "hardly 不是『很 hard』，而是『硬是够不着』——几乎不、差一点都不算。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'hardly' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "本身是中性副词，书面和口语都常用；hardly ever 是『几乎从不』的固定搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用副词，用法无差异；美式读法带 r 音 /ˈhɑrdli/。",
+          "evidence": [
+            "美式发音 hardly 带 r 音 /ˈhɑrdli/",
+            "美国日常对话中 hardly ever 表示几乎从不"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈhɑr dli",
+          "fastIpa": "ˈhɑrdli",
+          "notes": "重音在第一音节；美式 r 音要卷舌，海报标音 ['hàrdli] 方向接近但元音字形不规范，本卡按标准 IPA 重标。"
+        },
+        "usageNotes": "最大的坑：hardly ≠ 『努力地』。work hard 才是努力工作；hardly work 是几乎不工作。hardly ever（几乎从不）、hardly any（几乎没有）是必学搭配。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "scarcely",
+      "chinese": "几乎不",
+      "ipa": "ˈskɛrsli",
+      "image": "vocab/frequency-adverbs/19.webp",
+      "analysis": {
+        "sense": "Almost not; barely, only just.",
+        "definition": "A frequency adverb meaning almost not or only just; a slightly formal partner of hardly and barely, common in writing.",
+        "examples": [
+          "There was scarcely any time left.",
+          "She scarcely slept the night before the trip."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "scarce",
+            "pos": "adjective",
+            "chinese": "稀缺的；不足的"
+          },
+          {
+            "word": "scarcity",
+            "pos": "noun",
+            "chinese": "稀缺；不足"
+          }
+        ],
+        "synonyms": [
+          "hardly",
+          "barely"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "scarcely 来自 scarce（稀缺的），经古法语源自通俗拉丁语 scarpsus（摘选过的、少量的）——少到几乎没有，就是几乎不。",
+        "mnemonic": "scarce（稀缺）+ ly：稀缺到几乎没有，就是『几乎不』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'scarcely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "正式",
+          "explanation": "比 hardly 稍书面；scarcely any、scarcely ever 是常见搭配，口语里 hardly 更自然。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国书面语里 scarcely 是 hardly 的正式版。",
+          "evidence": [
+            "书面句 scarcely any left 表示几乎没剩下",
+            "scarcely ever 表示几乎从不"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈskɛrs li",
+          "fastIpa": "ˈskɛrsli",
+          "notes": "两音节，重音在第一音节；ar 读 /ɛr/ 带卷舌，词尾 /sli/ 连读别拖长。"
+        },
+        "usageNotes": "海报标音 ['skeəsli] 是英式式写法，本卡按美式重标 ˈskɛrsli。scarcely、hardly、barely 三词同义：口语优先 hardly，书面可用 scarcely。"
+      }
+    },
+    {
+      "id": "20",
+      "word": "barely",
+      "chinese": "几乎不；勉强",
+      "ipa": "ˈbɛrli",
+      "image": "vocab/frequency-adverbs/20.webp",
+      "analysis": {
+        "sense": "Almost not; only just, with nothing to spare.",
+        "definition": "A frequency adverb meaning almost not or only just barely enough; it stresses that something just reaches the line, like barely passing or barely enough time.",
+        "examples": [
+          "We barely caught the last train.",
+          "There is barely enough room for everyone."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "bare",
+            "pos": "adjective",
+            "chinese": "裸露的；光秃的"
+          }
+        ],
+        "synonyms": [
+          "hardly",
+          "scarcely"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "barely 来自 bare（裸露的、光秃的），本义是『光秃秃地』，引申为『只剩一点点、勉强』——刮到只剩底，就是勉强够。",
+        "mnemonic": "bare（光秃）+ ly：只剩光秃秃一点，就是『勉强、几乎不』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about frequency adverbs showing the English word 'barely' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "口语高频，barely enough、barely made it 是日常固定说法；强调『差一点就不够』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 barely 是『勉强』的第一选择。",
+          "evidence": [
+            "美国人常说 We barely made it 表示勉强赶上",
+            "barely enough 表示勉强够用"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈbɛr li",
+          "fastIpa": "ˈbɛrli",
+          "notes": "两音节，重音在第一音节；ar 读 /ɛr/ 带卷舌，和 rarely 押韵。"
+        },
+        "usageNotes": "⚠️ 海报 gloss 写『仅仅』不准确，本卡订正为『几乎不；勉强』：barely 不是 only（仅仅），而是『差一点就不』。海报标音 ['beəli] 是英式式写法，本卡按美式重标 ˈbɛrli。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1042 @@
+{
+  "id": "time-expressions",
+  "accent": "sky",
+  "theme": "时间",
+  "themeEn": "Time Expressions",
+  "sourceKind": "video",
+  "sourceLabel": "分类记单词 · 小红书",
+  "sourceUrl": "https://www.rednote.com/discovery/item/6af2712b00000000090233be?type=video&xsec_token=ABTKhVo2RpZF1JqeUnC9GqfWePVX1moPo4dBFvnvMKnOQ=&xsec_source=pc_share",
+  "title": "词汇量暴涨|分类记单词|时间的英语词汇",
+  "description": "本主题海报疑似 AI 生成：标音层多处字符失真，词条均经逐词核对。",
+  "words": [
+    {
+      "id": "01",
+      "word": "weekday",
+      "chinese": "工作日",
+      "ipa": "ˈwikˌdeɪ",
+      "image": "vocab/time-expressions/01.webp",
+      "analysis": {
+        "sense": "Any day of the week except Saturday and Sunday.",
+        "definition": "A noun for Monday through Friday, the normal working days; it contrasts with the weekend.",
+        "examples": [
+          "The library is open on weekdays until nine.",
+          "I rarely cook on weekdays."
+        ],
+        "forms": [
+          "weekdays"
+        ],
+        "wordFamily": [
+          {
+            "word": "week",
+            "pos": "noun",
+            "chinese": "周"
+          },
+          {
+            "word": "weekend",
+            "pos": "noun",
+            "chinese": "周末"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "weekend"
+        ],
+        "confusables": [],
+        "history": "weekday 由 week（周）+ day（天）拼成，字面是『一周里的日子』，后来专指除周末外的工作日。",
+        "mnemonic": "week + day：一周里要上班的日子，就是『工作日』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'weekday' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "排班、营业时间、通勤语境的高频词；on weekdays 表示在工作日（习惯性）。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国公交和商店告示里 weekday / weekend 是标准对照。",
+          "evidence": [
+            "美国公交时刻表分 weekday 和 weekend 两种",
+            "on weekdays 表示每个工作日"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈwik ˌdeɪ",
+          "fastIpa": "ˈwikˌdeɪ",
+          "notes": "两音节，主重音在第一音节，次重音在第二音节；ee 读长音 /i/，别读成『威克得』。"
+        },
+        "usageNotes": "海报标音 ['wi:kder] 把 day 写成了 der 的字形，本卡按美式重标 ˈwikˌdeɪ。weekday 是周一到周五，weekend 是周六周日，别混。"
+      }
+    },
+    {
+      "id": "02",
+      "word": "time",
+      "chinese": "时间",
+      "ipa": "taɪm",
+      "image": "vocab/time-expressions/02.webp",
+      "analysis": {
+        "sense": "Time itself; the passing of hours, days, and years, or a particular moment.",
+        "definition": "A noun for time in general, and also for a specific point or occasion, as in what time is it or three times a day.",
+        "examples": [
+          "What time does the movie start?",
+          "We had a great time at the park."
+        ],
+        "forms": [
+          "times"
+        ],
+        "wordFamily": [
+          {
+            "word": "timely",
+            "pos": "adjective",
+            "chinese": "及时的"
+          },
+          {
+            "word": "timer",
+            "pos": "noun",
+            "chinese": "计时器"
+          },
+          {
+            "word": "overtime",
+            "pos": "noun",
+            "chinese": "加班；加时"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "time 源自古英语 tīma（一段时间），和 tide（潮汐）同源——古人用潮汐涨落来感知时间流逝。",
+        "mnemonic": "time 和 tide 同源：潮起潮落，就是时间在走。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'time' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的时间词；What time…? 问几点，have a good time 是『玩得开心』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国日常问时间、约时间都离不开 time。",
+          "evidence": [
+            "美国人常问 What time is it?",
+            "on time 表示准时，in time 表示及时"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "taɪm",
+          "fastIpa": "taɪm",
+          "notes": "单音节，元音是双元音 /aɪ/，别读成『太姆』式拖长尾音。"
+        },
+        "usageNotes": "海报标音 [taım] 把双元音写成了 aı 的字形，本卡按美式写 taɪm。time 还可数『次数』（three times 三次），和不可数的『时间』靠语境区分。"
+      }
+    },
+    {
+      "id": "03",
+      "word": "second",
+      "chinese": "秒",
+      "ipa": "ˈsɛkənd",
+      "image": "vocab/time-expressions/03.webp",
+      "analysis": {
+        "sense": "A second: one sixtieth of a minute, the basic small unit of time.",
+        "definition": "A noun for the smallest everyday unit of time, one sixtieth of a minute; also used loosely for a very short moment, as in wait a second.",
+        "examples": [
+          "The race was decided by one second.",
+          "Wait a second, I will grab my coat."
+        ],
+        "forms": [
+          "seconds"
+        ],
+        "wordFamily": [
+          {
+            "word": "second",
+            "pos": "adjective",
+            "chinese": "第二的"
+          },
+          {
+            "word": "second hand",
+            "pos": "noun",
+            "chinese": "秒针"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "second 源自拉丁语 secundus（第二的）：小时先分一次得 minute（分），再分第二次得 second（秒），名字就来自『第二次分割』。",
+        "mnemonic": "second 是『第二』也是『秒』：第二次分割出来的，就是秒。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'second' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "计时和口语『等一下』都用它；Wait a second 是美国口语的『稍等』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 a second 常泛指一小会儿。",
+          "evidence": [
+            "美国人常说 Just a second 表示稍等",
+            "per second 表示每秒"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɛ kənd",
+          "fastIpa": "ˈsɛkənd",
+          "notes": "两音节，重音在第一音节；词尾弱读 /kənd/，别读成『塞肯德』。"
+        },
+        "usageNotes": "海报标音 ['sskend] 首音节元音缺失，本卡按美式重标 ˈsɛkənd。second 作形容词是『第二』，作名词是『秒』，读音相同靠语境分。"
+      }
+    },
+    {
+      "id": "04",
+      "word": "minute",
+      "chinese": "分钟",
+      "ipa": "ˈmɪnɪt",
+      "image": "vocab/time-expressions/04.webp",
+      "analysis": {
+        "sense": "A minute: sixty seconds, one sixtieth of an hour.",
+        "definition": "A noun for sixty seconds; in speech it also means a short while, as in give me a minute.",
+        "examples": [
+          "The bus comes every ten minutes.",
+          "Give me a minute to finish this email."
+        ],
+        "forms": [
+          "minutes"
+        ],
+        "wordFamily": [
+          {
+            "word": "minute",
+            "pos": "adjective",
+            "chinese": "微小的（读 maɪˈnut）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "minute 源自拉丁语 minūtus（变小的）：把小时切小得到的第一份就是 minute（分），和 minus（减）同源。",
+        "mnemonic": "minute 是『切小的一份』：小时切小，就是分钟。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'minute' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "报时和口语『等一会儿』都高频；in a minute 是『马上』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 a minute 常泛指一小会儿，不精确计时。",
+          "evidence": [
+            "美国人常说 In a minute 表示马上就来",
+            "per minute 表示每分钟"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmɪ nɪt",
+          "fastIpa": "ˈmɪnɪt",
+          "notes": "两音节，重音在第一音节，两个元音都是短 /ɪ/；别读成『米尼特』。"
+        },
+        "usageNotes": "海报标音 ['mınıt] 把元音写成了 ı 的字形，本卡按美式写 ˈmɪnɪt。⚠️ minute 作形容词『微小的』读 maɪˈnut，重音和元音全变，日常谈时间只用 ˈmɪnɪt。"
+      }
+    },
+    {
+      "id": "05",
+      "word": "hour",
+      "chinese": "小时",
+      "ipa": "aʊɚ",
+      "image": "vocab/time-expressions/05.webp",
+      "analysis": {
+        "sense": "An hour: sixty minutes.",
+        "definition": "A noun for sixty minutes; used for durations and for clock times, as in rush hour or opening hours.",
+        "examples": [
+          "The drive takes about two hours.",
+          "The store's hours are nine to five."
+        ],
+        "forms": [
+          "hours"
+        ],
+        "wordFamily": [
+          {
+            "word": "hourly",
+            "pos": "adjective",
+            "chinese": "每小时的"
+          },
+          {
+            "word": "rush hour",
+            "pos": "noun",
+            "chinese": "高峰时段"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "our"
+        ],
+        "history": "hour 经古法语源自拉丁语 hōra（时辰），h 在英语里不发音，所以 an hour 前面用 an。",
+        "mnemonic": "hour 的 h 不发音：an hour，记住用 an 不用 a。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'hour' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "时长和营业时间都用它；opening hours 是『营业时间』的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国告示里 store hours 表示营业时间。",
+          "evidence": [
+            "美国商店门上常写 Store Hours",
+            "rush hour 表示通勤高峰"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "aʊɚ",
+          "fastIpa": "aʊɚ",
+          "notes": "单音节，双元音 /aʊ/ 后带弱读卷舌 /ɚ/；h 完全不发音，和 our 同音。"
+        },
+        "usageNotes": "海报标音字形失真，本卡按美式重标 aʊɚ。⚠️ hour 的 h 不发音，前面用 an：an hour，不要说 a hour。"
+      }
+    },
+    {
+      "id": "06",
+      "word": "day",
+      "chinese": "天",
+      "ipa": "deɪ",
+      "image": "vocab/time-expressions/06.webp",
+      "analysis": {
+        "sense": "A day: twenty-four hours, or the daylight part of it.",
+        "definition": "A noun for a twenty-four-hour period, and also for daytime as opposed to night; the basic unit for dates and daily routines.",
+        "examples": [
+          "We stayed three days in the mountains.",
+          "Have a nice day!"
+        ],
+        "forms": [
+          "days"
+        ],
+        "wordFamily": [
+          {
+            "word": "daily",
+            "pos": "adjective",
+            "chinese": "每日的"
+          },
+          {
+            "word": "daytime",
+            "pos": "noun",
+            "chinese": "白天"
+          },
+          {
+            "word": "today",
+            "pos": "noun",
+            "chinese": "今天"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "night"
+        ],
+        "confusables": [],
+        "history": "day 源自古英语 dæg（白天、一天），和 dawn（黎明）同源，本义就是天亮的那段时间。",
+        "mnemonic": "day 和 dawn 同源：天亮了，就是新的一天。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'day' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的时间单位；Have a nice day 是美国服务业的标志性告别语。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人告别常说 Have a great day。",
+          "evidence": [
+            "美国收银员常说 Have a nice day",
+            "every day 表示每天，everyday 是形容词『日常的』"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "deɪ",
+          "fastIpa": "deɪ",
+          "notes": "单音节，双元音 /eɪ/，别读成『得』式短音。"
+        },
+        "usageNotes": "海报标音 [der] 把双元音写成了 er 的字形，本卡按美式重标 deɪ。⚠️ every day（每天，两词）和 everyday（日常的，一词形容词）别写混。"
+      }
+    },
+    {
+      "id": "07",
+      "word": "week",
+      "chinese": "周",
+      "ipa": "wik",
+      "image": "vocab/time-expressions/07.webp",
+      "analysis": {
+        "sense": "A week: seven days.",
+        "definition": "A noun for seven days, the standard unit for schedules, pay periods, and routines.",
+        "examples": [
+          "I go to the gym three times a week.",
+          "See you next week."
+        ],
+        "forms": [
+          "weeks"
+        ],
+        "wordFamily": [
+          {
+            "word": "weekly",
+            "pos": "adjective",
+            "chinese": "每周的"
+          },
+          {
+            "word": "weekday",
+            "pos": "noun",
+            "chinese": "工作日"
+          },
+          {
+            "word": "weekend",
+            "pos": "noun",
+            "chinese": "周末"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "weak"
+        ],
+        "history": "week 源自古英语 wice（轮转、顺序），一周就是日子轮转一圈，和拉丁语的『轮换』概念同源。",
+        "mnemonic": "week 是日子轮转一圈：七天一轮，就是一周。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'week' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "排期和习惯频率都用它；a week from today 是『一周后的今天』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国工资和课程安排都以 week 为单位。",
+          "evidence": [
+            "美国人常说 twice a week 表示每周两次",
+            "last week / next week 是上周/下周"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "wik",
+          "fastIpa": "wik",
+          "notes": "单音节，ee 读长音 /i/；和 weak（弱的）同音，靠语境区分。"
+        },
+        "usageNotes": "海报标音 [wiık] 多了一个 ı 字形，本卡按美式重标 wik。week 和 weak 同音，听力里靠上下文分。"
+      }
+    },
+    {
+      "id": "08",
+      "word": "month",
+      "chinese": "月",
+      "ipa": "mʌnθ",
+      "image": "vocab/time-expressions/08.webp",
+      "analysis": {
+        "sense": "A month: one of the twelve parts of a year, about thirty days.",
+        "definition": "A noun for one of the twelve divisions of the year, roughly thirty days; used for rent, bills, and ages of babies.",
+        "examples": [
+          "Rent is due at the start of the month.",
+          "The baby is six months old."
+        ],
+        "forms": [
+          "months"
+        ],
+        "wordFamily": [
+          {
+            "word": "monthly",
+            "pos": "adjective",
+            "chinese": "每月的"
+          },
+          {
+            "word": "moon",
+            "pos": "noun",
+            "chinese": "月亮"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "moth"
+        ],
+        "history": "month 源自古英语 mōnaþ，和 moon（月亮）同源——一个月就是月亮圆缺一轮的时间。",
+        "mnemonic": "month 里藏着 moon：月亮圆缺一轮，就是一个月。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'month' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "账单、房租、宝宝月龄都用它；once a month 是『每月一次』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国房租和订阅都按 month 计费。",
+          "evidence": [
+            "美国人常说 per month 表示每月",
+            "last month / next month 是上个月/下个月"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "mʌnθ",
+          "fastIpa": "mʌnθ",
+          "notes": "单音节，词尾是 /nθ/ 连读，舌尖要伸到齿间发 θ，别读成『芒斯』。"
+        },
+        "usageNotes": "海报标音 [mʌnθ] 方向对，本卡按美式写 mʌnθ。month 和 moth（飞蛾）只差一个 n，词尾 θ 要发清。"
+      }
+    },
+    {
+      "id": "09",
+      "word": "year",
+      "chinese": "年",
+      "ipa": "jɪr",
+      "image": "vocab/time-expressions/09.webp",
+      "analysis": {
+        "sense": "A year: twelve months, the time Earth takes to go around the sun.",
+        "definition": "A noun for twelve months; used for ages, school grades, and long-term plans.",
+        "examples": [
+          "She is ten years old.",
+          "We moved here last year."
+        ],
+        "forms": [
+          "years"
+        ],
+        "wordFamily": [
+          {
+            "word": "yearly",
+            "pos": "adjective",
+            "chinese": "每年的"
+          },
+          {
+            "word": "yearbook",
+            "pos": "noun",
+            "chinese": "年鉴；毕业纪念册"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "ear"
+        ],
+        "history": "year 源自古英语 gēar（年、季节），和德语 Jahr 同源，本义和季节轮转有关。",
+        "mnemonic": "year 是季节轮转一圈：春夏秋冬走完，就是一年。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'year' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "年龄和年份都用它；years old 说年龄，New Year 是新年。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国学校按 school year 划分学年。",
+          "evidence": [
+            "美国人常说 ten years old 表示十岁",
+            "Happy New Year 是新年祝福"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "jɪr",
+          "fastIpa": "jɪr",
+          "notes": "单音节，y 读 /j/ 后接 /ɪr/，别读成『耶尔』两音节。"
+        },
+        "usageNotes": "海报标音 [jıer] 多标了元音，本卡按美式重标 jɪr。year 和 ear（耳朵）只差词首的 y，听力里注意区分。"
+      }
+    },
+    {
+      "id": "10",
+      "word": "today",
+      "chinese": "今天",
+      "ipa": "təˈdeɪ",
+      "image": "vocab/time-expressions/10.webp",
+      "analysis": {
+        "sense": "Today: this present day.",
+        "definition": "A noun and adverb for the current day; used for schedules, news, and anything happening now.",
+        "examples": [
+          "Today is my day off.",
+          "The package arrives today."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "day",
+            "pos": "noun",
+            "chinese": "天"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "today 由 to + day 拼成，古英语 tōdæg 字面是『到这一天』，后来固定指今天。",
+        "mnemonic": "to + day：就是『这一天』，今天。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'today' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的日期词；today's news、today's special 都是日常搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国餐厅菜单上 today's special 是今日特餐。",
+          "evidence": [
+            "美国菜单常写 Today's Special",
+            "as of today 表示截至今天"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tə ˈdeɪ",
+          "fastIpa": "təˈdeɪ",
+          "notes": "两音节，重音在第二音节；词首弱读 /tə/，别读成『图得』式重读首音节。"
+        },
+        "usageNotes": "海报标音 [te'deı] 把弱读元音写成了 e、词尾写成了 eı 的字形，本卡按美式重标 təˈdeɪ。today 既可作名词也可作副词，位置灵活。"
+      }
+    },
+    {
+      "id": "11",
+      "word": "tomorrow",
+      "chinese": "明天",
+      "ipa": "təˈmɑroʊ",
+      "image": "vocab/time-expressions/11.webp",
+      "analysis": {
+        "sense": "Tomorrow: the day after today.",
+        "definition": "A noun and adverb for the day after today; used for plans, deadlines, and promises.",
+        "examples": [
+          "See you tomorrow morning.",
+          "The report is due tomorrow."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "morrow",
+            "pos": "noun",
+            "chinese": "次日（古语）"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "tomorrow 由 to + morrow（次日清晨）拼成，morrow 源自古英语 morgen（早晨），字面是『到明早』。",
+        "mnemonic": "to + morrow（明早）：到明早，就是明天。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'tomorrow' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "约时间和定截止日都高频；tomorrow morning/afternoon/evening 细分时段。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人约见面常说 See you tomorrow。",
+          "evidence": [
+            "美国人常说 See you tomorrow",
+            "due tomorrow 表示明天截止"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "tə ˈmɑ roʊ",
+          "fastIpa": "təˈmɑroʊ",
+          "notes": "三音节，重音在第二音节；词尾 ow 读 /oʊ/，别读成『特摩若』式逐音节重读。"
+        },
+        "usageNotes": "海报标音 [te'mɔroo] 把弱读元音和词尾双元音都写失真了，本卡按美式重标 təˈmɑroʊ。拼写注意只有一个 m 开头段：to-mor-row。"
+      }
+    },
+    {
+      "id": "12",
+      "word": "yesterday",
+      "chinese": "昨天",
+      "ipa": "ˈjɛstɚˌdeɪ",
+      "image": "vocab/time-expressions/12.webp",
+      "analysis": {
+        "sense": "Yesterday: the day before today.",
+        "definition": "A noun and adverb for the day before today; used with past-tense verbs to talk about what already happened.",
+        "examples": [
+          "We arrived yesterday evening.",
+          "Yesterday was a long day."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "day",
+            "pos": "noun",
+            "chinese": "天"
+          },
+          {
+            "word": "yesteryear",
+            "pos": "noun",
+            "chinese": "往昔岁月"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "yesterday 由 yester-（昨日的）+ day 拼成，yester- 源自古英语 giestra（昨天），和德语 gestern 同源。",
+        "mnemonic": "yester + day：昨天的那一天，就是昨天。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'yesterday' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "讲过去的事必用；和过去时动词搭配，不能和现在完成时连用。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人复述日程常以 Yesterday 开头。",
+          "evidence": [
+            "美国人常说 Yesterday I went…",
+            "yesterday morning 是昨天上午"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈjɛs tɚ ˌdeɪ",
+          "fastIpa": "ˈjɛstɚˌdeɪ",
+          "notes": "三音节，主重音在第一音节，次重音在第三音节；中间弱读 /tɚ/ 带卷舌。"
+        },
+        "usageNotes": "海报标音 ['jesterdeı] 把词尾写成了 eı 的字形，本卡按美式重标 ˈjɛstɚˌdeɪ。⚠️ yesterday 要配过去时：I saw him yesterday，不能说 I have seen him yesterday。"
+      }
+    },
+    {
+      "id": "13",
+      "word": "now",
+      "chinese": "现在",
+      "ipa": "naʊ",
+      "image": "vocab/time-expressions/13.webp",
+      "analysis": {
+        "sense": "Now: at the present moment.",
+        "definition": "An adverb for the present moment; also used to get attention or start a new point in speech, as in now, listen.",
+        "examples": [
+          "I need to leave now.",
+          "Right now, the store is closed."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "nowadays",
+            "pos": "adverb",
+            "chinese": "如今"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "then"
+        ],
+        "confusables": [
+          "know"
+        ],
+        "history": "now 源自古英语 nū（现在），和拉丁语 nunc、希腊语 nyn 同源，是印欧语里最古老的时间词之一。",
+        "mnemonic": "now 就是此刻：right now 是『就在现在』，加强版。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'now' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "最基础的『现在』；right now 强调立刻，from now on 是『从今往后』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国口语里 right now 出现频率极高。",
+          "evidence": [
+            "美国人常说 right now 表示就在现在",
+            "from now on 表示从今往后"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "naʊ",
+          "fastIpa": "naʊ",
+          "notes": "单音节，双元音 /aʊ/；注意和 know /noʊ/ 元音不同：now 是 /aʊ/（像 how），know 是 /oʊ/（像 no），别读混。"
+        },
+        "usageNotes": "海报标音 [naσ] 字形失真，本卡按美式重标 naʊ。now 还可作话语标记（Now, let's begin 好，我们开始），不译成『现在』。"
+      }
+    },
+    {
+      "id": "14",
+      "word": "past",
+      "chinese": "过去",
+      "ipa": "pæst",
+      "image": "vocab/time-expressions/14.webp",
+      "analysis": {
+        "sense": "The past: the time that has already gone by.",
+        "definition": "A noun for time already gone, and an adjective meaning former or previous; also used in telling time, as in half past six.",
+        "examples": [
+          "In the past, people wrote letters by hand.",
+          "It's half past six."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "pass",
+            "pos": "verb",
+            "chinese": "经过；通过"
+          },
+          {
+            "word": "pastime",
+            "pos": "noun",
+            "chinese": "消遣"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "future"
+        ],
+        "confusables": [
+          "passed"
+        ],
+        "history": "past 是 pass（经过）的旧式过去分词，字面是『已经经过的』，后来名词化指过去的时间。",
+        "mnemonic": "past 就是 pass 过了：已经过去的，就是过去。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'past' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "in the past 是『过去』的固定说法；报时 half past 是『过半』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人报时常用 half past 和 quarter past。",
+          "evidence": [
+            "美国人报时说 half past six 表示六点半",
+            "in the past 表示在过去"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "pæst",
+          "fastIpa": "pæst",
+          "notes": "单音节，元音 /æ/；和 passed 同音，拼写靠词性区分。"
+        },
+        "usageNotes": "海报标音 [pæst] 本对，本卡按美式写 pæst。⚠️ past 是名词/形容词/介词，passed 是动词过去式：He passed the test，但 in the past。"
+      }
+    },
+    {
+      "id": "15",
+      "word": "future",
+      "chinese": "未来",
+      "ipa": "ˈfjutʃɚ",
+      "image": "vocab/time-expressions/15.webp",
+      "analysis": {
+        "sense": "The future: the time that is yet to come.",
+        "definition": "A noun for time yet to come, and an adjective meaning upcoming; used for plans, hopes, and predictions.",
+        "examples": [
+          "No one knows what the future holds.",
+          "In the future, I want to travel more."
+        ],
+        "forms": [],
+        "wordFamily": [
+          {
+            "word": "futuristic",
+            "pos": "adjective",
+            "chinese": "未来感的"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [
+          "past"
+        ],
+        "confusables": [
+          "feature"
+        ],
+        "history": "future 源自拉丁语 futūrus（将要存在的），是 esse（存在）的将来分词——将要存在的时间，就是未来。",
+        "mnemonic": "future 是『将要来的』：in the future 就是『将来』。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'future' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "in the future 是『将来』的固定说法；near future 是『不久的将来』。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国人谈计划常说 in the near future。",
+          "evidence": [
+            "美国人常说 in the future 表示将来",
+            "future plans 表示未来计划"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈfju tʃɚ",
+          "fastIpa": "ˈfjutʃɚ",
+          "notes": "两音节，重音在第一音节；tu 连读成 /tʃ/，别读成『弗尤特』。"
+        },
+        "usageNotes": "海报标音 ['fju:tier] 把 /tʃ/ 写成了 ti 类字形，本卡按美式重标 ˈfjutʃɚ。future 和 feature（特点）形近，读音和意思都不同，别混。"
+      }
+    },
+    {
+      "id": "16",
+      "word": "moment",
+      "chinese": "瞬间",
+      "ipa": "ˈmoʊmənt",
+      "image": "vocab/time-expressions/16.webp",
+      "analysis": {
+        "sense": "A moment: a very short period of time.",
+        "definition": "A noun for a very short time, shorter and vaguer than a minute; used in phrases like at the moment and just a moment.",
+        "examples": [
+          "Wait a moment, please.",
+          "At the moment, we are fully booked."
+        ],
+        "forms": [
+          "moments"
+        ],
+        "wordFamily": [
+          {
+            "word": "momentary",
+            "pos": "adjective",
+            "chinese": "瞬间的"
+          },
+          {
+            "word": "momentum",
+            "pos": "noun",
+            "chinese": "势头；动量"
+          }
+        ],
+        "synonyms": [
+          "instant"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "moment 源自拉丁语 mōmentum（运动、推动），本义是天平微微一动的瞬间，后来专指极短的时间。",
+        "mnemonic": "moment 是天平一动的瞬间：短到一闪，就是瞬间。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'moment' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "日常口语",
+          "explanation": "at the moment 是『目前』，just a moment 是『稍等』，都是高频搭配。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国客服常说 One moment, please 表示请稍等。",
+          "evidence": [
+            "美国客服常说 One moment, please",
+            "at the moment 表示目前"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈmoʊ mənt",
+          "fastIpa": "ˈmoʊmənt",
+          "notes": "两音节，重音在第一音节；o 读双元音 /oʊ/，词尾弱读 /mənt/。"
+        },
+        "usageNotes": "海报标音 ['mooment] 把双元音写成了 oo，本卡按美式重标 ˈmoʊmənt。moment 比 minute 更虚：a moment 是『一小会儿』，不精确计时。"
+      }
+    },
+    {
+      "id": "17",
+      "word": "period",
+      "chinese": "时期",
+      "ipa": "ˈpɪriəd",
+      "image": "vocab/time-expressions/17.webp",
+      "analysis": {
+        "sense": "A period: a length of time, such as a historical era or a class session.",
+        "definition": "A noun for a span of time with a start and an end, from a historical period to a school class period; in American English it also means a full stop in punctuation.",
+        "examples": [
+          "The store was closed for a period of two weeks.",
+          "History is my third period class."
+        ],
+        "forms": [
+          "periods"
+        ],
+        "wordFamily": [
+          {
+            "word": "periodic",
+            "pos": "adjective",
+            "chinese": "周期性的"
+          },
+          {
+            "word": "periodically",
+            "pos": "adverb",
+            "chinese": "定期地"
+          }
+        ],
+        "synonyms": [
+          "span"
+        ],
+        "antonyms": [],
+        "confusables": [],
+        "history": "period 源自希腊语 periodos（绕行一周、循环），由 peri-（周围）加 hodos（道路）构成——绕一圈的时间段，就是时期。",
+        "mnemonic": "period 是『绕一圈』：一圈的时间，就是一个时期。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'period' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "a period of time 是正式说法；美国学校里 period 还指一节课的时段。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国学校课表按 period 排课，句号在美国也叫 period。",
+          "evidence": [
+            "美国学生说 third period 表示第三节课",
+            "句号在美国叫 period，英国叫 full stop"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈpɪ ri əd",
+          "fastIpa": "ˈpɪriəd",
+          "notes": "三音节，重音在第一音节；中间弱读 /riə/ 连读，别读成『皮尔奥德』。"
+        },
+        "usageNotes": "海报标音 ['pırıed] 尾音节失真，本卡按美式重标 ˈpɪriəd。同词不同义提醒：《月经》主题里的 period 指经期；本卡的 period 是『时期』，另有『句号、一节课』义，靠语境区分。"
+      }
+    },
+    {
+      "id": "18",
+      "word": "century",
+      "chinese": "世纪",
+      "ipa": "ˈsɛntʃəri",
+      "image": "vocab/time-expressions/18.webp",
+      "analysis": {
+        "sense": "A century: one hundred years.",
+        "definition": "A noun for a hundred years; used for history and for numbered eras, as in the twenty-first century.",
+        "examples": [
+          "The building is a century old.",
+          "We live in the twenty-first century."
+        ],
+        "forms": [
+          "centuries"
+        ],
+        "wordFamily": [
+          {
+            "word": "centennial",
+            "pos": "noun",
+            "chinese": "百年纪念"
+          },
+          {
+            "word": "percent",
+            "pos": "noun",
+            "chinese": "百分之…"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [],
+        "history": "century 源自拉丁语 centuria（一百人队），centum 就是一百——一百年，就是一个世纪。",
+        "mnemonic": "cent- 是一百：century 是一百年，percent 是百分之。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'century' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "历史和年代语境的高频词；the 21st century 读作 the twenty-first century。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国历史课和新闻里 century 是标准年代单位。",
+          "evidence": [
+            "美国新闻常说 twenty-first century",
+            "a century ago 表示一个世纪前"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈsɛn tʃə ri",
+          "fastIpa": "ˈsɛntʃəri",
+          "notes": "三音节，重音在第一音节；tu 连读成 /tʃ/，词尾弱读 /ri/，别读成『森图里』。"
+        },
+        "usageNotes": "海报标音 ['sentien] 尾部字形失真且多了 n，本卡按美式重标 ˈsɛntʃəri。世纪序数要加一：1900 年代是 the twentieth century（20 世纪）。"
+      }
+    },
+    {
+      "id": "19",
+      "word": "decade",
+      "chinese": "十年",
+      "ipa": "ˈdɛkeɪd",
+      "image": "vocab/time-expressions/19.webp",
+      "analysis": {
+        "sense": "A decade: ten years.",
+        "definition": "A noun for ten years; used to talk about eras and long stretches, as in over the past decade.",
+        "examples": [
+          "The town has grown a lot in the past decade.",
+          "She worked there for over a decade."
+        ],
+        "forms": [
+          "decades"
+        ],
+        "wordFamily": [
+          {
+            "word": "decathlon",
+            "pos": "noun",
+            "chinese": "十项全能"
+          }
+        ],
+        "synonyms": [],
+        "antonyms": [],
+        "confusables": [
+          "decay"
+        ],
+        "history": "decade 源自希腊语 dekas（十个一组），deka 就是十——十年一组，就是一个 decade。",
+        "mnemonic": "dec- 是十：decade 是十年，December 原本是第十个月。",
+        "imagePrompt": "A cropped section of a clean white vocabulary word-cloud poster about time expressions showing the English word 'decade' in bold black type, with its phonetic transcription and the Chinese translation beneath it.",
+        "register": {
+          "level": "中性",
+          "explanation": "新闻和回顾语境的高频词；over the past decade 是『过去十年里』的固定说法。"
+        },
+        "americanEnglish": {
+          "status": "shared",
+          "explanation": "美英通用；美国新闻回顾常用 over the past decade。",
+          "evidence": [
+            "美国新闻常写 over the past decade",
+            "decades ago 表示几十年前"
+          ]
+        },
+        "pronunciation": {
+          "slowIpa": "ˈdɛ keɪd",
+          "fastIpa": "ˈdɛkeɪd",
+          "notes": "两音节，重音在第一音节；词尾 ade 读 /eɪd/，别读成『迪卡德』。"
+        },
+        "usageNotes": "海报标音 ['dekerd] 把词尾写成了 erd 的字形，本卡按美式重标 ˈdɛkeɪd。decade 和 decay（衰败）形近，读音重音不同，别混。"
+      }
+    }
+  ]
+}
