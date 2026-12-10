@@ -11,8 +11,12 @@ import type { ImagePrefetchProgress, ImageRestoreProgress } from '../hooks/useOf
 const imageCount = (n: number) => `${n} ${n === 1 ? 'image' : 'images'}`;
 
 /** The offline-image download's pill: how far it has got, then how it ended. */
-const describeImagePrefetch = ({ phase, done, total, saved, failed }: ImagePrefetchProgress): string => {
-  if (phase === 'downloading') return `Offline images · ${done}/${total}`;
+const describeImagePrefetch = ({ phase, done, total, saved, failed, stage, message }: ImagePrefetchProgress): string => {
+  if (message) return message;
+  if (phase === 'downloading') {
+    const what = stage === 'speech' ? 'speech' : stage === 'scenes' ? 'RedNote & words' : 'images';
+    return `Offline ${what} · ${done.toLocaleString()}/${total.toLocaleString()}`;
+  }
   if (phase === 'empty') return 'No images to download';
   if (phase === 'nothing') return 'All images are already offline';
   return failed ? `Saved ${saved} of ${imageCount(total)} · ${failed} couldn\u2019t download` : `Saved ${imageCount(saved)} for offline use`;
@@ -94,7 +98,7 @@ export const AppStatusPills: React.FC<AppStatusPillsProps> = ({
       <NoticePill
         tone="indigo"
         spinner
-        actions={[{ label: 'Stop downloading offline images', title: 'Stop downloading', dismiss: true, onClick: onStopImageDownload }]}
+        actions={[{ label: 'Stop the offline download', title: 'Stop downloading', dismiss: true, onClick: onStopImageDownload }]}
       >
         {describeImagePrefetch(imagePrefetchProgress)}
       </NoticePill>

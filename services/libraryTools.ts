@@ -12,3 +12,4 @@ export { applyMerges } from './mergeDuplicates';
 export { restoreImagesToServer } from './imageRestore';
 export { runSpeechSweep } from './speechSweep';
 export { getTtsBackfillStatus } from './api/tts';
+export { runOfflinePack, describeOfflinePackResult } from './offlinePack';

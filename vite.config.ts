@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import { readFileSync, writeFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -54,6 +54,84 @@ function serviceWorkerStamp(): Plugin {
   };
 }
 
+/** The public folders whose files the catalog screens show (RedNote frames and recordings, Word Topics pictures). */
+export const CATALOG_MEDIA_DIRS = ['rednote', 'rednote-audio', 'vocab'] as const;
+
+/** What the offline download fetches beyond the library: the catalog screens' files, and the lines they read by TTS. */
+export interface CatalogOfflineManifest {
+  version: 1;
+  /** Root-relative paths ('/rednote/betty-ep01/01.webp'), sorted. */
+  files: string[];
+  bytes: number;
+  /** Catalog sentences read by a TTS voice: RedNote lines with no recording of their own, Word Topics examples. */
+  speech: string[];
+}
+
+/** Every file under `dir` (recursively), as paths relative to `root`. */
+function listFiles(root: string, dir: string): string[] {
+  const out: string[] = [];
+  const walk = (relative: string) => {
+    for (const entry of readdirSync(join(root, relative), { withFileTypes: true })) {
+      const path = `${relative}/${entry.name}`;
+      if (entry.isDirectory()) walk(path);
+      else if (entry.isFile() && !entry.name.startsWith('.')) out.push(path);
+    }
+  };
+  try { walk(dir); } catch { /* a folder this build doesn't have */ }
+  return out;
+}
+
+/**
+ * Builds the offline manifest from a build's output folder and the catalogs' content: the media files with their
+ * total size, and the TTS-read lines (markers stripped, de-duplicated). The tests call it too.
+ */
+export function buildCatalogOfflineManifest(
+  outDir: string,
+  catalogs: { rednote: unknown; vocab: unknown },
+): CatalogOfflineManifest {
+  const files = CATALOG_MEDIA_DIRS.flatMap(dir => listFiles(outDir, dir)).sort();
+  const bytes = files.reduce((total, path) => total + statSync(join(outDir, path)).size, 0);
+  const plain = (text: string) => text.replace(/\{\{|\}\}|\[\[|\]\]/g, '').trim();
+  const speech = new Set<string>();
+  const rednote = catalogs.rednote as { collections?: { sentences?: { text?: string; audio?: string }[] }[] };
+  for (const collection of rednote.collections ?? []) {
+    for (const sentence of collection.sentences ?? []) {
+      if (!sentence.audio && sentence.text) speech.add(plain(sentence.text));
+    }
+  }
+  const vocab = catalogs.vocab as { themes?: { words?: { analysis?: { examples?: string[] } }[] }[] };
+  for (const theme of vocab.themes ?? []) {
+    for (const word of theme.words ?? []) {
+      for (const example of (word.analysis?.examples ?? []).slice(0, 2)) if (example) speech.add(plain(example));
+    }
+  }
+  speech.delete('');
+  return { version: 1, files: files.map(path => `/${path}`), bytes, speech: [...speech] };
+}
+
+/**
+ * Writes catalog-offline.json beside the build (buildCatalogOfflineManifest): what "Download for offline"
+ * fetches for the catalog screens, so the app needn't load the catalogs themselves to know.
+ */
+function catalogOfflineManifest(): Plugin {
+  let outDir = '';
+  return {
+    name: 'catalog-offline-manifest',
+    apply: 'build',
+    configResolved(config) {
+      outDir = resolve(config.root, config.build.outDir);
+    },
+    writeBundle() {
+      const read = (path: string) => JSON.parse(readFileSync(resolve(here, path), 'utf8')) as unknown;
+      const manifest = buildCatalogOfflineManifest(outDir, {
+        rednote: read('content/rednote-catalog.json'),
+        vocab: read('content/vocab-catalog.json'),
+      });
+      writeFileSync(resolve(outDir, 'catalog-offline.json'), JSON.stringify(manifest));
+    },
+  };
+}
+
 export default defineConfig({
   server: {
     port: 3000,
@@ -85,6 +163,7 @@ export default defineConfig({
   plugins: [
     react(),
     serviceWorkerStamp(),
+    catalogOfflineManifest(),
   ],
   optimizeDeps: {
     // kokoro-js + transformers.js (onnxruntime-web wasm/workers) don't play well with Vite's

@@ -241,7 +241,7 @@ test('the update notice says it in two words, with the sentence as its title and
 test('the offline-image download spins with its stop button while it runs', () => {
   const html = renderStack({ imagePrefetchProgress: downloading(120, 340) });
   assert.match(html, /<div role="status" class="[^"]*bg-indigo-600[^"]*"><svg[^>]*animate-spin[^>]*>.*?<\/svg><span class="min-w-0 truncate">Offline images · 120\/340<\/span>/);
-  assert.match(html, /aria-label="Stop downloading offline images"/);
+  assert.match(html, /aria-label="Stop the offline download"/);
   assert.match(html, /title="Stop downloading"/);
 });
 

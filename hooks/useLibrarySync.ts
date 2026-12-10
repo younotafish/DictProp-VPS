@@ -43,7 +43,7 @@ export function useLibrarySync(
   { flushPendingReviews, closeUndoOffer, prefetchImages }: {
     flushPendingReviews: () => Promise<void>;
     closeUndoOffer: () => void;
-    prefetchImages: (items: StoredItem[], mode?: 'priority' | 'all') => Promise<void>;
+    prefetchImages: (items: StoredItem[], mode?: 'priority' | 'all') => Promise<unknown>;
   },
 ) {
   const {

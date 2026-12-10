@@ -13,6 +13,9 @@
 //     cache all builds share, since its files seldom change and a copy per build would cost tens of megabytes.
 //   • the app's own root files (icons, manifest): stale-while-revalidate. Nothing else is stored, so a
 //     response another site on this origin marks private never lands in Cache Storage.
+//   • the catalog screens' files (/rednote/*, /rednote-audio/*, /vocab/*): cache-first from CATALOG, a cache every
+//     build shares and no update prunes; a file fetched online is kept, so an episode looked at once works offline,
+//     and the app's "Download for offline" fills it up front (services/offlinePack.ts writes it directly).
 //   • /api/* and non-GET: untouched (network only) — the app already falls back to its local IndexedDB
 //     cache when the server is unreachable.
 
@@ -26,6 +29,10 @@ const CACHE = `dictprop-${VERSION}`;
 const MEDIA = 'dictprop-media';
 // Remembers which build's cache the active worker uses, so an update keeps exactly that one for open pages.
 const META = 'dictprop-meta';
+// The catalog screens' files, kept across builds. Its name doesn't start with 'dictprop-', so pruneCaches never
+// touches it; the page's offline download (services/offlinePack.ts) uses the same name.
+const CATALOG = 'catalog-media-v1';
+const CATALOG_PATH = /^\/(?:rednote|rednote-audio|vocab)\//;
 const STATIC = ['/manifest.json', '/favicon-32x32.png', '/apple-touch-icon.png', '/pwa-192x192.png'];
 const ROOT_FILES = new Set([...STATIC, '/pwa-512x512.png', '/pwa-maskable-512x512.png']);
 const isAppNavigation = (url) => url.pathname === '/' || url.pathname === '/index.html';
@@ -117,6 +124,31 @@ async function pruneCaches() {
   await meta.put('/optional', new Response(JSON.stringify(OPTIONAL)));
 }
 
+/**
+ * A 206 answer to `range` ('bytes=start-end') out of a cached whole file, as Safari's audio element asks for one;
+ * the whole file when the range can't be read.
+ */
+async function rangeOf(response, range) {
+  const match = /^bytes=(\d*)-(\d*)$/.exec(range || '');
+  if (!match) return response;
+  const body = await response.arrayBuffer();
+  const size = body.byteLength;
+  let start = match[1] === '' ? size - Number(match[2]) : Number(match[1]);
+  let end = match[1] === '' || match[2] === '' ? size - 1 : Number(match[2]);
+  start = Math.max(0, start);
+  end = Math.min(size - 1, end);
+  if (!(start <= end)) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${size}` } });
+  return new Response(body.slice(start, end + 1), {
+    status: 206,
+    headers: {
+      'Content-Type': response.headers.get('content-type') || 'application/octet-stream',
+      'Content-Range': `bytes ${start}-${end}/${size}`,
+      'Content-Length': String(end - start + 1),
+      'Accept-Ranges': 'bytes',
+    },
+  });
+}
+
 self.addEventListener('install', (event) => {
   // Take over as soon as this build is cached. Pages still running the previous build keep working: its
   // cache stays until the next update, and its files are served from there.
@@ -152,6 +184,25 @@ self.addEventListener('fetch', (event) => {
         } catch {
           return (await caches.match('/')) || Response.error();
         }
+      })(),
+    );
+    return;
+  }
+
+  // Catalog media → cache-first from the shared catalog cache; a fresh copy is kept for next time. A Range
+  // request (audio seeking) is answered from a cached whole file when there is one, else by the network.
+  if (CATALOG_PATH.test(url.pathname)) {
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(CATALOG);
+        const key = url.origin + url.pathname;
+        const hit = await cache.match(key);
+        if (hit) return req.headers.has('range') ? rangeOf(hit, req.headers.get('range')) : hit;
+        const res = await fetch(req);
+        if (!req.headers.has('range') && isAsset(res) && res.status === 200) {
+          keepAliveFor(event, cache.put(key, res.clone()).catch(() => {}));
+        }
+        return res;
       })(),
     );
     return;

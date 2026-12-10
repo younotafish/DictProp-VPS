@@ -209,7 +209,7 @@ export interface ServiceWorkerHarness {
   /** Activates the worker, which then controls the pages. */
   activate(): Promise<void>;
   /** A request from a page this worker controls. */
-  fetch(path: string, request?: { mode?: string; method?: string }): DispatchedEvent;
+  fetch(path: string, request?: { mode?: string; method?: string; headers?: Record<string, string> }): DispatchedEvent;
 }
 
 /** Runs a service worker's source against in-memory caches and a fake network, both shareable between workers. */
@@ -238,7 +238,7 @@ export function runServiceWorker(
     calls,
     install: () => lifecycle('install'),
     activate: () => lifecycle('activate'),
-    fetch: (path, { mode = 'no-cors', method = 'GET' } = {}) =>
-      dispatch(listeners.get('fetch'), { request: { url: new URL(path, `${ORIGIN}/`).href, mode, method } }),
+    fetch: (path, { mode = 'no-cors', method = 'GET', headers = {} } = {}) =>
+      dispatch(listeners.get('fetch'), { request: { url: new URL(path, `${ORIGIN}/`).href, mode, method, headers: new Headers(headers) } }),
   };
 }

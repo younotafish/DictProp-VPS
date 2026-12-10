@@ -27,7 +27,7 @@ test('the menu ends with the gestures and shortcuts sheet, the way to it on a ph
   const rows = menuRows(renderPanel());
   assert.deepEqual(rows.at(-1), { label: 'Gestures & shortcuts', disabled: false });
   assert.deepEqual(rows.map(row => row.label), [
-    'Analyze text', 'Batch import', 'Import JSON', 'Download image pack', 'Sync now', 'Generate speech cache',
+    'Analyze text', 'Batch import', 'Import JSON', 'Download for offline', 'Sync now', 'Generate speech cache',
     'Restore server images', 'Merge duplicates', 'Gestures & shortcuts',
   ]);
 });
@@ -39,7 +39,7 @@ test('offline, the tools that need the server stay in place, disabled with the r
     { label: `Analyze text ${NEEDS}`, disabled: true },
     { label: `Batch import ${NEEDS}`, disabled: true },
     { label: `Import JSON ${NEEDS}`, disabled: true },
-    { label: `Download image pack ${NEEDS}`, disabled: true },
+    { label: `Download for offline ${NEEDS}`, disabled: true },
     { label: `Sync now ${NEEDS}`, disabled: true },
     { label: `Generate speech cache ${NEEDS}`, disabled: true },
     { label: `Restore server images ${NEEDS}`, disabled: true },
@@ -73,7 +73,7 @@ test('a chosen tool runs after focus goes back to ⋯ and the menu closes, so th
   const trigger = { focus: () => { calls.push('focus on ⋯'); } };
   const panel = NotebookToolsPanel({
     offline: false, onAnalyzeText: tool('Analyze text'), onBatchImport: tool('Batch import'), batchImportRunning: false,
-    onImportJSON: tool('Import JSON'), onDownloadOfflineImages: tool('Download image pack'), onForceSync: tool('Sync now'),
+    onImportJSON: tool('Import JSON'), onDownloadOfflineImages: tool('Download for offline'), onForceSync: tool('Sync now'),
     forceSyncRunning: false, onGenerateAllSpeech: tool('Generate speech cache'), speechGenerationRunning: false,
     onRestoreImagesToServer: tool('Restore server images'), imageRestoreRunning: false,
     onFindDuplicates: tool('Merge duplicates'), onShowShortcuts: tool('Gestures & shortcuts'),

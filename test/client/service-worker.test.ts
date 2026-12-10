@@ -349,3 +349,44 @@ test('icons and the manifest answer from the cache, else the network, else an er
   assert.equal(await (await sw.fetch('/pwa-192x192.png').response)?.text(), contents('/pwa-192x192.png'));
   assert.equal((await sw.fetch('/pwa-maskable-512x512.png').response)?.type, 'error');
 });
+
+test('catalog media is cache-first from the shared catalog cache, kept when fetched, and offline from it', async () => {
+  const { sw, network, caches } = await device([ONE]);
+  network.serve('/rednote/betty-ep01/01.webp', 'frame', { headers: { 'content-type': 'image/webp' } });
+  const first = sw.fetch('/rednote/betty-ep01/01.webp');
+  assert.equal(await (await first.response)?.text(), 'frame');
+  await first.settled();
+  assert.equal(await (await caches.open('catalog-media-v1')).text('/rednote/betty-ep01/01.webp'), 'frame');
+
+  network.online = false;
+  assert.equal(await (await sw.fetch('/rednote/betty-ep01/01.webp').response)?.text(), 'frame', 'offline, from the cache');
+  await assert.rejects(sw.fetch('/vocab/body/01.webp').response ?? Promise.resolve(), /Failed to fetch/);
+});
+
+test('a catalog page the server sends for a missing file is never kept', async () => {
+  const { sw, network, caches } = await device([ONE]);
+  network.serve('/vocab/gone/01.webp', '<!doctype html>', { headers: { 'content-type': 'text/html' } });
+  const request = sw.fetch('/vocab/gone/01.webp');
+  await request.response;
+  await request.settled();
+  assert.equal(await (await caches.open('catalog-media-v1')).match('/vocab/gone/01.webp'), undefined);
+});
+
+test('a range request for a cached recording is answered from the cache with a 206', async () => {
+  const { sw, network, caches } = await device([ONE]);
+  await (await caches.open('catalog-media-v1')).put('/rednote-audio/betty-ep01/01.mp3', new Response('0123456789', { headers: { 'content-type': 'audio/mpeg' } }));
+  network.online = false;
+  const partial = await sw.fetch('/rednote-audio/betty-ep01/01.mp3', { headers: { range: 'bytes=2-5' } }).response;
+  assert.equal(partial?.status, 206);
+  assert.equal(partial?.headers.get('content-range'), 'bytes 2-5/10');
+  assert.equal(await partial?.text(), '2345');
+  const open = await sw.fetch('/rednote-audio/betty-ep01/01.mp3', { headers: { range: 'bytes=7-' } }).response;
+  assert.equal(await open?.text(), '789');
+});
+
+test('activating a new build keeps the catalog cache', async () => {
+  const caches = new MemoryCacheStorage();
+  await (await caches.open('catalog-media-v1')).put('/vocab/body/01.webp', new Response('pic'));
+  await device([ONE, TWO, THREE], caches);
+  assert.equal(await (await caches.open('catalog-media-v1')).text('/vocab/body/01.webp'), 'pic');
+});

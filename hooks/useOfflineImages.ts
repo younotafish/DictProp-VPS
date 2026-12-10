@@ -14,7 +14,13 @@ export type { ImageRestoreProgress } from '../services/imageRestore';
  * `done` have been tried; `saved` were stored and `failed` couldn't be downloaded or stored. A picture the server
  * doesn't have is neither.
  */
-export interface ImagePrefetchProgress { phase: 'downloading' | 'done' | 'nothing' | 'empty'; done: number; total: number; saved: number; failed: number }
+export interface ImagePrefetchProgress {
+  phase: 'downloading' | 'done' | 'nothing' | 'empty'; done: number; total: number; saved: number; failed: number;
+  /** The offline pack's stage after the pictures (services/offlinePack): its clips, then its catalog files. */
+  stage?: 'speech' | 'scenes';
+  /** The pack's last word, said as is. */
+  message?: string;
+}
 
 /**
  * Downloads a batch of pictures and stores them for offline use, saying how many it stored and how many failed: those
@@ -47,14 +53,17 @@ export function useOfflineImages({ latestItemsRef }: Pick<Library, 'latestItemsR
   const prefetchRunRef = useRef(0);
 
   // Cache a bounded set of study-relevant images by default. A full offline pack is explicit.
-  const prefetchImages = useCallback(async (items: StoredItem[], mode: 'priority' | 'all' = 'priority') => {
+  const prefetchImages = useCallback(async (
+    items: StoredItem[],
+    mode: 'priority' | 'all' = 'priority',
+  ): Promise<{ saved: number; failed: number } | null> => {
     if (mode === 'priority') {
       const connection = (navigator as Navigator & {
         connection?: { saveData?: boolean; effectiveType?: string };
       }).connection;
-      if (connection?.saveData || connection?.effectiveType === 'slow-2g' || connection?.effectiveType === '2g') return;
+      if (connection?.saveData || connection?.effectiveType === 'slow-2g' || connection?.effectiveType === '2g') return null;
       const estimate = await navigator.storage?.estimate?.().catch(() => null);
-      if (estimate?.quota && estimate.usage && estimate.usage / estimate.quota > 0.85) return;
+      if (estimate?.quota && estimate.usage && estimate.usage / estimate.quota > 0.85) return null;
     }
 
     const candidates = mode === 'all'
@@ -97,7 +106,7 @@ export function useOfflineImages({ latestItemsRef }: Pick<Library, 'latestItemsR
     };
     if (idsWithImages.length === 0) {
       end({ phase: 'empty', done: 0, total: 0, saved: 0, failed: 0 });
-      return;
+      return { saved: 0, failed: 0 };
     }
 
     // Check which IDs already have images in IDB
@@ -105,7 +114,7 @@ export function useOfflineImages({ latestItemsRef }: Pick<Library, 'latestItemsR
     const missing = idsWithImages.filter(id => !alreadyStored.has(id));
     if (missing.length === 0) {
       end({ phase: 'nothing', done: 0, total: 0, saved: 0, failed: 0 });
-      return;
+      return { saved: 0, failed: 0 };
     }
 
     // Sort by SRS nextReview (soonest first) so study-relevant images load first
@@ -127,10 +136,10 @@ export function useOfflineImages({ latestItemsRef }: Pick<Library, 'latestItemsR
     let saved = 0;
     let failed = 0;
     for (let i = 0; i < missing.length; i += BATCH_SIZE) {
-      if (prefetchRunRef.current !== run) return;
+      if (prefetchRunRef.current !== run) return null;
       const batch = missing.slice(i, i + BATCH_SIZE);
       const tally = await fetchImageBatch(batch, imageVersions);
-      if (prefetchRunRef.current !== run) return;
+      if (prefetchRunRef.current !== run) return null;
       done += batch.length;
       saved += tally.saved;
       failed += tally.failed;
@@ -139,16 +148,45 @@ export function useOfflineImages({ latestItemsRef }: Pick<Library, 'latestItemsR
       await new Promise(r => setTimeout(r, 100));
     }
     log(`🖼️ Pre-fetch complete: ${done}/${missing.length} images`);
-    if (prefetchRunRef.current === run) end({ phase: 'done', done, total: missing.length, saved, failed });
+    if (prefetchRunRef.current !== run) return null;
+    end({ phase: 'done', done, total: missing.length, saved, failed });
+    return { saved, failed };
   }, []);
 
+  // The offline pack's speech and catalog stages, which follow its pictures (services/offlinePack).
+  const packAbortRef = useRef<AbortController | null>(null);
   const stopImageDownload = useCallback(() => {
     prefetchRunRef.current++;
+    packAbortRef.current?.abort();
     setImagePrefetchProgress(null);
   }, []);
 
-  const handleDownloadOfflineImages = useCallback(() => {
-    void prefetchImages(latestItemsRef.current, 'all');
+  // "Download for offline": the pictures, then the speech and the catalog's files (services/offlinePack, loaded
+  // with the notebook tools), one pill telling the stage; Stop ends whichever stage is running.
+  const handleDownloadOfflineImages = useCallback(async () => {
+    packAbortRef.current?.abort();
+    const pictures = await prefetchImages(latestItemsRef.current, 'all');
+    if (!pictures) return;
+    const run = prefetchRunRef.current;
+    const abort = new AbortController();
+    packAbortRef.current = abort;
+    const current = () => prefetchRunRef.current === run && !abort.signal.aborted;
+    try {
+      const { runOfflinePack, describeOfflinePackResult } = await import('../services/libraryTools');
+      const result = await runOfflinePack(latestItemsRef.current, ({ stage, done, total, failed }) => {
+        if (current()) setImagePrefetchProgress({ phase: 'downloading', stage, done, total, saved: 0, failed });
+      }, abort.signal);
+      if (!current()) return;
+      const final: ImagePrefetchProgress = {
+        phase: 'done', done: 0, total: 0, saved: pictures.saved, failed: result.failed + pictures.failed,
+        message: describeOfflinePackResult(result, pictures),
+      };
+      setImagePrefetchProgress(final);
+      setTimeout(() => setImagePrefetchProgress(shown => (shown === final ? null : shown)), 12000);
+    } catch (e) {
+      warn('Offline pack failed:', e);
+      if (current()) setImagePrefetchProgress(null);
+    }
   }, [latestItemsRef, prefetchImages]);
 
   // Recovery: re-upload images that exist in THIS device's IndexedDB but are missing on

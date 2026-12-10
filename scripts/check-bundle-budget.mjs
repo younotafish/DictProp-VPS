@@ -21,7 +21,10 @@ for (const asset of initialScripts) total += gzipSync(readFileSync(resolve(dist,
 // Raised again, to 102 kB, when favorites generalized to every catalog: the two favorite services
 // (catalogFavorites, vocabFavorites) and App's toggle handlers ride in the initial chunk, since every tab's
 // favorite buttons call them; the screens themselves still load lazily with their tabs.
-const limit = 102 * 1024;
+// Raised again, to 103 kB, for "Download for offline": the pack's glue in the offline-pictures hook and the stage
+// wording of its pill ride in the initial chunk, since the notebook tools start it and its pill must outlive any
+// screen; the pack itself (services/offlinePack) loads with the notebook tools.
+const limit = 103 * 1024;
 const formatted = (bytes) => `${(bytes / 1024).toFixed(2)} kB`;
 console.log(`Initial JavaScript: ${formatted(total)} gzip across ${initialScripts.size} assets (limit ${formatted(limit)})`);
 if (total > limit) process.exitCode = 1;

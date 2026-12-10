@@ -93,7 +93,7 @@ export const NotebookToolsPanel: React.FC<NotebookToolsPanelProps> = ({
       <MenuItem icon={<ScanText size={17} />} label="Analyze text" onSelect={choose(onAnalyzeText)} disabledReason={reason('analyze')} />
       <MenuItem icon={<ListPlus size={17} />} label="Batch import" onSelect={choose(onBatchImport)} busy={batchImportRunning} disabledReason={reason('batch')} />
       <MenuItem icon={<FileJson size={17} />} label="Import JSON" onSelect={choose(onImportJSON)} disabledReason={reason('json')} />
-      <MenuItem icon={<Download size={17} />} label="Download image pack" onSelect={choose(onDownloadOfflineImages)} disabledReason={reason('images')} />
+      <MenuItem icon={<Download size={17} />} label="Download for offline" onSelect={choose(onDownloadOfflineImages)} disabledReason={reason('images')} />
       <MenuItem icon={<RefreshCw size={17} />} label="Sync now" onSelect={choose(onForceSync)} busy={forceSyncRunning} disabledReason={reason('sync')} />
       <div className="h-px bg-slate-100 my-1" />
       <MenuItem icon={<Volume2 size={17} />} label="Generate speech cache" onSelect={choose(onGenerateAllSpeech)} busy={speechGenerationRunning} disabledReason={reason('speech')} />

@@ -9,7 +9,7 @@ import { stampServiceWorker } from '../../vite.config.ts';
 import { readRepoFile, repoPath } from '../support/paths.ts';
 
 // scripts/check-bundle-budget.mjs, the release gate's last look at the client build: the initial JavaScript stays
-// under 102 kB gzip (raised from 100 kB for the RedNote Scenes tab, then to 102 kB for catalog/vocab favorites), and the service
+// under 103 kB gzip (raised from 100 kB for the RedNote Scenes tab, then to 102 kB for catalog/vocab favorites, then to 103 kB for the offline pack), and the service
 // worker precaches every file the app can reach without the voice runtime, which may be at most 80 files.
 
 const SHELL = [
@@ -49,16 +49,16 @@ const checkBundle = (root: string) =>
 test('a build whose core files are all precached passes, with the voice runtime left out of the core graph', () => {
   const result = checkBundle(writeBuild(BUILD));
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /^Initial JavaScript: 0\.\d\d kB gzip across 2 assets \(limit 102\.00 kB\)$/m);
+  assert.match(result.stdout, /^Initial JavaScript: 0\.\d\d kB gzip across 2 assets \(limit 103\.00 kB\)$/m);
   assert.match(result.stdout, /^Offline core graph: 4 hashed assets, all precached by the service worker \(optional media excluded\)$/m);
 });
 
-test('initial JavaScript over the 102 kB limit fails the check, which still reports the core graph', () => {
+test('initial JavaScript over the 103 kB limit fails the check, which still reports the core graph', () => {
   // Random bytes in base64 barely compress, so this entry alone is over the limit.
   const entry = `${BUILD['assets/index-a1.js']}const pad="${randomBytes(110 * 1024).toString('base64')}";`;
   const result = checkBundle(writeBuild({ ...BUILD, 'assets/index-a1.js': entry }));
   assert.equal(result.status, 1);
-  assert.match(result.stdout, /^Initial JavaScript: 1\d\d\.\d\d kB gzip across 2 assets \(limit 102\.00 kB\)$/m);
+  assert.match(result.stdout, /^Initial JavaScript: 1\d\d\.\d\d kB gzip across 2 assets \(limit 103\.00 kB\)$/m);
   assert.match(result.stdout, /^Offline core graph: 4 hashed assets/m);
 });
 
